@@ -360,6 +360,45 @@ def _read_text(path: Path) -> str:
         return ""
 
 
+def _corpus_web_bases(src_dir: Path) -> dict:
+    """Parse CORPORA.md for namespace -> web-base blob URL. Rows whose web-base is
+    'REPLACE_ME' or empty are treated as unconfigured (skipped)."""
+    bases = {}
+    text = _read_text(src_dir / "CORPORA.md")
+    for line in text.splitlines():
+        cells = [c.strip() for c in line.split("|") if c.strip() != ""]
+        # expect: namespace | root | web-base | status
+        if len(cells) >= 3 and cells[0] not in ("namespace",) and not cells[0].startswith("-"):
+            ns, web = cells[0], cells[2]
+            if web and web.upper() != "REPLACE_ME" and web.startswith(("http://", "https://")):
+                bases[ns] = web.rstrip("/")
+    return bases
+
+
+_POINTER_CODE_RE = re.compile(r"<code>((?:cella|lev4):[^<]+)</code>")
+
+
+def _linkify_pointers(html_text: str, bases: dict) -> str:
+    """Turn <code>cella:path</code> into a link to <web-base>/<url-encoded-path>
+    when the namespace has a configured web-base. Leaves it as code otherwise."""
+    if not bases:
+        return html_text
+    import urllib.parse
+
+    def repl(m: re.Match) -> str:
+        ptr = html.unescape(m.group(1))
+        ns, _, path = ptr.partition(":")
+        base = bases.get(ns)
+        if not base:
+            return m.group(0)
+        # URL-encode each path segment, preserving the slashes
+        enc = "/".join(urllib.parse.quote(seg) for seg in path.split("/"))
+        href = _escape_attr_quotes(f"{base}/{enc}")
+        return f'<a class="src-link" href="{href}" target="_blank" rel="noopener">{m.group(0)}</a>'
+
+    return _POINTER_CODE_RE.sub(repl, html_text)
+
+
 def render_site(src_dir: Path) -> str:
     """Render the encyclopedia markdown corpus rooted at src_dir into one
     self-contained HTML string. Robust to missing/empty subjects/ and to
@@ -454,6 +493,7 @@ def render_site(src_dir: Path) -> str:
     title = "Lloyd Mathematics & Science Encyclopedia"
     nav_html = "\n".join(nav_sections)
     main_html = "\n".join(main_sections)
+    main_html = _linkify_pointers(main_html, _corpus_web_bases(src_dir))
 
     return _HTML_TEMPLATE.format(
         title=html.escape(title, quote=False),
