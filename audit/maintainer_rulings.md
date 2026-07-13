@@ -53,3 +53,18 @@ apply:   (1) All citations redirect to v1.1 — it contains every sound v1.0 res
          `supersedes`. Flaw scoping matters: a corrects-edge names WHAT it corrects.
 note:    v1.1 itself is untracked in git (docs/files copy) — recommend committing it
          in the Cella repo; it is now the sole defining source for this theorem.
+
+## MR-003 · Deprecated internal vocabulary: "Directive", "substrate", "product"
+date:    2026-07-13
+ruling:  When drafting DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1 the maintainer
+         deliberately DROPPED the internal jargon "Directive", "substrate", and
+         "product" — "they have no reason to be labelled that way." The spine's
+         vocabulary is the preferred corpus-internal naming going forward.
+apply:   (1) Nomenclature/glossary: rows for these terms are marked
+         `deprecated-alias` — mapped to the spine-era / standard name, never used
+         in entry titles or prose. (2) Authoring: where an older doc and the spine
+         describe the same object, prefer spine vocabulary (then the standard
+         classical term per the normal nomenclature rules); old jargon appears
+         only in "corpus alias (historical)" lines for traceability to sources.
+         (3) Relations/consolidation already treats the spine as the framing
+         account (see absorption edges) — this ruling extends that to naming.
