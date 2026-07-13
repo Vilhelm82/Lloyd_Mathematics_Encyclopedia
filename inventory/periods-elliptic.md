@@ -1,0 +1,806 @@
+# Inventory — Elliptic integrals, periods and isogenies
+
+_116 consolidated items (44 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/periods-elliptic.md)._
+
+[← master inventory](../INVENTORY.md) · [subject article →](../subjects/periods-elliptic.md)
+
+
+## Theorems
+
+### U-0715 · a≠c elliptic-section pass: spectator P-self enters the period curve (CALC-24 Part E.4) · 🔧 shelf
+For M=[[A,h,0],[h,b,0],[0,0,G]], the asymptotic-cone Gauss-Bonnet integrand collapses analytically to period curve y^2 = (1-C^2)(alpha*C^2+beta*C+gamma), branch points {+1,-1, roots of alpha*C^2+beta*C+gamma}, alpha = A + h^2/A - G, beta = -2h*sqrt(h^2/A-b)/sqrt(A), gamma = h^2/A - b + G. The G=A slice collapses to j_formula(2h/(A-b)) exactly -- the tan(2theta) law is the G=A cross-section. Spectator P-self G enters alpha and gamma: sweeping G alone at fixed keystone coupled block hits G=1/2 -> j=1728 (Gamma(1/4)), G=1 -> j=128 (keystone), G=3/2 -> j=8000 (d=-8 CM), G=2 -> j=61714.3. Spectator self-scale is the unique knob breaking the Gamma(1/4) ceiling: the coupled-block-only family is capped at j<=1728; only the spectator self-scale, by driving all four branch points real, breaks past it. — *proven (curve derivation, ceiling-break at alpha=0) / computer-verified (gates, G-sweep, exact CM hits)*
+
+Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+
+### U-0723 · Correct Theorem Spine · 🔧 shelf
+The primary DBP total-curvature constant is a third-kind curvature period
+associated with the minimal non-CM DBP curve E_128.
+
+Its complete elliptic-integral expression is naturally written on the
+Legendre curve E_lambda with j = 10976.
+
+The curves E_lambda and E_128 are 2-isogenous.
+
+The Galois conjugation sqrt(2)->-sqrt(2) sends lambda -> 1-lambda,
+which swaps the complementary Legendre period presentation.
+
+The dual Galois-conjugate DBP constant is a Cauchy-principal-value
+third-kind period on E_lambda.
+
+Its imaginary branch ambiguity is exactly controlled by a DBP-weighted
+residue equal to 4.
+
+Therefore each one-sided continuation differs from the CPV value by
+±4*pi*i, and the two one-sided continuations differ by 8*pi*i.
+
+The primary and dual constants are not the ordinary first-kind period
+lattice generators.
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0996 · Exact value of Res_bare · 🔧 shelf
+Res_bare =
+-2^(1/4) * (3 + 2*sqrt(2))
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0194 · Exact value of Res_DBP · 🔧 shelf
+Res_DBP = 4 — *CERTIFIED*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+- *corollary-of*: P * Res_bare = 4 (derivation) (U-1149, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Source pole and residue for -iΘ (U-0746, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+- *restatement*: Stage-1 residue theorem (P·Res=4) (U-1224, `cella:archive/pre-canon/LEADS.md`)
+- *restatement*: Residue theorem explains the imaginary artifact (U-0569, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+
+### U-0747 · Theorem 6.2 -- Dual anti-period · 🔧 shelf
+In the dual channel, f_- = \frac{y+2tu}{y-2tu}. The real path crosses the simple zero corresponding to the third-kind pole. The real principal value is the endpoint difference of \log|f_-|: \log|1|-\log|-1|=0. Hence \operatorname{CPV} \left( I_{\rm dual}-I_{\rm dual}^T \right) = 0. \tag{6.5} Equivalently, I_{\rm dual}^{T,\rm CPV} = I_{\rm dual,CPV}. \tag{6.6}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *restatement*: Dual exact zero-CPV polar subtraction (U-0958, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+
+## Propositions
+
+### U-0720 · Complete-interval K/Pi reduction of the anti-period · 🔧 shelf
+I_\epsilon-I_\epsilon^T = -t^7A_\epsilon \Bigg[ \Pi(n_\epsilon;m_\epsilon) -\frac{c_\epsilon}{\bar m_\epsilon}K(m_\epsilon) + \frac{c_\epsilon m_\epsilon}{\bar m_\epsilon} \Pi(\bar m_\epsilon;m_\epsilon) \Bigg]. \tag{4.8} There is no incomplete amplitude. Equation (4.8) is already a complete-period reduction.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0957 · Dual cancellation to smooth g_- · 🔧 shelf
+Dual cancellation to smooth (g_-) | Closed | Native route theorem v1.0 — *Closed*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0817 · E_lambda is 2-isogenous to E_128 · 🔧 shelf
+E_lambda is 2-isogenous to E_128. — *CERTIFIED*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+- *restatement*: Degree-two isogenies to E_128 (U-0812, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-1107 · Lower analytic continuation · 🔧 shelf
+lower continuation =
+I_dual_CPV - 4*pi*i
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1163 · Positive radicands and safe denominators · 🔧 shelf
+Positive radicands and safe denominators | Closed conservatively | Build spec §7 — *Closed conservatively*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0742 · Primary anti-period -4π · 🔧 shelf
+Primary anti-period (-4\pi) | Closed | Landen--Trace v1.1 — *Closed*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1173 · Primary compactification to smooth g_+ · 🔧 shelf
+Primary compactification to smooth (g_+) | Closed | Native route theorem v1.0 — *Closed*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1202 · Residue list by sheet convention
+The residues cancel pairwise. Depending on sheet convention, the residue list is one of:
+
++4, -4, +4, -4
+
+or:
+
++4, -4, -4, +4
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1235 · Sum of residues vanishes / pairwise opposite residues
+sum of all residues = 0
+
+and:
+
+each pole pair over the same x-value has opposite residues.
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0856 · Third-kind vs first-kind periods (correct statement)
+The primary and dual DBP constants are third-kind curvature periods on the
+Legendre 2-isogenous model E_lambda.
+
+They are not the fundamental holomorphic period lattice generators.
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+- *earlier-conjecture*: Refuted period-lattice-completion claim (U-0745, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Lattice completion refuted as stated (U-0835, `cella:archive/pre-canon/LEADS.md`)
+
+### U-0671 · Unsupported claim: dual constant as physical forbidden-region curvature
+[UNSUPPORTED / DO NOT CLAIM]
+The dual constant has not been shown to equal curvature over a physical
+or classically forbidden DBP integration cycle.
+
+Certified meaning currently available:
+
+The dual constant is the Galois-conjugate / complementary-Legendre
+principal-value third-kind period on the 2-isogenous Legendre model.
+
+No physical change-of-variables from the DBP surface to a shadow-domain cycle has been proven. — *UNSUPPORTED / DO NOT CLAIM*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1274 · Upper analytic continuation · 🔧 shelf
+upper continuation =
+I_dual_CPV + 4*pi*i
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0673 · V.1 — j=128 is non-CM, hence no Chowla–Selberg evaluation
+j=128 is rational and not among the 13 class-number-1 CM values ⟹ **provably non-CM** ⟹ no Chowla–Selberg Γ-evaluation; provably not π·algebraic, not Γ(1/3), not Γ(1/4). The `DS` shear is exactly what breaks the algebraic·π cleanliness. `[computer-verified to 60–61 digits; reduction proven link-by-link]`. CALC-23 · **[CONTAINER]** (constant also in **[EVAL]** `constant_hunt/dbp_total_curvature.py`). — *[computer-verified to 60–61 digits; reduction proven link-by-link]*
+
+Source: `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+
+
+## Lemmas
+
+### U-0876 · Algebraic cancellation identity · 🔧 shelf
+(3 - 2*sqrt(2))*(3 + 2*sqrt(2)) = 1
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0877 · Algebraic identity uG'-2G for the curve · 🔧 shelf
+uG_\epsilon'(u)-2G_\epsilon(u) = u(u^2-b). \tag{5.10}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0755 · Exact rational trace identity · 🔧 shelf
+F_\epsilon(u)+F_\epsilon(b/u) = -4+\frac{40}{X+7} = -4\frac{X-3}{X+7}. \tag{3.7}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1013 · Factorization of G_epsilon minus ell_epsilon^2 u^2 · 🔧 shelf
+G_\epsilon(u)-\ell_\epsilon^2u^2 = u(u-u_{0,\epsilon})(u-u_{1,\epsilon}). \tag{5.11}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+
+## Corollarys
+
+### U-0883 · Anti-invariance and vanishing trace of alpha_epsilon · 🔧 shelf
+T_\epsilon^*\alpha_\epsilon=-\alpha_\epsilon \tag{4.3} and (\phi_\epsilon)_*\alpha_\epsilon=0. \tag{4.4} Thus \alpha_\epsilon does not descend as an ordinary meromorphic differential on the quotient.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0721 · Completed dual CPV channel period formula · 🔧 shelf
+-i\, \operatorname{CPV} \int_{\Gamma_-}\Theta = 2I_{\rm dual,CPV}. \tag{7.5} Equivalently, I_{\rm dual,CPV} = -\frac i2 \operatorname{CPV} \int_{\Gamma_-}\Theta. \tag{7.6} Equations (7.4) and (7.6) are the completed DBP Landen--Trace reductions.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0722 · Completed primary channel period formula · 🔧 shelf
+\int_{\Gamma_+}\Theta = 2I_{\rm primary}+4\pi. \tag{7.3} Equivalently, I_{\rm primary} = \frac12\int_{\Gamma_+}\Theta-2\pi. \tag{7.4}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1005 · Explicit specialized trace pushforwards · 🔧 shelf
+(\phi_+)_*\omega_+=\Theta, \qquad (\phi_-)_*\omega_-=-i\Theta. \tag{3.4}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1519 · Principal anti pole divisor · 🔧 shelf
+Corollary 5.2 -- Principal anti pole divisor. The pole-residue divisor of \alpha_\epsilon is the divisor of f_\epsilon. Hence it is principal. This is why non-torsion of the descended pole P=(-7,20i) does not obstruct reduction of the anti differential: the trace and anti sectors are different. Indeed, the trace of \alpha_\epsilon is zero.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+
+## Definitions
+
+### U-1753 · Auxiliary roots u0, u1 and value z0 · 🔧 shelf
+u_{0,\epsilon}=\frac{d_\epsilon}{n_\epsilon}, \qquad u_{1,\epsilon}=\frac b{u_{0,\epsilon}}. \tag{5.1} z_{0,\epsilon} = u_{0,\epsilon}+a_\epsilon+\frac b{u_{0,\epsilon}} = -4\epsilon s. \tag{5.2}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0090 · Complementary-interval quantities bar m_epsilon, c_epsilon and identity · 🔧 shelf
+\bar m_\epsilon=1-m_\epsilon, \qquad c_\epsilon=\frac{m_\epsilon}{m_\epsilon-n_\epsilon}. \tag{4.5} For the DBP parameters, \frac{d_\epsilon}{m_\epsilon-n_\epsilon} = \bar m_\epsilon. \tag{4.6}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0719 · Complete elliptic integrals K(m) and Pi(n;m) · 🔧 shelf
+K(m)= \int_0^1 \frac{dr}{\sqrt{(1-r^2)(1-mr^2)}}, \qquad \Pi(n;m)= \int_0^1 \frac{dr} {(1-nr^2)\sqrt{(1-r^2)(1-mr^2)}}. \tag{1.5}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0924 · Constant d_epsilon and F_epsilon in u-coordinate · 🔧 shelf
+d_\epsilon=m_\epsilon(1-n_\epsilon) = \frac{1+\epsilon s}{16}. In the u-coordinate, F_\epsilon(u) = A_\epsilon \frac{m_\epsilon}{d_\epsilon-n_\epsilon u} -B_\epsilon. \tag{3.6}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0097 · Constants ell_epsilon and R_epsilon with channel values · 🔧 shelf
+\ell_\epsilon = -\frac{2it}{\iota_\epsilon}, \qquad R_\epsilon = \frac{4i}{\iota_\epsilon}. \tag{5.3} Thus \ell_+=-2it, \qquad R_+=4i, \tag{5.4} \ell_-=-2t, \qquad R_-=4. \tag{5.5}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0724 · DBP complete-integral values I_epsilon · 🔧 shelf
+I_\epsilon = -t^7 \left[ A_\epsilon\Pi(n_\epsilon;m_\epsilon) -B_\epsilon K(m_\epsilon) \right], \tag{1.6} with I_- interpreted as a Cauchy principal value on the real path.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0147 · DBP parameters m_epsilon, n_epsilon, A_epsilon, B_epsilon · 🔧 shelf
+m_\epsilon=\frac{2-\epsilon s}{4}, \qquad n_\epsilon=\frac{4-3\epsilon s}{8}, \tag{1.1} ... A_\epsilon=3+2\epsilon s, \qquad B_\epsilon=2+2\epsilon s. \tag{1.2}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *restatement*: lambda (U-1087, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: k^2 (primary parameter) (U-1077, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: lambda_dual (U-1089, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: k_dual^2 (U-1078, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: n (primary parameter) (U-1113, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: n_dual (U-1117, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Complementary DBP parameters and involution (U-0718, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-0165 · E_128 (minimal DBP curve) · 🔧 shelf
+E_128:
+y^2 = w*(1 - w)*(1 + w^2)
+
+Equivalently, in minimal Weierstrass form:
+
+Y^2 = X^3 - X^2 + X - 1
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0728 · E_lambda (Legendre curve) · 🔧 shelf
+E_lambda:
+y^2 = (1 - x^2)*(1 - lambda*x^2)
+
+or equivalently:
+
+Y^2 = X*(1 - X)*(1 - lambda*X)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1030 · Function F_epsilon(x) · 🔧 shelf
+F_\epsilon(x) = A_\epsilon \frac{m_\epsilon}{m_\epsilon-n_\epsilon x} -B_\epsilon, \tag{1.9}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1043 · Genus-1 curve C_epsilon · 🔧 shelf
+C_\epsilon: \qquad y^2=x(x-1)(x-m_\epsilon). \tag{1.7}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0315 · I_primary (total Gaussian-curvature integral) · 🔧 shelf
+I_primary = double_integral_S K_G dA
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0729 · Im(omega_2) (period control) · 🔧 shelf
+Im(omega_2) =
+-2^(3/4) * K(k_dual^2)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0831 · Isogenous coordinates z, v · 🔧 shelf
+z=u+a_\epsilon+\frac bu, \qquad v=y\left(1-\frac b{u^2}\right). \tag{2.4}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0734 · omega_1 (period control) · 🔧 shelf
+omega_1 =
+2^(7/4) * K(k^2)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1141 · omega_bare (bare third-kind differential) · 🔧 shelf
+omega_bare =
+dx / ((1 - n*x^2)*y)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0459 · omega_DBP (DBP-weighted differential) · 🔧 shelf
+omega_DBP =
+P * omega_bare
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1186 · Rational function f_epsilon · 🔧 shelf
+f_\epsilon = \frac{y-\ell_\epsilon u} {y+\ell_\epsilon u}. \tag{5.7}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1201 · Res_bare · 🔧 shelf
+Res_bare =
+Res_{x=x0}(omega_bare)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0568 · Res_DBP (DBP-weighted residue) · 🔧 shelf
+Res_DBP =
+P * Res_bare
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1203 · Residue-theorem setup: s, n, m, P, x0 · 🔧 shelf
+s = sqrt(2)
+
+n = n_dual = (4 + 3*s)/8
+
+m = k_dual^2 = (2 + s)/4
+
+P = -2^(7/4) * (3 - 2*s)
+
+x0 = 1 / sqrt(n)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1219 · Sign choice iota_epsilon · 🔧 shelf
+\iota_\epsilon^2=\epsilon, \qquad \iota_+=1, \qquad \iota_-=i. \tag{2.6}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1238 · Target of the native evaluator
+Build a certified native integral executor whose floating readings carry exact roundoff accounts, whose mathematical truncation error has an explicit proof, and whose first value bracket is formed only at the terminal cut.
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1261 · Trace differential Theta on E_128 · 🔧 shelf
+\Theta = 8\frac{X-3}{X+7}\frac{dX}{Y}. \tag{3.1}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *restatement*: Common trace differential Θ (U-0717, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-1262 · Trace-image paths Gamma_epsilon and their directions · 🔧 shelf
+\Gamma_\epsilon=\phi_\epsilon(\gamma_\epsilon). Then \Gamma_+: \quad X=1\longrightarrow+\infty, \Gamma_-: \quad X=1\longrightarrow-\infty. \tag{7.1}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *restatement*: Primary trace path 1 to +infinity (U-0744, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+- *restatement*: Dual trace path 1 to -infinity and sheet (U-0727, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-1284 · Weierstrass-model coordinates u, a_epsilon, b · 🔧 shelf
+u=x-m_\epsilon, \qquad a_\epsilon=2m_\epsilon-1=-\frac{\epsilon s}{2}, \qquad b=m_\epsilon(m_\epsilon-1)=-\frac18. \tag{2.1}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+
+## Notations
+
+### U-0732 · Load-bearing correction: E_128 vs E_lambda · 🔧 shelf
+All period-lattice claims must specify which curve they refer to:
+
+- E_128: the minimal DBP j = 128 curve.
+- E_lambda: the Legendre j = 10976 curve on which K/Pi are naturally written.
+
+The two are 2-isogenous, not identical.
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+
+## Formulas
+
+### U-0881 · Alternate closed form of the anti-invariant coefficient · 🔧 shelf
+F_\epsilon(u)-F_\epsilon(b/u) = -\frac{A_\epsilon m_\epsilon}{d_\epsilon} \frac{u^2-b} {(u-u_{0,\epsilon})(u-u_{1,\epsilon})}. \tag{5.9}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0046 · Carrier invariant is tan(2*theta), not coupling magnitude (CALC-24 Part E.3) · 🔧 shelf
+sigma = 2h/(lambda-b) = tan(2*theta), with j(M) = j_formula(sigma) [proven, symbolic]. sigma = off-diagonal over diagonal-difference of the coupled block = tangent of its principal-axis rotation angle. A pre-registered alternative sigma^2=4(h^2-lambda*b)/lambda^2 was tested and falsified. A fault perturbing only the S self-term b lands exactly on CM walls: b=1-sqrt3 -> j=0 (Gamma(1/3) floor); b=1-3*sqrt7 -> j=-3375 (d=-7). Blind spot: (h=1/2,b=0), (h=1,b=-1), (h=1/4,b=1/2) are three distinct forms, all sigma=1, all j=128. — *proven (symbolic identity) / computer-verified (fault-injection wall-landings, aliasing triple)*
+
+Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+- *restatement*: V.2 — true carrier invariant σ = tan(2θ) (U-0677, `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`)
+
+### U-0910 · Certification gate: two-route agreement · 🔧 shelf
+abs(CPV_route_A - CPV_route_B) < 1e-130
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0716 · Closed form for I_primary · 🔧 shelf
+I_primary =
+-2^(7/4) * [
+    (3 + 2*sqrt(2))*Pi(n ; k^2)
+    - (2 + 2*sqrt(2))*K(k^2)
+] — *CERTIFIED / STANDING RESULT*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+- *special-case*: Certified numerical value of I_primary (U-0913, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Primary constant matches j=128 standing result (U-0519, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Primary dual constant (physical total curvature) (U-0743, `cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md`)
+- *restatement*: V.1 Total curvature is a genuine non-CM elliptic period (j=128) (U-0672, `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`)
+- *restatement*: Total Gaussian curvature is a genuine non-CM elliptic period, j=128 (CALC-23) (U-0749, `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`)
+- *restatement*: Arithmetic track j=128 non-CM result summary (U-0714, `cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md`)
+
+### U-0947 · Delta(E_128) · 🔧 shelf
+Delta(E_128) = -256 = -2^8
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0813 · Differential relation dX/Y under the isogeny · 🔧 shelf
+\frac{dX}{Y} = \frac{\iota_\epsilon}{t}\frac{du}{y}. \tag{3.5}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0726 · Dual formal expression I_dual · 🔧 shelf
+I_dual =
+-2^(7/4) * [
+    (3 - 2*sqrt(2))*Pi(n_dual ; k_dual^2)
+    - (2 - 2*sqrt(2))*K(k_dual^2)
+]
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+- *special-case*: Certified CPV value I_dual_CPV (U-0912, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *corrected-earlier-form*: Deprecated stale-tail value (do not use) (U-0949, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Dual (Galois conjugate, CPV) constant (U-0815, `cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md`)
+- *restatement*: Certified 220-digit CPV pin and origin-PDF error (U-0911, `cella:archive/pre-canon/LEADS.md`)
+
+### U-0971 · Endpoint values of f_epsilon on the upper path · 🔧 shelf
+f_\epsilon(-m_\epsilon,0)=-1, \qquad \lim_{u\to0^-}f_\epsilon(u,y)=1. \tag{6.1}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0991 · Exact anti-invariant rational coefficient · 🔧 shelf
+F_\epsilon(u)-F_\epsilon(b/u) = A_\epsilon m_\epsilon n_\epsilon \frac{u-b/u} {(d_\epsilon-n_\epsilon u) (d_\epsilon-n_\epsilon b/u)}. \tag{4.2}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0993 · Exact identities for ell_epsilon and R_epsilon · 🔧 shelf
+\ell_\epsilon^2=z_{0,\epsilon}, \qquad R_\epsilon\ell_\epsilon = \frac{t^7A_\epsilon m_\epsilon}{2d_\epsilon} \tag{5.6} are exact.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0995 · Exact parameter relations · 🔧 shelf
+m_++m_-=1, \qquad m_+m_-=\frac18, \qquad n_++n_-=1, \tag{1.3} — *exact*
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *special-case*: k_dual^2 = 1 - k^2 (U-1079, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: n_dual = 1 - n (U-1118, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: lambda*(1-lambda) = 1/8 (U-1088, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *special-case*: lambda_dual = 1 - lambda (U-1090, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Galois conjugation sends lambda to 1-lambda (U-0826, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+
+### U-1003 · Explicit d log f_epsilon differential · 🔧 shelf
+d\log f_\epsilon = \ell_\epsilon \frac{u^2-b} {y(u-u_{0,\epsilon})(u-u_{1,\epsilon})} \,du. \tag{5.12}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *restatement*: Anti differential is exact logarithmic (U-0713, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-1012 · F_epsilon(b/u) under the complementary substitution · 🔧 shelf
+Under u=m_\epsilon(r^2-1), F_\epsilon(b/u) = A_\epsilon c_\epsilon \frac{1-r^2}{1-\bar m_\epsilon r^2} -B_\epsilon. \tag{4.7}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1066 · j(E_128) = 128 · 🔧 shelf
+j(E_128) = 128
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1067 · j(E_lambda) = 10976 · 🔧 shelf
+j(E_lambda) = 10976 — *CERTIFIED*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1069 · j-invariants and modular polynomial vanishing · 🔧 shelf
+j(C_\epsilon)=10976, \qquad j(E_{128})=128, \qquad \Phi_2(128,10976)=0. \tag{2.10}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1109 · Map to E_128 coordinates and target curve · 🔧 shelf
+X=1+\epsilon sz, \qquad Y=\iota_\epsilon t^3v \tag{2.7} maps the quotient to E_{128}: \qquad Y^2=X^3-X^2+X-1. \tag{2.8}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1111 · Master decomposition of omega_epsilon (0.1) · 🔧 shelf
+\omega_\epsilon = \frac12\phi_\epsilon^* \left(\iota_\epsilon^{-1}\Theta\right) + \frac12R_\epsilon\,d\log f_\epsilon. — *corrected result*
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1119 · n_dual > 1
+n_dual > 1
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1120 · n_epsilon in terms of m_epsilon and sign statement · 🔧 shelf
+n_\epsilon = -\frac{m_\epsilon^2}{1-2m_\epsilon}. \tag{1.4} In particular, n_+<0, \qquad n_->1.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0460 · One-sided offset from CPV · 🔧 shelf
+one-sided offset from CPV =
+± i*pi*Res_DBP
+
+one-sided offset from CPV =
+± 4*pi*i — *CERTIFIED*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1151 · Parametrization of C_epsilon by r · 🔧 shelf
+x=m_\epsilon r^2, \qquad y=m_\epsilon r \sqrt{(1-r^2)(1-m_\epsilon r^2)}, \tag{1.8}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1154 · Path integral of omega_epsilon equals I_epsilon · 🔧 shelf
+If \gamma_\epsilon is the upper real path x:0\to m_\epsilon, then \int_{\gamma_\epsilon}\omega_\epsilon=I_\epsilon. \tag{1.11}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0843 · Period identities and isogeny (j=10976 / j=128) · 🔧 shelf
+period identities ω₁ = 2^(7/4)K(k²) / Im ω₂ = −2^(3/4)K(k′²), λ(1−λ) = 1/8 ⟹ j = 10976 Legendre curve, 2-isogenous to j = 128 (Φ₂ = 0), duality = period swap — *period identities*
+
+Source: `cella:archive/pre-canon/LEADS.md`
+
+### U-1159 · Phi_2(128, 10976) = 0 · 🔧 shelf
+Phi_2(128, 10976) = 0 — *CERTIFIED*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1708 · safe algebraic statement on the third-kind differential residue
+The safe algebraic statement is narrower: for the explicitly defined third-kind differential on the specified curve, the weighted residue is four and the two oriented indentations differ from the principal value by $\pm4\pi i$, hence from one another by $8\pi i$. Its interpretation in the original DBP realization requires the missing differential and cycle derivation.
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
+
+### U-0662 · Trace theorem restated as a path-integral identity · 🔧 shelf
+I_\epsilon+I_\epsilon^T = \iota_\epsilon^{-1} \int_{\Gamma_\epsilon}\Theta, \tag{7.2} with CPV in the dual channel.
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1263 · Transformed curve equation for v,z · 🔧 shelf
+v^2=z^3+\epsilon s z^2+z. \tag{2.5}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0667 · Two-sided jump · 🔧 shelf
+two-sided jump =
+2*pi*i*Res_DBP
+
+two-sided jump =
+8*pi*i
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+- *exact-duplicate*: Jump between one-sided continuations (U-1071, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+- *restatement*: Two one-sided logarithmic continuations of the dual anti-period (U-0752, `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`)
+- *restatement*: Dual CPV anti-period 0, one-sided ±4πi (U-0725, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-0674 · V.2 The arithmetic landscape as a closed-form function of coupling · 🔧 shelf
+The arithmetic landscape is a closed-form function of coupling
+```
+curvature register:  j(s) = (1728s⁶−1728s⁴+576s²−64)/(s⁶+2s⁴+s²) ,  s = shear
+monodromy register:  j(S) = 6912 S³/(4S³+243) ,  S = substrate
+both:  Γ(1/3) at one coupling-degeneration limit → non-CM generic → Γ(1/4) at the other
+``` — *(registers stated; sub-bullets carry individual tags)*
+
+Source: `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+- *restatement*: j-invariant as a function of coupling shear s (CALC-24 Part A) (U-0351, `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`)
+- *restatement*: V.2 — j(s) monotonicity and CM/non-CM landmarks (U-0676, `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`)
+- *restatement*: Self-glue monodromy cubic j-invariant j(S) (CALC-24 Part C) (U-0853, `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`)
+- *restatement*: Unification: two registers (curvature, monodromy) share one arithmetic skeleton (CALC-24 Part D) (U-0861, `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`)
+
+### U-1283 · Weierstrass form of C_epsilon · 🔧 shelf
+C_\epsilon: \qquad y^2=u^3+a_\epsilon u^2+bu. \tag{2.2}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+
+## Constructions
+
+### U-0920 · Complete h=2 CM walls in the operational band (CALC-24 Part E.2) · 🔧 shelf
+Complete h=2 band list, nearest-keystone first: d=-32 (s=1.1479222), d=-403 (s=0.8423555), d=-91 (s=1.3228862), d=-15 (s=1.6613241), d=-187 (s=1.9899749), d=-35 (s=2.6311057), d=-99 (s=4.5032540). Count stable across |D|<=2000,4000,8000 => complete. Bracket: d=-403 (s~0.842) < keystone (s=1) < d=-32 (s~1.148): the keystone sits in an open h=2-clean gap. — *proven: rung cubic + monotone uniqueness, H_{-32} exact; computer-verified: kleinj at reduced CM forms to 50-60 digits, completeness scan |D|<=8000*
+
+Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+
+### U-0992 · Exact Certification Gates G1-G9 · 🔧 shelf
+G1. Bare residue exactness:
+Res_bare == -2^(1/4)*(3 + 2*sqrt(2))
+
+G2. Weighted residue exactness:
+P * Res_bare == 4
+
+G3. Branch jump:
+one-sided continuation - CPV == ±4*pi*i
+upper - lower == 8*pi*i
+
+G4. Two-route CPV certification:
+CPV_contour == CPV_interchange
+to at least 1e-130
+
+G5. Certified decimal pin:
+I_dual_CPV matches the stored certified pin ending
+...9694121855552360291
+
+G6. Legendre invariant:
+lambda*(1 - lambda) == 1/8
+
+G7. Legendre j:
+j(lambda) == 10976
+
+G8. Isogeny:
+Phi_2(128, 10976) == 0
+
+G9. Period controls:
+omega_1 == 2^(7/4)*K(k^2)
+Im(omega_2) == -2^(3/4)*K(k_dual^2)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0185 · Exact CM ladder for class number 1 (CALC-24 Part E) · 🔧 shelf
+Each class-number-1 CM j-value J pins a coupling strength via the rung equation (1728-J)u^3 - (1728+2J)u^2 + (576-J)u - 64 = 0 in u=s^2, taking the unique real root in (0,1/3). Full h=1 ladder ordered by increasing s: d=-163 (s~1.56e-8) ... d=-7 (s=1/(3*sqrt7), the only exact closed-form rung, u=1/63) ... d=-3 (s=1/sqrt3, Gamma(1/3) floor, triple contact). The operational band s in (1/sqrt3, infinity) (containing the keystone s=1) has no class-number-1 CM walls. — *proven: rung equation + monotone uniqueness; computer-verified: roots to 50 digits*
+
+Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+- *restatement*: V.2 — CM ladder (class-number-1) and h=2 band walls (U-0675, `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`)
+
+### U-0818 · Explicit composite degree-two isogeny phi_epsilon · 🔧 shelf
+\phi_\epsilon(u,y) = \left( 1+\epsilon s \left(u+a_\epsilon+\frac bu\right), \ \iota_\epsilon t^3y \left(1-\frac b{u^2}\right) \right). \tag{2.9}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1025 · Four simple poles on the curve · 🔧 shelf
+Thus there are four simple poles on the curve:
+
+(+x0, +y0)
+(+x0, -y0)
+(-x0, +y0)
+(-x0, -y0)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0825 · Galois automorphism sqrt(2) -> -sqrt(2) · 🔧 shelf
+Apply the Galois automorphism:
+
+sqrt(2) -> -sqrt(2)
+
+This sends:
+
+k^2 -> k_dual^2
+
+n -> n_dual
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0731 · legendre_native.py and E_ATOM_DERIVATION.md · 🔧 shelf
+Reusable as a derivation/prototype for the (K,E) connection and bilinear pinning. They are not required by the direct (Θ) execution route and must not be imported by the production evaluator. — *Reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1145 · Order-two point T_epsilon and translation formula · 🔧 shelf
+The point T_\epsilon=(0,0) has order two, and translation by it is T_\epsilon(u,y) = \left( \frac bu, -\frac{b}{u^2}y \right). \tag{2.3}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0735 · periods.py: branch-jump records · 🔧 shelf
+branch-jump records — *reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0736 · periods.py: exact K/Π normal forms · 🔧 shelf
+exact (K/Π) normal forms — *reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0737 · periods.py: exact rational third-kind residue ledgers · 🔧 shelf
+exact rational third-kind residue ledgers — *reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0738 · periods.py: exact route comparison · 🔧 shelf
+exact route comparison — *reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0739 · periods.py: explicit gap reporting · 🔧 shelf
+explicit gap reporting — *reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0740 · periods.py: formal Legendre quartic records · 🔧 shelf
+formal Legendre quartic records — *reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1161 · Pole locations on affine x-line · 🔧 shelf
+x = +1/sqrt(n)
+
+x = -1/sqrt(n)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1541 · Route A (regularized third-kind evaluation) · 🔧 shelf
+Route A:
+interchange / regularized third-kind form using
+Pi(2*sqrt(2) - 2 ; k_dual^2)
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1542 · Route B (contour/indentation evaluation) · 🔧 shelf
+Route B:
+explicit contour or indentation computation
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0862 · verify_dbp_landen_trace_theorem.py · 🔧 shelf
+Reusable exact field/rational-function kernel and the v1.0 trace/isogeny gates. — *Reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0753 · verify_dbp_landen_trace_theorem_v1_1.py · 🔧 shelf
+Reusable exact anti-channel extension and endpoint normalization gates. — *Reusable*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+
+## Worked-Results
+
+### U-1070 · j=128 aliasing triple resolved by branch configuration
+j = 128 aliasing triple resolved by branch configuration
+
+Source: `cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md`
+
+### U-1123 · Norm-law / swap-correspondence line
+Norm-law / swap-correspondence line | STRUCTURAL, proof target open | Low for the engine; high as arithmetic | Pure-math track — do not let its momentum set engine priorities — *STRUCTURAL, proof target open*
+
+Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
+
+### U-1189 · Reduction orders of the trace pole and non-torsion argument · 🔧 shelf
+Exact good reductions give: \operatorname{ord}_{\mathbb F_{13}}(\bar P)=4, \qquad \operatorname{ord}_{\mathbb F_{29}}(\bar P)=6. If P had finite order N, good reduction would force both N=4\cdot13^a \qquad\text{and}\qquad N=6\cdot29^b, which is impossible. Therefore the pole divisor of \Theta is non-torsion. — *exact*
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+- *restatement*: Pole point is non-torsion (U-0741, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
+
+### U-1227 · Standing numerical pin for I_primary^T
+With the standing numerical pin, I_{\rm primary}^T \approx 7.55587991169875418480055237259123388873168274077882. \tag{6.4}
+
+Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-0750 · Transcendence landscape (period integrals, CM ladder, aliasing triple)
+Transcendence landscape (period integrals, CM ladder, aliasing triple) | PROVEN / computer-verified | Near zero | Paper track; credibility by publication, not by product — *PROVEN / computer-verified*
+
+Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
+
+
+## Predictions
+
+### U-0885 · Arbitrary rational differential reduction (open front)
+Arbitrary rational differential reduction | v1 differential is fixed and already reduced — *open, v1 differential is fixed and already reduced*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1035 · General algebraic number fields (open front)
+General algebraic number fields | v1 needs only (\mathbb Q(\sqrt2)) plus (i) in source records — *open, v1 needs only Q(sqrt2) plus i in source records*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0274 · General Arb successor claim (open front)
+General Arb successor claim | requires breadth, not just the two DBP targets — *open, requires breadth, not just the two DBP targets*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-0733 · No low-height PSLQ relation among period controls
+[SUPPORTED / NOT PROVEN BY PSLQ]
+No low-height PSLQ relation places the primary or dual constants in the
+span of the first-kind / second-kind period controls.
+
+A negative PSLQ result is evidence, not proof. — *SUPPORTED / NOT PROVEN BY PSLQ*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-0500 · Part VI — p=2 reduction↔representation bridge
+keystone period curve has bad reduction only at 2; the invariant theory walls (V₄ collision, ℤ/2 phantom, Campaign-H char≠2) also live at 2. Non-numerological version: does bad-reduction support of the s-family period curves stay inside the characteristic walls for ALL s (CALC-24 landscape, j(s) exact)? **Kill:** support scatters with the primes of j(s) — the prior. **Survive:** first sighting of a reduction-type ↔ representation-collision correspondence. Test = s-family minimal-discriminant sweep; parked (transcendence arm; flip_cartography holds priority). — *[OBSERVED — one data point, PROPOSED frontier]*
+
+Source: `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+
+### U-1155 · Pathfinder integration (open front)
+Pathfinder integration | planning can consume this evaluator later — *open, planning can consume this evaluator later*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
+
+### U-1211 · Scalar primary--dual relation (open front)
+Scalar primary--dual relation | not implied by the trace theorem — *open, not implied by the trace theorem*
+
+Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`

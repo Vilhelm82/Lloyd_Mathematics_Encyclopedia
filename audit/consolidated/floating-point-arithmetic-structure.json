@@ -1,0 +1,130 @@
+{
+  "subject": "floating-point-arithmetic-structure",
+  "clusters": [
+    {
+      "canonical": "U-0890",
+      "members": [
+        {
+          "id": "U-0766",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1773",
+      "members": [
+        {
+          "id": "U-0768",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1246",
+      "members": [
+        {
+          "id": "U-0767",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1134",
+      "members": [
+        {
+          "id": "U-0769",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1122",
+      "members": [
+        {
+          "id": "U-0781",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1004",
+      "members": [
+        {
+          "id": "U-0765",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1776",
+      "members": [
+        {
+          "id": "U-0797",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1755",
+      "members": [
+        {
+          "id": "U-0796",
+          "relation": "restatement"
+        }
+      ]
+    },
+    {
+      "canonical": "U-1558",
+      "members": [
+        {
+          "id": "U-0780",
+          "relation": "restatement"
+        }
+      ]
+    }
+  ],
+  "singletons": [
+    "U-0788",
+    "U-0770",
+    "U-0786",
+    "U-0785",
+    "U-0798",
+    "U-0774",
+    "U-0773",
+    "U-0779",
+    "U-0778",
+    "U-0771",
+    "U-0777",
+    "U-0790",
+    "U-0791",
+    "U-0789",
+    "U-0795",
+    "U-0772",
+    "U-0776",
+    "U-0784",
+    "U-0801",
+    "U-0792",
+    "U-0793",
+    "U-0794",
+    "U-0775",
+    "U-0799",
+    "U-0800",
+    "U-0783",
+    "U-0787",
+    "U-0782",
+    "U-0848",
+    "U-1762",
+    "U-0970",
+    "U-1775",
+    "U-0927",
+    "U-0873",
+    "U-1249",
+    "U-0457"
+  ],
+  "counts": {
+    "in": 54,
+    "canonical": 9,
+    "merged": 9,
+    "singletons": 36
+  }
+}

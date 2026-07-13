@@ -1,0 +1,369 @@
+{
+ "subject": "periods-elliptic",
+ "clusters": [
+  {
+   "canonical": "U-0856",
+   "members": [
+    {
+     "id": "U-0745",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-0835",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0817",
+   "members": [
+    {
+     "id": "U-0812",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0147",
+   "members": [
+    {
+     "id": "U-1087",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1077",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-1089",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1078",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-1113",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-1117",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-0718",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0995",
+   "members": [
+    {
+     "id": "U-1079",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-1118",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-1088",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-1090",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-0826",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0716",
+   "members": [
+    {
+     "id": "U-0913",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-0519",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0743",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0672",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0749",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0714",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0726",
+   "members": [
+    {
+     "id": "U-0912",
+     "relation": "special-case"
+    },
+    {
+     "id": "U-0949",
+     "relation": "corrected-earlier-form"
+    },
+    {
+     "id": "U-0815",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0911",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0194",
+   "members": [
+    {
+     "id": "U-1149",
+     "relation": "corollary-of"
+    },
+    {
+     "id": "U-0746",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1224",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0569",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0667",
+   "members": [
+    {
+     "id": "U-1071",
+     "relation": "exact-duplicate"
+    },
+    {
+     "id": "U-0752",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0725",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0674",
+   "members": [
+    {
+     "id": "U-0351",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0676",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0853",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0861",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0185",
+   "members": [
+    {
+     "id": "U-0675",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0046",
+   "members": [
+    {
+     "id": "U-0677",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1261",
+   "members": [
+    {
+     "id": "U-0717",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1003",
+   "members": [
+    {
+     "id": "U-0713",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1189",
+   "members": [
+    {
+     "id": "U-0741",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1262",
+   "members": [
+    {
+     "id": "U-0744",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0727",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0747",
+   "members": [
+    {
+     "id": "U-0958",
+     "relation": "restatement"
+    }
+   ]
+  }
+ ],
+ "singletons": [
+  "U-0165",
+  "U-1066",
+  "U-0947",
+  "U-0728",
+  "U-1067",
+  "U-1159",
+  "U-0732",
+  "U-0315",
+  "U-0825",
+  "U-1119",
+  "U-1203",
+  "U-1141",
+  "U-0459",
+  "U-1201",
+  "U-0996",
+  "U-0568",
+  "U-0876",
+  "U-1274",
+  "U-1107",
+  "U-0460",
+  "U-1161",
+  "U-1025",
+  "U-1202",
+  "U-1235",
+  "U-1541",
+  "U-1542",
+  "U-0910",
+  "U-0734",
+  "U-0729",
+  "U-0733",
+  "U-0671",
+  "U-0992",
+  "U-0723",
+  "U-1708",
+  "U-1111",
+  "U-1120",
+  "U-0719",
+  "U-0724",
+  "U-1043",
+  "U-1151",
+  "U-1030",
+  "U-1154",
+  "U-1284",
+  "U-1283",
+  "U-1145",
+  "U-0831",
+  "U-1263",
+  "U-1219",
+  "U-1109",
+  "U-0818",
+  "U-1069",
+  "U-1005",
+  "U-0813",
+  "U-0924",
+  "U-0755",
+  "U-0991",
+  "U-0883",
+  "U-0090",
+  "U-1012",
+  "U-0720",
+  "U-1753",
+  "U-0097",
+  "U-0993",
+  "U-1186",
+  "U-0881",
+  "U-0877",
+  "U-1013",
+  "U-1519",
+  "U-0971",
+  "U-1227",
+  "U-0662",
+  "U-0722",
+  "U-0721",
+  "U-1238",
+  "U-0742",
+  "U-1173",
+  "U-0957",
+  "U-1163",
+  "U-0740",
+  "U-0737",
+  "U-0735",
+  "U-0736",
+  "U-0738",
+  "U-0739",
+  "U-0862",
+  "U-0753",
+  "U-0731",
+  "U-1211",
+  "U-0885",
+  "U-1035",
+  "U-1155",
+  "U-0274",
+  "U-1070",
+  "U-0673",
+  "U-0500",
+  "U-0843",
+  "U-1123",
+  "U-0750",
+  "U-0920",
+  "U-0715"
+ ],
+ "counts": {
+  "in": 160,
+  "canonical": 16,
+  "merged": 44,
+  "singletons": 100
+ }
+}

@@ -1,0 +1,170 @@
+{
+  "subject": "symmetric-group-carriers",
+  "clusters": [
+    {
+      "canonical": "U-1260",
+      "members": [
+        {"id": "U-0537", "relation": "restatement"},
+        {"id": "U-0492", "relation": "restatement"},
+        {"id": "U-0879", "relation": "special-case"},
+        {"id": "U-0880", "relation": "special-case"},
+        {"id": "U-0488", "relation": "restatement"},
+        {"id": "U-0487", "relation": "restatement"},
+        {"id": "U-0493", "relation": "restatement"},
+        {"id": "U-0219", "relation": "special-case"},
+        {"id": "U-0490", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1815",
+      "members": [
+        {"id": "U-0491", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0231",
+      "members": [
+        {"id": "U-0190", "relation": "restatement"},
+        {"id": "U-1760", "relation": "earlier-conjecture"}
+      ]
+    },
+    {
+      "canonical": "U-0433",
+      "members": [
+        {"id": "U-0440", "relation": "exact-duplicate"}
+      ]
+    },
+    {
+      "canonical": "U-0434",
+      "members": [
+        {"id": "U-0435", "relation": "exact-duplicate"}
+      ]
+    },
+    {
+      "canonical": "U-0416",
+      "members": [
+        {"id": "U-1188", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0570",
+      "members": [
+        {"id": "U-0854", "relation": "restatement"},
+        {"id": "U-0867", "relation": "restatement"},
+        {"id": "U-1275", "relation": "restatement"},
+        {"id": "U-1156", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0311",
+      "members": [
+        {"id": "U-0002", "relation": "restatement"},
+        {"id": "U-0506", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1017",
+      "members": [
+        {"id": "U-1226", "relation": "restatement"},
+        {"id": "U-0400", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1232",
+      "members": [
+        {"id": "U-0308", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0527",
+      "members": [
+        {"id": "U-0047", "relation": "restatement"},
+        {"id": "U-0307", "relation": "restatement"},
+        {"id": "U-0623", "relation": "corollary-of"},
+        {"id": "U-0585", "relation": "earlier-conjecture"},
+        {"id": "U-0442", "relation": "earlier-conjecture"},
+        {"id": "U-1813", "relation": "special-case"},
+        {"id": "U-1116", "relation": "special-case"},
+        {"id": "U-0441", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0072",
+      "members": [
+        {"id": "U-0314", "relation": "restatement"},
+        {"id": "U-0070", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1236",
+      "members": [
+        {"id": "U-0481", "relation": "restatement"},
+        {"id": "U-0229", "relation": "earlier-conjecture"},
+        {"id": "U-0503", "relation": "corollary-of"}
+      ]
+    },
+    {
+      "canonical": "U-1237",
+      "members": [
+        {"id": "U-0482", "relation": "restatement"},
+        {"id": "U-0497", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0933",
+      "members": [
+        {"id": "U-0480", "relation": "restatement"},
+        {"id": "U-1476", "relation": "corrected-earlier-form"},
+        {"id": "U-0502", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0520",
+      "members": [
+        {"id": "U-0479", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0498",
+      "members": [
+        {"id": "U-0489", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0244",
+      "members": [
+        {"id": "U-0495", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0418",
+      "members": [
+        {"id": "U-0397", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0106",
+      "members": [
+        {"id": "U-0663", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-0407",
+      "members": [
+        {"id": "U-1225", "relation": "restatement"}
+      ]
+    }
+  ],
+  "singletons": [
+    "U-1092", "U-1811", "U-1093", "U-0953", "U-1019", "U-0115", "U-1083",
+    "U-1097", "U-1210", "U-1265", "U-1248", "U-0763", "U-0928", "U-0931",
+    "U-1108", "U-0437", "U-1080", "U-1055", "U-0071", "U-0228", "U-0128",
+    "U-1106"
+  ],
+  "counts": {
+    "in": 91,
+    "canonical": 21,
+    "merged": 48,
+    "singletons": 22
+  }
+}

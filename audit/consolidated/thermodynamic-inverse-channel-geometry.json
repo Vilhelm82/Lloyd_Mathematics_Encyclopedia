@@ -1,0 +1,323 @@
+{
+ "subject": "thermodynamic-inverse-channel-geometry",
+ "clusters": [
+  {
+   "canonical": "U-0980",
+   "members": [
+    {
+     "id": "U-1653",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0907",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0905",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0906",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1165",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0652",
+   "members": [
+    {
+     "id": "U-1632",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-0668",
+     "relation": "earlier-conjecture"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0399",
+   "members": [
+    {
+     "id": "U-0035",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0032",
+   "members": [
+    {
+     "id": "U-0901",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0607",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1192",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0158",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1166",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0902",
+   "members": [
+    {
+     "id": "U-0903",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0030",
+   "members": [
+    {
+     "id": "U-0029",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0899",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1438",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0904",
+   "members": [
+    {
+     "id": "U-0034",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0292",
+   "members": [
+    {
+     "id": "U-0293",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0145",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0179",
+   "members": [
+    {
+     "id": "U-0428",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1566",
+   "members": [
+    {
+     "id": "U-1241",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-1586",
+     "relation": "earlier-conjecture"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1567",
+   "members": [
+    {
+     "id": "U-1681",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-1144",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-1557",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1243",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-0999",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-1002",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-1001",
+     "relation": "earlier-conjecture"
+    },
+    {
+     "id": "U-0998",
+     "relation": "earlier-conjecture"
+    }
+   ]
+  },
+  {
+   "canonical": "U-1179",
+   "members": [
+    {
+     "id": "U-0756",
+     "relation": "earlier-conjecture"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0761",
+   "members": [
+    {
+     "id": "U-1042",
+     "relation": "earlier-conjecture"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0044",
+   "members": [
+    {
+     "id": "U-0613",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0037",
+   "members": [
+    {
+     "id": "U-1000",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-1242",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0855",
+   "members": [
+    {
+     "id": "U-0212",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0340",
+   "members": [
+    {
+     "id": "U-1244",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0651",
+   "members": [
+    {
+     "id": "U-1490",
+     "relation": "restatement"
+    },
+    {
+     "id": "U-0026",
+     "relation": "restatement"
+    }
+   ]
+  },
+  {
+   "canonical": "U-0171",
+   "members": [
+    {
+     "id": "U-0554",
+     "relation": "restatement"
+    }
+   ]
+  }
+ ],
+ "singletons": [
+  "U-0900",
+  "U-1513",
+  "U-0464",
+  "U-1022",
+  "U-0036",
+  "U-0566",
+  "U-0095",
+  "U-0033",
+  "U-1057",
+  "U-1023",
+  "U-1164",
+  "U-1167",
+  "U-0637",
+  "U-1245",
+  "U-0031",
+  "U-0982",
+  "U-0983",
+  "U-0939",
+  "U-1198",
+  "U-1469",
+  "U-0938",
+  "U-0180",
+  "U-0177",
+  "U-0181",
+  "U-0981",
+  "U-1258",
+  "U-0178",
+  "U-1521",
+  "U-0528",
+  "U-0977",
+  "U-0978",
+  "U-1571",
+  "U-0975",
+  "U-0976",
+  "U-0979",
+  "U-1178",
+  "U-0984",
+  "U-1468",
+  "U-1520",
+  "U-1452",
+  "U-1147",
+  "U-0414",
+  "U-1272",
+  "U-0553",
+  "U-0454",
+  "U-0552",
+  "U-0940",
+  "U-1140",
+  "U-1197",
+  "U-1132",
+  "U-1256"
+ ],
+ "counts": {
+  "in": 111,
+  "canonical": 19,
+  "merged": 41,
+  "singletons": 51
+ }
+}

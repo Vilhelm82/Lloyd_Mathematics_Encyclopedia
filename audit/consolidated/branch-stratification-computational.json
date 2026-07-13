@@ -1,0 +1,36 @@
+{
+  "subject": "branch-stratification-computational",
+  "clusters": [
+    {
+      "canonical": "U-1649",
+      "members": [
+        {"id": "U-1384", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1697",
+      "members": [
+        {"id": "U-1620", "relation": "restatement"},
+        {"id": "U-1670", "relation": "restatement"},
+        {"id": "U-1669", "relation": "restatement"},
+        {"id": "U-1288", "relation": "restatement"},
+        {"id": "U-1347", "relation": "restatement"},
+        {"id": "U-1398", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1624",
+      "members": [
+        {"id": "U-1319", "relation": "restatement"}
+      ]
+    },
+    {
+      "canonical": "U-1537",
+      "members": [
+        {"id": "U-1281", "relation": "restatement"}
+      ]
+    }
+  ],
+  "singletons": ["U-0499", "U-0961", "U-0965", "U-0858", "U-1104", "U-1405", "U-1287"],
+  "counts": {"in": 20, "canonical": 4, "merged": 9, "singletons": 7}
+}

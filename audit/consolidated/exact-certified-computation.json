@@ -1,0 +1,19 @@
+{
+  "subject": "exact-certified-computation",
+  "clusters": [],
+  "singletons": [
+    "U-0829",
+    "U-0759",
+    "U-1212",
+    "U-1205",
+    "U-1266",
+    "U-1228",
+    "U-0764"
+  ],
+  "counts": {
+    "in": 7,
+    "canonical": 0,
+    "merged": 0,
+    "singletons": 7
+  }
+}
