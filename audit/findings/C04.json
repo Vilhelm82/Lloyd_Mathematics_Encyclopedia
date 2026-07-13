@@ -1,0 +1,540 @@
+[
+  {
+    "file": "cella:research/derivations/README.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The E atom, the (K,E) Legendre connection, and a bilinear pinning invariant for the Legendre even quartic are derivable from stated primitives without importing Legendre's relation.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["E atom", "bilinear pinning invariant", "derivation record"],
+        "proposed_nomenclature": [
+          {"internal":"E atom","standard":"complete elliptic integral of the second kind E(m)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/derivations/legendre_native.py"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/derivations/legendre_native.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the Legendre even quartic y^2=(1-x^2)(1-mx^2), the incomplete-integral lattice points J(a,e,d)=∫0^1 x^a(1-x^2)^{e/2}(1-mx^2)^{d/2}dx satisfy a closed exact first-order linear system dK/dm=pK*K+qK*E, dE/dm=pE*K+qE*E over Q(m), derived by Gaussian elimination from content expansions and integration by parts, with no Legendre relation assumed as input.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["K, E atoms", "Stage 1 lattice elimination", "(K,E) connection"],
+        "proposed_nomenclature": [
+          {"internal":"(K,E) connection","standard":"Picard–Fuchs / Gauss–Manin connection for the Legendre family (equivalent to the classical dK/dm, dE/dm derivative formulas)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/derivations/legendre_native.py lines 93-134"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The pair system (K,E) and its m→1-m companion (K~,E~) admit a unique (up to scale) constant bilinear invariant B=E*K~+E~*K-K*K~, verified to have identically zero m-derivative as a Q(m)-rational identity by an exact kernel/nullspace computation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Stage 2 Abel/Wronskian step", "bilinear pinning invariant"],
+        "proposed_nomenclature": [
+          {"internal":"bilinear pinning invariant B","standard":"Legendre's relation for the complete elliptic integrals (E K' + E' K - K K' = π/2)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/derivations/legendre_native.py lines 136-181"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The constant B is pinned to W0 = the period of the degenerate m=0 fiber (the circle, value pi/2), via series certification against an independently built exact series engine to order 11 and a limit argument using E(1)=1, K(0)=W0, and majorant bounds.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Stage 3 constant pin", "W0", "typed_elementary.pi_eval"],
+        "proposed_nomenclature": [
+          {"internal":"W0","standard":"period of the degenerate elliptic fiber at m=0 (the value π/2, i.e. Legendre's constant)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/derivations/legendre_native.py lines 183-239"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": {
+          "context": "Whether to certify the derived (K,E) system and constant pin purely symbolically (fully machine-verified) or accept a numerical/series-order-11 certification plus a majorant-bound limiting argument for the final constant pin.",
+          "taken": "A hybrid: exact rational-function algebra for Stages 1-2 (fully machine-verified), then order-11 exact series matching plus an analytic majorant argument for Stage 3's constant pin (demonstrated, not machine-verified to full generality).",
+          "untaken": "A fully symbolic proof that the m→0 limit argument holds for all m without finite series truncation and without the external series-engine import.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The script imports a helper module from a non-portable absolute path (/mnt/user-data/uploads/verify_local_curvature_calculus.py) and is therefore not directly re-runnable in this repository as-is.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Scalar-curvature singularities of diagonal inverse-channel metrics along a normal-crossing divisor can be computed from the local monomial-unit valuation data of the metric germ rather than from the full global curvature expression, via the pole-order function val_D(R[g]).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["diagonal divisor-monomial metric germ", "curvature valuation", "inverse-channel metric"],
+        "proposed_nomenclature": [
+          {"internal":"curvature valuation val_D(R[g])","standard":"pole order (valuation) of a meromorphic curvature scalar along a normal-crossing divisor","relationship":"variant-of","nearest_neighbor":"asymptotic expansion of curvature near conical/edge singularities (Melrose–Mazzeo b-calculus)","confidence":"high","basis":"cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt lines 21-83"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"],
+        "subject_tags": ["curvature-valuations", "warped-product-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a generic quadratic collapse g_x=Ax^2+O(x^3), g_{y_alpha}=P_{alpha0}+P_{alpha1}x+O(x^2), the scalar curvature has an order-3 pole R=(1/A)*sum_alpha(P_{alpha1}/P_{alpha0})x^{-3}+O(x^{-2}).",
+        "significance": "substantive",
+        "duplicate_of": "generic-quadratic-collapse-order-3",
+        "supersedes": null,
+        "internal_terms": ["Theorem A: generic quadratic collapse"],
+        "proposed_nomenclature": [
+          {"internal":"generic quadratic collapse theorem","standard":"leading-order Laurent expansion of scalar curvature for a warped/collapsing diagonal metric germ","relationship":"novel","nearest_neighbor":"warped-product curvature asymptotics (Bishop–O'Neill)","confidence":"low","basis":"cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt lines 90-122"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"],
+        "subject_tags": ["curvature-valuations"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a parity-fixed inverse-channel face with g_x=Bx^2+O(x^4), g_{y_alpha}=A_alpha x^{-2}+O(1), all components even in x, the scalar curvature has an order-4 pole R=-m(m+5)/B x^{-4}+O(x^{-2}), independent of transverse amplitudes; for m=2 this is the Kerr-Newman coefficient -14/B.",
+        "significance": "substantive",
+        "duplicate_of": "parity-fixed-normal-form-m(m+5)",
+        "supersedes": null,
+        "internal_terms": ["Theorem B: parity-fixed inverse-channel face"],
+        "proposed_nomenclature": [
+          {"internal":"parity-fixed inverse-channel normal form","standard":"exact scalar curvature of a warped product over a flat fibre with power-law warping function","relationship":"special-case-of","nearest_neighbor":"warped product curvature formula R=-2m w''/w - m(m-1)(w'/w)^2","confidence":"high","basis":"cella:research/paper/pfc_normal_forms.tex lines 51-78 (proof by explicit warped-product substitution)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/pfc_normal_forms.tex", "cella:research/verification/pfc_test1_local_normal_forms.py"],
+        "subject_tags": ["curvature-valuations", "warped-product-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a codimension-two normal-crossing divisor with diagonal monomial metric g_i=h_i(s)x^{p_i}y^{q_i}, the leading scalar-curvature pole is the support function of a finite Newton polygon determined by the exponent matrix (p_i,q_i), so that along approach directions x=rho*epsilon^a, y=epsilon^b the pole order is m(a,b)=max_v(-<(a,b),v>) over finitely many exponent vertices.",
+        "significance": "substantive",
+        "duplicate_of": "corner-vertex-rule",
+        "supersedes": null,
+        "internal_terms": ["corner calculus", "Newton-polytope rule for curvature poles"],
+        "proposed_nomenclature": [
+          {"internal":"corner Newton-polytope curvature rule","standard":"tropicalization / Newton-polytope support-function description of pole order for a multi-monomial rational function","relationship":"novel","nearest_neighbor":"Newton polytopes for invariant Einstein metrics (Graev 2007), applied instead to local divisor valuations of diagonal metric germs","confidence":"low","basis":"cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt lines 228-335"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"],
+        "subject_tags": ["curvature-valuations"],
+        "branch_point": {
+          "context": "Whether to fully generalize the codimension-2 Newton-polygon curvature-pole rule to codimension k>=3 immediately.",
+          "taken": "State the codimension-2 case as the mature theorem target and leave codimension k>=3 as an explicit conjecture/partial theorem pending solidification of the 2-variable case.",
+          "untaken": "Immediately attempt the general codimension-k tropical/Newton-polytope classification V(g) subset Z^k with m(a)=max_v -<a,v>.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The local curvature calculus, applied to the Kerr-Newman inverse-channel DBP metric, classifies the divisor T=0 as generic collapse (pole order 3), Omega=0 and Phi_e=0 as parity-fixed (pole order 4), and J=Q=0 as a corner governed by the Newton-polygon rule.",
+        "significance": "substantive",
+        "duplicate_of": "kn-3-4-4-complementarity-law",
+        "supersedes": null,
+        "internal_terms": ["KN divisor classification", "3/4/4 complementarity law"],
+        "proposed_nomenclature": [
+          {"internal":"KN divisor classification / complementarity law","standard":"local Laurent-pole classification of scalar curvature for the Kerr-Newman thermodynamic role-channel metric","relationship":"novel","nearest_neighbor":"thermodynamic curvature singularities at extremal/critical loci (Ruppeiner geometry of Kerr-Newman)","confidence":"low","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex Theorem 6.2 (thm:law)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/lead7_kn_n3_dbp_metric.tex", "cella:research/verification/lead7_test6_pole_coeffs_n3.py", "cella:research/verification/lead7_test10_reflection_lemma.py"],
+        "subject_tags": ["curvature-valuations", "thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the two complementary DBP complete-integral differentials omega_epsilon (epsilon=±1) on the genus-1 curves C_epsilon: y^2=x(x-1)(x-m_epsilon), there exist explicit degree-two isogenies phi_epsilon:C_epsilon→E_128 (Y^2=X^3-X^2+X-1) satisfying j(C_epsilon)=10976, j(E_128)=128, and the classical modular polynomial relation Phi_2(128,10976)=0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DBP complete-integral differential", "primary/dual channel", "E_128"],
+        "proposed_nomenclature": [
+          {"internal":"degree-two isogeny to E_128","standard":"isogeny between elliptic curves detected by a classical modular polynomial relation Phi_2(j1,j2)=0","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md Section 2, eq. 2.9-2.10"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "isogenies"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The two DBP differentials omega_epsilon share a common trace differential under translation by the order-two point T_epsilon: omega_epsilon+T_epsilon^*omega_epsilon = phi_epsilon^*(iota_epsilon^{-1} Theta), where Theta=8(X-3)/(X+7) dX/Y is an explicit third-kind differential on E_128, proved via an exact rational trace identity F_epsilon(u)+F_epsilon(b/u)=-4(X-3)/(X+7).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["trace differential", "Theorem 3.1 common trace differential", "Theta"],
+        "proposed_nomenclature": [
+          {"internal":"trace theorem for the DBP differentials","standard":"pushforward/trace of a differential of the third kind under an isogeny of elliptic curves","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md Section 3"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "isogenies"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The anti-translation differential alpha_epsilon=omega_epsilon-T_epsilon^*omega_epsilon is exactly logarithmic, alpha_epsilon=R_epsilon d log f_epsilon for an explicit rational function f_epsilon=(y-l_epsilon u)/(y+l_epsilon u), hence its pole-residue divisor is principal even though it does not descend to the quotient curve.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["anti-translation differential", "logarithmic closure", "Theorem 5.1"],
+        "proposed_nomenclature": [
+          {"internal":"exact logarithmic anti differential","standard":"a differential of the second/third kind exhibited as an exact logarithmic (dlog) form, i.e. shown to be a coboundary of a rational function","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md Section 5, Theorem 5.1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The primary-channel anti-period is exactly I_primary - I_primary^T = -4*pi, obtained from the logarithmic-continuation argument increase i*pi along the upper oval; the dual-channel Cauchy principal value anti-period is exactly 0, with the two one-sided logarithmic continuations differing by 8*pi*i.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["primary anti-period", "dual CPV anti-period", "Theorem 6.1, 6.2"],
+        "proposed_nomenclature": [
+          {"internal":"primary/dual anti-period","standard":"period of a logarithmic (exact dlog) differential along a specified real path, computed via the winding/argument of the associated rational function","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md Section 6"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The pole of the trace differential Theta transports to X=-7 on E_128 with residue 4i (resp. 4 for -i*Theta) at a point P=(-7,20i) that is proved non-torsion by incompatible orders under good reduction mod 13 (order 4) and mod 29 (order 6), since no integer N=4*13^a=6*29^b exists.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["pole transport", "non-torsion trace pole", "good reduction argument"],
+        "proposed_nomenclature": [
+          {"internal":"non-torsion certification via incompatible reduction orders","standard":"standard elliptic-curve non-torsion argument by comparing the order of a reduced point modulo two distinct primes of good reduction","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md Section 8"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "isogenies"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The theorem explicitly does not claim a scalar algebraic relation between the two path-dependent special values I_primary and I_dual,CPV of the non-torsion trace differential Theta; comparing the two relative homology paths Gamma_+ and Gamma_- is identified as a separate, unresolved relative-homology problem.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["completion boundary", "relative-homology problem"],
+        "proposed_nomenclature": [
+          {"internal":"relative-path comparison problem","standard":"comparison of periods of a fixed differential along inequivalent relative homology cycles","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md Section 9"}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "All algebraic identities of the v1.1 anti-translation closure of the DBP Landen-Trace theorem (the anti-invariant rational coefficient, its complete-interval K/Pi partial-fraction reduction, the logarithmic dlog kernel identity, the residue normalizations, and the endpoint sign data) are verified exactly over the field Q(t,i) with t^4=2, using rational arithmetic with no floating point.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["QTI exact field arithmetic", "anti-invariant coefficient gate", "dlog kernel gate"],
+        "proposed_nomenclature": [
+          {"internal":"QTI class","standard":"exact arithmetic in the number field Q(t,i) realized as an 8-dimensional Q-vector space with basis t^k*i^j (0≤k<4, 0≤j<2)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py lines 25-107"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The script depends on an external module verify_dbp_landen_trace_theorem (the v1.0 verifier) that is absent from this chunk's assigned directory (research/paper/Theorems/), so as delivered here the script does not execute standalone; equivalent copies of that dependency exist elsewhere in the corpus (research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/ and engine/tests/).",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/lead7_kn_n3_dbp_metric.pdf",
+    "disposition": "included",
+    "exclude_reason": "duplicate-of:cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+    "math_content": [
+      {
+        "claim": "This PDF is the compiled rendering of the paper 'Exact role-divisor retrodiction in Kerr-Newman thermodynamics via an inverse-channel complementarity metric,' with identical title, abstract, and section structure to the accompanying .tex source in the same directory.",
+        "significance": "trivial",
+        "duplicate_of": "kn-3-4-4-complementarity-law",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/lead7_kn_n3_dbp_metric.tex"],
+        "subject_tags": ["curvature-valuations", "thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a fundamental relation M=Phi(E^1,...,E^n) read as a hypersurface in role variables, the n=2 directive-substrate-product (DBP) role-channel calculus assigns a diagonal channel-inverse metric h=sum_i kappa_{c,i} dE^i⊗dE^i, g^DBP=-h^{-1}, whose scalar curvature is finite on the Davies heat-capacity transition locus and diverges with pole order 3 on the generic (extremal) role boundary and order 4 on the reflection-fixed (zero-spin) boundary for the Kerr surface.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DBP role-channel calculus", "coupling channel kappa_{c,i}", "n=2 complementarity law"],
+        "proposed_nomenclature": [
+          {"internal":"DBP inverse-channel metric","standard":"a role-chart diagnostic metric on a thermodynamic state space distinct from Weinhold/Ruppeiner/geometrothermodynamic (GTD) metrics","relationship":"novel","nearest_neighbor":"Weinhold/Ruppeiner thermodynamic information metrics; Quevedo geometrothermodynamics","confidence":"high","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex lines 66-84, Section 1"}
+        ],
+        "status_evidence":"proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the three-role Kerr-Newman surface, the diagonal-assembly recipe for the DBP metric is under-determined (each output chart carries two mass-role couplings and one role-role coupling); among the family g_F(u) formed by inverting each mass-role channel and adding weight u times the inverted role-role channel, the value u=0 is the unique choice within the natural family that is both positive definite and free of interior curvature poles on the outer physical wedge, since sum-then-invert hides the reflection-face divergences while any u>0 creates a spurious pole at the interior zero of the role-role coupling and any u<0 destroys positive-definiteness there.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["selection theorem", "g_F(u) family", "role-role coupling", "channel-isotropy stratum"],
+        "proposed_nomenclature": [
+          {"internal":"selection theorem for u=0","standard":"uniqueness/rigidity result singling out one member of a parametrized family of metrics by positivity and regularity constraints","relationship":"novel","nearest_neighbor":null,"confidence":"low","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex Theorem 3.1 (thm:selection)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test3_candF_n3.py"],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": {
+          "context": "How to assemble a diagonal metric entry at n=3 from two mass-role couplings and one role-role coupling per output chart, when the n=2 recipe (a single coupling) does not determine the rule uniquely.",
+          "taken": "Invert-then-sum with role-role weight u, selecting u=0 (mass-role channels only, role-role channel discarded) as the unique positive-definite, interior-pole-free member.",
+          "untaken": "Sum-then-invert (which hides the physical reflection-face divergences and fails the complementarity law) and invert-then-sum with u≠0 (which develops a spurious interior curvature pole at the role-role coupling's zero locus, an interior channel-isotropy stratum distinct from the Davies surface).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "On the outer physical wedge the selected metric G_i=g_F(0)_{ii} is rational in (S,J,Q,pi) (all radicals from M=sqrt(U) cancel), and the scalar curvature R[g_F] is finite and analytic on the interior of the wedge, including on the Davies surface, with singular support in the closure exactly equal to the role divisors U_S*J*Q=0 (T=0, Omega=0, Phi_e=0).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["rationality theorem", "interior regularity theorem", "role divisors"],
+        "proposed_nomenclature": [
+          {"internal":"rationality and interior-regularity theorems","standard":"analytic continuation / rationality of a curvature scalar built from an algebraic fundamental relation, with singular locus confined to an explicit divisor","relationship":"novel","nearest_neighbor":null,"confidence":"low","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex Theorems 4.1 and 4.3 (thm:rational, thm:clean)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test4_masscharge_zeros.py"],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The n=3 complementarity law for the Kerr-Newman DBP metric: scalar curvature has an order-3 pole R~R_ext*delta^{-3} at the extremal edge T=0, with R_ext<0 everywhere on the open edge proved via a full-edge coefficient-positivity and two Sturm-sequence certificates for transverse monotonicity partial_S(G_J G_Q)|_{S=S_ext}<0; and order-4 poles R~C_Omega*J^{-4}, R~C_Phi*Q^{-4} at the reflection-fixed faces Omega=0, Phi_e=0, with C_Omega, C_Phi given in exact closed rational form and shown negative away from corners.",
+        "significance": "substantive",
+        "duplicate_of": "kn-3-4-4-complementarity-law",
+        "supersedes": null,
+        "internal_terms": ["n=3 complementarity law", "extremal transverse monotonicity", "Sturm certificate"],
+        "proposed_nomenclature": [
+          {"internal":"extremal transverse monotonicity via Sturm certificate","standard":"sign-definiteness of a real algebraic function proved by Sturm's theorem (real-root counting) applied after positive-coefficient factorization","relationship":"identical-to","nearest_neighbor":"Sturm's theorem for real root isolation","confidence":"high","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex Section 6.3 (sec:gate), Proposition 6.9 (prop:W)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test6_pole_coeffs_n3.py", "cella:research/verification/lead7_test7_extremal_coeff_n3.py", "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py"],
+        "subject_tags": ["thermodynamic-geometry", "curvature-valuations"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At the Schwarzschild corner Omega=Phi_e=0 where the two order-4 reflection faces meet, approach along Q=epsilon, J=rho*epsilon^a gives scalar curvature order m(a)=max(4a-2,4-2a), a Newton wedge with minimum order 2 attained only on the balanced diagonal a=1; the balanced-limit corner value is not the naive two-face superposition kappa_Omega*rho^{-4}+kappa_Phi*rho^2 but differs by a nonzero mixed-channel excess term.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["double-reflection corner", "Newton wedge", "mixed-channel excess"],
+        "proposed_nomenclature": [
+          {"internal":"double-reflection corner / mixed excess","standard":"corner (codimension-2) asymptotics of a curvature scalar as a Newton-polygon support function with a genuinely mixed (non-additive) leading coefficient","relationship":"special-case-of","nearest_neighbor":"the corner Newton-polytope rule of the companion paper (cella:research/paper/pfc_normal_forms.tex)","confidence":"high","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex Section 6.4 (sec:corner), Proposition 6.10"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test9_corner.py"],
+        "subject_tags": ["thermodynamic-geometry", "curvature-valuations"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The order-3 and order-4 pole classifications are special cases of two general local Laurent lemmas: the quadratic-collapse-with-finite-transverse-components lemma (order 3, coefficient (1/A_2)(P_1/P_0+R_1/R_0)) and the parity-fixed inverse-channel normal form (order 4, coefficient -m(m+5)/B for m-dimensional flat transverse fibre), verified from first-principles Ricci computation for m=1,2,3 giving R=-6,-14,-24 times x^{-4}/B.",
+        "significance": "substantive",
+        "duplicate_of": "parity-fixed-normal-form-m(m+5)",
+        "supersedes": null,
+        "internal_terms": ["quadratic coordinate collapse lemma", "parity-fixed inverse-channel normal form"],
+        "proposed_nomenclature": [
+          {"internal":"parity-fixed inverse-channel normal form Prop 5.2","standard":"exact scalar curvature of a warped-product metric over a flat fibre with power-law warping (identical to the pfc_normal_forms.tex Theorem 1)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:research/paper/lead7_kn_n3_dbp_metric.tex Section 5 (sec:lemmas), Proposition 5.2 (prop:mm5)"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/lead7_test10_reflection_lemma.py"],
+        "subject_tags": ["curvature-valuations", "warped-product-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/pfc_normal_forms.pdf",
+    "disposition": "included",
+    "exclude_reason": "duplicate-of:cella:research/paper/pfc_normal_forms.tex",
+    "math_content": [
+      {
+        "claim": "This PDF is the compiled rendering of the paper 'Parity-fixed inverse-channel normal forms and universal curvature blow-up,' textually identical (body text, theorem statements, proofs, table) to the accompanying .tex source in the same directory.",
+        "significance": "trivial",
+        "duplicate_of": "parity-fixed-normal-form-m(m+5)",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/pfc_normal_forms.tex"],
+        "subject_tags": ["curvature-valuations", "warped-product-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/paper/pfc_normal_forms.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Theorem 1 (Pure parity-fixed normal form): for ds^2 = B x^2 dx^2 + x^{-2} sum_{alpha=1}^m A_alpha dy_alpha^2 with m>=1, B>0, A_alpha>0, the scalar curvature is exactly R=-m(m+5)/B x^{-4}, independent of all transverse amplitudes A_alpha; for m=2, R=-14 x^{-4}/B. Proved by an explicit substitution r=(1/2)sqrt(B)x^2 exhibiting the metric as a warped product over a flat m-dimensional fibre with warp function w \\propto r^{-1/2}, using the standard warped-product curvature formula R=-2m w''/w - m(m-1)(w'/w)^2.",
+        "significance": "substantive",
+        "duplicate_of": "parity-fixed-normal-form-m(m+5)",
+        "supersedes": null,
+        "internal_terms": ["pure parity-fixed normal form", "Theorem 1"],
+        "proposed_nomenclature": [
+          {"internal":"pure parity-fixed normal form","standard":"scalar curvature of a warped product R x flat^m with warp function w(r) proportional to r^{-1/2}","relationship":"special-case-of","nearest_neighbor":"Bishop–O'Neill warped-product curvature formula","confidence":"high","basis":"cella:research/paper/pfc_normal_forms.tex lines 53-78, proof of Theorem 1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/pfc_test1_local_normal_forms.py"],
+        "subject_tags": ["curvature-valuations", "warped-product-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Corollary 2 (asymptotic parity-fixed face): if near x=0 with all components even in x, g_x=B(y)x^2+O(x^4), g_{y_alpha}=A_alpha(y)x^{-2}+O(1), then R=-m(m+5)x^{-4}/B(y)+O(x^{-2}); the odd pole x^{-3} is absent by parity and the leading coefficient is independent of the transverse amplitudes and all even subleading data.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["asymptotic parity-fixed face", "Corollary 2"],
+        "proposed_nomenclature": [
+          {"internal":"asymptotic parity-fixed face corollary","standard":"leading-order (jet) stability of a warped-product curvature normal form under higher-order even perturbations of the metric germ","relationship":"novel","nearest_neighbor":null,"confidence":"low","basis":"cella:research/paper/pfc_normal_forms.tex lines 80-89"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/pfc_test1_local_normal_forms.py"],
+        "subject_tags": ["curvature-valuations"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition 3 (generic quadratic collapse): if the transverse channels stay finite and the germ breaks parity at first order, g_x=Ax^2+O(x^3), g_{y_alpha}=P_{alpha0}+P_{alpha1}x+O(x^2), then R=(1/A)sum_alpha (P_{alpha1}/P_{alpha0}) x^{-3}+O(x^{-2}), independent of the cubic coefficient A_3 and quadratic transverse data P_{alpha2}.",
+        "significance": "substantive",
+        "duplicate_of": "generic-quadratic-collapse-order-3",
+        "supersedes": null,
+        "internal_terms": ["generic quadratic collapse", "Proposition 3"],
+        "proposed_nomenclature": [
+          {"internal":"generic quadratic collapse proposition","standard":"leading Laurent coefficient of scalar curvature under a parity-breaking quadratic metric collapse","relationship":"novel","nearest_neighbor":null,"confidence":"low","basis":"cella:research/paper/pfc_normal_forms.tex lines 94-106"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/pfc_test1_local_normal_forms.py"],
+        "subject_tags": ["curvature-valuations"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition 4 / Theorem 5 (corner vertex rule): for a diagonal monomial metric near a codimension-two normal-crossing divisor xy=0 with weight data (p_i,q_i), the polar part of R is supported on at most three explicit exponent-vector monomials V_1,V_2,V_0 with coefficients A(p_i)/(2h_1), B(q_i)/(2h_2), and an s-jet C_0, giving a Newton-polygon support function m(a)=max(p_x a_x - r_y a_y, p_y a_y - r_x a_x); for Kerr-Newman weights this yields the explicit polytope {(-4,2),(2,-4)} with m(a)=max(4a-2,4-2a).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["corner vertex rule", "Newton polytope", "front-face coefficient"],
+        "proposed_nomenclature": [
+          {"internal":"corner vertex rule","standard":"closed-form tropical/Newton-polytope description of a two-monomial-collapse curvature-pole support function, with explicit polynomial cancellation conditions A=0, B=0 for vertex vanishing","relationship":"novel","nearest_neighbor":"Newton polytopes for invariant Einstein metrics (Graev 2007), applied to local divisor valuations rather than global metric classification","confidence":"low","basis":"cella:research/paper/pfc_normal_forms.tex lines 122-174, Prop.~\\ref{prop:corner} and Thm.~\\ref{thm:vertex}"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/pfc_test2_corner_valuation.py", "cella:research/verification/pfc_test3_vertex_rule.py"],
+        "subject_tags": ["curvature-valuations"],
+        "branch_point": {
+          "context": "How to state the general corner-order rule for higher-codimension (k>=3) normal-crossing divisors, given that the codimension-2 case is closed as an exact vertex identity.",
+          "taken": "Close the codimension-2 case as a full theorem (the corner vertex rule) with explicit closed-form vertex coefficients A,B,C_0 and cancellation conditions.",
+          "untaken": "Extending the corner vertex rule and the front-face coefficient classification to codimension>=3, explicitly left open.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The Kerr-Newman thermodynamic surface instantiates this local classification at m=2: the extremal divisor T=0 is generic collapse (order 3), the spin and charge reflection divisors Omega=0, Phi_e=0 are parity-fixed (order 4, coefficients -14/B_J and -14/B_Q), and the Schwarzschild corner Omega=Phi_e=0 is a double corner with wedge order and mixed stratum; the coefficient 14=6·2+2·1 splits as radial focusing plus transverse fibre shear for a two-dimensional fibre.",
+        "significance": "substantive",
+        "duplicate_of": "kn-3-4-4-complementarity-law",
+        "supersedes": null,
+        "internal_terms": ["Kerr-Newman m=2 application table"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["curvature-valuations", "thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

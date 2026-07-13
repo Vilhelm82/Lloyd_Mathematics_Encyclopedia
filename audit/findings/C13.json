@@ -1,0 +1,1031 @@
+[
+  {
+    "file": "cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a regular hypersurface point with gradient g and Hessian H split into self (diagonal) and coupling (off-diagonal) parts H_s, H_c, the bordered-minor channel-density polynomial C_r(t,u) expands into normalized channel curvatures kappa_{r;p,q} whose sum over p+q=r equals the r-th elementary curvature invariant sigma_r.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["channel-density polynomial", "channel account", "canonical invariant reduction"],
+        "proposed_nomenclature": [
+          {"internal": "channel-density polynomial / bordered-minor construction", "standard": "bordered Hessian expansion for elementary symmetric functions of the shape operator (Gauss-Kronecker curvature generalization)", "relationship": "special-case-of", "nearest_neighbor": "elementary symmetric functions of principal curvatures via bordered Hessian minors", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md defines sigma_r via bordered determinants of tH_c+uH_s, matching the classical bordered-Hessian formula for r-th elementary curvature."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The channel vector C_r admits an exact sequence 0 -> ker(Sigma) -> ChannelAccount_r -> InvariantCurvature_r -> 0, where the reduction map Sigma is summation over channels; the total curvature sigma_r is invariant while the channel decomposition is a gauge- and basis-relative representative in the affine fiber over sigma_r.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["channel account", "gauge transport law", "invariant reduction"],
+        "proposed_nomenclature": [
+          {"internal": "canonical invariant reduction / gauge transport law", "standard": "quotient of a representation-relative decomposition by a defining-function (conformal) gauge action, exact sequence in linear algebra", "relationship": "novel", "nearest_neighbor": "gauge-dependent decomposition of a scalar curvature invariant under conformal rescaling of the defining function", "confidence": "low", "basis": "cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md, section on gauge transport law"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the keystone surface F = x1^2 + x1*x2 + x3^2 - 3 at (1,1,1), the three-channel Gaussian curvature decomposition gives (kappa_c, kappa_s, kappa_int) = (-1/49, 1/49, -3/49) with K_G = -3/49, an exact worked example where pure coupling and pure self curvature cancel and interaction curvature carries the entire result.",
+        "significance": "minor",
+        "duplicate_of": "keystone-channel-decomposition",
+        "supersedes": null,
+        "internal_terms": ["keystone", "three-channel K_G"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The total Gaussian curvature integral over the constraint surface F(D,S,P) = D^2 + DS + P^2 - 3 = 0 equals a closed-form linear combination of the complete elliptic integrals K and Pi over Q(sqrt(2)): the integral equals -2^(7/4)[(3+2sqrt2)Pi(n;k^2) - (2+2sqrt2)K(k^2)] with k^2=(2-sqrt2)/4, n=(4-3sqrt2)/8, matching a 50-digit numerical quadrature.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DBP Curvature Constant", "total interaction curvature"],
+        "proposed_nomenclature": [
+          {"internal": "DBP Curvature Constant", "standard": "period of a meromorphic third-kind differential (curvature-integral period) on an elliptic curve over Q(sqrt2)", "relationship": "special-case-of", "nearest_neighbor": "third-kind elliptic-integral period associated to a specific algebraic surface", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md formalizes this as a third-kind curvature period."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf"],
+        "subject_tags": ["periods-elliptic", "differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The elliptic curve y^2 = w(1-w)(1+w^2), which reduces over Q to the minimal Weierstrass form Y^2 = X^3 - X^2 + X - 1, has j-invariant 128 and minimal discriminant -2^8 = -256, i.e. it is a non-CM curve with good reduction away from p=2.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["E_128", "minimal DBP curve"],
+        "proposed_nomenclature": [
+          {"internal": "E_128 / minimal DBP curve", "standard": "elliptic curve of j-invariant 128 over Q, minimal Weierstrass model", "relationship": "identical-to", "nearest_neighbor": "LMFDB elliptic curve with j=128", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf, curve properties section citing LMFDB verification."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The minimal curve E_128 (j=128) and the Legendre curve E_lambda (j=10976, with lambda=(2-sqrt2)/4 satisfying lambda(1-lambda)=1/8) are 2-isogenous, certified by the exact vanishing of the modular polynomial Phi_2(128,10976)=0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["E_128", "E_lambda", "2-isogeny"],
+        "proposed_nomenclature": [
+          {"internal": "E_lambda / Legendre curve", "standard": "Legendre normal form elliptic curve y^2=(1-x^2)(1-lambda x^2)", "relationship": "identical-to", "nearest_neighbor": "classical Legendre elliptic curve family", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md section 1 defines E_lambda in exactly Legendre normal form."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The primary and dual DBP curvature constants are third-kind (meromorphic, nonzero-residue) periods on the Legendre curve E_lambda, not generators of the ordinary first-kind holomorphic period lattice; the claim that they complete the ordinary period lattice is explicitly refuted.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "primary-dual-complete-period-lattice",
+        "internal_terms": ["primary DBP constant", "dual CPV constant", "third-kind period"],
+        "proposed_nomenclature": [
+          {"internal": "third-kind curvature period", "standard": "period of a meromorphic differential of the third kind (with simple poles and nonzero residues)", "relationship": "identical-to", "nearest_neighbor": "classical third-kind Abelian differential period theory", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md section 2, explicit third-kind differential omega_bare = dx/((1-nx^2)y)."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The DBP-weighted residue of the dual third-kind differential at its pole is exactly 4 (computed as P*Res_bare where the algebraic cancellation (3-2sqrt2)(3+2sqrt2)=1 makes the product an integer), and consequently the two one-sided analytic continuations around the pole differ from the Cauchy principal value by ±4*pi*i and from each other by 8*pi*i.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DBP-weighted residue", "branch jump", "CPV"],
+        "proposed_nomenclature": [
+          {"internal": "branch jump / residue theorem application", "standard": "residue theorem for a simple pole of a meromorphic differential; principal-value branch discontinuity equals 2*pi*i*residue", "relationship": "identical-to", "nearest_neighbor": "classical Cauchy principal value / residue theorem", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md section 6."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Whether the dual Galois-conjugate constant equals curvature over a physical or classically-forbidden integration cycle of the original DBP surface remains open; no change-of-variables from the DBP surface to a shadow-domain cycle has been proven.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["shadow-domain cycle", "physical DBP integration cycle"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": {
+          "context": "Whether the dual (Galois-conjugate) third-kind period has a physical interpretation as curvature over a genuine integration cycle of the original DBP surface, as opposed to being purely an algebraic Galois-conjugate construct on the Legendre model.",
+          "taken": "The document restricts to the certified algebraic statement: the dual constant is the Cauchy principal value of a specific third-kind differential on E_lambda, with its residue and branch structure fully computed.",
+          "untaken": "Deriving the exact meromorphic differential and cycle directly from the original DBP curvature integral (not merely its closed-form Pi/K expression), and proving a physical change-of-variables to a shadow-domain integration cycle.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "sigma_r is the r-th elementary symmetric function of the eigenvalues (principal curvatures) of the shape operator S = -PHP/sqrt(q), so {sigma_1,...,sigma_{n-1}} is the complete set of scalar role-invariant curvature invariants of the second fundamental form.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["shape-operator grounding", "channel-density tower"],
+        "proposed_nomenclature": [
+          {"internal": "sigma_r / channel curvature tower", "standard": "elementary symmetric functions of principal curvatures (r-th mean curvature / Gauss-Kronecker curvature family)", "relationship": "identical-to", "nearest_neighbor": "classical elementary symmetric curvature invariants of a hypersurface's shape operator", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md section 3, det(I+zS) expansion."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A parity law holds: sigma_r is rational (in Q) when r is even and lies in Q(sqrt(q)) when r is odd, because the normalization exponent (r+2)/2 is integer only for even r; this parity is identified with the Lovelock parity in the curved-ambient generalization (only even sigma_{2j} enter intrinsic scalar invariants because Riemann ~ S wedge S carries an even number of shape-operator factors).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["parity law", "Lovelock parity"],
+        "proposed_nomenclature": [
+          {"internal": "parity law / Lovelock parity", "standard": "even/odd degree structure of Lovelock invariants built from the second fundamental form via the Gauss equation", "relationship": "identical-to", "nearest_neighbor": "classical Lovelock gravity scalar tower parity (only even-degree curvature invariants appear intrinsically)", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md section 14.2-14.3."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Via the Gauss equation R^Sigma = R-bar^T + S wedge S, the bilinearity of the wedge product in the shape operator S = S_c + S_s lifts the scalar channel decomposition to the full (0,4)-curvature tensor: S wedge S = R_cc + R_int + R_ss, and contracting gives the universal scalar-curvature law valid in every ambient dimension m, Scal_Sigma = Scal-bar - 2Ric-bar(nu,nu) + 2 sigma_2(S); the flat-ambient surface law is the m=2 shadow of the full Lovelock tower L_k^Sigma = L_k(R-bar^T) + (channel terms).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Gauss-Lovelock channel reduction", "Riemannian elevation"],
+        "proposed_nomenclature": [
+          {"internal": "Gauss-Lovelock channel reduction", "standard": "Gauss equation combined with Lovelock scalar invariant tower for hypersurfaces in a curved ambient", "relationship": "generalization-of", "nearest_neighbor": "classical Gauss equation and Lovelock gravity invariants; the self/coupling channel split of the extrinsic term is a novel refinement", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md section 14.1-14.2."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The ambient curvature R-bar admits no bilinear channelisation into self/coupling/interaction parts because R-bar is a nonlinear (not bilinear) function of the metric (Gamma ~ g^-1 dg, R-bar ~ dGamma + Gamma*Gamma), unlike the extrinsic term S wedge S which is bilinear in S and therefore does channelise; this is guarded by the falsifiable kill-condition KC8 (R-bar[A+B] != R-bar[A]+R-bar[B] for generic rational metrics), verified to hold (not breached) on tested rational metric families.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["KC8", "ambient nonlinearity wall"],
+        "proposed_nomenclature": [
+          {"internal": "ambient nonlinearity wall / KC8", "standard": "nonlinearity of the Riemann curvature tensor as a functional of the metric (obstruction to a bilinear self/coupling decomposition of ambient curvature)", "relationship": "novel", "nearest_neighbor": "nonlinear dependence of curvature on the metric in general relativity / Riemannian geometry", "confidence": "low", "basis": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md section 14.4."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The self/coupling channel split is genuinely gauge-invariant under the physical symmetry group of a DBP-structured surface (S3 role permutations plus signs), not merely an artifact of an arbitrary O(n) frame choice; the earlier worry that channels are irreducibly gauge-relative under full O(n) rotation is resolved by observing that O(n) is not a symmetry of a DBP system.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "channels-irreducibly-gauge-relative-L5-open",
+        "internal_terms": ["L5 resolved", "DBP coordinate frame"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": {
+          "context": "Whether the coordinate frame used for the self/coupling Hessian split should be the privileged DBP coordinate frame (with role semantics) or an orthonormal vielbein frame (canonical, frame-independent but destroys role semantics and forces irrational sqrt-of-metric entries).",
+          "taken": "Use the DBP coordinate frame; channels carry role meaning and remain exact-Q, at the cost of not being invariant under the full orthogonal group.",
+          "untaken": "Orthonormalise via a vielbein (square root of the metric) to get a canonically frame-independent channel split; this introduces irrationality and destroys the role/D-S-P semantic axes.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Several structural upgrade leads remain open: whether the channel vector encodes shape-operator principal-direction orientation (L1); whether the odd-order sqrt(q) tier is a useful coupling diagnostic (L2); an order-3 curvature analog / holonomy tower extension (L3); hidden structure (recursions, generating functions) in the kappa_{r;p,q} grid for n>=4 (L4); whether the Lorentzian coupling quadratic form signature generalizes to arbitrary (n,r) (L6); and typed classification of singular strata (L7).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["L1", "L2", "L3", "L4", "L6", "L7"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a defining-function gauge F-tilde = mu*F with a=grad(log mu), the coupling channel of a coordinate axis e_i is pinned exactly (delta kappa_c(t*e_i)=0 for all rational t) if and only if the coupling edge opposite that axis vanishes (H_jk=0), formalized as the single-edge lemma delta_kappa_c = 4t*g_i g_j g_k h / |g|^4 when exactly one coupling edge h=H_ij is nonzero.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["kappa_c-pinning", "single-edge coupling corollary", "coupling-edge vector lemma"],
+        "proposed_nomenclature": [
+          {"internal": "coupling-edge vector / Lorentzian quadratic form Delta_c", "standard": "signed quadratic form of signature (2,1) on the weighted off-diagonal Hessian entries (an indefinite/Lorentzian bilinear form)", "relationship": "novel", "nearest_neighbor": "indefinite (Lorentzian-signature) quadratic form arising in a specific curvature-channel decomposition", "confidence": "low", "basis": "cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md section 5, Delta_c = nu^T(2I-J)nu with 2I-J having signature (2,1)."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the keystone surface, the exact gauge-transport polynomials kappa_c(u,v,w), kappa_s(u,v,w), kappa_int(u,v,w) are given explicitly as rational functions of the gauge vector (u,v,w), summing to the constant -3/49 for every rational gauge, and the kappa_c-pinning locus is the explicit rational surface w(u+3v+1)+2uv=0.",
+        "significance": "minor",
+        "duplicate_of": "keystone-channel-decomposition",
+        "supersedes": null,
+        "internal_terms": ["gauge transport polynomial", "kappa_c-pinning surface"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A candidate diagonal metric family for the n=3 Kerr-Newman thermodynamic geometry that aggregates squared pairwise coupling channels by a positive norm before inversion (Candidate D, g_ii = 1/(C_{M,j}+C_{M,k}+t*C_{j,k})) cannot reproduce the reflection-fixed-boundary order-4 curvature pole because summing squared channels masks an individual vanishing channel; therefore no such norm-before-inversion diagonal metric can satisfy the full n=3 reflection-boundary complementarity law.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Candidate D", "norm-before-inversion", "zero-blind aggregation"],
+        "proposed_nomenclature": [
+          {"internal": "channel-inverse metric family for Kerr-Newman thermodynamic geometry", "standard": "candidate Riemannian metric on the thermodynamic state space built from inverse squared mixed partial derivatives (a variant of Ruppeiner/Weinhold-type thermodynamic metrics)", "relationship": "novel", "nearest_neighbor": "Ruppeiner and Weinhold thermodynamic metrics and their geometrothermodynamics generalizations", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md section 1, comparing to GTD-II curvature behavior."}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": {
+          "context": "How to assemble a diagonal n=3 DBP/thermodynamic complementarity metric from multiple elementary pair-coupling channels per output charge, so that it reproduces the known n=2 Kerr-Newman pole-order law (order 3 at generic extremal boundary, order 4 at reflection-fixed boundary).",
+          "taken": "Propose Candidate F: invert each elementary pair-channel strength individually before summing (g_F,ii = sum of 1/C_{i,ab}), preserving zero-sensitivity at the cost of possible spurious interior poles wherever any elementary channel vanishes.",
+          "untaken": "Candidate D (norm-then-invert, refuted here); Candidate E (a full pair-channel incidence tensor with undetermined incidence one-forms, held in reserve); a systematic power-mean family g_i^(alpha) = [sum w_p C_i,p^alpha]^(-1/alpha) interpolating between the candidates, to be tried only if Candidate F is close but inexact.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Candidate F, defined by inverting each elementary pair-channel strength before summation, reduces exactly to the n=2 channel-inverse metric g_DBP = -h^{-1} when n=2 (since each output chart then has only one off-diagonal pair coupling).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Candidate F", "elementary pair-channel inverse metric"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a one-parameter family gamma(t) crossing a role-singular stratum (where an output derivative a(t) or b(t) vanishes to order m at t=0) of the n=2 DBP inverse-channel metric g_DBP=-h^{-1}, the pole order of the scalar curvature R[g_DBP] is conjectured to be a function of the Laurent valuations of the transported coupling channel, the metric components, and the determinant/Brioschi numerator; for simple (m=1) role boundaries the conjectured/observed pattern is pole order 3 at a generic role boundary and pole order 4 at a reflection-fixed role boundary, while transition (Davies/spinodal) loci give finite DBP curvature.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Role-Singularity Valuation Law", "valuation ledger"],
+        "proposed_nomenclature": [
+          {"internal": "Role-Singularity Valuation Law", "standard": "Laurent-valuation-based classification of curvature blow-up order at a coordinate singularity of a diagonal metric constructed by inversion of vanishing Hessian entries", "relationship": "novel", "nearest_neighbor": "asymptotic/Laurent expansion methods for curvature singularities of degenerate metrics", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md section 2."}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The proposed but rejected simplification that pole order equals the dimension of a lost Specht module (a representation-theoretic dimension-counting heuristic) is explicitly identified as too crude and likely false, since the 3-to-4 pole order shift at reflection-fixed boundaries is caused by reflection symmetry and a cancelling transverse pole, not by carrier dimension alone.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "specht-module-dimension-predicts-pole-order",
+        "internal_terms": ["Specht module dimension heuristic"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": {
+          "context": "Whether the pole order of the DBP curvature at a role-singular boundary is predicted by a representation-theoretic invariant (dimension of a lost Specht module associated to the degenerating carrier) or by direct Laurent-valuation computation on the metric components and Brioschi numerator.",
+          "taken": "Direct valuation-ledger derivation (Theorems 1-5 sketched in the brief): compute v_t of the role derivative, coupling channel, metric components, determinant, and Brioschi numerator explicitly for each stratum type.",
+          "untaken": "A representation-theoretic dimension-counting shortcut (pole order = dimension of lost Specht module), explicitly flagged as a candidate to kill rather than use.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "For higher-order role-derivative zeros (m>1), the provisional generic formula PoleOrder ~ 2m+1 and reflection-fixed formula PoleOrder ~ 2m+2 are stated as unproven conjectures pending exact one-parameter families with controlled valuation order.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["higher-order valuation conjecture"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A passive coordinate permutation (g,H) -> (P_sigma g, P_sigma H P_sigma^T) leaves the three-channel curvature spectrum invariant up to relabelling (since the self/coupling split is equivariant under simultaneous permutation of gradient and Hessian), so the passive S3 orbit collapses to a single spectrum and is a covariance sanity check, not a nontrivial role-curvature invariant.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "passive-permutation-orbit-as-nontrivial-role-diagnostic",
+        "internal_terms": ["passive covariance check"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": {
+          "context": "Whether a nontrivial 'role curvature orbit' object for Theorem 8.1 should be built from passive coordinate permutation of the channel spectrum, or from active recharting (re-solving the same constraint relation with a different output variable).",
+          "taken": "Active role recharting: solve F(D,S,P)=0 for each output role and compute graph-normalized channel curvatures in each chart, yielding three distinct output-role curvature spectra C_P, C_D, C_S sharing the same total Gaussian curvature K.",
+          "untaken": "The originally written passive-permutation construction (g,H)->(P_sigma g,P_sigma H P_sigma^T), shown here to be tautological (a covariance check returning the same spectrum for every permutation).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "For any local graph z=h(x,y), the graph-channel formula gives kappa_c=-M^2/Q^2, kappa_s=LN/Q^2, kappa_int=0, K_G=(LN-M^2)/Q^2 (with Q=1+alpha^2+beta^2), so every graph-normalized DBP chart has zero interaction channel; interaction reappears only under gauge transport between output roles or in non-graph implicit gauges. Active recharting between the three output-role graph charts C_P, C_D, C_S yields distinct nontrivial channel triples that all share the same total Gaussian curvature K, verified by the algebraic identities A(Ab^2-2abB+a^2C)-(Ab-aB)^2 = a^2(AC-B^2) and its S-role analogue.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["active output-role curvature spectrum", "graph-channel formula"],
+        "proposed_nomenclature": [
+          {"internal": "graph-channel formula", "standard": "explicit second-fundamental-form curvature formula for a Monge-patch (graph) hypersurface", "relationship": "identical-to", "nearest_neighbor": "classical Monge-patch Gaussian curvature formula K=(LN-M^2)/(1+p^2+q^2)^2", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md section 3."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The three-channel Gaussian curvature construction generalizes to every elementary curvature invariant sigma_r(S) in arbitrary ambient dimension n via the bordered-minor polynomial E_r(t,u), whose exact rational density (before normalization by q^{(r+2)/2}) always lies in Q even when the normalized invariant sigma_r requires Q(sqrt q) for odd r.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["universal bordered-minor lift", "curvature density"],
+        "proposed_nomenclature": [
+          {"internal": "curvature density sigma-hat_{r;p,q}", "standard": "unnormalized (polynomial-numerator) form of the mixed elementary curvature invariant, exact over Q", "relationship": "novel", "nearest_neighbor": "standard elementary symmetric curvature invariants, refined by an exact-rational numerator/denominator split", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md section 1."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a 3D surface with nonzero gradient components, the coupling and self channels are exact Lorentzian and Euclidean quadratic forms in the phase-space vectors nu (coupling-edge vector) and w (self vector): Delta_c=2||nu||^2-(1.nu)^2, Delta_s=(1/2)||w||^2-(1/2)(1.w)^2, Delta_m=2*nu.w; the pure coupling metric 2I-J has eigenvalues 2,2,-1 (Lorentzian signature), explaining sign patterns (spacelike/timelike/lightlike coupling) observed on specific surfaces.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["3D channel phase-space normal form", "Lorentzian coupling metric"],
+        "proposed_nomenclature": [
+          {"internal": "Lorentzian coupling metric 2I-J", "standard": "indefinite quadratic form of signature (2,1) on the weighted coupling-edge vector", "relationship": "novel", "nearest_neighbor": "no direct classical analogue; structurally a Lorentzian form arising from a specific curvature decomposition", "confidence": "low", "basis": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md section 8, eigenvalues 2,2,-1 of 2I-J."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Explicit closed-form channel curvatures are derived for monomial hypersurfaces F=x^a y^b z^c-1 and additive Fermat-type surfaces F=Ax^a+By^b+Cz^c-D, giving K_G=abc(a+b+c)/(x^2y^2z^2 q^2) for the monomial family and K_G=kappa_s (pure self, no coupling) for the additive family.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["power-family formulas", "monomial hypersurfaces"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The signed Gaussian curvature of a regular implicit surface F=0 in R^3, K_G = -det(bordered Hessian)/q^2, decomposes exactly and disjointly into three monomial-partition channels of the bordered-Hessian determinant expansion: Delta_c (pure off-diagonal/coupling terms), Delta_s (pure diagonal/self terms), Delta_m (mixed interaction terms), giving K_G = kappa_c + kappa_s + kappa_int with kappa_c=-Delta_c/q^2 etc.",
+        "significance": "substantive",
+        "duplicate_of": "keystone-channel-decomposition",
+        "supersedes": null,
+        "internal_terms": ["three-channel K_G", "bordered Hessian determinant partition"],
+        "proposed_nomenclature": [
+          {"internal": "three-channel K_G decomposition", "standard": "monomial partition of the bordered-Hessian determinant expansion for Gaussian curvature, relative to a diagonal/off-diagonal Hessian split", "relationship": "novel", "nearest_neighbor": "classical bordered-Hessian (Gauss-Kronecker) formula for signed Gaussian curvature", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md section 4."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "An exact-Q retrodiction gate of nine algebraic surface/point pairs (plane, open chain, closed triangle, multilinear monomial, paraboloid, rational-point sphere, saddle, keystone, developable cone) is specified with expected exact rational (K_G, kappa_c, kappa_s, kappa_int) values, together with a minimal exact-rational reference Python implementation (kg_three_channel_from_gH) and retrodiction_gate() routine that asserts exact equality on all nine, providing a re-runnable machine-checkable verification of the three-channel decomposition formula.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact-Q retrodiction gate", "negative tests / mutation suite"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The shape-operator closed forms for kappa_c, kappa_s, kappa_int derived via det2(A+B)=det2(A)+det2(B)+tr(A)tr(B)-tr(AB) applied to the split shape operator S-hat = S-hat_c+S-hat_s are algebraically equivalent to the determinant-partition channel formulas, with a documented asymmetry: the naively-mirrored kappa_s formula (omitting the tr(H_s)^2 and tr(H_s)(g^T H_s g) terms) is incorrect because H_c is traceless while H_s is not.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["shape-operator equivalence", "kappa_s trap"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For n>3, the multilinear determinant expansion det(S-hat_c+S-hat_s) = sum_{k=0}^{n-1} D_k generalizes to a mixed-discriminant form D_(p,q) = C(n-1,p)*Delta(S_c repeated p times, S_s repeated q times) with p+q=n-1, giving multiple distinct interaction orders for n>3 (e.g. two interaction channels for n=4) rather than a single interaction channel as in n=3.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["mixed discriminant", "generalization to n>3"],
+        "proposed_nomenclature": [
+          {"internal": "mixed discriminant Delta(S_c,...,S_s,...)", "standard": "classical mixed discriminant of matrices (multilinear polarization of the determinant)", "relationship": "identical-to", "nearest_neighbor": "classical mixed discriminant / polarization of determinant", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md section 12, normalized by Delta(M,...,M)=det(M)."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a local three-role relation F(D,S,P)=0 on the regular locus where all output derivatives are nonzero, active role transposition (re-solving F=0 for each coordinate as output and transporting finite jets through the resulting inverse-function maps) is an exact birational representation of S3, generated by the input swap s(a,b)=(b,a) and active transposition t(a,b)=(1/a,-b/a), satisfying s^2=t^2=(st)^3=e; this is proven to hold at every finite jet order by the finite inverse-function theorem and chain rule.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Active Role-Jet Orbit Theorem", "birational S3 action"],
+        "proposed_nomenclature": [
+          {"internal": "Active Role-Jet Orbit Theorem / active role-jet orbit calculus", "standard": "birational S3-action on the finite-jet space of a local implicit function via inverse-function-theorem chart transposition, with the induced invariant theory of jet functionals", "relationship": "novel", "nearest_neighbor": "classical implicit function theorem / finite jet transport under coordinate re-solving; the orbit-invariant-theory framing is a novel synthesis", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex sections 2-4."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A functional phi on the order-r regular jet space is a local DBP (role) invariant if and only if it factors through the active role-jet orbit quotient X_r/G (Active Role-Jet Orbit Theorem), and consequently a finite tuple K_r is a complete order-r invariant kernel only if it separates the same orbits as the quotient map (the completeness criterion); if the original finite jet has entries in a field K and all active role denominators are nonzero, every transposed jet lies in the localization K[Delta^{-1}], licensing exact-Q computation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["completeness criterion", "exact rational closure"],
+        "proposed_nomenclature": [
+          {"internal": "completeness criterion for a DBP invariant kernel", "standard": "orbit-separation criterion for a complete set of invariants under a finite group action (standard invariant theory)", "relationship": "special-case-of", "nearest_neighbor": "classical criterion that a set of invariants is complete iff it separates orbits", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex section 4.1."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the second-order (curvature) case, the output-role coupling channels Lambda_P=B, Lambda_D=(Ab-aB)/a, Lambda_S=(Ca-bB)/b form a coupling carrier O=(kappa_c^P,kappa_c^D,kappa_c^S) whose Jacobian with respect to the second jet (A,B,C) has determinant 8*Lambda_P*Lambda_D*Lambda_S/q0^6, proving the carrier is a local diffeomorphism (hence a complete order-2 coupling kernel by the completeness criterion) off the channel-isotropy loci where a coupling numerator vanishes.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["faithful coupling carrier", "role anisotropy scalar A_c"],
+        "proposed_nomenclature": [
+          {"internal": "role anisotropy scalar A_c", "standard": "squared norm of the projection of a permutation-representation vector onto the standard 2-dimensional irreducible representation of S3", "relationship": "special-case-of", "nearest_neighbor": "classical decomposition R^3 = trivial (+) standard irrep of S3, applied to a curvature-channel triple", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex section 6.2, A_c=3||P_2 O||^2."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The channel reduction extends to a curved ambient via the Gauss equation R^Sigma = R-bar^T + S wedge S; because the wedge is bilinear in the shape operator, the extrinsic term channelises into self/coupling/interaction parts exactly as in the flat case, but the ambient term R-bar^T is not forced into the same split since it is not a bilinear function of the same role data (a boundary of the construction with a named cause, not a gap).",
+        "significance": "minor",
+        "duplicate_of": "ambient-nonlinearity-wall-KC8",
+        "supersedes": null,
+        "internal_terms": ["curved-ambient extension"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a power-law chart P=D^m*S^n, passing to log coordinates gives an exponent normal l=(-m,-n,1) permuted by role transposition into a six-element exponent-pair orbit E(m,n) and an associated role-degree spectrum DegSpec(m,n); scale-free exponent invariants I_1^l, I_2^l and an exponent discriminant Delta_l=(m-n)^2(m+1)^2(n+1)^2 are given explicitly, distinguishing e.g. ordinary multiplication (1,1) from the mixed power P=D^2 S (2,1) which are both monomial but have different degree spectra.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["power-law charts", "exponent orbit", "role-degree spectrum"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This draft assembles a local branch (active-recharting orbit theorem, bordered-minor channel reduction, Kerr-Newman inverse-channel metric selection, parity-fixed local curvature normal forms) and a global branch (multiquadratic radical cover of a k-charge seed-mass relation, involutive parity block decomposition giving an exact singular-value factorization, spectral-chamber physical-root selection theorem) into one theorem spine, explicitly marking every point of would-be identification between the two branches as unproven (STOP-PROOF markers) and asserting only a shared logical architecture (carrier -> orbit quotient -> account fibre -> admissible selection -> typed strata -> normal form), not a categorical equivalence.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["theorem spine", "quotient-selection separation theorem", "STOP-PROOF"],
+        "proposed_nomenclature": [
+          {"internal": "quotient-selection separation theorem", "standard": "general structural pattern distinguishing an invariant-theoretic quotient (orbit space) from a physically/analytically selected section or root of the quotient", "relationship": "novel", "nearest_neighbor": "no single classical name; combines invariant theory (orbit quotient) with root/chamber selection in real algebraic geometry", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex Theorem (two-realization quotient-selection separation), section 5."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a real symmetric pencil L(m)=L_0-mZ built from Pauli matrices representing the k-charge seed-mass relation, with L_0=4M*I+sum N_i X_i and Z=sum Z_i, one has det L(m) = N_k(m^2); on the strict definiteness chamber Cham={4M>sum|N_i|}, every root of N_k(U) is real and strictly positive, each positive-imbalance sign sheet crosses the level 4M exactly once and transversely, and the all-plus root U_phys is the unique least root, characterized variationally as a generalized-eigenvalue extremum U_phys = [max_v (v^T Z v)/(v^T L_0 v)]^{-2}.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["spectral chamber and physical selection theorem", "sign-conjugate Nie-Parrilo-Sturmfels pencil"],
+        "proposed_nomenclature": [
+          {"internal": "spectral chamber and physical selection theorem", "standard": "definite-pencil sheet-crossing / spectrahedral root-selection theorem via a Nie-Parrilo-Sturmfels-type determinantal pencil", "relationship": "special-case-of", "nearest_neighbor": "Nie-Parrilo-Sturmfels semidefinite representation of the k-ellipse (cited explicitly as [NPS] in the bibliography)", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex Theorem (spectral chamber and physical selection), which explicitly labels the pencil as the sign-conjugate NPS pencil."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"],
+        "subject_tags": ["arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A pure parity-fixed inverse-channel normal-form metric ds^2 = Bx^2 dx^2 + x^{-2} sum_{alpha} A_alpha dy_alpha^2 (B>0, A_alpha>0, m>=1 transverse coordinates) has exact scalar curvature R = -m(m+5)/B * x^{-4}, independent of all transverse amplitudes A_alpha, computed via a warped-product substitution rho=(1/2)sqrt(B)x^2 giving a standard warped-product curvature formula.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["pure parity-fixed inverse-channel normal form"],
+        "proposed_nomenclature": [
+          {"internal": "parity-fixed inverse-channel normal form", "standard": "warped-product metric with a specific power-law warping function, scalar curvature computed by the standard flat-fibre warped-product curvature formula", "relationship": "special-case-of", "nearest_neighbor": "classical warped-product Riemannian metric curvature formula R = -2m w''/w - m(m-1)(w'/w)^2", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex Theorem (pure parity-fixed inverse-channel normal form), proof uses the standard warped-product formula explicitly."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Assuming Dedekind-certificate-verified irreducibility and Galois-group computations from the companion paper, N_4(U) is irreducible over Q(M,N_1,...,N_4) with generic Galois group S_5, so the generic four-charge seed mass-square is not expressible by radicals over the observable field (conditional theorem, dependent on an external certificate not archived in this file).",
+        "significance": "minor",
+        "duplicate_of": "S5-obstruction-seed-mass",
+        "supersedes": null,
+        "internal_terms": ["S5 obstruction"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"],
+        "subject_tags": ["arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The inner and outer horizon entropies of a Kerr-Newman black hole are the two roots of the monic quadratic S^2 - e1*S + e2 = 0 with e1=2*pi*(2M^2-Q^2), e2=pi^2*(4J^2+Q^4), both rational in the asymptotic charges (M,J,Q); the Galois group of this quadratic over Q(M,J,Q) is Z/2, realized geometrically as the horizon-swap deck transformation of the double cover branched along the extremal locus disc=0, and the Galois-odd covariant of the pair is Theta=S*T (satisfying S_+ - S_- = 8*pi*M*Theta_+).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["horizon swap", "Galois-odd datum", "splitting-temperature identity"],
+        "proposed_nomenclature": [
+          {"internal": "Galois theory of the horizon cover (Z/2 grading)", "standard": "Galois-theoretic reformulation of black-hole inner/outer horizon thermodynamic duality via a quadratic field extension and its deck involution", "relationship": "novel", "nearest_neighbor": "the known left/right thermodynamic dictionary of Cvetic-Larsen / Cvetic-Gibbons-Lu-Pope, reproduced here from a Galois-theoretic derivation principle rather than direct computation", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex section 2, explicit citation and comparison to CGLP2018."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the four-charge (Cvetic-Youm) generalization, the seed mass obeys the four-radical relation 4M = sum_i sqrt(m^2+N_i^2), whose norm form N(u) is a degree-5 polynomial over Q(M,Q_1,...,Q_4); the paper certifies by Dedekind reduction at three independent rational points (with Frobenius elements of cycle type (2,3) witnessing order-6 elements) that this quintic is irreducible with Galois group S_5, so by Abel-Ruffini the seed mass admits no closed-form radical expression in the physical charge variables.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["S5 obstruction, seed mass", "mass fiber", "Abel-Ruffini for the mass fiber"],
+        "proposed_nomenclature": [
+          {"internal": "S5 obstruction / Abel-Ruffini for the seed mass", "standard": "Galois-group computation (Dedekind/Frobenius specialization method) proving non-solvability by radicals of a quintic norm-form polynomial, via the Abel-Ruffini theorem", "relationship": "identical-to", "nearest_neighbor": "classical Dedekind's theorem (factorization type mod p reveals Frobenius cycle type) combined with Abel-Ruffini non-solvability of the general quintic", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex Theorem (S5 obstruction, seed mass) and its computer-certified proof via Dedekind reduction."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The radical tower above the quintic collapses for the static four-charge entropy: with AB=prod N_i^2 rational, y=(S_++S_-)/pi satisfies y^2=gamma(u) in the quintic field, and gamma is proven to be a primitive element of the quintic field (its resolvent is an irreducible quintic with Galois group again S_5, certified by Dedekind witnesses); consequently S_++S_- has degree 10 and admits no radical expression, while S_+ S_- = pi^2 * prod N_i remains rational -- 'universality is Galois descent'.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["collapse of the radical tower", "entropy non-radical theorem"],
+        "proposed_nomenclature": [
+          {"internal": "collapse of the radical tower / entropy non-radical theorem", "standard": "Galois descent: symmetric functions of a non-solvable extension's roots can remain rational even though the roots themselves require an unsolvable field extension", "relationship": "novel", "nearest_neighbor": "classical fact that symmetric functions of roots lie in the base field regardless of solvability; the specific quintic-collapse computation is a novel application", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex Lemma (Collapse of the radical tower) and Theorem (Entropy non-radical; static four-charge)."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Galois norm of the mass fiber's five branches factors completely over Q into the sixteen BPS-type linear forms M +/- Q1 +/- Q2 +/- Q3 +/- Q4, identifying the marginal-stability walls of the charge lattice with the vanishing locus of this norm; the norm is positive throughout the physical chamber and changes sign across walls.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["wall factorization of the norm", "marginal-stability walls"],
+        "proposed_nomenclature": [
+          {"internal": "wall factorization of the norm", "standard": "complete factorization of a Galois norm form into linear BPS-bound forms, identifying chamber walls with the vanishing locus", "relationship": "novel", "nearest_neighbor": "BPS wall-crossing phenomena in black hole physics, connected here to an explicit number-theoretic norm factorization", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex Proposition (Wall factorization of the norm)."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a conjugate Kummer module setup (K/F degree d, normal closure E, adjoining s square roots of elements r_1,...,r_s and all their F-conjugates), the resulting field L is the normal closure of H=K(sqrt(r_1),...,sqrt(r_s)) over F, with an exact sequence 1 -> W^dual -> Gal(L/F) -> G -> 1; if all sd conjugate square classes are independent (provable via a full-rank mod-2 valuation parity matrix from a discrete valuation), Gal(L/F) is the full wreath product C_2^s wr_I G of order 2^{sd}|G|.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["conjugate Kummer module", "valuation parity matrix"],
+        "proposed_nomenclature": [
+          {"internal": "conjugate Kummer module theorem", "standard": "Kummer theory computation of the Galois group of a multi-quadratic extension generated by square roots of conjugate elements, expressed as a wreath product via a parity-valuation independence criterion", "relationship": "generalization-of", "nearest_neighbor": "classical Kummer theory (Galois group of C_2^s Kummer extensions via independence of square classes)", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex section 6, Theorem (Conjugate Kummer module) and its proof via Kummer theory over E."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The static ordered-horizon field (adjoining sqrt(u) and sqrt(gamma) to K=F(u), the quintic field) has degree 20 over the base field F, with normal closure group C_2^2 wr S_5 of order 122880; adjoining rotation raises the sheet degree to 40 with normal closure C_2^3 wr S_5 of order 3932160, certified via a Macaulay2 realization-poset computation showing every named ramification/collision stratum is nonempty with the displayed codimension and degree, and the rotating difference divisor is prime, reduced and irreducible.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["degree-20 crown", "static wreath closure", "rotating wreath closures", "realization-poset certificate"],
+        "proposed_nomenclature": [
+          {"internal": "degree-20 crown / static and rotating wreath closures", "standard": "explicit Galois-closure computation of an iterated quadratic (Kummer) extension tower above a quintic field, verified computationally (Macaulay2) via primary decomposition of an incidence scheme", "relationship": "novel", "nearest_neighbor": "no classical named analogue; a specific application of Kummer-wreath theory to black-hole horizon entropy field towers", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex sections 8-11, Theorems (Degree-20 crown), (Static wreath closure), (Rotating wreath closures), (Realization-poset certificate)."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the standard GTD-II metric on the Kerr thermodynamic Hessian, the exact Gaussian curvature K computed from the diagonal equilibrium metric g^II has denominator that factors as S*(48pi^4 J^4+24pi^2 J^2 S^2-S^4)^2, a double pole exactly on the Davies (heat-capacity-divergence) locus, and this denominator is verified not divisible by the extremal factor (S^2-4pi^2 J^2), proving conventional GTD-II curvature is blind to the extremal thermodynamic boundary; the analogous n=3 (Kerr-Newman) computation gives a single physical double pole on the n=3 Davies locus with an exact closed-form vanishing factor D_3, and curvature is again finite (not blowing up) on the extremal locus.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["GTD-II curvature", "Davies locus", "extremal boundary blindness"],
+        "proposed_nomenclature": [
+          {"internal": "GTD-II curvature blindness to extremal boundary", "standard": "geometrothermodynamics (GTD) equilibrium-metric curvature singularity structure, computed via the standard Weinhold/signature-twisted metric and the classical 2D Gaussian curvature formula for a diagonal metric", "relationship": "identical-to", "nearest_neighbor": "Quevedo's geometrothermodynamics (GTD) framework, cited explicitly as [literature]", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf section 2, explicit citation of the literature GTD construction and computer-verified Kerr computation."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The DBP output-role coupling channels Lambda_P, Lambda_D, Lambda_S and the coupling anisotropy A_c=(kappa_c,P-kappa_c,D)^2+(kappa_c,D-kappa_c,S)^2+(kappa_c,S-kappa_c,P)^2 = 3||P_2 kappa_c||^2 are shown, for the Kerr fundamental relation, to give role-chart singularities a=M_S=T=0 (extremal) and b=M_J=Omega=0 (Schwarzschild) automatically as denominators vanishing, with no conformal-factor engineering required (contrasted against GTD, which requires an explicitly modified conformal factor to detect these boundaries), and the Davies locus is shown to coincide with the partial-isotropy locus kappa_c,D=kappa_c,P.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Davies reconciliation", "boundaries for free"],
+        "proposed_nomenclature": [
+          {"internal": "role-chart singular loci as physical boundaries", "standard": "identification of the vanishing locus of an inverse-function-theorem denominator (chart failure) with a physical thermodynamic boundary (extremality, Schwarzschild limit)", "relationship": "novel", "nearest_neighbor": "no direct classical analogue; a DBP-specific reading of chart singularities in thermodynamic geometry", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf section 3.4, Result 2 (Boundaries are role-chart singularities, for free)."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For Kerr-Newman with signature-twisted conformal factor omega=S*M_S+J*M_J+Q*M_Q, the GTD-II equilibrium metric block-decouples with the entropy direction separated from a nondegenerate (J,Q) block, and the closed-form denominator D_3 of the n=3 scalar curvature has not yet been fully factored (marked as 'value pending verification run' in the source), though the structural facts (double pole at Davies, finiteness at extremal) do not depend on completing that factorization.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["n=3 GTD-II denominator", "pending factorization"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"],
+        "subject_tags": ["local-curvature-inverse-channel-metrics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The coupling anisotropy A_c = sum_{i<j}(kappa_c,i - kappa_c,j)^2 over the three role-output coupling curvatures of a DBP surface equals the squared norm of the projection onto the standard 2-dimensional irreducible representation of S3 (A_c = 3||P_2 kappa_c||^2 = 2(e1^2-3e2) = 9*Var(kappa_c,P,kappa_c,D,kappa_c,S)), proven equal in three independent forms (statistical, representation-theoretic, explicit jet-polynomial with a telescoping identity D_PD+D_DS+D_SP=0), and computed exactly on the keystone surface to be 42793/1555848.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling anisotropy A_c", "role-isotropy locus"],
+        "proposed_nomenclature": [
+          {"internal": "coupling anisotropy A_c", "standard": "squared norm of the standard-irrep projection of a permutation representation vector (equivalently, a constant multiple of the variance of the vector's entries)", "relationship": "novel", "nearest_neighbor": "classical decomposition of the permutation representation of S3 as trivial + standard, applied here to output-role curvature channels", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf, Computational Result 1 and Proposition 4 (invariant ring Q[e1,e2,e3])."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The codimension of the role-isotropy locus Z_Sigma={A_c=0} equals the rank r of the standard-irrep-content differential d(P_2 kappa_c), r in {0,1,2}, giving the exact dimension law dim_p Z_Sigma = 2-r, verified/computed on three reference surfaces: bilinear P=DS (r=0, everywhere isotropic), ruled P=DS^2+S (r=1, isotropy curve plus a genuine role-singular pole nested next to it), and a generic keystone-type surface (r=2, nowhere isotropic).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["dimension law", "role-isotropy locus"],
+        "proposed_nomenclature": [
+          {"internal": "dimension law for the role-isotropy locus", "standard": "codimension-rank relation for the zero locus of a map to a representation's isotypic component (a form of the implicit function theorem / transversality applied to a group-equivariant map)", "relationship": "special-case-of", "nearest_neighbor": "standard fact that the zero locus of a rank-r differentiable map has codimension r generically", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf, Computational Result 4 (Dimension law)."}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The role-singular-set poles of A_c are chart artifacts, not geometry, and are removable by two exact-Q constructions: a projective normal g=[u:v:w]=[-a:-b:1] on which the S3 role transpositions act by pure (pole-free) coordinate permutation, and a homogeneous gap vector obtained by clearing chart denominators via weight a^2 b^2, which telescopes to zero identically, giving global exact-Q evaluation of the isotropy ideal including at chart boundaries.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["projective normal", "homogeneous gap vector"],
+        "proposed_nomenclature": [
+          {"internal": "projective normal resolving role-singular poles", "standard": "resolution of a coordinate-chart pole by passing to homogeneous (projective) coordinates on which the acting finite group permutes linearly", "relationship": "novel", "nearest_neighbor": "standard technique of projective compactification to remove affine-chart poles, applied specifically to the DBP role S3-action", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf, Proposition 2 (Projective normal; S3 by coordinate permutation)."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A coupling channel Lambda_k is explicitly not equal to the bordered-Hessian determinant of the corresponding role's implicit gradient/Hessian data (a natural-seeming alternative denominator-free construction); the bordered-Hessian quantities give a different Gauss-Kronecker-type invariant with different zeros, demonstrated on the keystone where the bordered triple (1/2,-1/4,-13/4) differs from the channel triple (-5/4,1/6,1/2).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["bordered Hessian non-equivalence"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": {
+          "context": "Whether a denominator-free coupling-channel invariant can be obtained by replacing the mixed-partial-derivative channel Lambda_k with a bordered-Hessian determinant over the implicit gradient/Hessian data.",
+          "taken": "Reject the bordered-Hessian substitution as computing a genuinely different invariant (a Gauss-Kronecker-type quantity with different zero locus); use the projective normal and homogeneous gap vector instead as the correct denominator-free handles.",
+          "untaken": "Using the bordered-Hessian determinant as a denominator-free stand-in for the coupling channel Lambda_k.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Whether the local role-coupling S3 (acting on the coupling channels of a single point) and the global monodromy S3 arising from cube-root extraction in the companion branched-cover paper are 'the same' representation is posed as the central open question joining the local and global theories; a related open program asks whether A_c can be promoted from a scalar field to the curvature of a genuine S3-covariant DBP metric with built-in boundary degeneracy.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["link to the global theory"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Two monodromy lemmas are proved in closed form: (A) the cover x^m=c has monodromy group C_m (cyclic, from total ramification at c=0); (B) the cover x^m+sx-c has monodromy group S_m, proved via a three-step argument (connectivity from the graph presentation, m-1 simple Morse branch points each contributing a transposition, and transitivity forcing a spanning tree of transpositions that generates S_m), with a generalization (Lemma B') to x^m+s x^k - c for gcd(m,k)=1 also giving S_m via a four-step primitivity argument, and a gcd-interpolation (Lemma C) giving monodromy C_d wr S_{m/d} for d=gcd(m,k) in general, all verified independently at m=4,5,6,7.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma A", "Lemma B", "Lemma B'", "Lemma C", "gcd law"],
+        "proposed_nomenclature": [
+          {"internal": "monodromy lemmas A, B, B', C for x^m + s x^k - c", "standard": "monodromy group computation for trinomial covers of the projective line via Riemann existence theorem / branch-point transposition analysis", "relationship": "identical-to", "nearest_neighbor": "classical computation that a generic trinomial x^m+sx-c has monodromy (Galois group) S_m, and x^m-c has monodromy C_m, standard results in the theory of Belyi-type covers / Riemann existence theorem", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex section 4, Lemmas A, B, B', C with full proofs and Riemann-Hurwitz consistency check."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Composing a DBP surface F=D^{m_D}+DS+P^{m_P}-3 with itself by identifying the product of stage one with the directive of stage two, and eliminating the shared seam variable, yields a hypersurface whose product-output cover (solve for P_2) has monodromy the cyclic wreath C_{m_P} wr C_{m_P} of order m_P^{m_P+1} (because P enters F as the pure power P^{m_P}), while the directive-output cover (solve for D_1) has monodromy the symmetric wreath S_{m_D} wr S_{m_D} of order (m_D!)^{m_D} m_D! (because D enters F as the coupled trinomial D^{m_D}+DS), proven for all m via the two monodromy lemmas and verified by certified numerical monodromy computation on the (2,2),(3,2),(3,3),(4,4) surfaces with residuals below 1.5e-13.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "product-cover-symmetric-wreath-earlier-draft",
+        "internal_terms": ["self-glue wreath law", "product cover", "directive cover", "extraction-type dichotomy"],
+        "proposed_nomenclature": [
+          {"internal": "self-glue wreath law / extraction-type dichotomy", "standard": "wreath-product monodromy of an iterated (self-composed) algebraic branched cover, with the wreath factor type (cyclic vs symmetric) determined by whether the composed variable enters as a pure power or a coupled trinomial", "relationship": "novel", "nearest_neighbor": "classical wreath-product monodromy of iterated covers (e.g. iterated polynomial maps); the specific pure-power/trinomial dichotomy and its self-composition context are a novel construction", "confidence": "high", "basis": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex sections 5-7, Theorem (self-glue wreath law)."}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": {
+          "context": "An earlier draft generalized the m_P=2 measurement of the product cover's monodromy group by assuming the symmetric wreath Sym(m_P) wr Sym(m_P), since at m_P=2 the cyclic and symmetric wreaths coincide (C_2=Sym(2)).",
+          "taken": "The correct generalization, proved and measured, is the cyclic wreath C_{m_P} wr C_{m_P}; the m_P=3 measurement (order 81, not 1296) settles the question and a clean one-bit parity diagnostic (all generators even, group inside A_9) is given as a witness.",
+          "untaken": "The originally reported symmetric-wreath generalization Sym(m_P) wr Sym(m_P), retracted here as an error along the wrong axis of generalization.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The second-stage substrate S_2 is proven to be an 'omega role': it satisfies partial A/partial S_2 = 0 (it does not move the seam value) and partial C/partial S_2 = 1 (it moves the second-stage directive coupling one-to-one), and a loop of S_2 around one specific branch point swaps exactly the corresponding product pair while leaving the other product pair fixed, distinguishing it from every other coordinate (which all have nonzero partial derivative of the seam A).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["omega substrate", "branch authority"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For an n-stage iterated self-glue composition, the recovery-arrow ratio deg(D_1)/deg(P_n) = (m_D/m_P)^n shows that root-directive recovery (degree m_D^n) is monotonically more expensive than final-product production (degree m_P^n) whenever m_D>m_P, and by the wreath law this is not merely a degree gap but a Galois-type gap: production runs through cyclic (abelian, U(1)-phased) extractions while recovery runs through symmetric (non-abelian, phaseless) extractions, formalized via the abelianisation of S_{m_D} wr S_{m_D} being the Klein four-group (Z/2)^2, so no order-3 (or higher) element of the directive cover's monodromy carries a nontrivial U(1) character, whereas the product cover's cyclic wreath does carry genuine m_P-th-root-of-unity characters.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["recovery asymmetry", "abelian boundary", "phase interpretation"],
+        "proposed_nomenclature": [
+          {"internal": "recovery asymmetry as a group-type (abelian vs non-abelian) asymmetry", "standard": "abelianisation of a wreath product group, computing which characters (representations into U(1)) exist and thereby which extraction directions admit a phase/frequency interpretation", "relationship": "novel", "nearest_neighbor": "standard group-theoretic fact that a wreath product's abelianisation depends on the base group's abelianisation; applied here to give a physical 'phase vs scrambled' interpretation", "confidence": "medium", "basis": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex section 10, Result (abelianisation of the directive cover), computer-verified |G|=1296, |[G,G]|=324, G^ab=(Z/2)^2."}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The within-block global monodromy S3 (permuting the m_D=3 directive roots of the self-glued cubic surface) and the local role-permutation S3 (permuting the three role-output coupling channels kappa_c,P/D/S at a fixed point, from the companion role-channel-anisotropy paper) are proven to be independent, non-identified group actions: they act on incommensurable index sets (rows vs columns of a 3x3 bigraded array) that commute, giving a joint action S3 x S3 rather than a single diagonal S3, and they degenerate on different (coprime, gcd=1 over Q) loci; the shared 'standard 2-dimensional irrep with cube-root eigenvalues e^{+-2pi i/3}' property is identified as a representation-theoretic coincidence (every S3 has exactly one 2-dim irrep) carrying no structural information, resolving a previously open question in the negative.",
+        "significance": "substantive",
+        "duplicate_of": "link-to-global-theory-open-question",
+        "supersedes": "same-S3-question-open",
+        "internal_terms": ["same-S3 question", "commuting test", "degeneration-locus comparison"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-branched-covers-wreath", "differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a general separable surface h(P)=k(D,S) with h a pure power, the layer-type law (Lemma C) and an assembly result ('Block completeness': the block count equals deg(A-block polynomial)=m_D off a codimension-1 discriminant locus, with two exhibited collapse strata on specific tested surfaces) together give the full wreaths C_{m_P} wr C_{m_P} and S_{m_D} wr S_{m_D} for the coprime-directive-coupling case, off a characterized codimension-1 locus; extension to fully general (non-separable, or non-coprime directive coupling) DBP surfaces remains open, with the non-coprime case noted to assemble into an unworked richer iterated wreath.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["universality across DBP surfaces", "block completeness"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": {
+          "context": "Whether the self-glue wreath law extends beyond the specific worked family F=D^{m_D}+DS+P^{m_P}-3 to a general separable DBP surface h(P)=k(D,S), and to the non-coprime directive-coupling case where gcd(m_D,k)>1.",
+          "taken": "Prove the layer-type law and block-completeness assembly for the coprime-coupling, separable case, giving the full wreaths off a codimension-1 locus, checked on a second tested surface D^3+DS^2+P^3-3.",
+          "untaken": "The non-coprime directive coupling case (gcd(m_D,k)>1, giving an intermediate C_d wr S_{m/d} layer at each stage) is explicitly flagged as assembling into a richer iterated wreath whose block structure has not been worked out; and fully non-separable cross-terms are flagged as breaking the clean radical tower entirely.",
+              "still_live_guess": "yes"
+          }
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.txt",
+    "disposition": "reference-only",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+    "math_content": [
+      {
+        "claim": "This file is a plain-text (pandoc-style) transcription of the same content as self_glue_monodromy.tex, covering the same theorems on imprimitive wreath monodromy of self-composed DBP constraint surfaces.",
+        "significance": "trivial",
+        "duplicate_of": "self-glue-wreath-law",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/current/self_glue_monodromy.txt"],
+        "subject_tags": ["galois-branched-covers-wreath"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

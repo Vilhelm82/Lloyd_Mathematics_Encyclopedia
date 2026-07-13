@@ -1,0 +1,522 @@
+[
+  {
+    "file": "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A generator sequence in which each element is monic in a fresh variable not occurring in earlier elements is a regular sequence over any coefficient ring, because a monic polynomial in a fresh variable is a non-zero-divisor with no domain hypothesis required.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["fresh-variable monic sequence", "structural regular-sequence certificate"],
+        "proposed_nomenclature": [
+          {"internal":"fresh-variable monic sequence","standard":"regular sequence (via successive non-zero-divisor/monic-in-new-variable construction)","relationship":"special-case-of","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 11.7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md"],
+        "subject_tags": ["commutative-algebra","regular-sequences"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the incidence ideal IX = <w_i^2-u-N_i^2 (i=1..4), w1+w2+w3+w4-4M> in QQ[M,N1..N4,J,u,w1..w4] with weights w_i,N_i,M=1 and J,u=2, the sequence w_i^2-u-N_i^2 (monic in fresh w_i) followed by the linear relation (monic in fresh M) is a height-five regular sequence, giving deg(IX)=16.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["incidence ideal IX","regular-sequence degree certificate"],
+        "proposed_nomenclature": [
+          {"internal":"IX","standard":"complete-intersection ideal with weighted-degree Bezout count","relationship":"special-case-of","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 19, section 11.7"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md","cella:docs/m2_out_2026-07-10/stage1_load_quintic.m2","cella:docs/m2_out_2026-07-10/stage4_table.m2"],
+        "subject_tags": ["commutative-algebra","degree-theory","complete-intersections"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a complete intersection under a declared grading, the degree of a sum of certified regular-sequence ideals is multiplicative: deg(IX)=16, deg(IR)=16*3=48, deg(IZ)=16*4=64, deg(IR+IZ)=16*3*4=192, deg(C_eps)=2, deg(C_eps+IZ)=8, deg(IR+C_eps+IZ)=24, matching the weighted Bezout count of the combined regular sequence.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["complete-intersection degree route"],
+        "proposed_nomenclature": [
+          {"internal":"complete-intersection degree route","standard":"Bezout/degree multiplicativity for complete intersections","relationship":"special-case-of","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 12.2"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md","cella:docs/m2_out_2026-07-10/stage4_table.m2","cella:docs/m2_out_2026-07-10/stage4_table.out.txt"],
+        "subject_tags": ["commutative-algebra","degree-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the signed contact component C_eps = <u, w_i-eps_i*N_i, 4M-sum eps_i*N_i>, direct substitution gives e3(w)|C_eps = s_eps*c_eps with s_eps=product(eps_i) and c_eps the signed elementary-symmetric-like combination of N_i products, and delta|C_eps equals -16*J^2 when s_eps=+1 or -4*(P+4*J^2) when s_eps=-1, yielding IR+C_eps = C_eps+<c_eps>, IZ+C_even = C_even+<J^2>, IZ+C_odd = C_odd+<P+4J^2>.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["contact restriction","signed contact component"],
+        "proposed_nomenclature": [
+          {"internal":"contact restriction identity","standard":"substitution/specialization identity on a coordinate stratum","relationship":"novel","nearest_neighbor":"restriction of a discriminant-type invariant to a signed sign-vector stratum","confidence":"low","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 12.1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md","cella:docs/m2_out_2026-07-10/stage2_contact_walls.m2","cella:docs/m2_out_2026-07-10/stage2_contact_walls.out.txt"],
+        "subject_tags": ["algebraic-geometry","substitution-identities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The identity gamma*(gamma-4P) = 4*u*beta^2 implies [gamma-4P] = [u]*[gamma] in the square-class group K*/K*^2; once [u] and [gamma] are certified independent and B is certified a domain, the quadratic J^2-(gamma-4P)/16 is irreducible over Frac(B), giving a direct Kummer domain/prime certificate for the difference ideal IZ ~= B[J]/<J^2-(gamma-4P)/16>.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Kummer route to the prime difference ideal","square-class group"],
+        "proposed_nomenclature": [
+          {"internal":"square-class group K*/K*^2","standard":"Kummer group K*/K*^2 for quadratic Kummer extensions","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 12.3"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md","cella:docs/m2_out_2026-07-10/stage3_IZ_decomp.m2","cella:docs/m2_out_2026-07-10/stage3_IZ_decomp.out.txt"],
+        "subject_tags": ["Kummer-theory","field-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For radicands a_1,...,a_r, the valuation-parity matrix over F_2 (rows = divisor-loop valuation parities, columns = adjoined square classes) gives a certified lower bound on the rank of span_F2([a_1],...,[a_r]) in K*/K*^2, with equality only when the lower bound meets the generator upper bound or explicit square-class relations close the gap.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Kummer parity matrix","Kummer module rank bound"],
+        "proposed_nomenclature": [
+          {"internal":"Kummer parity matrix","standard":"valuation-parity (Kummer) rank lower bound via F_2 valuation matrix","relationship":"variant-of","nearest_neighbor":"standard Kummer theory rank computations via local valuations","confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 15.2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md"],
+        "subject_tags": ["Kummer-theory","valuation-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a layer of the form x^m + s*x^k - c with d = gcd(m,k), the candidate monodromy/Galois group of the associated cover is the wreath product C_d wr S_(m/d), subject to certified separability, coprimality, base-field and branch hypotheses; pure powers and coprime trinomials are typed endpoint cases.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["structural group recognizer","C_d wreath S_(m/d)"],
+        "proposed_nomenclature": [
+          {"internal":"C_d wreath S_(m/d) layer recognizer","standard":"Galois/monodromy group of a trinomial x^m+sx^k-c as a wreath product C_gcd(m,k) wr S_{m/gcd(m,k)}","relationship":"special-case-of","nearest_neighbor":"trinomial Galois group / wreath-product monodromy theory","confidence":"medium","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 15.4"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md"],
+        "subject_tags": ["Galois-theory","wreath-products","monodromy"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Symmetric-form inertia over QQ is computed exactly by congruence reduction using 1-by-1 and 2-by-2 pivots, where a block [[0,b],[b,0]] contributes one positive and one negative direction, and Sylvester's law of inertia is applied to the resulting block-diagonal form without any floating eigendecomposition; when the quadratic part is degenerate the certified (rank,signature,nullity) is still reported, distinct from any further classification along the null directions.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact rational inertia classifier"],
+        "proposed_nomenclature": [
+          {"internal":"exact rational inertia classifier","standard":"Sylvester's law of inertia via congruence reduction with hyperbolic 2x2 pivots","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 17.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md"],
+        "subject_tags": ["linear-algebra","quadratic-forms"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The printed deltaSliceA eliminant has generic physical weighted degree 20, degree 12 in (M,J) after fixed charges, and degree 6 in (X=M^2,Y=J^2); it is not degree 24 as previously stated, correcting a prior mislabeled degree under an ambiguous convention.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "cella-m2-corpus:deltaSliceA-degree-24-claim",
+        "internal_terms": ["misstated slice degree"],
+        "proposed_nomenclature": [
+          {"internal":"typed degree metadata","standard":"grading-qualified degree (DegreeValue with declared weights/homogenization)","relationship":"novel","nearest_neighbor":"multigraded Hilbert-series degree bookkeeping","confidence":"medium","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 20.2"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md","cella:docs/m2_out_2026-07-10/stage5_slice.m2","cella:docs/m2_out_2026-07-10/stage5_slice.out.txt"],
+        "subject_tags": ["degree-theory","gradings"],
+        "branch_point": {
+          "context": "What is the correct typed degree of the deltaSliceA eliminant under the declared grading conventions?",
+          "taken": "The eliminant is reported with three distinct typed degrees (20 generic-weighted, 12 in (M,J), 6 in (X=M^2,Y=J^2)), none of which is 24.",
+          "untaken": "An earlier untyped report labeled the eliminant degree as 24, conflating different degree conventions.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The equal-charge collision eliminant, obtained by eliminating {w1,w2,w3,w4} from IX plus the equal-charge slice, is quartic in u rather than quintic, so the special fibre carries an explicit degree-drop event distinct from the generic quintic label.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "cella-m2-corpus:equal-charge-quintic-label",
+        "internal_terms": ["degree-drop typing"],
+        "proposed_nomenclature": [
+          {"internal":"degree-drop event","standard":"special-fibre degree drop under specialization","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 20.5"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md","cella:docs/m2_out_2026-07-10/stage6_collision.m2","cella:docs/m2_out_2026-07-10/stage6_collision.out.txt"],
+        "subject_tags": ["specialization","degree-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md",
+    "disposition": "included",
+    "exclude_reason": "duplicate-of:cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+    "math_content": [
+      {
+        "claim": "The incidence ideal IX has a height-five regular-sequence certificate from generators monic in fresh variables (w_i^2-u-N_i^2, then the linear relation in M), giving deg(IX)=16, matching the v1.3 architecture derivation of the same fact.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:incidence-ideal-IX-degree-16-regular-sequence",
+        "supersedes": null,
+        "internal_terms": ["structural regular-sequence certificate"],
+        "proposed_nomenclature": [
+          {"internal":"fresh-variable monic sequence","standard":"regular sequence via non-zero-divisor monic construction","relationship":"special-case-of","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md section 12.2"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md","cella:docs/m2_out_2026-07-10/stage4_table.m2"],
+        "subject_tags": ["commutative-algebra","degree-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The contact-restriction substitution identities (e3(w)|C_eps = s_eps*c_eps; delta|C_eps = -16*J^2 or -4*(P+4*J^2) by sign parity) reproduce the same formulas stated in the v1.3 architecture document.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:contact-restriction-identity",
+        "supersedes": null,
+        "internal_terms": ["contact restriction"],
+        "proposed_nomenclature": [
+          {"internal":"contact restriction identity","standard":"substitution identity on a signed coordinate stratum","relationship":"novel","nearest_neighbor":null,"confidence":"low","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md section 12.1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md","cella:docs/m2_out_2026-07-10/stage2_contact_walls.m2"],
+        "subject_tags": ["algebraic-geometry","substitution-identities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Kummer square-class identity gamma*(gamma-4P)=4*u*beta^2, giving [gamma-4P]=[u]*[gamma] and an irreducibility route for IZ ~= B[J]/<J^2-(gamma-4P)/16>, is restated identically to the v1.3 architecture document.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:kummer-square-class-identity-IZ",
+        "supersedes": null,
+        "internal_terms": ["Kummer route to the prime difference ideal"],
+        "proposed_nomenclature": [
+          {"internal":"square-class group","standard":"Kummer group K*/K*^2","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md section 12.3"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md","cella:docs/m2_out_2026-07-10/stage3_IZ_decomp.m2"],
+        "subject_tags": ["Kummer-theory","field-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The corrections ledger (misstated slice degree, exact wall-exclusion values, quartic-not-quintic degree drop) is stated identically to the v1.3 architecture document's section 20.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:misstated-slice-degree-correction",
+        "supersedes": null,
+        "internal_terms": ["parity audit corrections"],
+        "proposed_nomenclature": [
+          {"internal":"typed degree metadata","standard":"grading-qualified degree","relationship":"novel","nearest_neighbor":null,"confidence":"medium","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md section 20"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md","cella:docs/m2_out_2026-07-10/stage6_collision.m2"],
+        "subject_tags": ["degree-theory","specialization"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The floor doctrine orders proof routes by invariant level: coefficient-level invariants (traces, elementary symmetric functions e_k, determinants, characteristic-polynomial coefficients) are polynomial in the input and exact-replay-certifiable, and must be exhausted before escalating to spectrum-level access (real root isolation, ordering or selection), which is used only when the claim concerns roots as such.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["floor doctrine"],
+        "proposed_nomenclature": [
+          {"internal":"floor doctrine","standard":"invariant-theoretic hierarchy: symmetric-function/coefficient data versus spectral (root) data","relationship":"variant-of","nearest_neighbor":"classical distinction between coefficients of a characteristic polynomial and its roots","confidence":"medium","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md D2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"],
+        "subject_tags": ["invariant-theory","spectral-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A coefficient object that is polynomial in a parameter t of known degree k is exactly reconstructed by evaluation at k+1 distinct integer nodes followed by an exact Vandermonde solve over QQ, with certification given by replaying the defining identity at the reconstructed coefficients.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["evaluation-interpolation reconstruction lane"],
+        "proposed_nomenclature": [
+          {"internal":"evaluate-interpolate reconstruction","standard":"Lagrange/Vandermonde polynomial interpolation with exact rational arithmetic","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md D4"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"],
+        "subject_tags": ["interpolation","polynomial-reconstruction"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Symmetric-form inertia via congruence reduction with 1x1/2x2 pivots and Sylvester's law of inertia is restated as the germ layer's exact local classifier, matching the equivalent claim in the v1.3 architecture document.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:exact-rational-inertia-sylvester",
+        "supersedes": null,
+        "internal_terms": ["exact local classifier"],
+        "proposed_nomenclature": [
+          {"internal":"rank-ladder classifier","standard":"Sylvester's law of inertia via congruence reduction","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md D3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"],
+        "subject_tags": ["linear-algebra","quadratic-forms"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A stratification edge's termination measure is proposed here as mu(node) = (V(sqrt(I)), remaining_obligation_rank, remaining_budget) with the closed-set order on the first component only implicitly asserted through a holonomy-readout classification of STOP/DESCEND/SPLIT, without an explicit strict-decrease proof for the SPLIT case.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["stratification descent law","holonomy readout"],
+        "proposed_nomenclature": [
+          {"internal":"holonomy readout STOP/DESCEND/SPLIT","standard":"well-founded descent on the closed-subscheme (Noetherian) order, informally motivated by a continuous holonomy analogy","relationship":"novel","nearest_neighbor":"Noetherian induction on closed subschemes","confidence":"low","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md E1"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"],
+        "subject_tags": ["commutative-algebra","termination-arguments","Noetherian-induction"],
+        "branch_point": {
+          "context": "How should termination of the stratification descent (STOP/DESCEND/SPLIT case tree over an ideal's zero locus) be proved?",
+          "taken": "Termination is asserted via a holonomy-readout classification with mu(node) built from V(sqrt(I)) under strict closed inclusion, but the proof that SPLIT strictly decreases V(sqrt(I)) is not carried through in this version.",
+          "untaken": "A later revision explicitly proves strict decrease for both DESCEND and SPLIT using non-membership witnesses g,h not in sqrt(I), and demotes dimension from primary to derived-heuristic status after finding it fails to strictly decrease on zero-divisor splits.",
+          "still_live_guess": "no"
+        },
+        "orphan": true
+      },
+      {
+        "claim": "The Kummer parity matrix is proposed as a holonomy matrix valued in the structure group C_2^s of the Kummer cover, with the order-mod-2 computation of a divisor valuation identified as a holonomy exponent, unifying cover/branch, Kummer/inertia, and inertia-handoff sections as readouts of one gauge-fibre operator.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gauge-fibre valuation of holonomy","parity matrix as holonomy matrix"],
+        "proposed_nomenclature": [
+          {"internal":"parity matrix as holonomy matrix over C_2^s","standard":"monodromy/holonomy representation of a Kummer (C_2)^s-cover valued via local valuation parities","relationship":"variant-of","nearest_neighbor":"holonomy of a flat connection on a covering space, specialized to a Kummer C_2-tower","confidence":"medium","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md E2"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"],
+        "subject_tags": ["Kummer-theory","monodromy","gauge-theory-analogy"],
+        "branch_point": {
+          "context": "Should the Kummer/cover arm, the defining-function gauge arm, and the chart/role arm be treated as three instances of one unified gauge-fibre holonomy operator, or as three theorems with only an engineering-level shared interface?",
+          "taken": "This version asserts they are three readouts of one operator (cross-domain identification).",
+          "untaken": "A later revision withdraws the identification, restricting each arm's content to its own domain and demoting the cross-domain correspondence to a non-certifying shared interface (comparison-only), citing the identification law that resemblance without an exhibited intertwiner cannot license identification.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "A zero-divisor factorization certificate g*h in sqrt(I), g not in sqrt(I), h not in sqrt(I) proves the decomposition V(I) = V(I+<g>) union V(I+<h>) with both children proper, without computing minimal primes.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["zero-divisor SPLIT route"],
+        "proposed_nomenclature": [
+          {"internal":"zero-divisor SPLIT route","standard":"reducible-locus decomposition via a zero-divisor witness modulo the radical","relationship":"special-case-of","nearest_neighbor":"standard commutative algebra fact that gh in rad(I), g,h notin rad(I) forces V(I) reducible as V(I+<g>) cup V(I+<h>)","confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md E1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"],
+        "subject_tags": ["commutative-algebra","algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For equalities f_i=0 and inequalities g_j>=0, real emptiness of the solution set is certified in general by a Krivine-Stengle preordering identity -1 = sum_i h_i*f_i + sum_alpha sigma_alpha*product_j g_j^alpha_j with h_i arbitrary polynomials and sigma_alpha sums of squares, correcting an earlier stated formula that required all multipliers to be sums of squares.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella-pathfinder-v1_2-delta:sos-only-positivstellensatz-formula",
+        "internal_terms": ["REAL_EMPTY_PREORDERING", "typed real-emptiness certificate"],
+        "proposed_nomenclature": [
+          {"internal":"REAL_EMPTY_PREORDERING","standard":"Krivine-Stengle Positivstellensatz (preordering certificate of emptiness)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md C5"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"],
+        "subject_tags": ["real-algebraic-geometry","Positivstellensatz"],
+        "branch_point": {
+          "context": "What is the correct general real-emptiness certificate for a semialgebraic set defined by equalities and weak inequalities?",
+          "taken": "The corrected Krivine-Stengle preordering form, with arbitrary polynomial multipliers on the equality constraints and sum-of-squares multipliers only on the inequality-product terms; the quadratic-module (all-multipliers-SOS) form is admitted only under a certified Archimedean hypothesis.",
+          "untaken": "An earlier version incorrectly required every multiplier, including those on the equality constraints, to be a sum of squares -- a formula that does not hold in general and was withdrawn as wrong, not merely loose.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "A finite quotient/truncation negative-membership certificate (N2) requires the certified subspace W to contain the entire image pi(I) of the ideal under the quotient map, not merely the images of a sampled finite subset of ideal elements.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["N2 separating functional certificate"],
+        "proposed_nomenclature": [
+          {"internal":"N2 witness","standard":"linear separation of a finite-dimensional quotient establishing non-membership","relationship":"variant-of","nearest_neighbor":"standard linear-algebra separation argument for ideal non-membership in a finite quotient algebra","confidence":"medium","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md C5"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"],
+        "subject_tags": ["commutative-algebra","ideal-membership"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The termination measure for the stratification descent case tree is mu(node) = (dimension, number of unresolved minimal supports, remaining obligation rank, declared budget), with DESCEND edges certified to decrease dimension and SPLIT edges certified to decrease under the Noetherian closed-set order via radical non-membership witnesses.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella-pathfinder-v1_2-delta:holonomy-only-descent-termination",
+        "internal_terms": ["descent law termination measure"],
+        "proposed_nomenclature": [
+          {"internal":"stratification termination measure","standard":"well-founded descent using dimension and the Noetherian order on closed subschemes","relationship":"variant-of","nearest_neighbor":"Noetherian induction","confidence":"medium","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md E1"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"],
+        "subject_tags": ["commutative-algebra","termination-arguments","Noetherian-induction"],
+        "branch_point": {
+          "context": "Does dimension strictly decrease on every recursive edge of the stratification descent, including the SPLIT (zero-divisor) case?",
+          "taken": "This version asserts dimension is the primary well-founded component, decreasing on DESCEND edges, with SPLIT handled by the closed-set order as a secondary justification.",
+          "untaken": "A later audit round finds this false in general -- a zero-divisor SPLIT need not decrease dimension (two lines through a point split into two lines, both of dimension 1) -- and withdraws dimension as the primary measure, replacing it with V(sqrt(I)) under strict closed inclusion as the sole primary component.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "A group automorphism sigma of a Noetherian carrier satisfying generator-wise containment sigma(f_i) in I forces sigma(I)=I by the stabilization argument on the ascending chain I subseteq sigma^{-1}(I) subseteq sigma^{-2}(I) subseteq ...; outside the Noetherian setting the explicit inverse containment sigma^{-1}(f_i) in I is required.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["symmetry admission gate"],
+        "proposed_nomenclature": [
+          {"internal":"symmetry admission gate (Noetherian stabilization)","standard":"ascending chain condition / Noetherian stabilization argument applied to an automorphism-invariant ideal","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md C4"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"],
+        "subject_tags": ["commutative-algebra","Noetherian-rings"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The structural regular-sequence certificate (fresh-variable-monic generators) and its application to the incidence ideal IX are restated here identically to the v1.3 architecture document.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:incidence-ideal-IX-degree-16-regular-sequence",
+        "supersedes": null,
+        "internal_terms": ["Route B sourcing", "structural regular-sequence certificate"],
+        "proposed_nomenclature": [
+          {"internal":"fresh-variable monic sequence","standard":"regular sequence via non-zero-divisor monic construction","relationship":"special-case-of","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md D1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md","cella:docs/m2_out_2026-07-10/stage4_table.m2"],
+        "subject_tags": ["commutative-algebra","degree-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Kummer/cover parity matrix's rank inequality rank(B) <= rank(square-class module), with equality only when the parity lower bound meets the generator upper bound or explicit relation witnesses close the gap, is restated here without the cross-domain gauge-holonomy identification of the prior revision, scoping the Kummer content to its own domain.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:kummer-parity-matrix-rank-bound",
+        "supersedes": "cella-pathfinder-v1_2-delta:parity-matrix-as-holonomy-matrix",
+        "internal_terms": ["Kummer/cover arm fibre transport"],
+        "proposed_nomenclature": [
+          {"internal":"Kummer/cover arm","standard":"Kummer group rank bound via valuation parities","relationship":"variant-of","nearest_neighbor":"standard Kummer theory rank computation","confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md E2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"],
+        "subject_tags": ["Kummer-theory","valuation-theory"],
+        "branch_point": {
+          "context": "Should the Kummer/cover, gauge, and chart/role transport arms be identified as one operator, as the prior revision claimed?",
+          "taken": "The identification is withdrawn; each arm's normative content is scoped to its own domain, and the cross-domain correspondence is demoted to a non-certifying shared interface.",
+          "untaken": "The prior revision's claim that the three arms are three readouts of one gauge-fibre holonomy operator.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Dimension does not strictly decrease under a zero-divisor SPLIT of a stratification node in general: two lines through a common point have dimension 1, and a zero-divisor split of their union into the two individual lines produces two children each still of dimension 1, so dimension cannot serve as the primary well-founded termination component; the correct primary component is V(sqrt(I)) ordered by strict closed inclusion, which is well-founded by Noetherianity and strictly decreases on both DESCEND and SPLIT edges.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella-pathfinder-v1_2r-delta:stratification-termination-measure-dimension",
+        "internal_terms": ["stratification descent termination measure", "V(sqrt(I)) strict-inclusion order"],
+        "proposed_nomenclature": [
+          {"internal":"corrected termination measure mu(node)","standard":"Noetherian induction on the closed subscheme lattice ordered by strict inclusion","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md E1, corrections ledger Q1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"],
+        "subject_tags": ["commutative-algebra","termination-arguments","Noetherian-induction"],
+        "branch_point": {
+          "context": "What is the correct well-founded measure proving termination of the stratification descent (STOP/DESCEND/SPLIT case tree)?",
+          "taken": "V(sqrt(I)) under strict closed inclusion as the sole primary component, since a strictly descending chain of closed subsets of a Noetherian scheme is finite and both DESCEND and SPLIT edges are certified to produce a strictly smaller closed set.",
+          "untaken": "Dimension as the primary component (the prior revision's choice), refuted by the explicit two-lines-through-a-point counterexample where a zero-divisor split does not lower dimension; dimension is retained only as a derived, non-load-bearing coarsening for cost heuristics.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "A certificate's four warrant-vector axes (proof_grade, dependency_state, relation_grade, scope) compose per-axis by explicit tables rather than by an unqualified lattice meet: proof_grade tracks provenance (self-contained versus theorem-reduction versus relative-certificate) with the full proof DAG retained rather than collapsed; relation_grade composes with IDENTITY as unit and COMPARISON_ONLY as absorbing/inadmissible; and any PINNED_UNVERIFIED dependency forces the composed claim to the CERTIFIED_RELATIVE state with the dependency recorded in scope.assumptions.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "cella-pathfinder-v1_2r-delta:warrant-lattice-meet",
+        "internal_terms": ["warrant-vector composition", "CERTIFIED_RELATIVE state"],
+        "proposed_nomenclature": [
+          {"internal":"warrant-vector composition tables","standard":"typed composition/propagation of proof-provenance labels along a proof DAG (not a genuine lattice meet)","relationship":"novel","nearest_neighbor":"provenance tracking in dependent-type proof assistants","confidence":"low","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md C6, corrections ledger Q2/Q3/Q7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"],
+        "subject_tags": ["proof-theory","certificate-composition"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The exact-inertia classifier's outcome is split into INERTIA_CERTIFIED_WITH_NULLITY, reporting the certified (rank,signature,nullity) of the quadratic form whenever congruence reduction completes including when nullity is positive, and HIGHER_JET_REQUIRED_FOR_CLASSIFICATION, raised only for a further classification along the null directions that the quadratic jet alone cannot resolve, restating and refining the Sylvester-law inertia machinery from the v1.3 architecture document.",
+        "significance": "minor",
+        "duplicate_of": "cella-arch-v1.3:exact-rational-inertia-sylvester",
+        "supersedes": "cella-pathfinder-v1_2r-delta:higher-jet-required-single-outcome",
+        "internal_terms": ["INERTIA_CERTIFIED_WITH_NULLITY","HIGHER_JET_REQUIRED_FOR_CLASSIFICATION"],
+        "proposed_nomenclature": [
+          {"internal":"split inertia outcomes","standard":"Sylvester's law of inertia together with a stated adequacy boundary for classification along the quadratic form's null directions","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md D3, corrections ledger Q9"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"],
+        "subject_tags": ["linear-algebra","quadratic-forms"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A negative-membership witness route (N1) via a separating ring-map evaluation is corrected to not assume the existence of a rational point: the target may be the base field only when a suitable rational point exists, and otherwise must be a certified algebraic extension of the base field or a structured quotient, flagged as a recurring trap (treating rational-point existence as a theorem rather than a preferred-when-available route).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["N1 separating ring-map witness","rational-point assumption trap"],
+        "proposed_nomenclature": [
+          {"internal":"N1 witness (generalized)","standard":"ideal non-membership via a separating homomorphism into the base field or a certified algebraic extension","relationship":"variant-of","nearest_neighbor":"standard commutative algebra separating-map non-membership argument, generalized to non-rational witness points","confidence":"medium","basis":"cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md C5, corrections ledger Q6"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"],
+        "subject_tags": ["commutative-algebra","ideal-membership","field-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

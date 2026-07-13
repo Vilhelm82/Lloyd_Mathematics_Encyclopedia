@@ -1,0 +1,695 @@
+[
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The minimal DBP elliptic curve E_128, given by Y^2 = X^3 - X^2 + X - 1, has j-invariant 128 and discriminant -256.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["E_128"],
+        "proposed_nomenclature": [
+          {"internal": "E_128", "standard": "elliptic curve in Weierstrass normal form with j-invariant 128", "relationship": "special-case-of", "nearest_neighbor": "generic Weierstrass elliptic curve", "confidence": "high", "basis": "section 1, curve equation and invariants"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"],
+        "subject_tags": ["periods-elliptic", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Legendre curve E_lambda with lambda = (2 - sqrt(2))/4 satisfies lambda(1-lambda) = 1/8, has j-invariant 10976, and is 2-isogenous to E_128 via the vanishing of the level-2 modular polynomial Phi_2(128, 10976) = 0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["E_lambda", "Legendre curve", "Phi_2 modular relation"],
+        "proposed_nomenclature": [
+          {"internal": "E_lambda", "standard": "Legendre normal form elliptic curve", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 1, y^2=(1-x^2)(1-lambda x^2)"},
+          {"internal": "Phi_2(128,10976)=0", "standard": "modular polynomial of level 2 vanishing, certifying a degree-2 isogeny between the j-invariants", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 1, isogeny certification via classical modular polynomial"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"],
+        "subject_tags": ["periods-elliptic", "isogenies", "modular-polynomials"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The primary and dual DBP constants are complete elliptic integrals of the third kind (curvature periods of a meromorphic third-kind differential on E_lambda), not generators of the ordinary holomorphic first-kind period lattice; the earlier claim that they complete the period lattice is refuted because they carry nonzero residues while lattice generators come from a holomorphic differential.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "primary_dual_constants_complete_period_lattice",
+        "internal_terms": ["primary DBP total-curvature constant", "dual CPV third-kind constant", "period lattice"],
+        "proposed_nomenclature": [
+          {"internal": "DBP curvature constant", "standard": "complete elliptic integral of the third kind, Pi(n;m)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "sections 2-4, closed forms in Pi(n;k^2) and K(k^2)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"],
+        "subject_tags": ["periods-elliptic", "third-kind-integrals"],
+        "branch_point": {
+          "context": "Whether the primary and dual DBP curvature constants together generate the ordinary holomorphic first-kind period lattice of the elliptic curve.",
+          "taken": "They are recognized as third-kind (meromorphic, nonzero-residue) curvature periods, structurally distinct from first-kind lattice generators; the lattice-completion claim is explicitly refuted.",
+          "untaken": "Treating the pair as literal period-lattice generators, which was the prior working assumption.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The dual constant is a Cauchy principal value of a third-kind integral with n_dual > 1 (pole on the real integration interval); its certified value is I_dual_CPV = -3.988001085974558097719762257539087379694121855552360291..., and naive evaluation with ellippi at n_dual>1 is inadmissible for certification because it loses precision near the pole.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "I_dual_CPV_old (stale decimal tail ...413141367660)",
+        "internal_terms": ["dual CPV constant", "Cauchy principal value"],
+        "proposed_nomenclature": [
+          {"internal": "dual CPV constant", "standard": "Cauchy principal value of Pi(n;m) for n>1", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 4"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_EVALUATOR_RELEASE_REPORT_v1.0.md"],
+        "subject_tags": ["periods-elliptic", "third-kind-integrals", "cauchy-principal-value"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Galois automorphism sqrt(2) -> -sqrt(2) exactly swaps the primary and dual DBP parameters (m -> 1-m, n -> 1-n), and the DBP-weighted residue at the dual third-kind pole equals exactly 4, so the two one-sided analytic continuations of the CPV differ from the principal value by +/-4*pi*i and from each other by 8*pi*i (residue theorem for a simple pole of a third-kind differential).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Galois conjugation", "DBP-weighted residue", "branch jump"],
+        "proposed_nomenclature": [
+          {"internal": "DBP-weighted residue / branch jump", "standard": "residue theorem for a meromorphic (third-kind) differential; jump across a branch cut equals 2*pi*i times the residue", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "sections 5-6"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "residues", "third-kind-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The four poles of the third-kind differential on the elliptic curve (two x-values, two sheets each) have residues that cancel pairwise, and the sum of all residues is zero, consistent with the general fact that residues of a meromorphic differential on a compact Riemann surface sum to zero.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["pole structure", "residue sum"],
+        "proposed_nomenclature": [
+          {"internal": "sum of all residues = 0", "standard": "residue theorem on a compact Riemann surface (sum of residues of a meromorphic differential is zero)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "residues"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Whether the dual Galois-conjugate constant equals curvature over a physical or classically-forbidden DBP integration cycle is explicitly flagged unsupported and not to be claimed; the certified meaning available is only that the dual constant is the complementary-Legendre principal-value third-kind period on the 2-isogenous model.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["shadow-domain interpretation", "physical integration cycle"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "physical-interpretation"],
+        "branch_point": {
+          "context": "Whether the dual (Galois-conjugate) DBP curvature constant has a physical meaning as curvature integrated over a classically-forbidden region of the underlying surface (a 'shadow domain').",
+          "taken": "No physical change-of-variables from the DBP surface to a shadow-domain cycle is proven; the constant is certified only as an abstract Cauchy-principal-value period on the isogenous Legendre curve.",
+          "untaken": "Asserting a physical/geometric interpretation of the dual constant as curvature over a forbidden integration cycle.",
+          "still_live_guess": "unsure"
+        },
+        "orphan": true
+      },
+      {
+        "claim": "Six items remain open: deriving the meromorphic differential directly from the original curvature integral, a Riemann-bilinear decomposition on E_lambda, transferring the third-kind period data through the degree-2 isogeny to E_128 with explicit index-2 bookkeeping, deciding torsion status of the pole divisor in the Jacobian of E_lambda, proving/refuting a stronger relation to first/second-kind periods beyond bounded PSLQ evidence, and proving/refuting existence of a physical DBP integration cycle.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["open problems ledger"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "open-problems"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/CODEX_HANDOFF_BUILD_DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The two admitted DBP execution kernels are exactly g_plus(t) = 16(t^2-2w^2)/((t^2+8w^2)*sqrt(P_plus)) with P_plus = t^4+2t^2w^2+2w^4, and g_minus(t) = -16t^2/(sqrt(P_minus)*(t^2+2w^2+sqrt(2)*sqrt(P_minus))) with P_minus=(t^2-w^2)^2+w^4, both smooth on [0,1] with w=1-t, and I_primary = J_plus/2 - 2*pi, I_dual_CPV = H_minus/2 where J_plus, H_minus are their integrals over [0,1].",
+        "significance": "substantive",
+        "duplicate_of": "dbp_theta_route_theorem_kernels",
+        "supersedes": null,
+        "internal_terms": ["g_plus kernel", "g_minus kernel"],
+        "proposed_nomenclature": [
+          {"internal": "g_plus, g_minus", "standard": "rational-algebraic reparametrization of an elliptic integral to a smooth integrand on a compact interval", "relationship": "special-case-of", "nearest_neighbor": "change of variables reducing an improper/singular integral to a proper Riemann integral", "confidence": "medium", "basis": "route theorem restated verbatim as the execution contract"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"],
+        "subject_tags": ["periods-elliptic", "quadrature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The document specifies non-negotiable boundaries for the evaluator, including that no runtime numerical Cauchy-principal-value crossing of the dual pole is permitted and no direct scalar identity between the primary and dual constants may be claimed.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["runtime CPV crossing prohibition"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "numerical-methods"],
+        "branch_point": {
+          "context": "How to numerically evaluate a Cauchy-principal-value integral through a simple pole of a third-kind differential.",
+          "taken": "Remove the pole analytically before execution (exact zero-CPV polar subtraction), yielding a smooth kernel with no runtime CPV operation.",
+          "untaken": "Perform CPV quadrature at runtime by numerically approaching and cancelling the singular contribution on both sides of the pole.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a meromorphic differential omega_epsilon on a curve C_epsilon admitting a degree-two isogeny phi_epsilon to a fixed curve E_128 with deck involution T_epsilon, the trace decomposition omega_epsilon = (1/2)*phi_epsilon^*(iota_epsilon^{-1} Theta) + (1/2)*R_epsilon*d log f_epsilon holds, where the first term is the pullback of a common descended third-kind differential Theta on E_128 and the second term is an explicit logarithmic (exact) differential.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "DBP_LANDEN_TRACE_THEOREM_v1.0 (anti-translation period as unresolved analytic component)",
+        "internal_terms": ["Landen-Trace theorem", "trace differential Theta", "anti-translation differential"],
+        "proposed_nomenclature": [
+          {"internal": "Landen-Trace theorem / trace decomposition omega = (1/2)phi^*Theta + (1/2)R d log f", "standard": "pushforward (trace) of a meromorphic differential along a degree-2 covering map, decomposed into an invariant part (descending to the quotient) and an anti-invariant part (logarithmic/exact under the deck involution)", "relationship": "variant-of", "nearest_neighbor": "classical Landen transformation for elliptic integrals combined with trace/norm descent of differentials along a finite covering", "confidence": "medium", "basis": "equation 0.1 and Theorem 3.1/Theorem 5.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "isogenies", "differentials"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Explicit degree-two isogenies phi_epsilon: C_epsilon -> E_128 are constructed via a Weierstrass 2-isogeny formula (translation by the 2-torsion point T_epsilon=(0,0) followed by an explicit rational substitution), satisfying j(C_epsilon)=10976, j(E_128)=128, and Phi_2(128,10976)=0.",
+        "significance": "substantive",
+        "duplicate_of": "E128_2isogeny_certification",
+        "supersedes": null,
+        "internal_terms": ["degree-two isogeny", "2-torsion translation"],
+        "proposed_nomenclature": [
+          {"internal": "phi_epsilon composite degree-two isogeny", "standard": "Velu-type degree-2 isogeny of elliptic curves via a rational 2-torsion point", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 2, equations 2.1-2.9"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"],
+        "subject_tags": ["periods-elliptic", "isogenies"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The anti-invariant differential alpha_epsilon = omega_epsilon - T_epsilon^*omega_epsilon pushes forward to zero under phi_epsilon and is exactly a logarithmic differential R_epsilon*d log f_epsilon for an explicit rational function f_epsilon = (y-l_epsilon u)/(y+l_epsilon u); its pole-residue divisor is therefore principal, so non-torsion of the trace-sector pole does not obstruct reduction of the anti-differential.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["anti-translation differential", "logarithmic closure", "principal divisor"],
+        "proposed_nomenclature": [
+          {"internal": "anti-invariant differential is exact logarithmic (d log f)", "standard": "an odd (anti-invariant) eigen-differential under an order-2 automorphism whose divisor is principal is exact, of the form d log f (a Prym-differential logarithmic reduction)", "relationship": "special-case-of", "nearest_neighbor": "Prym differential / exact logarithmic differentials associated to an involution", "confidence": "medium", "basis": "section 4-5, Theorem 5.1 and Corollary 5.2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "differentials"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The primary anti-period equals exactly -4*pi (I_primary^T = I_primary + 4*pi), the dual CPV anti-period equals exactly 0 with one-sided values +/-4*pi*i, and these are obtained by tracking the continuous argument of f_epsilon along the integration path (an explicit winding/branch computation), giving completed period formulas I_primary = (1/2)*integral_{Gamma_+} Theta - 2*pi and I_dual,CPV = -(i/2)*CPV integral_{Gamma_-} Theta.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["primary anti-period", "dual anti-period", "completed period formulas"],
+        "proposed_nomenclature": [
+          {"internal": "anti-period", "standard": "period of a logarithmic (exact) differential, computed as endpoint difference of log f plus a winding-number term", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 6, Theorems 6.1-6.2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "residues"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Both complementary pole pairs on E_128 map to X=-7, giving points P=(-7,20i) and -P=(-7,-20i) with Res_P(Theta)=4i; reduction modulo good primes 13 and 29 gives orders 4 and 6 respectively for the reduced point, which are incompatible with any common finite order N, so P is proved non-torsion on E_128 by an explicit good-reduction argument.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["non-torsion pole point", "good reduction argument"],
+        "proposed_nomenclature": [
+          {"internal": "non-torsion via reduction mod 13 and mod 29", "standard": "torsion obstruction via injectivity of reduction modulo good primes (classical technique related to the Lutz-Nagell theorem / reduction-mod-p torsion bounds)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 8"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"],
+        "subject_tags": ["periods-elliptic", "torsion", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The theorem explicitly does not claim a scalar algebraic relation I_primary = alpha(sqrt2)*I_dual,CPV + elementary correction, because the two channel formulas involve different relative homology paths of the same non-torsion differential Theta, and comparing those paths is stated as a separate, unsolved relative-homology problem.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["relative homology comparison", "primary-dual scalar relation"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "open-problems"],
+        "branch_point": {
+          "context": "Whether the primary and dual DBP period values satisfy a direct scalar algebraic relation.",
+          "taken": "No such relation is claimed or proved; the theorem stops at two independent completed formulas for each channel.",
+          "untaken": "Proving or conjecturing a closed-form scalar relation between I_primary and I_dual,CPV via comparison of the two relative homology paths Gamma_+ and Gamma_-.",
+          "still_live_guess": "yes"
+        },
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_EVALUATOR_RELEASE_REPORT_v1.0.json",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The native evaluator produced certified dyadic brackets of at least 150 bits for both the primary and dual_cpv DBP constants at requested precisions of 192, 256, and 384 bits, with all six brackets independently rounding to the previously stated 50-54 decimal digit fixtures, and two independent clean-process runs produced byte-identical certificate records (SHA-256 47b82d536982fb27ff730da6311f0340e9da81ae04e3a91c3c78348d6c8cc66e).",
+        "significance": "substantive",
+        "duplicate_of": "dbp_release_report_certified_brackets",
+        "supersedes": null,
+        "internal_terms": ["certified dyadic bracket", "certificate replay digest"],
+        "proposed_nomenclature": [
+          {"internal": "certified dyadic bracket", "standard": "verified/certified interval arithmetic enclosure with dyadic (binary-fraction) endpoints", "relationship": "variant-of", "nearest_neighbor": "interval arithmetic / ball arithmetic (e.g. Arb)", "confidence": "high", "basis": "dyadic_bracket_contract field of the machine record"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:engine/src/cella/native_periods/api.py", "cella:engine/src/cella/native_periods/terminal.py"],
+        "subject_tags": ["periods-elliptic", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "An external 384-bit Arb/FLINT referee computation (outside the certifying path) produced complex balls for both targets whose imaginary parts contain zero and whose real parts are fully contained within the corresponding native 384-bit dyadic brackets, providing independent cross-validation.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["external Arb referee"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_EVALUATOR_RELEASE_REPORT_v1.0.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The native evaluator produced certified dyadic brackets of at least 150 bits for both the primary and dual_cpv DBP constants at requested precisions of 192, 256, and 384 bits, with all six brackets independently rounding to the previously stated 50-54 decimal digit fixtures, and two independent clean-process runs produced byte-identical certificate records (SHA-256 47b82d536982fb27ff730da6311f0340e9da81ae04e3a91c3c78348d6c8cc66e).",
+        "significance": "substantive",
+        "duplicate_of": "dbp_release_report_certified_brackets",
+        "supersedes": null,
+        "internal_terms": ["certified dyadic bracket"],
+        "proposed_nomenclature": [
+          {"internal": "certified dyadic bracket", "standard": "verified/certified interval arithmetic enclosure with dyadic endpoints", "relationship": "variant-of", "nearest_neighbor": "interval/ball arithmetic", "confidence": "high", "basis": "section 3, dyadic bracket table"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:engine/src/cella/native_periods/api.py", "cella:engine/src/cella/native_periods/terminal.py"],
+        "subject_tags": ["periods-elliptic", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The static production dependency closure (14 reachable modules) contains no imports or calls of mpmath, SymPy, SciPy, FLINT/Arb, Sage, AGM, Carlson forms, ellipk, ellipe, or ellippi, so the certified brackets are produced without relying on any external elliptic-function or arbitrary-precision oracle library.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["production dependency audit"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The frozen M1 recurrence schedule refused the dual_cpv target at 192 requested bits and both targets at 256 and 384 bits under the original fixed schedule because the certified Cauchy remainder was too wide; the accepted fix raised the recurrence order deterministically from the requested proof budget while keeping the panel partition and kernel forms fixed, and the evaluator still re-proves every analytic disk and Cauchy tail at runtime.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Cauchy remainder budget", "recurrence order scaling"],
+        "proposed_nomenclature": [
+          {"internal": "certified Cauchy remainder", "standard": "Cauchy estimate / remainder bound for a truncated power-series or recurrence evaluation of an analytic function", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "medium", "basis": "section 1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_KIT_MANIFEST_v1.0.md",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "The manifest lists the mathematical authorities (Landen-Trace theorem, curvature-constants formulation), machine-checkable contracts, and exact verifiers that ground the build, without itself introducing new mathematical content.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_KIT_v1.0.zip",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The archive bundles the twelve companion build documents and verifiers (handoff, build spec, contracts JSON, gap ledger, route theorem, curvature-constants formulation, Landen-Trace theorem v1.1, and the three exact verifiers plus periods.py), each already separately catalogued as an individual file in this chunk; no member is uniquely present only inside the archive.",
+        "significance": "trivial",
+        "duplicate_of": "dbp_theta_route_theorem_kernels",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The build spec fixes the exact compiled kernels g_plus and g_minus (identical to the route theorem), the four public targets trace_primary/primary/trace_dual_real_cpv/dual_cpv with formulas J_plus/2-2*pi and H_minus/2, conservative exact domain-positivity witnesses (e.g. P_plus >= 1/8, P_minus >= 1/64, t^2+8w^2 >= 8/9), and requires a machine-checkable restricted composition lemma showing signed local arithmetic defects and nonlinear cross terms from reciprocal and square-root operations compose to an exact reading-plus-account decomposition of each of the two fixed evaluation DAGs, up to one named rigorously bounded terminal remainder.",
+        "significance": "substantive",
+        "duplicate_of": "dbp_theta_route_theorem_kernels",
+        "supersedes": null,
+        "internal_terms": ["restricted composition lemma", "domain witnesses", "operation-defect account"],
+        "proposed_nomenclature": [
+          {"internal": "restricted composition lemma / accounted arithmetic", "standard": "rigorous forward error-propagation analysis of a fixed straight-line program via error-free transformations, restricted to a bounded class of computation graphs", "relationship": "variant-of", "nearest_neighbor": "certified/verified numerical analysis with error-free transformations (compensated arithmetic) and interval remainder bounds", "confidence": "medium", "basis": "section 8.3"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:engine/src/cella/native_periods/account.py"],
+        "subject_tags": ["periods-elliptic", "certified-arithmetic", "numerical-methods"],
+        "branch_point": {
+          "context": "Whether to prove a general analytic-atom composition theorem for arbitrary computation graphs, or only a restricted composition lemma for the two specific fixed DAGs used by the DBP evaluator.",
+          "taken": "Prove and implement only the restricted composition lemma for the two fixed g_plus/g_minus straight-line programs; return account_not_closed if it fails.",
+          "untaken": "Proving the general analytic-atom composition theorem covering arbitrary expression graphs, explicitly deferred as future work.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Certified integration uses deterministic composite Simpson's rule on dyadic panels with the classical fourth-derivative remainder bound (b-a)^5/2880 * sup|g^(4)|, panels are bisected when their exact remainder budget is too large, and agreement between nested meshes is treated only as a diagnostic, never as a substitute for the analytic remainder proof.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["dyadic-panel Simpson quadrature", "fourth-derivative remainder bound"],
+        "proposed_nomenclature": [
+          {"internal": "dyadic-panel Simpson quadrature with fourth-derivative majorant", "standard": "composite Simpson's rule with classical Lagrange/Peano remainder bound, implemented with certified (rigorous) error control", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 9"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:engine/src/cella/native_periods/quadrature.py"],
+        "subject_tags": ["numerical-methods", "quadrature"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_CONTRACTS_v1.0.json",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The contracts file fixes the exact machine-checkable source problem (curve E_128 with coefficients (a1..a6)=(0,-1,0,1,-1), differential Theta=8(X-3)/(X+7) dX/Y with poles at (-7,20i) and (-7,-20i) of residues +/-4i, non-torsion pole divisor) and the two compiled routes dbp_theta_primary_v1 and dbp_theta_dual_cpv_v1 with their exact endpoint values, domain witnesses, and forbidden runtime factor t^2-8w^2 for the dual kernel.",
+        "significance": "minor",
+        "duplicate_of": "dbp_theta_route_theorem_kernels",
+        "supersedes": null,
+        "internal_terms": ["compiled route record", "source problem record"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The ledger records that the general analytic-atom composition theorem, arbitrary K/E/Pi native evaluation, general relative-homology path comparison, a scalar primary-dual relation, general algebraic-number-field support beyond Q(sqrt(2),i), and a general successor to the Arb referee are all explicitly open mathematics not required for the v1 DBP evaluator, separated from the closed two-route reduction already proved in the Landen-Trace and route theorems.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["open mathematics ledger"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "open-problems"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On E_128 = {Y^2=X^3-X^2+X-1} with Theta = 8(X-3)/(X+7) dX/Y, the primary trace integral J_+ = integral_{Gamma_+} Theta reduces, via X=1+z^2 then z=t/(1-t), to the pole-free finite integral integral_0^1 g_plus(t) dt with g_plus(t)=16(t^2-2w^2)/((t^2+8w^2) sqrt(t^4+2t^2w^2+2w^4)), a rational-algebraic substitution valid because the radicand P_plus is a strictly positive sum of squares on [0,1].",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["primary compactification", "g_plus kernel"],
+        "proposed_nomenclature": [
+          {"internal": "g_plus compactification", "standard": "algebraic change of variables mapping a half-infinite elliptic-integral path to a smooth integral on a compact interval", "relationship": "special-case-of", "nearest_neighbor": "rational parametrization / substitution reducing an improper integral to a proper one", "confidence": "high", "basis": "section 1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"],
+        "subject_tags": ["periods-elliptic", "quadrature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the dual path, the pole of h_minus(z) at z0=2*sqrt(2) with residue 4 is removed exactly by subtracting the polar kernel p(z)=16*sqrt(2)/(z^2-8), whose primitive is the elementary logarithm 4*log|(z-2*sqrt(2))/(z+2*sqrt(2))| and whose Cauchy principal value over [0,infinity) is exactly 0 (equal endpoint limits), and after the identity A^2 - 2*P_minus = -t^2*D the resulting integrand g_minus(t) is an ordinary smooth function on [0,1] containing no former-pole denominator.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact zero-CPV polar subtraction", "rationalizing identity"],
+        "proposed_nomenclature": [
+          {"internal": "exact zero-CPV polar subtraction", "standard": "removable-singularity technique: subtract the exact simple-pole (logarithmic) part of an integrand so the Cauchy principal value of the remainder is an ordinary (non-singular) integral", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "section 2-3"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"],
+        "subject_tags": ["periods-elliptic", "cauchy-principal-value", "quadrature"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_landen.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The general reusable pattern underlying the DBP-specific theorem is: given a degree-two isogeny phi: C -> E with deck involution T and a meromorphic differential omega on C, split omega into invariant and anti-invariant parts omega^+ = (omega+T^*omega)/2 and omega^- = (omega-T^*omega)/2; if omega^+ descends to a differential Theta on E and omega^- is exact logarithmic (R d log f), then omega = (1/2)phi^*Theta + (R/2) d log f, and for any admissible relative path gamma, the integral of omega decomposes into half the transported period of Theta plus an explicit elementary logarithmic/winding-number correction.",
+        "significance": "substantive",
+        "duplicate_of": "landen_trace_general_pattern",
+        "supersedes": null,
+        "internal_terms": ["general Landen-Trace pattern"],
+        "proposed_nomenclature": [
+          {"internal": "general Landen-Trace decomposition for degree-two covers", "standard": "trace/pushforward decomposition of a differential under an involution on a double cover, splitting into an invariant part (Prym quotient differential) and an anti-invariant exact logarithmic part", "relationship": "variant-of", "nearest_neighbor": "Prym variety differential decomposition combined with a Landen-type quadratic transformation of elliptic integrals", "confidence": "medium", "basis": "the stated general boxed formula and its ten-step application recipe"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "differentials", "isogenies"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/pathfinder_m1_scout.py",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The script ranks candidate evaluation schedules for the multi-limb recurrence (segment counts, orders, and radii for the plus/minus kernels) by a burden vector (exact operation count, expression depth) using a route-comparison heuristic, but explicitly labels its predictions as compile-time-only evidence that is never imported by the certifying evaluator and never enters the certificate; the mathematics it references (exact radicand/denominator separation, admitted complex analytic disk radius, Cauchy remainder of an algebraic recurrence) is independently re-proved at runtime rather than established by this script.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["route-selection heuristic", "burden vector"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/pathfinder_m1_scout.py"],
+        "subject_tags": ["numerical-methods"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a Legendre-even quartic y^2=(1-x^2)(1-m x^2) with rational m, the module computes the exact j-invariant j = 256*(1-m+m^2)^3/(m^2(1-m)^2) and exact branch points +/-1, +/-sqrt(1/m), as a rational structural record (not a numeric evaluator).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Legendre-even quartic record", "j-invariant formula"],
+        "proposed_nomenclature": [
+          {"internal": "j = 256(1-m+m^2)^3/(m^2(1-m)^2)", "standard": "classical j-invariant formula for the Legendre family of elliptic curves", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "function period_quartic"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"],
+        "subject_tags": ["periods-elliptic", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the third-kind differential p*dx/((1-n x^2) y) on the Legendre-even quartic, the exact residue at the pole x0=1/sqrt(n) has squared magnitude p^2*n/(4(n-1)(n-m)), giving an exact rational or Q(sqrt(d))-algebraic residue with a documented sign/antisymmetry convention between the two sheets.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["third-kind residue formula"],
+        "proposed_nomenclature": [
+          {"internal": "residue_square = p^2 n / (4(n-1)(n-m))", "standard": "classical residue formula for the complete elliptic integral of the third kind Pi(n;m) at its pole x=1/sqrt(n)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "function third_kind_residue"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"],
+        "subject_tags": ["periods-elliptic", "residues", "third-kind-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For n>1 the module implements the classical principal-value reduction identity CPV Pi(n;m) = K(m) - Pi(m/n;m), transforming the singular-parameter case into a regular third-kind integral with parameter m/n<1, encoded as an exact structural period normal form (not a numeric evaluator: numeric_evaluation is always None).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CPV reduction identity"],
+        "proposed_nomenclature": [
+          {"internal": "CPV Pi(n;m) = K(m) - Pi(m/n;m)", "standard": "classical principal-value transformation of the complete elliptic integral of the third kind for parameter n>1", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "function period_normal_form, kind='third_kind_cpv'"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"],
+        "subject_tags": ["periods-elliptic", "cauchy-principal-value", "third-kind-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The module documents four explicit open gaps: certified numeric evaluation of K/Pi and branch jumps is not yet built; only rational parameters are supported (the DBP dual constants need algebraic fields such as Q(sqrt(2))); only Legendre third-kind CPV templates are reduced, not general rational differentials (needing Hermite-style reduction); and the raw bordered-Hessian surface integral is not yet compiled into a curve/differential/cycle record.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gap inventory"],
+        "proposed_nomenclature": [
+          {"internal": "Hermite-style reduction of rational differentials", "standard": "Hermite reduction of differentials on algebraic curves (classical algorithm for reducing rational differential forms modulo exact forms)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "_GAPS dictionary, general_rational_differential_reduction"}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["periods-elliptic", "open-problems"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Working entirely in the exact field Q(sqrt(2)) with Python Fractions (no floating-point arithmetic), the script mechanically verifies the v1.0 isogeny, trace, pole/residue, and non-torsion gates of the DBP Landen-Trace theorem: the explicit degree-two isogenies to E_128, the common trace differential identity, the pole image (-7,20i) with residue 4i, the modular-polynomial isogeny certificate Phi_2(128,10976)=0, and the non-torsion status of the pole via reduction mod 13 and mod 29.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact rational-arithmetic verifier"],
+        "proposed_nomenclature": [
+          {"internal": "exact rational-arithmetic gate verification", "standard": "computer-algebraic proof by exact symbolic/rational computation in a fixed algebraic number field", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "module docstring and QS2 exact field arithmetic implementation"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"],
+        "subject_tags": ["periods-elliptic", "isogenies", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Extending the v1.0 verifier into the exact field Q(t,i) with t^4=2 (no floating-point arithmetic), the script mechanically verifies 75 exact gates for the v1.1 anti-translation closure: the anti-invariant rational coefficient, its complete-interval K/Pi reduction, the logarithmic derivative identity, the residue normalizations giving 4i and 4, and the endpoint data yielding anti-periods -4*pi (primary) and CPV 0 with one-sided values +/-4*pi*i (dual).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Q(t,i) exact field verifier"],
+        "proposed_nomenclature": [
+          {"internal": "QTI exact field arithmetic (Q(t,i), t^4=2)", "standard": "exact arithmetic in a finite algebraic extension field represented in a fixed monomial basis", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "QTI dataclass definition"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"],
+        "subject_tags": ["periods-elliptic", "differentials", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Using exact rational-function arithmetic over Q(sqrt(2)) (no floating-point or numerical integration), the script verifies the algebraic transformations compiling both relative Theta-periods on E_128 to smooth integrands on [0,1]: the E_128 factorization (X-1)(X^2+1), the primary and dual radicand/rational-coefficient identities after substitution, the dual pole residue equal to 4 both before and after polar subtraction, the polar kernel's logarithmic primitive, the compactified radicands P_plus/P_minus, the dual rationalizing identity A^2-2*P_minus=-t^2*D, and the exact former-pole compactified value -(128+144*sqrt(2))/25.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact route-algebra verifier"],
+        "proposed_nomenclature": [
+          {"internal": "exact rational-function verification over Q(sqrt(2))", "standard": "computer-algebraic proof by exact symbolic computation with rational functions over an algebraic number field", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "module docstring and gate list"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"],
+        "subject_tags": ["periods-elliptic", "quadrature", "certified-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

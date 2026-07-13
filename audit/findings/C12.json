@@ -1,0 +1,955 @@
+[
+  {
+    "file": "cella:docs/files/LOG_ENTRY_DRAFT_R5_total_reality.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the axial k-ellipse mass pencil L(m,0)=L_0-mZ with L_0=4M I + sum N_i X_i and Z=sum Z_i on a 2^k-dimensional tensor space, the strict chamber Cham={4M>sum|N_i|} coincides exactly with the region L_0 is positive definite, via lambda_min(L_0)=4M-sum|N_i|.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["strict physical chamber", "definite pencil", "Lemma A"],
+        "proposed_nomenclature": [
+          {"internal":"chamber = definiteness locus (Lemma A)","standard":"positive-definiteness region of a linear matrix pencil (spectrahedron interior)","relationship":"special-case-of","nearest_neighbor":null,"confidence":"high","basis":"LOG_ENTRY_R5_total_reality_v2.md §3, Lemma A"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md"],
+        "subject_tags": ["convex-algebraic-geometry","spectral-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Every root of the four-charge mass-square polynomial N_k(u) is real and strictly positive throughout the strict physical chamber, with the physical root u_phys the unique least root and simple unconditionally (no genericity hypotheses).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem R5(iii)-(iv)", "total reality", "physical-root rigidity", "sheet saturation R5c-0/R5c-1"],
+        "proposed_nomenclature": [
+          {"internal":"total reality via definite pencil restriction","standard":"real-rootedness of a hyperbolic polynomial restricted to a line through its definiteness point (Gårding's theorem)","relationship":"special-case-of","nearest_neighbor":"Gårding hyperbolicity theory / Helton-Vinnikov determinantal representations","confidence":"high","basis":"LOG_ENTRY_R5_total_reality_v2.md §4-5 Lemma B, R5a-c; explicit absorption discussion §8"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md"],
+        "subject_tags": ["convex-algebraic-geometry","spectral-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Under the parity involution X_all=sigma_x^{tensor k}, the pencil block-decomposes as L_0=diag(A,B), Z=[[0,C],[C^T,0]] with A,B positive definite, giving N_k(u)=det(L_0) * prod_j (1-u sigma_j(T)^2) for T=A^{-1/2}CB^{-1/2}, so mass-square roots are exactly the inverse-squared singular values of T and coefficients strictly alternate in sign.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["parity-block singular-value factorization", "R5b", "coefficient alternation"],
+        "proposed_nomenclature": [
+          {"internal":"parity-block SVD factorization of the mass polynomial","standard":"Schur-complement block factorization of a definite pencil under an anticommuting involution, yielding a singular-value spectral formula","relationship":"variant-of","nearest_neighbor":"equivariant spectral theory of definite pencils","confidence":"medium","basis":"LOG_ENTRY_R5_total_reality_v2.md §5 R5b and proof"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md"],
+        "subject_tags": ["convex-algebraic-geometry","spectral-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The physical mass-square root satisfies the exact closed-form selection formula u_phys = lambda_max(S)^{-2} = ||T||_op^{-2}, equal to the inverse-square of the largest generalized eigenvalue of Zv=lambda L_0 v, i.e. the first spectrahedral exit along the oriented mass ray.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["R5c-2 exact selection formula", "first spectrahedral exit"],
+        "proposed_nomenclature": [
+          {"internal":"physical-root selection formula","standard":"generalized-eigenvalue / Rayleigh-quotient first-exit rule for a definite pencil along a ray","relationship":"special-case-of","nearest_neighbor":"spectrahedral programming / semidefinite first-exit characterizations","confidence":"high","basis":"LOG_ENTRY_R5_total_reality_v2.md §5 R5c-2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md"],
+        "subject_tags": ["convex-algebraic-geometry","spectral-theory"],
+        "branch_point": {
+          "context": "Is the total-reality/selection theorem genuinely a new native mathematical object, or is it absorbed by existing hyperbolic-polynomial/spectrahedral theory (the Helton-Vinnikov circle of ideas)?",
+          "taken": "The proof is written and then explicitly audited against absorption (pre-registered OBJ-004 test): verdict is that the bare reality clause, positivity, spectral multiplicity, and the least-root selection mechanism are all absorbed by equivariant definite-pencil/spectrahedral theory (translated, not native); only the physical interpretation of which chamber/ray is selected and its thermodynamic coupling survive as a candidate-native residue (THM-005b).",
+          "untaken": "Treating the total-reality + selection result as a wholly native theorem of a new 'cover-chamber descent' object without first testing it against the classical hyperbolicity/spectrahedral parent theory.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "For k=4 under the single hypothesis N_i^2 distinct (H2 alone, without N_i!=0), all five roots of N_4 are simple globally on the strict chamber and the four shadow roots are canonically ordered by charge magnitude.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["R5d", "global simplicity", "shadow ordering"],
+        "proposed_nomenclature": [
+          {"internal":"four-channel global simplicity and shadow ordering","standard":"root-separation theorem for a specific hyperbolic polynomial family","relationship":"novel","nearest_neighbor":null,"confidence":"medium","basis":"LOG_ENTRY_R5_total_reality_v2.md §5 R5d"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md"],
+        "subject_tags": ["convex-algebraic-geometry","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For k independent transcendentals N_1..N_k (or generically, under N_i!=0 and N_i^2 pairwise distinct), the classes [m^2+N_i^2] are linearly independent in L*/L*^2, giving a (Z/2)^k Kummer extension W=L(w_1,...,w_k) of L=F_0(m) of degree 2^k generated by independent sign flips.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma 0 square-class independence"],
+        "proposed_nomenclature": [
+          {"internal":"square-class independence lemma","standard":"Kummer theory independence of square classes of pairwise-coprime squarefree polynomials","relationship":"special-case-of","nearest_neighbor":"classical multiquadratic Kummer theory","confidence":"high","basis":"LOG_ENTRY_R6_R7_generic_descent_v2.md §2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md"],
+        "subject_tags": ["kummer-theory","field-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The axial k-ellipse polynomial Phi_k(m,M)=prod_eps(4M-s_eps) is irreducible over F_0(m,M), equals N_k(m^2) with the mass explicit, and the birational map (m,w)->(m,s/4) from the incidence curve C to the axial curve X exhibits C as the smooth affine normalization of X under the standing genericity hypotheses.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 2 (R6)", "incidence normalization", "birationality"],
+        "proposed_nomenclature": [
+          {"internal":"incidence-normalization theorem (R6)","standard":"normalization of a plane curve via an auxiliary radical cover (birational/normalization identification for a multi-radical relation)","relationship":"novel","nearest_neighbor":"classical curve normalization theory applied to a k-ellipse-type norm curve","confidence":"medium","basis":"LOG_ENTRY_R6_R7_generic_descent_v2.md §4 Theorem 2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md"],
+        "subject_tags": ["algebraic-geometry","kummer-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The mass function M=s/4 is transcendental over F_0 (Lemma 3, via a derivation argument), and the resulting embedding identifies W with F[m]/(Phi_k), giving generic irreducibility of Phi_k and of N_k(u) over F=F_0(M), so the physical seed has minimal degree delta_k generically for every k (k=5 gives 16, k=6 gives 22).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma 3", "Theorem 4", "generic minimality"],
+        "proposed_nomenclature": [
+          {"internal":"identification with the physical field / generic minimality theorem","standard":"generic irreducibility of a norm-form polynomial over a purely transcendental extension, via a derivation-transcendence argument","relationship":"novel","nearest_neighbor":"generic irreducibility arguments in Kummer/Galois theory of parametrized families","confidence":"medium","basis":"LOG_ENTRY_R6_R7_generic_descent_v2.md §5-6"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md"],
+        "subject_tags": ["kummer-theory","field-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "There is an involution tau of W fixing every w_i and sending m to -m, with W^tau = K = F(u); hence every signed radical channel w_i descends to the physical seed field K generically (Theorem 5, R7), and the quadratic W/K ramifies exactly where ord_v(u) is odd, i.e. on the signed axial-contact divisor, whose all-plus component is the static BPS/extremal contact locus.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 5 (R7)", "reflection descent", "ramification criterion"],
+        "proposed_nomenclature": [
+          {"internal":"reflection descent theorem (R7)","standard":"fixed-field descent under a quadratic deck involution (Galois descent)","relationship":"special-case-of","nearest_neighbor":"classical Galois descent theory","confidence":"high","basis":"LOG_ENTRY_R6_R7_generic_descent_v2.md §7 Theorem 5 and remark"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md"],
+        "subject_tags": ["kummer-theory","field-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition P6: with normalized horizon entropies Shat_pm and K=F(gamma) (gamma=2(alpha+P)), F(Shat_+,Shat_-)=K(m,y) unconditionally, and since Shat_+ * Shat_- = P (product of charges, exactly, no pi^2 residue), either normalized horizon entropy alone generates the full ordered-horizon field F(Shat_+); the degree-20 count is conditional on an independent square-class-independence gate.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition P6", "ordered-horizon field", "single-generator reconstruction", "R19"],
+        "proposed_nomenclature": [
+          {"internal":"ordered-horizon field single-generator reconstruction (P6/R19)","standard":"field-generation-by-a-single-element theorem via a rational area-product identity","relationship":"novel","nearest_neighbor":"primitive-element-type field reconstruction arguments","confidence":"medium","basis":"LOG_ENTRY_R6_R7_generic_descent_v2.md §8 P6"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md"],
+        "subject_tags": ["field-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a diagonal metric germ near a parity-fixed inverse-channel face with g_x = B x^2 + O(x^4), g_{y_alpha} = A_alpha x^{-2} + O(1), all components even in x, the scalar curvature satisfies R = -m(m+5)/B x^{-4} + O(x^{-2}), where m is the number of transverse channels; for m=2 this gives the Kerr-Newman reflection-face coefficient -14/B.",
+        "significance": "substantive",
+        "duplicate_of": "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf#Proposition-10",
+        "supersedes": null,
+        "internal_terms": ["parity-fixed inverse-channel face", "Theorem B", "curvature valuation"],
+        "proposed_nomenclature": [
+          {"internal":"parity-fixed inverse-channel normal form (Theorem B)","standard":"scalar curvature of a warped-product metric with one collapsing base direction and a flat transverse fibre of dimension m","relationship":"special-case-of","nearest_neighbor":"warped-product Riemannian curvature formulas (Bishop-O'Neill)","confidence":"high","basis":"Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt Stage 2 Theorem B; proved rigorously in lead7_kn_n3_dbp_metric_v2.pdf Proposition 10"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"],
+        "subject_tags": ["differential-geometry","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For generic quadratic collapse g_x=Ax^2+O(x^3), g_{y_alpha}=P_{alpha0}+P_{alpha1}x+O(x^2), the leading scalar curvature term is R=(1/A) sum_alpha (P_{alpha1}/P_{alpha0}) x^{-3} + O(x^{-2}), an order-3 pole governed by transverse first drift.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/mathematics_first_curvature_valuation_plan.md#Corollary-2",
+        "supersedes": null,
+        "internal_terms": ["generic quadratic collapse", "Theorem A"],
+        "proposed_nomenclature": [
+          {"internal":"generic collapse curvature pole theorem (Theorem A)","standard":"leading-order asymptotic expansion of scalar curvature at a simple collapsing coordinate (b-calculus / conic-degeneration asymptotics)","relationship":"special-case-of","nearest_neighbor":"Melrose-Mazzeo asymptotic curvature expansions near boundary faces","confidence":"medium","basis":"Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt Stage 2 Theorem A"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"],
+        "subject_tags": ["differential-geometry","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A conjectural general codimension-k Newton-polytope theorem is proposed: the scalar-curvature pole order along a normal-crossing divisor D={x_1...x_k=0} for a diagonal monomial metric germ equals a support function m(a)=max_{v in V(g)} -<a,v> over a finite set of curvature exponent vectors, i.e. scalar-curvature asymptotics become tropical/Newton-polytope data.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/mathematics_first_curvature_valuation_plan.md#codimension-k-generalization",
+        "supersedes": null,
+        "internal_terms": ["codimension-k Newton polygon rule", "curvature exponent vectors"],
+        "proposed_nomenclature": [
+          {"internal":"tropical/Newton-polytope curvature-pole conjecture","standard":"tropicalization of asymptotic pole-order computations via Newton polytopes","relationship":"novel","nearest_neighbor":"Newton-polytope methods in singularity theory (cf. Graev, invariant Einstein metrics)","confidence":"low","basis":"Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt Stage 6"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"],
+        "subject_tags": ["differential-geometry","curvature","tropical-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/MACAULAY2_REALIZATION_POSET_WORKFLOW_2026-07-10.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the four-charge incidence ideal IX generated by w_i^2-u-N_i^2 (i=1..4) and w_1+w_2+w_3+w_4-4M, the relative ramification ideal of the projection to the observable base is IR = IX + (e3(w)), where e3(w) is the third elementary symmetric polynomial of the w_i, obtained as the determinant of the relative Jacobian; this is finer than either the intrinsic singular locus or the discriminant of the eliminated mass quintic.",
+        "significance": "substantive",
+        "duplicate_of": "cella:docs/files/horizon_wreath_inertia_model.m2",
+        "supersedes": null,
+        "internal_terms": ["relative ramification ideal", "incidence normalization"],
+        "proposed_nomenclature": [
+          {"internal":"relative ramification ideal IR = IX + (e3(w))","standard":"Jacobian criterion for ramification of a finite map of schemes (relative differential/ramification ideal)","relationship":"special-case-of","nearest_neighbor":"standard algebraic-geometric ramification-locus computation via the Jacobian ideal","confidence":"high","basis":"MACAULAY2_REALIZATION_POSET_WORKFLOW_2026-07-10.md §2; executable in horizon_wreath_inertia_model.m2"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/horizon_wreath_inertia_model.m2", "cella:docs/files/MACAULAY2_REALIZATION_POSET_WORKFLOW_2026-07-10.md"],
+        "subject_tags": ["algebraic-geometry","ramification-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_5.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The normal closure of the static ordered-horizon field H=K(sqrt(u),sqrt(gamma)) over F equals E(sqrt(u_1),...,sqrt(u_5),sqrt(gamma_1),...,sqrt(gamma_5)) where u_i, gamma_i are the conjugates of u, gamma under the S_5 splitting field E of the mass quintic (Lemma 2.1).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma 2.1", "normal closure equality"],
+        "proposed_nomenclature": [
+          {"internal":"normal-closure equality lemma","standard":"description of the normal (Galois) closure of a radical extension as the compositum of all conjugate radicals","relationship":"special-case-of","nearest_neighbor":"classical Galois-closure-of-a-radical-extension construction","confidence":"high","basis":"R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md §2 Lemma 2.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","galois-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Using two exact rational contact-wall witnesses with unramified valuations (Lemma 4.1) and the S_5-transitive action on prolongations, the 10x10 valuation-parity matrix V=[[I,0],[I,I]] on the columns (u_1..u_5|gamma_1..gamma_5) is invertible over F_2, proving the ten conjugate square classes [u_i],[gamma_i] are independent (Theorem 6.1: dim_F2 W = 10).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 6.1", "rank-10 valuation matrix", "unramified-wall lemma"],
+        "proposed_nomenclature": [
+          {"internal":"conjugate Kummer rank theorem via valuation matrix","standard":"Kummer-theoretic independence proof via a matrix of local valuation parities (an explicit instance of the standard 'independence via places' technique)","relationship":"special-case-of","nearest_neighbor":"classical Kummer theory rank computations via discrete valuations","confidence":"high","basis":"R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md §4-6"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","galois-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The full normal-closure Galois group of the static four-charge ordered-horizon field is Gal(H_tilde/F) ~= (C_2^2)^5 semidirect S_5 = C_2^2 wreath S_5, of order 2^10*120=122880 (Theorem 7.1), acting imprimitively with five mass-sheet blocks of size four, each carrying a regular V_4 action on {S_+,S_-,-S_+,-S_-}.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 7.1", "full static closure group", "C_2^2 wreath S_5"],
+        "proposed_nomenclature": [
+          {"internal":"static full closure wreath group C_2^2 wr S_5","standard":"Galois group of an iterated (imprimitive) quadratic-over-quintic radical tower, realized as a wreath product (C_2^2)^5 semidirect S_5","relationship":"special-case-of","nearest_neighbor":"classical wreath-product Galois groups of iterated Kummer extensions over a non-abelian base","confidence":"high","basis":"R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md §7 Theorem 7.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","galois-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "General two-radicand wreath-lift principle (Proposition 9.1): for an irreducible degree-d polynomial with transitive Galois group G and a conjugate family b_i, if two unramified base valuations give parity rows (e_i|0) and (e_i|e_i) on (a_i,b_i), then the 2d square classes are independent and the normal closure has group (C_2^2)^d semidirect G.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition 9.1", "two-radicand wreath lift"],
+        "proposed_nomenclature": [
+          {"internal":"two-radicand wreath-lift principle","standard":"general mechanism for computing the Galois group of a doubly-radical extension of a transitive base extension as a wreath product, via a valuation-parity independence argument","relationship":"novel","nearest_neighbor":"generalizes classical Kummer-rank arguments to a reusable wreath-lift template","confidence":"medium","basis":"R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md §9 Proposition 9.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","galois-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/RESEARCH_LOG.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Under standing hypotheses (H1)-(H4), the three square classes [u],[gamma],[delta_J] (delta_J=gamma-4P-16J^2) are independent in K_J*/K_J*^2, giving [H_J:K_J]=4 (Gal=V_4) for the rotating ordered-horizon field H_J and [L_J:K_J]=8 (Gal=(Z/2)^3) for the augmented axial-horizon field L_J, so [H_J:F_J]=20 and [L_J:F_J]=40 (Theorem 3.1, Rotating Kummer rank jump).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 3.1", "rotating Kummer rank jump", "private prime for delta_J"],
+        "proposed_nomenclature": [
+          {"internal":"rotating Kummer rank-jump theorem","standard":"Kummer-theoretic degree computation for a radical extension over a purely transcendental base parameter, via a private-prime (valuation) independence argument","relationship":"special-case-of","nearest_neighbor":"classical Kummer theory combined with purely transcendental base-change regularity","confidence":"high","basis":"ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md §3 Theorem 3.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","field-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At J=0 the rank-three augmented Kummer algebra E[Z]/(Z^2-delta_0) becomes reducible, E x E, splitting into two isomorphic degree-four components each equal to the static degree-20 crown after a compatible sign choice: rotation separates the axial reflection and horizon-swap involutions, which coincide only in this static specialization.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["axial-horizon decoupling theorem", "J=0 fiber", "split special fiber"],
+        "proposed_nomenclature": [
+          {"internal":"axial-horizon decoupling theorem","standard":"deformation-family degeneration of a Kummer algebra with a reducible special fiber (fiber-splitting phenomenon)","relationship":"novel","nearest_neighbor":"specialization/degeneration theory of families of finite algebras (étale-to-non-étale fiber splitting)","confidence":"medium","basis":"ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md §3 Step 5, §6"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","field-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Corollary 5.1: either normalized rotating horizon entropy alone generates the full rotating ordered-horizon field, F_J(Shat_+)=F_J(Shat_-)=H_J with [F_J(Shat_+):F_J]=20, i.e. the static single-horizon generation result (R19) is stable under rotation.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md#Proposition-P6",
+        "supersedes": null,
+        "internal_terms": ["Corollary 5.1", "rotating single-horizon generation"],
+        "proposed_nomenclature": [
+          {"internal":"rotating single-horizon generation corollary","standard":"field-generation-by-a-single-element result extended to a one-parameter deformation family","relationship":"generalization-of","nearest_neighbor":"static single-generator reconstruction result (P6/R19)","confidence":"medium","basis":"ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md §5 Corollary 5.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","field-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The normal closure of the rotating ordered-horizon field H_J has group Gal(H_J~/F_J) ~= (C_2^2)^5 semidirect S_5 = C_2^2 wreath S_5 (order 122880), and the augmented axial-horizon field L_J has normal closure Gal(L_J~/F_J) ~= (C_2^3)^5 semidirect S_5 = C_2^3 wreath S_5 (order 3932160); rotation preserves the abstract closure group of the ordered-horizon field while swapping the Kummer channel pair from {u,gamma} to {gamma,delta_J}.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["rotating three-channel wreath closure", "C_2^3 wreath S_5"],
+        "proposed_nomenclature": [
+          {"internal":"rotating three-channel wreath closure theorem","standard":"Galois group of a triply-radical extension over a transitive quintic base, computed as a wreath product via a rank-15 private-prime valuation matrix","relationship":"generalization-of","nearest_neighbor":"static two-radicand wreath-lift theorem (R9, Proposition 9.1) generalized to three independent radical channels","confidence":"high","basis":"ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md §1, §7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","galois-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Private-prime lemma (4.1): for each mass sheet i there is a height-one prime q_i of E[J] with v_{q_i}(delta_i)=1 and v_{q_i} vanishing on all other conjugate radicands, using only squarefreeness of delta_i and pairwise coprimality delta_i-delta_j=gamma_i-gamma_j (a nonzero constant); this yields a rank-15 valuation matrix and independence of all fifteen conjugate square classes [u_i],[gamma_i],[delta_i].",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma 4.1", "private-prime lemma", "rank-15 valuation matrix"],
+        "proposed_nomenclature": [
+          {"internal":"private-prime lemma for delta_i","standard":"squarefreeness/coprimality argument locating a private ramification prime for a Kummer generator (an instance of standard valuation-independence technique in Kummer theory)","relationship":"special-case-of","nearest_neighbor":"classical Kummer-theory independence via distinct primes","confidence":"high","basis":"ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md §4 Lemma 4.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md"],
+        "subject_tags": ["kummer-theory","galois-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v0_1_2026-07-10.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a geometric discrete valuation v of residue characteristic != 2, a multiquadratic Kummer extension is unramified at v iff the parity vector p_v of valuations of the radicands vanishes mod 2, and otherwise the inertia group is cyclic of order two generated by the sign vector p_v (Theorem 3.1); for distinct Kummer branch divisors meeting on a normal-crossing locus, the local Kummer inertia rank equals the F_2-rank of the span of their parity rows (Proposition 4.1).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 3.1", "Kummer inertia vector", "Proposition 4.1", "stratum inertia rank"],
+        "proposed_nomenclature": [
+          {"internal":"Kummer inertia vector / stratum inertia rank theorems","standard":"tame inertia of a multiquadratic (Kummer) cover computed by valuation parity vectors, and the rank formula for intersecting Kummer branch divisors","relationship":"special-case-of","nearest_neighbor":"classical ramification theory of Kummer extensions (tame inertia via local uniformizer valuations)","confidence":"high","basis":"WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md §3-4"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md"],
+        "subject_tags": ["ramification-theory","galois-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Complete local classification theorem (13.1): for the static, rotating, and augmented wreath covers, every tame local inertia group is determined by (1) the cyclic group generated by the parity row at a single Kummer divisor, (2) the F_2-span of parity rows at transverse intersections, (3) embedding in U semidirect P at a mass-collision stratum with permutation group P and P-stable Kummer-row span U, and (4) conjugacy classes indexed by cycle partition plus per-cycle channel sum, with all named generic and boundary strata (mass discriminant, signed contact walls, rotating difference divisors, J=0, charge-collision, M=0, weighted infinity) explicitly computed.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 13.1", "complete local classification", "boundary register"],
+        "proposed_nomenclature": [
+          {"internal":"complete local inertia classification for the horizon wreath covers","standard":"local ramification/inertia classification of a family of finite covers via mixed permutation-Kummer stratification (a wreath-product analogue of tame local class field theory bookkeeping)","relationship":"novel","nearest_neighbor":"classification of tame inertia in branched covers with wreath-product monodromy","confidence":"medium","basis":"WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md §13, §15"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md"],
+        "subject_tags": ["ramification-theory","galois-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem 16.1 (Macaulay2-certified): the rotating difference divisor ideal IZ = IX + (delta) on the four-charge incidence cover over Q is prime, of codimension 6 in the ambient ring (codimension 1 in X) and degree 64, reduced and irreducible with no hidden primary structure; on an equal-charge slice the discriminant of the reduced projected u-eliminant strictly overcounts the true relative ramification (the reduced eliminant there is quartic, not the generic quintic).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 16.1", "rotating difference divisor", "Macaulay2 realization certificate"],
+        "proposed_nomenclature": [
+          {"internal":"rotating difference divisor primality theorem","standard":"primality/irreducibility of an explicit determinantal-type ideal, certified by Gröbner-basis computation (primary decomposition)","relationship":"identical-to","nearest_neighbor":"standard computational commutative algebra (Macaulay2 primaryDecomposition/minimalPrimes)","confidence":"high","basis":"WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md §16 Theorem 16.1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md", "cella:docs/files/horizon_wreath_inertia_model.m2"],
+        "subject_tags": ["ramification-theory","algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/allk_certificates_output.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the axial k-ellipse mass polynomial specialized at rational witness points, exact Frobenius cycle-type data at multiple primes (Dedekind's reduction theorem) certifies Galois group S_4 for k=3 (degree 4) and S_22 for k=6 (degree 22), matching the predicted degree law and matching the wall-product identity f_raw(0) = product of the wall factors over all 2^k sign vectors.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Dedekind reduction certificate", "cycle types", "S_4/S_22 verdict"],
+        "proposed_nomenclature": [
+          {"internal":"Dedekind cycle-type Galois-group certificate","standard":"Dedekind's theorem: Frobenius cycle type at a prime of good reduction equals the cycle type of a permutation in the Galois group, used to certify the full symmetric group","relationship":"identical-to","nearest_neighbor":"classical Dedekind/Chebotarev Galois-group certification method","confidence":"high","basis":"allk_certificates_output.txt; method documented in files.zip:ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/allk_certificates_output.txt", "cella:docs/scripts/allk_monodromy_certificates.py"],
+        "subject_tags": ["galois-theory","computational-algebra","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/allk_results.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Raw coefficient data and extended Frobenius cycle-type tables (primes up to 83 for k=3, up to 199 for k=6) confirming the S_4 (k=3) and S_22 (k=6) Galois-group verdicts, including an explicit full 22-cycle witness at p=199 for k=6.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/allk_certificates_output.txt",
+        "supersedes": null,
+        "internal_terms": ["cycle types", "k=3/k=6 verdicts"],
+        "proposed_nomenclature": [
+          {"internal":"extended Dedekind cycle-type data for k=3,6","standard":"Dedekind reduction witness table","relationship":"identical-to","nearest_neighbor":"classical Dedekind/Chebotarev Galois-group certification method","confidence":"high","basis":"allk_results.txt"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/allk_results.txt", "cella:docs/scripts/allk_monodromy_certificates.py"],
+        "subject_tags": ["galois-theory","computational-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/files.zip",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Theorem A (inertia localization, unconditional for all k>=3): all monodromy of the axial k-ellipse mass family over the M-line is generated at the finite critical-sheet locus {sum_i eta_i/w_i=0}; sheet-collision (sub-balance) discriminant components are nodes of the plane model with trivial inertia, and the boundary places (contact places w_i=0, u=infinity, balanced places) are unramified for the sigma=s_1+...+s_k map, proved via three explicit local-valuation lemmas (2.1, 2.3, 2.4).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem A", "inertia localization", "critical-sheet locus"],
+        "proposed_nomenclature": [
+          {"internal":"inertia localization theorem for the axial k-ellipse family","standard":"localization of monodromy/ramification of a rational map on a curve to the critical (branch) locus of an auxiliary meromorphic function, via Riemann-Hurwitz-type local valuation analysis","relationship":"special-case-of","nearest_neighbor":"classical ramification theory of maps between curves (Riemann-Hurwitz)","confidence":"high","basis":"files.zip:ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md §2-3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/files.zip"],
+        "subject_tags": ["galois-theory","ramification-theory","algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem B (fold criterion, unconditional reduction): if condition (GS) holds at one point N for a given k (every critical point of sigma is a nondegenerate fold and no two critical points share a critical value), then Gal(N_k/Q(M,N_1..N_k)) = S_{delta_k} generically for that k, via a connected-transposition-graph argument.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem B", "condition (GS)", "fold criterion"],
+        "proposed_nomenclature": [
+          {"internal":"fold criterion for full symmetric monodromy","standard":"criterion reducing computation of the full monodromy group of a branched cover to nondegenerate simple-fold (transposition) branch points and connectivity of the transposition graph","relationship":"special-case-of","nearest_neighbor":"classical criteria for full symmetric-group monodromy via simple branch points (used e.g. for generic discriminant loci; cf. Hurwitz-theoretic transitivity arguments)","confidence":"medium","basis":"files.zip:ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md §4 Theorem B"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/files.zip"],
+        "subject_tags": ["galois-theory","ramification-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem C (verified range, certified computation): the generic Galois group of the axial k-ellipse mass norm N_k is the full symmetric group S_{delta_k} for k=3,4,5,6 (delta_k = 4,5,16,22), each via an explicit exact Dedekind-reduction witness at a rational specialization; combined with counting corollaries deg(sigma)=delta_k, genus g(X_k)=1+2^{k-2}(k-3), and ramification-divisor degree 2^{k-1}(k-3)+2 delta_k supported entirely on the critical-sheet locus.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem C", "genus formula", "caustic count"],
+        "proposed_nomenclature": [
+          {"internal":"genus and caustic-degree formulas for the axial k-ellipse cover","standard":"Riemann-Hurwitz genus and ramification-degree computation for an explicit family of branched covers","relationship":"special-case-of","nearest_neighbor":"classical Riemann-Hurwitz formula","confidence":"high","basis":"files.zip:ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md §5-6"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/files.zip", "cella:docs/scripts/allk_monodromy_certificates.py"],
+        "subject_tags": ["galois-theory","algebraic-geometry","black-hole-thermodynamics"],
+        "branch_point": {
+          "context": "Whether the all-k monodromy theorem (Gal(N_k/F) = S_{delta_k} for every k>=3) can be proved uniformly, versus verified case-by-case.",
+          "taken": "Prove Theorem A (inertia localization) and Theorem B (fold criterion) unconditionally for all k, then certify the open condition (GS) case-by-case via exact Dedekind witnesses for k=3,4,5,6, leaving the uniform-in-k statement of (GS) as a single named open lemma with two candidate proof routes (hierarchical charge degeneration; real fold sequence along the chamber boundary).",
+          "untaken": "Attempting a fully uniform proof of (GS) for all k at once (e.g. via the hierarchical-charge degeneration route to an explicit k=3 caustic on an elliptic curve, or the real chamber-boundary fold-sequence route) before publishing the k<=6 certified range.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The generic k-ellipse mass mode is realized as a degree-2^k signed radical cover X of the u-line, whose normalization identifies with the plane curve {N_k(u,M)=0} via (u, sigma/4) with sigma=w_1+...+w_k (Proposition 1.1), an M-level instance of the R6 incidence-normalization mechanism.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md#Theorem-2",
+        "supersedes": null,
+        "internal_terms": ["Proposition 1.1", "normalization identification"],
+        "proposed_nomenclature": [
+          {"internal":"normalization identification (Proposition 1.1)","standard":"normalization of a plane curve by an auxiliary Kummer cover","relationship":"special-case-of","nearest_neighbor":"classical curve normalization","confidence":"high","basis":"files.zip:ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md §1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/files.zip"],
+        "subject_tags": ["algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/galois_horizon_cover_v0_2.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The Kerr-Newman horizon entropies are the two roots of a monic quadratic S^2-e_1 S+e_2=0 with e_1=2pi(2M^2-Q^2), e_2=pi^2(4J^2+Q^4) rational in the asymptotic charges; the Z/2 Galois grading of this quadratic (the horizon-swap deck transformation) reproduces the entire left/right thermodynamic dictionary (sector entropies/temperatures, first laws, Smarr formulas, universal area product, hidden-conformal temperatures and central charge, extremal chirality) from the principle that invariants descend to observables and odd data does not.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["horizon swap", "Galois grading", "left/right dictionary"],
+        "proposed_nomenclature": [
+          {"internal":"Galois-grading derivation of the horizon left/right thermodynamic dictionary","standard":"invariant-theoretic (Z/2-graded) organization of the roots of a quadratic and their symmetric/antisymmetric functions","relationship":"variant-of","nearest_neighbor":"classical Galois/invariant theory of a quadratic extension applied to black-hole thermodynamics","confidence":"medium","basis":"galois_horizon_cover_v0_2.tex §2, abstract"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex"],
+        "subject_tags": ["galois-theory","invariant-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition (Splitting-temperature identity): Theta:=S*T is the canonical Galois-odd covariant of the horizon pair (tau(Theta_pm)=-Theta_pm, Theta^2=disc/4M^2, with S_+-S_-=4pi sqrt(disc)=8piM Theta_+), while the temperature itself is mixed under the swap (tau(T_+)=T_-) and the two temperatures form their own Galois-conjugate pair with rational symmetric functions.",
+        "significance": "substantive",
+        "duplicate_of": "cella:docs/files/RESEARCH_LOG.md#Entry-3-ERRATUM-E1",
+        "supersedes": "cella:docs/files/RESEARCH_LOG.md#Entry-0-T-odd-claim",
+        "internal_terms": ["Proposition splitting-temperature identity", "Theta = S*T odd covariant"],
+        "proposed_nomenclature": [
+          {"internal":"Galois-odd covariant Theta = S*T","standard":"odd covariant of a Z/2 deck action on a quadratic (an anti-invariant of the grading)","relationship":"special-case-of","nearest_neighbor":"classical invariant/covariant decomposition under a group action","confidence":"high","basis":"galois_horizon_cover_v0_2.tex §2.2 Proposition"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex", "cella:docs/scripts/four_charge_crown.py"],
+        "subject_tags": ["invariant-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem (S_5 obstruction, seed mass): over Q(M,Q_1,...,Q_4) the four-charge mass norm polynomial N(u) is irreducible with Galois group S_5, computer-certified by Dedekind reduction (cycle type (2,3) at p=53,23,31 at three independent rational specializations above the BPS bound), so the four-charge seed mass admits no closed-form radical expression in the physical variables (Abel-Ruffini obstruction).",
+        "significance": "substantive",
+        "duplicate_of": "cella:docs/files/k5_certificate_output.txt",
+        "supersedes": null,
+        "internal_terms": ["Theorem S5 obstruction", "Abel-Ruffini for the mass fiber"],
+        "proposed_nomenclature": [
+          {"internal":"S_5 obstruction theorem for the four-charge seed mass","standard":"Abel-Ruffini non-solvability of a quintic, certified via Dedekind's reduction theorem and the specialization principle for Galois groups","relationship":"identical-to","nearest_neighbor":"classical Abel-Ruffini theorem plus Dedekind's cycle-type Galois-group certification method","confidence":"high","basis":"galois_horizon_cover_v0_2.tex §4.2 Theorem 4.4, Appendix certificates"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex", "cella:docs/scripts/abel_ruffini_black_holes.py"],
+        "subject_tags": ["galois-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Lemma (collapse of the radical tower) and Theorem (entropy non-radical): the branch-compatible signed radicals w_i lie in the quintic field K, and gamma=(S_++S_-)^2/pi^2 is a primitive element of an S_5 field of degree 10 over the physical field (Dedekind witnesses type (2,3) at p=17,19,23), so S_++S_- and S_+, S_- individually admit no radical expression, while S_+S_- = pi^2 * product of charges is rational: universal formulas are exactly the Galois-invariant symmetric functions ('universality is descent').",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem entropy non-radical", "primitive element gamma", "universality is descent"],
+        "proposed_nomenclature": [
+          {"internal":"entropy non-radical theorem via primitive-element collapse","standard":"Abel-Ruffini non-solvability transferred through a radical tower via a certified primitive-element/resolvent computation","relationship":"identical-to","nearest_neighbor":"classical Galois descent / primitive element theorem combined with Dedekind reduction","confidence":"high","basis":"galois_horizon_cover_v0_2.tex §4.3 Lemma/Theorem, Appendix certificates"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex", "cella:docs/scripts/entropy_sum_resolvent.py"],
+        "subject_tags": ["galois-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition (charge ladder): the u-degree of the analogous mass norm is 1,1,4,5 at n=1,2,3,4 charges, with an explicit rational closed form (product of four BPS walls) at n<=2, an irreducible solvable quartic at n=3, and the first S_5 quintic at n=4: the solvability threshold sits exactly at four charges.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition charge ladder", "solvability threshold"],
+        "proposed_nomenclature": [
+          {"internal":"charge-count solvability ladder","standard":"radical-solvability threshold of a family of polynomials indexed by a discrete parameter (degree escalation to the first non-solvable case)","relationship":"novel","nearest_neighbor":"Abel-Ruffini threshold phenomena in parametrized polynomial families","confidence":"medium","basis":"galois_horizon_cover_v0_2.tex §4.1 Proposition 4.3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex"],
+        "subject_tags": ["galois-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition (wall factorization of the norm): the product of the five branches of the mass fiber equals (256/M^6) * product over the sixteen sign vectors of (M + eps.Q), i.e. the constant term of the mass quintic factors completely over Q into the sixteen BPS-type marginal-stability wall forms M +- Q_1 +- Q_2 +- Q_3 +- Q_4, with leading coefficient -2^24 M^6 independent of the charges.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition wall factorization", "BPS wall norm"],
+        "proposed_nomenclature": [
+          {"internal":"wall factorization of the Galois norm","standard":"complete factorization of a resultant/norm form into linear forms indexed by sign vectors (a signed hyperplane arrangement)","relationship":"special-case-of","nearest_neighbor":"classical norm-form factorization / signed hyperplane arrangement theory","confidence":"high","basis":"galois_horizon_cover_v0_2.tex §5 Proposition 5.1, Appendix B"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex"],
+        "subject_tags": ["galois-theory","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition (invariant at four charges): the area-product invariant generalizes exactly to e_2 = S_+S_- = pi^2(4J^2 + N_1 N_2 N_3 N_4), an unconditional algebraic identity in the boost parametrization, with the equal-charge diagonal recovering the Kerr-Newman Q^4 term.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition crown invariant", "four-charge area product"],
+        "proposed_nomenclature": [
+          {"internal":"four-charge area-product invariant e_2","standard":"universal (mass-independent) horizon area-product formula for multi-charge black holes","relationship":"variant-of","nearest_neighbor":"Cvetic-Larsen universal area product formula","confidence":"high","basis":"galois_horizon_cover_v0_2.tex §3 Proposition 3.1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:docs/files/galois_horizon_cover_v0_2.tex", "cella:docs/scripts/four_charge_crown.py"],
+        "subject_tags": ["black-hole-thermodynamics","invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/horizon_wreath_inertia_model.m2",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Executable Macaulay2 model of the four-charge incidence ideal IX (w_i^2-u-N_i^2, sum w_i - 4M) asserting codim(IX)=5 and that the relative-Jacobian ramification determinant equals 8*e3(w) modulo IX; also verifies isSubset(IR, SubEven) and isSubset(IR, SubOdd), i.e. that the reciprocal sub-balance strata lie inside the relative ramification locus.",
+        "significance": "substantive",
+        "duplicate_of": "cella:docs/files/MACAULAY2_REALIZATION_POSET_WORKFLOW_2026-07-10.md",
+        "supersedes": null,
+        "internal_terms": ["IX incidence ideal", "ramDet = 8*e3(w)", "contact strata assertions"],
+        "proposed_nomenclature": [
+          {"internal":"executable ramification-ideal verification script","standard":"Gröbner-basis-checked Jacobian-criterion computation of a ramification locus","relationship":"identical-to","nearest_neighbor":"standard computational algebraic geometry (Macaulay2 Jacobian/ideal-membership checks)","confidence":"high","basis":"horizon_wreath_inertia_model.m2 assert statements"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/horizon_wreath_inertia_model.m2"],
+        "subject_tags": ["algebraic-geometry","ramification-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/k5_N5_pointA.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The five-charge (k=5) mass-square norm polynomial N_5(u) at the rational witness point 4M=128, N=(4,8,16,32,64) has exact degree 16 with primitive leading coefficient 1476225, and Frobenius cycle-type data at 29 primes (23 through 193) is exhibited as the raw computational witness set underlying the S_16 certification.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/k5_certificate_output.txt",
+        "supersedes": null,
+        "internal_terms": ["k=5 mass polynomial", "Frobenius cycle types"],
+        "proposed_nomenclature": [
+          {"internal":"k=5 raw Dedekind witness data","standard":"Dedekind reduction witness table for Galois-group certification","relationship":"identical-to","nearest_neighbor":"classical Dedekind/Chebotarev Galois-group certification method","confidence":"high","basis":"k5_N5_pointA.txt"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/k5_N5_pointA.txt"],
+        "subject_tags": ["galois-theory","computational-algebra","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/k5_certificate_output.txt",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "At the five-charge point 4M=128, N=(4,8,16,32,64), the degree-16 mass-square norm polynomial is verified irreducible with Frobenius witnesses of an irreducible 16-cycle (p=73), an 11-cycle forcing primitivity plus Jordan's theorem (containing A_16) at p=37, and an odd permutation at p=23; jointly these certify the specialized (hence, by the specialization embedding, the generic) Galois group is S_16.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["k=5 S16 verdict", "Jordan's theorem witness", "specialization principle"],
+        "proposed_nomenclature": [
+          {"internal":"S_16 certification for the k=5 mass norm","standard":"Galois-group certification via Dedekind reduction plus Jordan's primitivity theorem (a prime cycle of length in (n/2, n-2] forces A_n)","relationship":"identical-to","nearest_neighbor":"classical Jordan's theorem on primitive permutation groups containing a prime cycle, combined with Dedekind reduction","confidence":"high","basis":"k5_certificate_output.txt; method restated in files.zip:ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md §6"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/k5_certificate_output.txt", "cella:docs/scripts/allk_monodromy_certificates.py"],
+        "subject_tags": ["galois-theory","computational-algebra","black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Theorem 4 (Selection of u=0): among the natural weighted invert-then-sum assembly family g_F(u) of diagonal directive-substrate-product (DBP) role-channel metrics for the Kerr-Newman three-role surface, the value u=0 (omitting the role-role coupling channel entirely) is the unique member that is both positive definite and free of interior curvature poles; sum-then-invert is too coarse (hides reflection-face divergences) and any u>0 develops a spurious interior pole at the role-role coupling zero locus.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 4", "selection of u=0", "DBP inverse-channel metric"],
+        "proposed_nomenclature": [
+          {"internal":"DBP inverse-channel metric selection theorem","standard":"selection principle for a role/channel-based thermodynamic Riemannian metric on the Kerr-Newman fundamental-relation hypersurface","relationship":"novel","nearest_neighbor":"thermodynamic geometry metrics (Weinhold, Ruppeiner, geometrothermodynamics)","confidence":"medium","basis":"lead7_kn_n3_dbp_metric_v2.pdf §3 Theorem 4"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf", "cella:research/verification/lead7_test3_candF_n3.py"],
+        "subject_tags": ["differential-geometry","black-hole-thermodynamics","curvature"],
+        "branch_point": {
+          "context": "How to assemble a single diagonal metric entry from several coupling channels (two mass-role channels plus one role-role channel) per output chart at n=3 roles, when the n=2 recipe (a single coupling per chart) is under-determined.",
+          "taken": "Select the invert-then-sum assembly with role-role weight u fixed at u=0 (omit the role-role channel), justified because it is the unique choice in the natural weighted family that is simultaneously positive definite and interior-pole-free on the physical wedge.",
+          "untaken": "Sum-then-invert assembly (mathematically valid, positive definite, but fails the complementarity law by hiding the reflection-face curvature divergences); invert-then-sum with u>0 (reproduces the correct boundary divergences but develops a spurious interior curvature pole at the role-role coupling's zero locus, an interior channel-isotropy stratum).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Theorem 5 (Rationality) and Theorem 8 (Interior regularity): on the outer physical wedge the selected metric entries G_S,G_J,G_Q, and hence the scalar curvature R[g_F], are rational functions of (S,J,Q,pi) with no interior singular support other than the three role divisors U_S=0, J=0, Q=0 (i.e. T=0, Omega=0, Phi_e=0); every mass-role coupling is finite and nonzero on the open wedge, and the role-role coupling's interior zero (Proposition 7) is a distinct channel-isotropy stratum, not a role boundary.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 5", "Theorem 8", "Proposition 6", "Proposition 7", "rationality", "interior regularity"],
+        "proposed_nomenclature": [
+          {"internal":"rationality and interior regularity theorems for the DBP metric","standard":"rationality and pole-locus determination for the scalar curvature of an explicit diagonal Riemannian metric on an algebraic hypersurface","relationship":"novel","nearest_neighbor":"standard algebraic differential geometry (rational curvature of algebraically defined metrics)","confidence":"medium","basis":"lead7_kn_n3_dbp_metric_v2.pdf §4 Theorems 5, 8, Propositions 6, 7"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf", "cella:research/verification/lead7_test4_masscharge_zeros.py"],
+        "subject_tags": ["differential-geometry","black-hole-thermodynamics","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition 10 (parity-fixed inverse-channel normal form): for the pure diagonal metric ds^2=Bx^2dx^2 + x^{-2} sum_alpha A_alpha dy_alpha^2 on an (m+1)-dimensional state space, the scalar curvature is exactly R = -m(m+5)/B x^{-4}, independent of all transverse amplitudes A_alpha, obtained by exhibiting the metric as a warped product over a flat m-dimensional fibre (R=-2m w''/w - m(m-1)(w'/w)^2) and verified independently by first-principles Ricci computation for m=1,2,3.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition 10", "parity-fixed inverse-channel normal form", "warped product curvature"],
+        "proposed_nomenclature": [
+          {"internal":"parity-fixed inverse-channel normal form (general m)","standard":"exact scalar curvature of a warped-product metric ds^2=dr^2+w(r)^2 h_flat with w proportional to r^{-1/2} over a flat fibre","relationship":"special-case-of","nearest_neighbor":"Bishop-O'Neill warped-product curvature formula","confidence":"high","basis":"lead7_kn_n3_dbp_metric_v2.pdf §5 Proposition 10 and proof"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf", "cella:research/verification/lead7_test10_reflection_lemma.py"],
+        "subject_tags": ["differential-geometry","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem 18 (n=3 complementarity law): on the open physical wedge R[g_F] is finite and analytic including on the Davies transition surface, and diverges with exact leading behaviour C_ext delta^{-3} at the extremal edge T=0, C_Omega J^{-4} at the reflection face Omega=0, and C_Phi Q^{-4} at the reflection face Phi_e=0, with C_Omega,C_Phi given in closed rational form and C_ext proved strictly negative at every open point of the extremal edge via a Sturm-certified full-edge transverse-monotonicity argument (Proposition 16), so the order-3 extremal pole never cancels.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Theorem 18", "3/4/4 complementarity law", "Proposition 16", "Sturm certificate"],
+        "proposed_nomenclature": [
+          {"internal":"exact 3/4/4 complementarity law for Kerr-Newman DBP curvature","standard":"pole-order/leading-coefficient classification of scalar curvature at the boundary strata of a thermodynamic hypersurface, with sign fixed by a Sturm-sequence positivity certificate","relationship":"novel","nearest_neighbor":"boundary asymptotics results in thermodynamic (Ruppeiner/Weinhold/GTD) geometry applied to Kerr-Newman","confidence":"medium","basis":"lead7_kn_n3_dbp_metric_v2.pdf §6 Theorem 18, Proposition 16"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf", "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py", "cella:research/verification/lead7_test7_extremal_coeff_n3.py"],
+        "subject_tags": ["differential-geometry","black-hole-thermodynamics","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Proposition 17 (corner order and Newton wedge): along the double-reflection corner Q=epsilon, J=rho epsilon^a (Schwarzschild ray, J=Q=0), the scalar curvature diverges as epsilon^{-m(a)} with m(a)=max(4a-2,4-2a), a Newton polygon with vertex (1,2); the minimum over all approach directions, m=2, is attained only on the balanced diagonal a=1, so the two order-4 boundary faces partially cancel to order 2 at their meeting corner (the mildest point of the boundary), with the mixed cross term shown to be nonzero (not a superposition of the two single-face residues).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Proposition 17", "Newton wedge", "double-reflection corner"],
+        "proposed_nomenclature": [
+          {"internal":"corner Newton-wedge pole-order theorem","standard":"weighted-approach (Newton-polygon) pole-order computation at a codimension-two corner of a divisor arrangement, with an explicit nonzero mixed-channel cross term","relationship":"special-case-of","nearest_neighbor":"Local_Curvature_Calculus corner-calculus program's codimension-two Newton polygon theorem (Theorem 3/5 in the companion planning documents)","confidence":"high","basis":"lead7_kn_n3_dbp_metric_v2.pdf §6.4 Proposition 17"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf", "cella:research/verification/lead7_test9_corner.py"],
+        "subject_tags": ["differential-geometry","curvature","tropical-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/mathematics_first_curvature_valuation_plan.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Master local curvature formula: for a diagonal metric g=sum_i H_i^2(dx^i)^2 with Lamé coefficients H_i=sqrt(g_i) and beta_ij=partial_i H_j / H_i, the sectional curvature K_ij and hence the scalar curvature R = -2 sum_{i<j} (1/H_iH_j)(partial_i beta_ij + partial_j beta_ji + sum_{k!=i,j} beta_ki beta_kj) is given in closed form purely in terms of the Lamé coefficients and their first/second partials (Lemma 1).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lamé scalar-curvature formula", "Lemma 1"],
+        "proposed_nomenclature": [
+          {"internal":"Lamé diagonal scalar-curvature formula","standard":"classical Lamé/orthogonal-coordinate formula for the curvature of a diagonal (orthogonal) Riemannian metric","relationship":"identical-to","nearest_neighbor":"Eisenhart's Riemannian Geometry, orthogonal-coordinate curvature formulas (Lamé coefficients)","confidence":"high","basis":"mathematics_first_curvature_valuation_plan.md Master local curvature formula section"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/files/mathematics_first_curvature_valuation_plan.md"],
+        "subject_tags": ["differential-geometry","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem 1 (constant-exponent single-face theorem): for g=Bx^a dx^2 + sum_alpha A_alpha x^{b_alpha} dy_alpha^2 with constant leading units, the leading radial scalar curvature term is R = [2(a+2) sum b_alpha - sum b_alpha^2 - (sum b_alpha)^2] / (4B) * x^{-(a+2)} + ..., specializing to Corollary 1 (parity-fixed inverse-channel: a=2,b_alpha=-2, giving R=-m(m+5)/B x^{-4}) and Corollary 2 (generic extremal collapse: a=2,b_alpha=0, where the x^{-4} coefficient cancels and the pole drops to order 3, R=(1/A) sum (P_alpha1/P_alpha0) x^{-3}).",
+        "significance": "substantive",
+        "duplicate_of": "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf#Proposition-10",
+        "supersedes": null,
+        "internal_terms": ["Theorem 1", "Corollary 1", "Corollary 2", "finite-jet principle"],
+        "proposed_nomenclature": [
+          {"internal":"constant-exponent single-face curvature theorem and finite-jet principle","standard":"leading-order Lamé-formula computation for a monomial-exponent diagonal metric germ, with the correct statement that the pole is determined by exponent data plus a finite leading-unit jet (not exponents alone)","relationship":"special-case-of","nearest_neighbor":"classical b-calculus / conic-degeneration asymptotic curvature expansions","confidence":"medium","basis":"mathematics_first_curvature_valuation_plan.md Theorem 1, Theorem 2 (finite-jet principle)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/files/mathematics_first_curvature_valuation_plan.md"],
+        "subject_tags": ["differential-geometry","curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Theorem 3 (codimension-two curvature Newton support, target statement): for a diagonal Newton-admissible metric germ near D={xy=0}, R[g] has a finite curvature Newton support V_R(g) generated by the Lamé curvature terms, and along a weighted approach x=rho*eps^a, y=eps^b, the scalar-curvature pole order is m(a,b)=max_{v in V_R(g)} -<(a,b),v>, after deleting vertices whose leading face coefficients vanish at the slope; the deletion (cancellation) clause is stated as essential to making this a genuine curvature theorem rather than tropical bookkeeping.",
+        "significance": "minor",
+        "duplicate_of": "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf#Proposition-17",
+        "supersedes": null,
+        "internal_terms": ["Theorem 3", "curvature Newton support", "cancellation/deletion rule"],
+        "proposed_nomenclature": [
+          {"internal":"codimension-two curvature Newton support theorem (target statement)","standard":"Newton-polygon/tropical description of pole orders at a normal-crossing corner, with an explicit non-vanishing (deletion) condition on leading face coefficients","relationship":"novel","nearest_neighbor":"toric/Newton-polytope asymptotic methods in singularity theory; realized concretely for Kerr-Newman in lead7_kn_n3_dbp_metric_v2.pdf Proposition 17","confidence":"medium","basis":"mathematics_first_curvature_valuation_plan.md Theorem 3 and Cancellation/deletion rule section"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:docs/files/mathematics_first_curvature_valuation_plan.md"],
+        "subject_tags": ["differential-geometry","curvature","tropical-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Coordinate robustness is stated as a valuation statement rather than a claim of diagonality preservation: under a boundary-adapted coordinate change x'=c(y)x+O(x^2), c(y)>0, the scalar pole order of R[g] is invariant (the leading coefficient rescales by c(y)^r), while the diagonal normal form itself is only a computational gauge and need not be preserved.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coordinate robustness", "pole-order invariance"],
+        "proposed_nomenclature": [
+          {"internal":"pole-order coordinate-invariance statement","standard":"invariance of the order of a pole (vanishing order of a defining function) under boundary-adapted coordinate changes, a standard fact in the theory of manifolds with corners/asymptotic expansions","relationship":"identical-to","nearest_neighbor":"Melrose-Mazzeo boundary-defining-function invariance conventions","confidence":"medium","basis":"mathematics_first_curvature_valuation_plan.md Coordinate robustness section"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:docs/files/mathematics_first_curvature_valuation_plan.md"],
+        "subject_tags": ["differential-geometry","curvature"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/files/prior_art_report.txt",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  }
+]

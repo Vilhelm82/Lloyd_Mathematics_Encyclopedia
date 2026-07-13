@@ -1,0 +1,1047 @@
+[
+  {
+    "file": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For all n ≥ 3, the realizable coupling carrier Im(L), built from the per-output-chart graph Hessians of an implicit relation on n roles, is isomorphic as an S_n-representation to the permutation module on 2-element role-subsets M^(n-2,2) = triv ⊕ std(n-1,1) ⊕ S^(n-2,2), obtained as ker L = the defining-function gauge {v⊗g+g⊗v} so Im(L) ≅ Sym²(std).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling carrier", "role-pair module", "Im(L)"],
+        "proposed_nomenclature": [
+          {"internal": "role-pair module / carrier theorem", "standard": "Specht-module decomposition of the S_n-permutation module on 2-subsets (Sym²(std) ≅ M^(n-2,2))", "relationship": "special-case-of", "nearest_neighbor": "classical symmetric-group representation theory (James–Kerber permutation modules)", "confidence": "high", "basis": "DBP STANDING RESULTS.md Part I.1, proof via ker L = defining-function gauge, character computation"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["representation-theory", "symmetric-group", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The part of the coupling carrier discarded by any per-role magnitude summary is exactly the Specht module S^(n-2,2) of dimension n(n-3)/2: absent at n=3, an exceptional quotient doublet factoring through S_4/V_4 at n=4, and a faithful S_n-representation for n ≥ 5 with faithfulness margin growing linearly as 2(n-3).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["loss shape", "S^(n-2,2)", "faithfulness margin"],
+        "proposed_nomenclature": [
+          {"internal": "loss = S^(n-2,2)", "standard": "Specht module S^(n-2,2) of the symmetric group", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "Part I.2, I.7, CALC-13 margin computation"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["representation-theory", "symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a regular gradient g, every symmetric Hessian H has a unique gauge-normal representative with vanishing diagonal, whose off-diagonal entries are the obstruction coordinates O_ij = H_ij − g_i H_jj/(2g_j) − g_j H_ii/(2g_i); the coupling carrier is exactly this gauge-invariant Hessian quotient Sym_3/Im(G_g).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gauge-normal form", "obstruction coordinates O_ij", "carrier"],
+        "proposed_nomenclature": [
+          {"internal": "gauge-normal form / obstruction coordinates", "standard": "normal form of a quadratic form modulo a fixed linear subspace (cocycle/slice normal form for a group action on symmetric bilinear forms)", "relationship": "variant-of", "nearest_neighbor": "moving-frame / slice theorem normal forms", "confidence": "low", "basis": "Part I.3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the surface F = D²+DS+P²−3 at (1,1,1), the exact per-output-role coupling curvatures are κ_c^(P,D,S) = (−25/196, −1/441, −1/49) and the total anisotropy invariant A_c = 42793/1555848.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["A_c keystone anchor"],
+        "proposed_nomenclature": [
+          {"internal": "A_c", "standard": "sum-of-squared-pairwise-differences anisotropy scalar of a finite tuple", "relationship": "novel", "nearest_neighbor": "sample variance / total variation of a finite set of curvature values", "confidence": "low", "basis": "Part I.4"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The exceptional S_3 that acts on the n=4 shape doublet (2,2) is canonically the quotient S_4/V_4 determined entirely by the role permutation action, not an independent S_3; it therefore has no canonical identification with the S_3 monodromy group acting on root-sheets of the self-glue stage-2 trinomial, which yields the verdict 'no canonical comparison map'.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["resolvent S3", "role S3", "monodromy S3"],
+        "proposed_nomenclature": [
+          {"internal": "resolvent S3 vs monodromy S3", "standard": "distinction between a Galois resolvent quotient group and a covering-space monodromy group acting on a set without a canonical bijection to the original index set", "relationship": "variant-of", "nearest_neighbor": "Galois resolvent theory / covering space monodromy", "confidence": "medium", "basis": "Part I.5"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["group-theory", "monodromy"],
+        "branch_point": {
+          "context": "whether the n=4 role S3 (resolvent of S4/V4) can be identified with the self-glue monodromy S3 acting on root sheets",
+          "taken": "the two S3 groups are proved distinct with no canonical comparison map (CALC-10)",
+          "untaken": "treating them as the same S3 (a weaker Jacobian-rank re-derivation, CALC-36) — explicitly superseded/quarantined as adding nothing",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "For all r ≥ 2 and n ≥ 2r, the order-r pure-coupling channel κ_{r;r,0} (the r×r coupling minor of the graph Hessian) realizes the depth-r Specht module S^(n-r,r), established via a target-screen Kostka-dominance argument, an explicit all-r minor-collapse identity, a closed-form rank-one pairing for the interior case, and a nonvanishing cofactor at the threshold n=2r.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["(r,n)-plane depth theorem", "order axis"],
+        "proposed_nomenclature": [
+          {"internal": "(r,n)-plane depth theorem", "standard": "realization of Specht modules S^(n-r,r) by r×r minors of a coupling/Hessian tensor", "relationship": "novel", "nearest_neighbor": "Specht module realization in coinvariant/minor rings", "confidence": "low", "basis": "Part IV"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["representation-theory", "combinatorics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The total intrinsic curvature integral ∫∫_S K_G dA on the surface y² = w(1−w)(1+w²) equals −5.010490702660418... (computed to 60 digits via three independent routes) and has a closed form in complete elliptic integrals of the first and third kind; the associated j-invariant is exactly 128, which is rational but not among the thirteen class-number-1 CM j-values, hence the period is provably non-CM and not expressible via the Chowla–Selberg formula in Γ(1/3) or Γ(1/4).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["total curvature", "j=128", "non-CM elliptic period"],
+        "proposed_nomenclature": [
+          {"internal": "non-CM elliptic period at j=128", "standard": "period of a non-CM elliptic curve / failure of Chowla–Selberg reduction", "relationship": "identical-to", "nearest_neighbor": "classical theory of complex multiplication and periods of elliptic curves", "confidence": "high", "basis": "Part V.1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md", "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json", "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"],
+        "subject_tags": ["arithmetic-geometry", "elliptic-curves", "periods"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The j-invariant is a monotone closed-form function of a shear/coupling parameter s, j(s) = (1728s^6 − 1728s^4 + 576s^2 − 64)/(s^6+2s^4+s^2), with dj/ds ≥ 0 on (0,∞); the CM limit Γ(1/3) occurs at s=1/√3, the non-CM keystone j=128 at s=1, and the Γ(1/4) limit as s→∞.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["j(s) landscape", "curvature register"],
+        "proposed_nomenclature": [
+          {"internal": "j(s) coupling landscape", "standard": "parametrized family of elliptic curves with monotone j-invariant interpolating CM and non-CM points", "relationship": "novel", "nearest_neighbor": "one-parameter families of elliptic curves / modular curve parametrizations", "confidence": "low", "basis": "Part V.2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["arithmetic-geometry", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Three distinct quadratic forms with parameters (λ,h,b) ∈ {(1,½,0),(1,1,−1),(1,¼,½)} share the same mixing invariant σ=1, the same j=128, and the same abstract monodromy group D_4, yet are distinguished by their branch configuration (omega-multiplicity 2 vs 4 and block signature definite/indefinite).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["j=128 aliasing triple", "branch configuration"],
+        "proposed_nomenclature": [
+          {"internal": "aliasing triple resolved by branch configuration", "standard": "non-isomorphic covers with identical monodromy group and j-invariant, distinguished by ramification/branch data", "relationship": "novel", "nearest_neighbor": "classification of covers by branch data beyond the monodromy group", "confidence": "low", "basis": "Part V.3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["monodromy", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the branched cover x^m + s x^k − c, the monodromy group is C_d ≀ S_{m/d} with d = gcd(m,k); for the associated self-glue product cover the monodromy is the cyclic wreath product C_mP ≀ C_mP of order mP^(mP+1), correcting an earlier claim of the symmetric wreath product Sym(mP) ≀ Sym(mP), so the product-side monodromy does not climb to S_3≀S_3.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "product-cover monodromy is Sym(mP) wr Sym(mP)",
+        "internal_terms": ["self-glue monodromy wreath law", "Lemma C gcd law"],
+        "proposed_nomenclature": [
+          {"internal": "self-glue monodromy wreath law", "standard": "monodromy group of a superelliptic/trinomial branched cover as a wreath product determined by gcd of exponents", "relationship": "special-case-of", "nearest_neighbor": "classical computation of monodromy groups of trinomial covers via Puiseux expansion", "confidence": "medium", "basis": "Part V.4"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["monodromy", "group-theory", "algebraic-geometry"],
+        "branch_point": {
+          "context": "monodromy group of the self-glue product cover",
+          "taken": "cyclic wreath product C_mP ≀ C_mP (proven, certified across coprime and non-coprime exponent pairs)",
+          "untaken": "the originally claimed symmetric wreath product Sym(mP) ≀ Sym(mP)",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The full scalar-invariant spectrum σ_r (n−1 invariants) resolves the shape module S^(n-2,2) (dimension n(n-3)/2) if and only if n ≤ 4, since n−1 ≥ n(n-3)/2 ⟺ n²−5n+2 ≤ 0 ⟺ n ≤ 4; this dimension threshold coincides with the carrier-faithfulness threshold, while any single scalar invariant aliases the shape at every n.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "prior framing 'scalars are blind to shape, need monodromy' (Part VII)",
+        "internal_terms": ["dimension threshold theorem"],
+        "proposed_nomenclature": [
+          {"internal": "dimension threshold theorem", "standard": "counting obstruction to invariant separation by dimension comparison (scalar spectrum vs shape-module dimension)", "relationship": "novel", "nearest_neighbor": "classical dimension-counting arguments for invariant completeness", "confidence": "low", "basis": "Part III"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["invariant-theory", "representation-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The even-order scalar curvature invariants σ_even lie in ℚ while odd orders (mean-curvature type) carry a single factor √q from the unit normal, σ_odd ∈ ℚ(√q); this field parity is termed the Lovelock parity and is distinct from a separate O-degree parity in the carrier O identified elsewhere.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["parity law", "Lovelock parity"],
+        "proposed_nomenclature": [
+          {"internal": "Lovelock parity", "standard": "rationality/algebraicity parity of even- vs odd-order intrinsic curvature invariants", "relationship": "variant-of", "nearest_neighbor": "Lovelock/Lanczos–Lovelock invariants in higher-dimensional curvature theory", "confidence": "low", "basis": "Part VIII"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "The mixed-bidegree channel grid κ_{r;p,q} at n ≥ 4 is proposed as an open object whose interior (minimal coupling degree p needed to reach representation depth r) is unmapped, with the pure-coupling column, r=2 row, and parity boundary already mapped.",
+        "significance": "minor",
+        "duplicate_of": "order-axis depth theorem (Part IV of DBP STANDING RESULTS.md) — this document restates its open frontier as a prioritization target",
+        "supersedes": null,
+        "internal_terms": ["kappa_{r;p,q} grid"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md"],
+        "subject_tags": ["representation-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A carrier-pullback candidate metric g_B = (dO)^T(dO), built by differentiating a singular coupling-channel component O ~ t^{-2} near a role boundary, scales as t^{-6}, which is the wrong valuation class to reproduce the target pole orders (order 3 generic / order 4 at reflection-fixed boundaries); an inverse-channel-value metric g ~ 1/κ instead scales as t^{2}, matching the required pole order.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["carrier-pullback metric", "inverse-channel metric", "valuation class"],
+        "proposed_nomenclature": [
+          {"internal": "inverse-channel valuation law", "standard": "pole-order (valuation) matching condition for a candidate Riemannian metric built by inverting versus differentiating a singular scalar field", "relationship": "novel", "nearest_neighbor": "Fisher-information-style inverse metrics vs pullback metrics in singularity analysis", "confidence": "low", "basis": "LEAD7 note, 'Why Candidate B Failed'"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md"],
+        "subject_tags": ["differential-geometry", "singularity-theory"],
+        "branch_point": {
+          "context": "how to extend the n=2 channel-inverse DBP metric g = -h^{-1}, h = Σ κ_{c,i} dE_i⊗dE_i, to n=3 systems with several off-diagonal couplings per output chart",
+          "taken": "Candidate D: aggregate the off-diagonal couplings of each output chart into a single S3-equivariant one-parameter quadratic norm C_i(t) and invert it, g_D(t)_ii = 1/C_i(t), reducing exactly to the n=2 metric at t irrelevant and preserving the boundary valuation law",
+          "untaken": "Candidate B, the carrier-pullback metric g_B=(dO)^T(dO), refuted for giving the wrong pole-order class (extremal order ~8, no Schwarzschild pole); Candidate E (pair-channel tensor) and Candidate B-log (log/inverse-information pullback) kept on the bench as untested alternatives",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Candidate D(t), the output-channel norm inverse metric C_i(t) = [Λ_{i,{M,j}}² + Λ_{i,{M,k}}² + t·Λ_{i,{j,k}}²]/q_i², g_D(t)_ii = 1/C_i(t), reduces exactly to the n=2 paper metric when each output chart has a single off-diagonal coupling, and compresses the n=3 metric ambiguity for an S3-symmetric charge triple to one real parameter t (mass-charge weight vs charge-charge weight).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Candidate D", "output-channel norm inverse metric"],
+        "proposed_nomenclature": [
+          {"internal": "Candidate D(t) output-channel norm inverse metric", "standard": "one-parameter S3-equivariant quadratic-form family on coupling channels, inverted to a diagonal metric", "relationship": "novel", "nearest_neighbor": "GTD-type thermodynamic metrics built from response-function Hessians", "confidence": "low", "basis": "LEAD7 note, 'The Stronger Candidate'"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md"],
+        "subject_tags": ["differential-geometry", "mathematical-physics"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Role transposition on the roles (D,S,P) of an implicit relation P=f(D,S) acts on the first-derivative pair (a,b)=(f_D,f_S) as an exact birational representation of S_3 generated by the input swap s(a,b)=(b,a) and the role swap t(a,b)=(1/a,−b/a), satisfying s²=t²=e, (st)³=e; whenever a,b are rational and ab≠0, every role-transposed derivative remains rational.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["role transposition", "birational S3 action", "first-jet orbit"],
+        "proposed_nomenclature": [
+          {"internal": "role transposition as birational S3 action on jet coordinates", "standard": "birational group action of S_n permuting the coordinate roles of an implicit function via the inverse function theorem", "relationship": "special-case-of", "nearest_neighbor": "classical implicit-function-theorem coordinate changes / Cremona-type group actions on jet space", "confidence": "medium", "basis": "Theorem_8_1 §2"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md"],
+        "subject_tags": ["jet-theory", "group-actions"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The corrected Theorem 8.1' states that a local order-r function φ is DBP-invariant if and only if it factors through the orbit-completion 𝔎_r(τ) = Orb_{S_3}(j^r(⊕)_τ) (or the value-augmented orbit 𝔎_r^+ including (D,S,P)), replacing an earlier finite-kernel invariance claim K(T_σ τ)=K(τ) that is false for raw (non-symmetrized) derivative data since a raw Jacobian transforms rather than remains literally fixed under role transposition.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the original theorem 8.1 finite-kernel invariance statement K(T_σ τ) = K(τ)",
+        "internal_terms": ["Theorem 8.1'", "orbit-complete invariant"],
+        "proposed_nomenclature": [
+          {"internal": "Theorem 8.1' orbit quotient theorem", "standard": "universal property of the quotient map X → X/G: a function is G-invariant iff it factors through the orbit space", "relationship": "special-case-of", "nearest_neighbor": "classical invariant theory / quotient universal property", "confidence": "high", "basis": "Theorem_8_1 §6, proof sketch"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md"],
+        "subject_tags": ["invariant-theory", "jet-theory"],
+        "branch_point": {
+          "context": "how to state Theorem 8.1's invariance claim for the coupling kernel K under role transposition",
+          "taken": "restate as an orbit-quotient theorem: DBP-invariant iff factors through the S3-orbit of the value-plus-jet, avoiding the unproven claim that a hand-chosen finite tuple K=(K_spec,K_hol,κ) is complete",
+          "untaken": "keep the original finite-kernel claim K(T_σ τ)=K(τ) on the raw Jacobian data, which is false since a raw Jacobian is not literally invariant but transforms via the inverse function theorem",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The second- and third-order role-jet transposition maps (e.g. q_PP=−A/a³, q_PS=(Ab−aB)/a³, q_SS=(−Ab²+2abB−a²C)/a³, and analogous third-order formulas with denominators a^5) are exact rational maps on jet coordinates, localized at ab≠0, and satisfy the same S_3 relations s²=t²=e, (st)³=e as the first-order action, giving a tower RoleJet_r: ℚ[j^r f][a^{-1},b^{-1}] → ℚ[j^r f][a^{-1},b^{-1}].",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["second-order jet action", "third-order jet action", "RoleJet_r tower"],
+        "proposed_nomenclature": [
+          {"internal": "RoleJet_r exact rational jet-transposition tower", "standard": "higher-order chain-rule/Faà di Bruno transformation formulas for derivatives under an implicit coordinate swap", "relationship": "special-case-of", "nearest_neighbor": "Faà di Bruno formula for higher derivatives of inverse/composed functions", "confidence": "medium", "basis": "Theorem_8_1 §4–5"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md"],
+        "subject_tags": ["jet-theory", "differential-algebra"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The mixed value-and-jet contraction M_{1,1} = x·g = −Da−Sb+P (and more generally M_{r,s}=Σ x_i^r g_i^s) is invariant under simultaneous S_3 permutation of the values (D,S,P) and the projective normal (−a,−b,1), yet is coupling-structural (depends on the jet data g) without factoring through a value-free kernel K, showing that any finite-kernel invariance claim excluding values misses genuine coupling-structural invariants.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["mixed value-coupling invariant", "M_{r,s} moment family"],
+        "proposed_nomenclature": [
+          {"internal": "M_{r,s} mixed moment family", "standard": "diagonal-S_n invariant contractions of a value vector with a covector (normal-form) under a simultaneous permutation action", "relationship": "novel", "nearest_neighbor": "diagonal invariants of a group acting simultaneously on a vector and its dual", "confidence": "low", "basis": "Theorem_8_1 §7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a power-law chart z=Cx^αy^β, the mixed partial derivatives satisfy ∂_x^i∂_y^j z = α^{i-falling}β^{j-falling}·z/(x^i y^j) (falling factorials), giving an exact role-transposed derivative tower PowJet_r; homogeneity degree r of f is locally recoverable from Euler-tensor contractions E_1=(1−r)z, E_2=−r(r−1)z, E_3=−r(r−1)(r−2)z via r=E_2/E_1, with third-order consistency gate E_3E_1=E_2²−2E_1E_2.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["PowJet_r", "Euler tower", "RoleEulerTower_r"],
+        "proposed_nomenclature": [
+          {"internal": "Euler tower degree-recovery identity", "standard": "Euler's homogeneous-function theorem and its higher-order generalizations for recovering the degree from repeated Euler operator contractions", "relationship": "special-case-of", "nearest_neighbor": "classical Euler homogeneous function theorem", "confidence": "high", "basis": "Theorem_8_1 §10–11"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md"],
+        "subject_tags": ["differential-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The classical modular polynomial Φ_2(128, 10976) evaluates exactly to 0, exhibiting a 2-isogeny between the elliptic curves of j-invariant 128 and j-invariant 10976, consistent with the Legendre-parameter relation j(λ)=256(1−λ+λ²)³/(λ²(1−λ)²) at λ=(2−√2)/4 giving j=10976 while the dual λ_dual=(2+√2)/4=1−λ.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["G7 Legendre j", "G8 phi2 isogeny gate"],
+        "proposed_nomenclature": [
+          {"internal": "phi2 isogeny gate", "standard": "classical modular polynomial Φ_2(X,Y) vanishing criterion for a 2-isogeny between elliptic curves of given j-invariants", "relationship": "identical-to", "nearest_neighbor": "classical modular equation / isogeny theory of elliptic curves", "confidence": "high", "basis": "stage3_report_v2.json G7/G8, verified by stage_3_certification_script_v2.py"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json", "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"],
+        "subject_tags": ["arithmetic-geometry", "elliptic-curves", "modular-forms"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The signed weighted residue P·Res_bare of the dual third-kind elliptic differential dx/((1−nx²)y) at the branch point x0 equals exactly 4, certified via a minimal-polynomial gate (x−4) that avoids radical branch ambiguity, with symbolic corollaries for the one-sided branch offset (4πi) and two-sided branch jump (8πi) of the Cauchy-principal-value elliptic integral of the third kind Π(n;m) for n>1.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "an earlier tautological version of this residue gate that hardcoded the sign (superseded by v2's signed minimal-polynomial gate)",
+        "internal_terms": ["G3a signed residue gate", "branch offset", "third-kind period"],
+        "proposed_nomenclature": [
+          {"internal": "signed residue / branch offset of Π(n>1,m)", "standard": "residue calculus and branch-cut jump formula for the Cauchy principal value of the complete elliptic integral of the third kind with characteristic n>1", "relationship": "identical-to", "nearest_neighbor": "classical theory of elliptic integrals of the third kind and their analytic continuation across branch cuts", "confidence": "high", "basis": "stage3_report_v2.json G3a/G3b/G3c"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json", "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"],
+        "subject_tags": ["elliptic-integrals", "complex-analysis"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The true periods ω_1 = 2^{7/4}K(k_primary²) and Im(ω_2) = −2^{3/4}K(k_dual²) of a rhombic period lattice, independently computed via Carlson symmetric elliptic integrals R_F, agree with the claimed closed forms to over 230 digits, and Re(ω_2)=ω_1/2 confirming the rhombic lattice geometry.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["G9 period controls", "rhombic lattice"],
+        "proposed_nomenclature": [
+          {"internal": "G9 rhombic period control", "standard": "verification of elliptic-curve period-lattice geometry via Carlson symmetric elliptic integral R_F cross-checked against Legendre form K(k²)", "relationship": "identical-to", "nearest_neighbor": "classical theory of elliptic curve period lattices", "confidence": "high", "basis": "stage3_report_v2.json G9a/G9b/G9c"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json", "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"],
+        "subject_tags": ["elliptic-integrals", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This script is the re-runnable exact-symbolic and high-precision-numerical certification harness (sympy/mpmath) producing stage3_report_v2.json; its design corrects an earlier version by replacing tautological (X==X) residue-sign checks with a minimal-polynomial-based signed residue gate and independent Carlson-R_F period controls.",
+        "significance": "minor",
+        "duplicate_of": "the claims already recorded from stage3_report_v2.json (this script is their generating artifact)",
+        "supersedes": "an earlier certification-script draft with tautological G3 gates",
+        "internal_terms": ["stage 3 certification script v2"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"],
+        "subject_tags": ["elliptic-integrals", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/precision_flow/CAMPAIGN_REPORT-1.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/EXCEPTIONAL_LOCUS_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the r=1 injectivity-recovery minor of the RoleChSpec channel map at n=3, the numerator 16·g2^4·(g1²+g3²) vanishes only on g2=0 or g1=g3=0, both inside the non-regular locus g1g2g3=0, so over ℚ the r=1 coefficient matrix has rank 3 everywhere on the regular locus with no exceptional stratum beyond regularity.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exceptional locus", "regularity denominator", "injectivity minor"],
+        "proposed_nomenclature": [
+          {"internal": "regular-locus rank stability of the RoleChSpec minor", "standard": "generic rank / non-vanishing of a determinantal locus outside a stated exceptional divisor", "relationship": "novel", "nearest_neighbor": "elimination-theoretic saturation arguments for excluding spurious components of a variety", "confidence": "low", "basis": "EXCEPTIONAL_LOCUS_REPORT.md main result"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/EXCEPTIONAL_LOCUS_REPORT.md"],
+        "subject_tags": ["algebraic-geometry", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A subsequent recomputation shows the coupling-row 3×3 minor of the same matrix has numerator equal to the constant 2^5=32 independent of g, so the g1²+g3² factor of the original minor is not a genuine obstruction and the rank-3 injectivity result sharpens from 'over ℚ' to 'char ≠ 2' (any field where 2 is invertible), including the algebraic closure.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the original over-ℚ-only injectivity claim gated on the g1²+g3² sum-of-squares factor",
+        "internal_terms": ["coupling minor", "char != 2 sharpening"],
+        "proposed_nomenclature": [
+          {"internal": "char ≠ 2 sharpening of the injectivity locus", "standard": "characteristic-independent non-vanishing of a determinant via an alternate minor with constant numerator", "relationship": "novel", "nearest_neighbor": null, "confidence": "low", "basis": "EXCEPTIONAL_LOCUS_REPORT.md correction section"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/EXCEPTIONAL_LOCUS_REPORT.md"],
+        "subject_tags": ["algebraic-geometry", "characteristic-p"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/FAITHFULNESS_SEARCH_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Across exhaustive small-rational sweeps (up to 46,875 jets per gradient), targeted obstruction mutations, and structured self-glue-derived adversarial families, no exact-ℚ counterexample was found to the claim that RoleChSpec (a finite channel-spectrum invariant of a gradient/Hessian pair) equality coincides exactly with vanishing of the Hessian gauge obstruction O on the regular active-role locus at n=3; every multi-element RoleChSpec bucket was found to have obstruction rank exactly 0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["RoleChSpec faithfulness", "gauge-obstruction theorem T-G"],
+        "proposed_nomenclature": [
+          {"internal": "RoleChSpec gauge-obstruction theorem (faithfulness direction)", "standard": "finite-sweep empirical support for injectivity of an invariant map on a quotient space, converse direction unproven", "relationship": "novel", "nearest_neighbor": null, "confidence": "low", "basis": "FAITHFULNESS_SEARCH_REPORT.md verdict"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/FAITHFULNESS_SEARCH_REPORT.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/GAUGE_INVARIANCE_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a regular gradient g and ΔH ∈ Sym_3(ℚ), the obstruction O_g(ΔH) (built from the off-diagonal entries of ΔH minus its diagonal-derived gauge correction) vanishes exactly when ΔH lies in the image of the gauge generator G_g(a)=ga^T+ag^T, verified by an independent rank test rank[basis]=rank[basis∪{ΔH}]; the easy direction of the RoleChSpec gauge-obstruction theorem (O=0 ⟹ RoleChSpec agrees) holds with zero counterexamples across six regular gradients and multiple structured Hessian families.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gauge-image lemma", "gauge invariance CL-G3"],
+        "proposed_nomenclature": [
+          {"internal": "gauge-image lemma", "standard": "characterization of the image of a bilinear symmetrization map ga^T+ag^T as the kernel of an explicit obstruction functional", "relationship": "novel", "nearest_neighbor": "kernel/image characterization of a linear map between symmetric-matrix spaces", "confidence": "low", "basis": "GAUGE_INVARIANCE_REPORT.md CL-G1/CL-G3"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/GAUGE_INVARIANCE_REPORT.md"],
+        "subject_tags": ["linear-algebra", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/GAUGE_NORMAL_FORM_PROOF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For regular g (g1g2g3≠0), every H ∈ Sym_3(ℚ) has a unique gauge-normal representative H_perp = H − G_g(a) with a_i = H_ii/(2g_i) whose diagonal vanishes and whose off-diagonal entries equal the obstruction coordinates O_ij = H_ij − g_i H_jj/(2g_j) − g_j H_ii/(2g_i); the image of the gauge generator G_g has rank 3, the obstruction map's Jacobian has rank 3 and its kernel equals Im(G_g), giving Sym_3(ℚ)/Im(G_g) ≅ ℚ³ via [H] ↦ O_g(H).",
+        "significance": "substantive",
+        "duplicate_of": "the gauge-normal-form theorem also recorded from DBP STANDING RESULTS.md Part I.3, here with a full symbolic proof",
+        "supersedes": null,
+        "internal_terms": ["gauge-normal form theorem", "Lemma H1"],
+        "proposed_nomenclature": [
+          {"internal": "gauge-normal form uniqueness (Lemma H1)", "standard": "unique slice/normal-form theorem for a free/rank-3 group action on a 6-dimensional space of symmetric 3×3 matrices", "relationship": "variant-of", "nearest_neighbor": "slice theorems for linear group actions", "confidence": "medium", "basis": "GAUGE_NORMAL_FORM_PROOF.md, full proof"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/GAUGE_NORMAL_FORM_PROOF.md"],
+        "subject_tags": ["linear-algebra", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/INJECTIVITY_IDEAL_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The six r=1 channel-vector components of RoleChSpec are linear forms in the obstruction coordinates O=(O12,O13,O23) with a rank-3 coefficient matrix; hence RoleChSpec_g(H_perp(O)) = RoleChSpec_g(H_perp(O')) implies O=O' by explicit linear inversion via an invertible 3×3 minor, giving a constructive injectivity proof that does not require a Gröbner-basis elimination computation, valid on the entire regular ℚ-locus.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["injectivity lemma H4", "linear recovery of O"],
+        "proposed_nomenclature": [
+          {"internal": "linear-recovery injectivity proof (Lemma H4)", "standard": "injectivity of a linear map established via an invertible minor rather than an ideal-membership/Gröbner-basis computation", "relationship": "novel", "nearest_neighbor": "standard linear-algebra rank/injectivity arguments, contrasted with elimination-ideal methods", "confidence": "medium", "basis": "INJECTIVITY_IDEAL_REPORT.md"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/INJECTIVITY_IDEAL_REPORT.md"],
+        "subject_tags": ["linear-algebra", "invariant-theory"],
+        "branch_point": {
+          "context": "how to prove injectivity of RoleChSpec in the obstruction coordinates O",
+          "taken": "explicit linear recovery via an invertible 3x3 minor of the six r=1 channel forms (simpler, exact)",
+          "untaken": "the originally planned Gröbner-basis/elimination approach building the equality ideal I_equal and testing radical equality against I_diag",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/MUTATION_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Ten deliberately incorrect variants of the gauge-normal-form and injectivity engine (sign errors, omitted diagonal subtraction, unsaturated nonzero claims, dropped output role, hash-based equality, float-tolerance equality, dropped exceptional stratum, cached labels, and a one-direction-only proof) are each individually detected as failing by the corresponding correctness check, certifying that the proof checks are non-tautological.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["mutation testing of the gauge-normal-form proof"],
+        "proposed_nomenclature": [
+          {"internal": "mutation testing of an exact symbolic proof", "standard": "mutation testing applied to formally-checked mathematical derivations as a soundness check on the verification harness", "relationship": "variant-of", "nearest_neighbor": "mutation testing in software verification", "confidence": "medium", "basis": "MUTATION_REPORT.md"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/MUTATION_REPORT.md"],
+        "subject_tags": ["proof-verification"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/RAW_CHART_ROLECHSPEC_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The gauge-normal obstruction coordinates O_ij involve a factor 1/(2g_ig_j) and are therefore undefined in characteristic 2; the raw chart-level RoleChSpec, obtained by applying the same channel engine directly to the full Hessian H rather than to H_perp, has denominators that are pure powers of the chart pivot g_k with no factor of 2, hence is defined in characteristic 2 and equals the gauge-normal RoleChSpec over any field of characteristic ≠ 2.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["raw chart-level RoleChSpec", "characteristic-free extension"],
+        "proposed_nomenclature": [
+          {"internal": "raw chart-level RoleChSpec", "standard": "characteristic-free (integral) redefinition of an invariant originally defined only after inverting 2", "relationship": "novel", "nearest_neighbor": "integral models / good-reduction extensions of invariants defined generically", "confidence": "low", "basis": "RAW_CHART_ROLECHSPEC_REPORT.md §1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/RAW_CHART_ROLECHSPEC_REPORT.md"],
+        "subject_tags": ["characteristic-p", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "In characteristic 2 the rank-one gradient-squared matrix g g^T is invisible to the raw RoleChSpec yet lies outside the diagonal-blind characteristic-2 gauge image, so it is a 'phantom' gauge direction; the naive 4-dimensional characteristic-2 quotient {H11,H22,H33,ell} is NOT faithful (1-dimensional blind spot spanned by g g^T), while the corrected quotient Sym_3/(Im G_g ⊕ ⟨g g^T⟩) is 3-dimensional and faithful in every characteristic, resolving an item left open in a prior characteristic-boundary report.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the open char-2 faithfulness question flagged in the prior characteristic-boundary report (CL-H9)",
+        "internal_terms": ["phantom gauge g g^T", "characteristic-2 faithfulness resolution"],
+        "proposed_nomenclature": [
+          {"internal": "phantom gauge direction in characteristic 2", "standard": "extra invariance direction appearing only in positive characteristic because a generator of the generic gauge group degenerates (1/2 becomes undefined) while its image persists as an invariance", "relationship": "novel", "nearest_neighbor": "characteristic-p degeneration phenomena for group actions defined generically over ℚ", "confidence": "low", "basis": "RAW_CHART_ROLECHSPEC_REPORT.md §3–4"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/RAW_CHART_ROLECHSPEC_REPORT.md"],
+        "subject_tags": ["characteristic-p", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/SELF_GLUE_STRESS_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On 25 structured adversarial jets drawn from separable surfaces F=D^m+D^kS+P^p−3 at exact rational points, gauge-positive controls preserved RoleChSpec and obstruction mutations always changed it, so no self-glue-derived jet produced a counterexample to the RoleChSpec gauge-obstruction theorem within this structured family.",
+        "significance": "minor",
+        "duplicate_of": "corroborates FAITHFULNESS_SEARCH_REPORT.md's finding on a structured adversarial family rather than random sweeps",
+        "supersedes": null,
+        "internal_terms": ["self-glue structured stage"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/SELF_GLUE_STRESS_REPORT.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/SYMBOLIC_ROLECHSPEC_FORMULAS.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "RoleChSpec depends on the Hessian H only through the gauge-normal carrier O (RoleChSpec_g(H_perp+G_g(b))=RoleChSpec_g(H_perp) for all b), and admits closed-form expressions: q_chart=(g1²+g2²+g3²)/g_k² per role; the interaction channel κ_int vanishes identically for every graph chart; the r=2 pure-self channel is quadratic in O (e.g. κ̂_{0,2}=4g1g2·O13O23/g3⁴ for the Product role) while the r=1 channels are linear in O.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma H2", "Lemma H3", "closed RoleChSpec formulas"],
+        "proposed_nomenclature": [
+          {"internal": "closed-form RoleChSpec channel formulas (Lemmas H2/H3)", "standard": "explicit rational parametrization of a curvature-channel invariant in terms of the gauge-slice coordinates of a quotient space", "relationship": "novel", "nearest_neighbor": null, "confidence": "low", "basis": "SYMBOLIC_ROLECHSPEC_FORMULAS.md"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/SYMBOLIC_ROLECHSPEC_FORMULAS.md"],
+        "subject_tags": ["differential-geometry", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Because the gauge-normal Hessian is linear and homogeneous in O, the r=2 channel density (a determinant, quadratic in H_chart) is even in O (blind to O ↦ −O) while the r=1 channel density (linear in H_chart) is odd, so the r=1 channels are exactly the sign-resolving component that makes the full RoleChSpec fingerprint injective.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["parity of channel degree in O", "sign resolution"],
+        "proposed_nomenclature": [
+          {"internal": "even/odd degree-in-O parity of channel densities", "standard": "parity of a polynomial invariant under a sign-flip of its argument determining which invariant grade resolves the sign ambiguity", "relationship": "novel", "nearest_neighbor": "even/odd decomposition of polynomial invariants under a ℤ/2 action", "confidence": "low", "basis": "SYMBOLIC_ROLECHSPEC_FORMULAS.md, 'Parity — why r=1 is the key'"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/symbolic_rolechspec/SYMBOLIC_ROLECHSPEC_FORMULAS.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CENSUS.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the cubic surface F = x1^3 + x1x2 + x3^2 − 3, exact monodromy of the x1-role solve was computed by explicit continuation: three finite branch permutations of cycle type (2,1) generate a group whose large-loop product equals the Hurwitz product exactly, with contractible-loop and non-enclosing-loop identities both confirmed and all 14 certificate checks passing (0 uncertified/mismatch verdicts), while a curvature channel_vector was found unavailable (algebraic, not exact-ℚ) at each branch coalescence point.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["cubic role-branch census", "Hurwitz factorization certificate"],
+        "proposed_nomenclature": [
+          {"internal": "branch/monodromy census with Hurwitz certificate", "standard": "explicit Hurwitz-system verification of branch monodromy via loop continuation for a polynomial cover", "relationship": "special-case-of", "nearest_neighbor": "classical Hurwitz existence/monodromy theory for branched covers", "confidence": "medium", "basis": "CENSUS.md"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CENSUS.md"],
+        "subject_tags": ["monodromy", "algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/three_channel_kg/FIXTURES.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A frozen fixture family of thirteen exact-ℚ (surface, point) triples pins the three-channel curvature decomposition K_G = κ_c + κ_s + κ_int at n=3, including a keystone surface F8=x1²+x1x2+x3²−3 at (1,1,1) with K_G=−3/49=κ_c+κ_s+κ_int=(−1/49)+(1/49)+(−3/49) (a sign-collapse case where the pure channels cancel and the surviving curvature is entirely interaction curvature), both-sign witnesses for κ_int (F10: −1/9, F11: +2/9), and a frame-relativity fixture (F12) under an explicit SO(3) rotation and a signed-permutation showing the channel triple is frame-relative while K_G is invariant under both.",
+        "significance": "substantive",
+        "duplicate_of": "the same keystone identity κ_c+κ_s+κ_int=K_G=−3/49 is recorded independently in DBP_RnD_Directions_Exact_Role_Channel_Geometry.md's executive assessment",
+        "supersedes": null,
+        "internal_terms": ["three-channel curvature decomposition", "keystone F8", "frame-relativity fixture F12"],
+        "proposed_nomenclature": [
+          {"internal": "three-channel curvature decomposition K_G=κ_c+κ_s+κ_int", "standard": "additive decomposition of Gaussian curvature of an implicit surface into coupling, self, and interaction components via a bordered-Hessian/shape-operator split", "relationship": "novel", "nearest_neighbor": "classical bordered-Hessian formula for Gaussian curvature of an implicit surface, refined into a 3-term decomposition", "confidence": "medium", "basis": "FIXTURES.md fixture table"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/FIXTURES.md", "cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/three_channel_kg/SCHEMA.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Each evaluated three-channel curvature record is graded by five simultaneous exact-ℚ closure identities: agreement with the expected (K_G,κ_c,κ_s,κ_int) tuple; K_G = Σ channels; K_G equals an independent total referee −det(H_b)/q² (√q-free); the channel triple equals an independently-derived split shape-operator decomposition (Path B′, code-disjoint from the monomial channel read-off); and det(H_b) = Δ_c+Δ_s+Δ_m, with no tolerance permitted (a near-miss is a hard fail).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["per-row closure identities", "referee separation Path A/B/B'/C"],
+        "proposed_nomenclature": [
+          {"internal": "referee-separated closure identities for three-channel curvature", "standard": "cross-validation of a computed decomposition against an independently-derived total and an independently-derived channel decomposition, both exact", "relationship": "novel", "nearest_neighbor": null, "confidence": "low", "basis": "SCHEMA.md"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/SCHEMA.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The identity det(H_b) = Δ_c+Δ_s+Δ_m ⟹ K_G = κ_c+κ_s+κ_int is established as a symbolic polynomial identity over ℚ[g,H] (the cofactor-expanded det(H_b) minus the partition sum is the zero polynomial, with pairwise-disjoint monomial supports whose union equals the determinant's support), so the three-channel decomposition of Gaussian curvature is exhaustive and disjoint for all regular rational (g,H) at n=3, not merely on the tested finite family.",
+        "significance": "substantive",
+        "duplicate_of": "the fixture-level instance of this identity in FIXTURES.md",
+        "supersedes": null,
+        "internal_terms": ["CL-c1 universal partition identity"],
+        "proposed_nomenclature": [
+          {"internal": "universal partition identity det(H_b)=Δc+Δs+Δm", "standard": "exact polynomial identity decomposing a bordered-Hessian determinant into three disjoint monomial-support summands corresponding to coupling/self/interaction curvature", "relationship": "novel", "nearest_neighbor": null, "confidence": "low", "basis": "CLAIM_LEDGER.md Stage A close, CL-c1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md"],
+        "subject_tags": ["differential-geometry", "algebra"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "No non-negative scalar function of (g,H) can represent the signed Gaussian curvature K_G, established as a logic-forced impossibility from an exact both-sign witness (K_G(F8)=−3/49<0, K_G(F6)=+1>0); the summation map Σ:ℚ³→ℚ on the channel triple has rank 1 and 2-dimensional kernel spanned by (1,−1,0),(1,0,−1); on the frozen fixture family the channel tuple is non-collapsible, witnessing both signs of κ_int (F10: −1/9, F11: +2/9).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CL-c3 non-negativity impossibility", "CL-c3c-i kernel of Sigma", "CL-c6 non-collapsibility"],
+        "proposed_nomenclature": [
+          {"internal": "non-negativity impossibility for signed K_G", "standard": "impossibility theorem: no non-negative scalar function can represent a signed quantity, proved by an explicit finite both-sign witness", "relationship": "novel", "nearest_neighbor": "elementary existence/impossibility proofs via explicit counterexample", "confidence": "medium", "basis": "CLAIM_LEDGER.md Stage B close"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Under the single-edge gauge shear H → H + t(g e_i^T + e_i g^T) (gradient g unchanged), the tangent shape operator PHP is exactly fixed as a symbolic identity over ℚ[g,H,t] because the tangent projector P=I−gg^T/q annihilates g; consequently every σ_r invariant is preserved and the channel displacement δC lies in ker Σ, with the explicit single-edge law δκ_c(t·e_i) = 4t·(g1g2g3)·H_jk/q² verified symbolically, and at the keystone the e1/e2 edges pin κ_c exactly while the e3 edge moves it by 6t/49.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CL-c4 gauge / single-edge law"],
+        "proposed_nomenclature": [
+          {"internal": "single-edge gauge invariance law for the tangent shape operator", "standard": "invariance of a projected (tangential) quadratic form under a shear by a vector orthogonal to the projection kernel", "relationship": "novel", "nearest_neighbor": "invariance of projected bilinear forms under shears annihilated by the projector, related to normal/tangential decomposition in surface theory", "confidence": "medium", "basis": "CLAIM_LEDGER.md Stage C close"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md"],
+        "subject_tags": ["differential-geometry", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Under the frame rotation g'=R^Tg, H'=R^THR for R∈SO(3), the individual curvature channels (κ_c,κ_s,κ_int) move to different exact-ℚ values while the total K_G=σ_2 stays invariant (frame-relativity, R2); under a signed axis permutation the channel triple is exactly fixed. Completeness of the {σ_r} scalar spectrum as a full invariant set (CL-c3c-ii) remains explicitly open.",
+        "significance": "minor",
+        "duplicate_of": "the F12 fixture data already recorded from FIXTURES.md",
+        "supersedes": null,
+        "internal_terms": ["CL-c7 frame honesty"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": true
+      },
+      {
+        "claim": "The parity contrast σ_2=K_G=−3/49∈ℚ (even order, rational) versus σ_1∈ℚ(√14) with σ_1²=72/343 (odd order, irrational quadratic-surd) is verified exactly at the n=3 keystone via four independent computational paths, confirming the even/odd rationality parity law at n=3; extension to n≥4 is explicitly left open.",
+        "significance": "minor",
+        "duplicate_of": "the general parity law already recorded from DBP STANDING RESULTS.md Part VIII",
+        "supersedes": null,
+        "internal_terms": ["CL-c5 parity / sigma2 exactness"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/campaign_outputs/three_channel_kg/CLAIM_LEDGER.md"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "This document restates, as a research-prioritization brief, the settled dimension threshold (full σ_r spectrum resolves shape iff n≤4), the settled carrier theorem Im(L)≅M^(n-2,2), and the settled order-r depth theorem κ_{r;r,0}≅S^(n-r,r), citing the standing-results dashboard as the source of truth and identifying the mixed-bidegree grid, role-singularity classification, channel-topology classification, and the n=3 DBP metric lift (via candidate D) as the live open interiors.",
+        "significance": "minor",
+        "duplicate_of": "carrier theorem and dimension threshold in DBP STANDING RESULTS.md; Candidate D metric in LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md",
+        "supersedes": "supersedes the prioritization ordering of the earlier DBP_RnD_Directions_Exact_Role_Channel_Geometry.md brief (broad scalar-blindness thesis retired in favor of the precise dimension threshold; same-S3 question and symmetric-wreath claim marked closed/corrected)",
+        "internal_terms": ["updated R&D directions"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md"],
+        "subject_tags": ["representation-theory", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The n=3 coupling channel Δ_c(ν)=ν^T(2I−J)ν (ν=(g1H23,g2H13,g3H12)) is identified as a signed isotypic moment: eigenvalues of (2I−J) are +2 on the 2-dimensional standard S3-representation and −1 on the trivial representation, so Δ_c = 2‖π_std ν‖² − ‖π_triv ν‖², matching the keystone instance Δ_c=4; this identifies the n=3 transport law as the base case of a general-n isotypic-moment family whose n≥5 sibling is m2_shape.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["I.3a signed isotypic moment", "Delta_c isotypic form"],
+        "proposed_nomenclature": [
+          {"internal": "coupling channel as a signed isotypic moment", "standard": "quadratic form diagonalized on the isotypic (irreducible) components of a permutation representation, expressed as a signed sum of squared isotypic-projection norms", "relationship": "special-case-of", "nearest_neighbor": "isotypic decomposition of quadratic forms invariant under a finite group action", "confidence": "medium", "basis": "DBP_STANDING_RESULTS_v1.1.md Part I.3a"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+        "subject_tags": ["representation-theory", "quadratic-forms"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For general n, the coupling channel Δ_c^(n)(h) = q·Σ_e h_e² − |H_c·g|² decomposes via a triangle decomposition as a T_S-weighted sum of n=3 keystone isotypic forms over all vertex-triangles, with master identity Q_ν = Σ_{|S|=3} T_S·(2I−J)_S; its shadow (a coarse invariant obtained by averaging) equals s(g)·[(n−2)I − A_1(Johnson scheme J(n,2))], expressing the general-n channel's invariant content via the adjacency operator of the Johnson association scheme with one g-dependent scalar coefficient, and disproving a fixed-g three-moment expansion of Δ_c for n≥4.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["I.3b triangle decomposition", "shadow law", "Johnson operator"],
+        "proposed_nomenclature": [
+          {"internal": "triangle decomposition + shadow law", "standard": "decomposition of a coupling quadratic form as a weighted sum over 3-element vertex subsets, with a coarse average governed by the adjacency matrix of the Johnson scheme J(n,2)", "relationship": "special-case-of", "nearest_neighbor": "classical Johnson/Delsarte association-scheme algebra (Johnson graph adjacency A1)", "confidence": "medium", "basis": "DBP_STANDING_RESULTS_v1.1.md Part I.3b"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+        "subject_tags": ["representation-theory", "combinatorics", "association-schemes"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "An explicit n=5 witness exhibits two Hessians H1, H2=R^TH1R (R a Cayley-transform rotation fixing g, built from u,v⊥g) with identical full σ_r scalar spectrum at every order (bordered sums (244,−2620,−7912,−1384) matching via two independent routes) yet differing shape-component data in all 10 coordinates, separated by the degree-2 invariant m2_shape=‖π_shape(O)‖² (68/3 vs 19914692/1366875), constructively realizing the dimension threshold's prediction that scalars alone cannot resolve shape at n≥5.",
+        "significance": "substantive",
+        "duplicate_of": "constructively realizes the dimension threshold theorem already recorded from DBP STANDING RESULTS.md Part III",
+        "supersedes": null,
+        "internal_terms": ["n=5 explicit witness", "g-stabilizing rational conjugation"],
+        "proposed_nomenclature": [
+          {"internal": "n=5 scalar-blind shape-separating witness via Cayley conjugation", "standard": "explicit two-state counterexample construction using an orthogonal conjugation (Cayley transform) that fixes all invariant scalars but moves a shape/tensor invariant", "relationship": "novel", "nearest_neighbor": "isospectral-but-non-isometric constructions in spectral geometry", "confidence": "low", "basis": "DBP_STANDING_RESULTS_v1.1.md Part III, n=5 witness"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+        "subject_tags": ["invariant-theory", "linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The elliptic-curve total-curvature constant admits a minimal Weierstrass model Y²=X³−X²+X−1 with minimal discriminant Δ_min=−2^8, c4=−32, j=128 exactly, minimality proven by a 2^12-divisibility obstruction; the quartic invariants I=−2, J=20 reproduce j=128 under both the quartic and minimal-Weierstrass conventions, and the closed form is re-verified to 6×10^-61 against the independently-computed 60-digit constant.",
+        "significance": "minor",
+        "duplicate_of": "extends the j=128 non-CM period claim already recorded from DBP STANDING RESULTS.md Part V.1",
+        "supersedes": null,
+        "internal_terms": ["V.1a minimal Weierstrass model addendum"],
+        "proposed_nomenclature": [
+          {"internal": "minimal Weierstrass model of the j=128 curve", "standard": "minimal discriminant/Weierstrass model computation for an elliptic curve of given j-invariant", "relationship": "identical-to", "nearest_neighbor": "classical minimal Weierstrass model theory (Tate's algorithm)", "confidence": "high", "basis": "DBP_STANDING_RESULTS_v1.1.md Part V.1a"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+        "subject_tags": ["arithmetic-geometry", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "An independent in-container rederivation of the self-glue monodromy wreath law, performed without access to the original paper's derivation, re-proves containment Mon(product) ⊆ C_mP≀C_mP for all (m_D,m_P) via Kummer ratio-of-continuations, re-proves the gcd containment Mon ⊆ C_d≀S_{m/d} via a substitution x^m+sx^k−c=g(x^d), and identifies the fullness mechanism as an omega-signature condition (one ζ_mP-rotation per block detected via ∂A/∂S2=0), all instances hitting the proven bounds exactly to gates ≤1.3e-15.",
+        "significance": "minor",
+        "duplicate_of": "independently re-derives the wreath law already recorded from DBP STANDING RESULTS.md Part V.4",
+        "supersedes": null,
+        "internal_terms": ["V.4a independent rederivation"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+        "subject_tags": ["monodromy", "group-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The degree-spectrum identity (eqs 2/3 of the source paper on self-glue monodromy) is upgraded from a symbolic result verified only for m_D≤5 to a proof for ALL m_D, via the resultant identity Res(Z²−A,g)=g(√A)g(−√A); a general (m_D,m_P) proof route via a product formula over seam roots is identified with one leading-coefficient check left open, which would upgrade the recovery-asymmetry law (m_D/m_P)^n to fully proven.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "the m_D≤5-restricted symbolic version of the degree-spectrum eqs (2)/(3)",
+        "internal_terms": ["V.4b degree/closed-form layer"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+        "subject_tags": ["monodromy", "algebra"],
+        "branch_point": null,
+        "orphan": true
+      },
+      {
+        "claim": "All prior core theorems of DBP STANDING RESULTS.md (Parts I, II, III core, IV, V.1-V.4, VII, VIII: the carrier theorem, loss/shape theorem, gauge-normal form, resolvent-quotient result, depth theorem, non-CM period, wreath law, dimension threshold, parity law) are carried forward unchanged in this v1.1 canonical version.",
+        "significance": "trivial",
+        "duplicate_of": "all corresponding claims already recorded from DBP STANDING RESULTS.md",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md", "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"],
+        "subject_tags": ["representation-theory", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This running calculation log (CALC-01 through at least CALC-15, of 1065 lines total) is the primary derivation diary for the carrier theorem Im(L)≅M^(n-2,2) (proved at CALC-14 as a corollary of a ker-L gauge argument and a Sym²(std) character computation) and the loss/shape law (loss=S^(n-2,2), confirmed computationally at n=4,5,6,7,8 before its general proof), including the intermediate steps: an n=4 twelve-component S4-module decomposition (CALC-03/04), a faithfulness clinch showing the pair-resolved carrier (A) is rank-6-faithful while any per-chart-scalar carrier (C) is rank-4 and faithful nowhere (CALC-06), the identification of the n=4 shape-quotient kernel with V4=ker(S4→Sym(3 partitions)) and its non-independence from the role S3 (CALC-10), and the derived-series solvability wall S5 stalling at A5 (CALC-11) coinciding structurally with the same V4.",
+        "significance": "substantive",
+        "duplicate_of": "the carrier theorem, loss/shape law, resolvent-quotient result, and solvability wall already recorded as canonical claims from DBP STANDING RESULTS.md Parts I and VII (this file is their source derivation diary, explicitly superseded as the canonical state record by that dashboard)",
+        "supersedes": null,
+        "internal_terms": ["CALC-01 through CALC-15", "role-pair proof derivation log"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md"],
+        "subject_tags": ["representation-theory", "symmetric-group"],
+        "branch_point": {
+          "context": "which reading of the n=4 to n=5 structural transition in the role-count carrier is the correct organizing principle",
+          "taken": "measure the transition directly on the framework's own derived series and representation-theoretic kernel (V4 as ker(S4→S3), loss module quotient-to-faithful at n=5), treating any named classical theorem as a navigation target to be independently reproduced rather than an authority",
+          "untaken": "citing the classical Abel-Ruffini solvable/non-solvable boundary as the explanation for the n=4/n=5 wall, which the log documents as structurally blind to the n=3-to-4 transition (none-to-quotient shape) since that transition lies entirely inside the solvable region (S3, S4 both solvable)",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/scripts/dual_constant_comp.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A standalone high-precision (65-digit mpmath) computation evaluates the dual third-kind-period constant −2^{7/4}[(3−2√2)·Re(Π(n;k²)) − (2−2√2)·K(k²)] at k²=(2+√2)/4, n=(4+3√2)/8, taking the real part of mpmath's Cauchy-principal-value branch of the elliptic integral of the third kind for characteristic n>1.",
+        "significance": "minor",
+        "duplicate_of": "an unverified precursor of the same dual-constant computation later certified with exact symbolic gates in stage3_report_v2.json / stage3_report_corrected.json",
+        "supersedes": null,
+        "internal_terms": ["dual constant computation"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/scripts/dual_constant_comp.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/scripts/stage3_report_corrected.json",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This corrected certification report re-establishes the same dual third-kind-period identities as stage3_report_v2.json (bare/weighted residue = 4 via squared-identity plus explicit sign gate rather than a minimal-polynomial gate, branch offsets 4πi/8πi, Legendre j=10976 and Φ_2(128,10976)=0 isogeny, dual CPV constant pinned to 220 digits, and independent period controls ω1=2^{7/4}K(k_primary²)), using the corrected regular-interchange formula PV Π(n>1,m)=K(m)−Π(m/n,m) in place of a naive out-of-domain ellippi(n>1,m) evaluation.",
+        "significance": "minor",
+        "duplicate_of": "the same exact identities already recorded from stage3_report_v2.json (this is an alternative-method re-certification of the same mathematical content)",
+        "supersedes": null,
+        "internal_terms": ["stage 3 corrected report"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/scripts/stage3_report_corrected.json", "cella:archive/Reference_Material/scripts/stage_3_certification_script_corrected.py"],
+        "subject_tags": ["elliptic-integrals", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The correct treatment of the Cauchy principal value of the elliptic integral of the third kind Π(n,m) for characteristic n>1 requires the regular-interchange identity PV Π(n,m) = K(m) − Π(m/n, m) with m/n<1 kept in the convergent regime, rather than directly evaluating a naive out-of-domain ellippi(n>1,m) call, which was identified and corrected as a methodological defect in the exact-gate pipeline.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "a naive direct-evaluation route for Π(n>1,m) used in an earlier draft of the certification pipeline",
+        "internal_terms": ["regular-interchange CPV formula for Pi(n>1,m)"],
+        "proposed_nomenclature": [
+          {"internal": "regular-interchange CPV identity for Π(n>1,m)", "standard": "classical reciprocal-modulus/characteristic transformation formula for the Cauchy principal value of the complete elliptic integral of the third kind when the characteristic exceeds 1", "relationship": "identical-to", "nearest_neighbor": "classical elliptic-integral transformation formulas (Byrd & Friedman-type reduction of Π(n>1,m))", "confidence": "high", "basis": "stage_3_certification_script_corrected.py docstring and G4 gate"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/scripts/stage3_report_corrected.json", "cella:archive/Reference_Material/scripts/stage_3_certification_script_corrected.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": {
+          "context": "how to numerically/exactly certify the Cauchy principal value of Π(n,m) for characteristic n>1",
+          "taken": "use the regular-interchange identity K(m)−Π(m/n,m) with m/n<1, cross-checked against an independent contour-integration route",
+          "untaken": "direct naive evaluation of ellippi(n>1,m), rejected as producing an incorrect/ambiguous branch value",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/scripts/stage_3_certification_script_corrected.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This is the re-runnable exact/high-precision certification script generating stage3_report_corrected.json; it is a sign-gate-based alternative to stage_3_certification_script_v2.py's minimal-polynomial-based residue gate, both certifying the same underlying dual third-kind period identities.",
+        "significance": "minor",
+        "duplicate_of": "the claims already recorded from stage3_report_corrected.json (this script is their generating artifact)",
+        "supersedes": null,
+        "internal_terms": ["stage 3 certification script corrected"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/scripts/stage_3_certification_script_corrected.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

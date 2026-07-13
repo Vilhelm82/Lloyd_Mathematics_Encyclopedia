@@ -1,0 +1,516 @@
+[
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A three-component relational system (D,S,P) is modeled by a coupling operation D⊕S=P satisfying five formal properties: bilinearity (linearity of each map for the other component fixed), well-posedness (a domain-specific injectivity condition), completeness (any two components determine the third up to equivalence class under well-posedness), invariant preservation (quantities computable from the whole relation independent of which component is solved for), and coupling dependence (the third component cannot be constructed from either of the other two alone).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Directive-Substrate-Product (DBP) triple", "coupling operation"],
+        "proposed_nomenclature": [
+          {"internal": "Directive-Substrate-Product (DBP) triple / coupling operation", "standard": "an implicit bilinear (or nonlinear) relation on three variables with a distinguished input/input/output role labeling, together with its formal solvability axioms", "relationship": "novel", "nearest_neighbor": "bilinear pairing / implicit function theorem with a fixed distinguished output", "confidence": "high", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf, Section 4.4 (five coupling properties)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf"],
+        "subject_tags": ["dbp-framework", "differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a physical invariant φ evaluated from each of the three inverse-transposition (solve-for-Product / solve-for-Substrate / solve-for-Directive) branches of a coupling relation, requiring the three evaluations to agree (invariant closure) is a consistency criterion on measured data, and the pattern, magnitude, and transposition location of any disagreement classifies the type and severity of the inconsistency.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["invariant closure evaluation"],
+        "proposed_nomenclature": [
+          {"internal": "invariant closure evaluation", "standard": "cross-branch consistency check of an implicit relation's inverse-function branches against a distinguished set of conserved quantities", "relationship": "novel", "nearest_neighbor": "residual/consistency check across solved branches of an implicit equation", "confidence": "low", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf, Section 4.8"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf"],
+        "subject_tags": ["dbp-framework"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A two-channel coupling kernel K=(K_spec, K_hol, κ) decomposes analysis of a coupling relation into a spectral channel K_spec (the linearization of the coupling viewed as a linear map, via eigen/singular-value/Fourier data) and a holonomy channel K_hol (the residue accumulated by cycling once through all three inverse-transposition maps Directive→Substrate→Product→Directive), with the nonlinearity parameter κ (the norm of the deviation of the coupling from its best local linear approximation) determining automatically whether K_spec or K_hol dominates the analysis; in a linear, healthy system the cycle returns exactly to its starting value (K_hol=0).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["two-channel coupling kernel", "holonomy channel K_hol", "nonlinearity parameter κ"],
+        "proposed_nomenclature": [
+          {"internal": "holonomy channel K_hol", "standard": "the residue of a discrete cyclic composition of three local inverse-function transports of an implicit relation", "relationship": "novel", "nearest_neighbor": "holonomy of a discrete connection around a loop (used by analogy, not as a formal fiber-bundle holonomy)", "confidence": "low", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf, Section 4.9"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf"],
+        "subject_tags": ["dbp-framework"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a constraint surface F(D,S,P)=0 in R^3, the Gaussian curvature at a regular point is K_G = det(BH)/|∇F|^4 where BH is the 4×4 bordered Hessian of F, and K_G is invariant under any reparameterisation, rescaling, or choice of units of the three variables, by Gauss's Theorema Egregium.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Gaussian curvature diagnostic K_G", "bordered Hessian"],
+        "proposed_nomenclature": [
+          {"internal": "K_G (bordered-Hessian curvature of a constraint surface)", "standard": "Gaussian curvature of an implicitly-defined hypersurface via the bordered-Hessian (Gauss–Kronecker) formula", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf, Section 4.2.2 (matches the standard implicit-surface Gaussian-curvature formula)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The mean curvature H of a constraint surface and an isotropy ratio R = 1 - min(n_i^2)/max(n_i^2) of the unit normal n = ∇F/|∇F| are computed from the surface's first and second derivatives to determine which, if any, of the three coupling variables enters the relation linearly at the operating point.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["isotropy ratio R"],
+        "proposed_nomenclature": [
+          {"internal": "isotropy ratio R", "standard": "a normal-vector anisotropy scalar built from the extremal squared components of the unit normal to a constraint surface", "relationship": "novel", "nearest_neighbor": "principal-direction anisotropy measures of a surface normal", "confidence": "low", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf, Section 4.2.4"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Recursively reapplying the K_G diagnostic to its own output triple (K_G, an operating-point parameter, and a profile characteristic) produces a sequence that converges within a finite number of iterations, because each recursive level strictly reduces the dimensionality of the diagnostic object — from a two-dimensional surface field, to a one-dimensional profile, to a single number, to a fixed constant — yielding a closure tuple (K_G^0, K_G^1, n*, K_G∞).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["recursive self-audit", "closure tuple"],
+        "proposed_nomenclature": [
+          {"internal": "recursive self-audit / closure tuple", "standard": "an iterated meta-application of a curvature diagnostic to its own output data, terminating by a dimension-reduction (cascade) argument", "relationship": "novel", "nearest_neighbor": "fixed-point iteration with a monotone-dimension termination argument", "confidence": "low", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf, Section 4.3"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Testing all six permutations of three measured quantities as (Directive, Substrate, Product) roles, computing the coupling kernel and closure tuple for each, and recording which assignments are degenerate (non-invertible transpositions) identifies the role assignment producing the most stable and geometrically informative diagnostic, and identifies operating configurations at which the diagnostic's geometric content vanishes.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["systematic configuration validation ('centrifuge')"],
+        "proposed_nomenclature": [
+          {"internal": "centrifuge validation", "standard": "exhaustive search over the S3 role-permutation group of a three-variable relation to find the best-conditioned inverse-function assignment", "relationship": "novel", "nearest_neighbor": "exhaustive model/basis selection over a finite symmetry group", "confidence": "low", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf, Section 4.4"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Two constraint-surface geometries are classified as geometrically identical, parametrically different, or structurally different by normalizing their K_G profiles, applying an optimal monotonic reparameterisation obtained by quantile matching, and thresholding the post-harmonisation RMS residual; two profiles related by a monotonic reparameterisation are, by the elementary fact that monotone reparameterisation preserves a plane curve's shape, the same curve traced at a different rate.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["cross-domain equivalence detection"],
+        "proposed_nomenclature": [
+          {"internal": "cross-domain equivalence detection", "standard": "curve-shape comparison via quantile-matching reparameterisation and residual thresholding", "relationship": "novel", "nearest_neighbor": "monotone-reparameterisation invariance of a plane curve (classical fact, correctly applied)", "confidence": "low", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf, Section 4.5"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the symmetric Mach–Zehnder interferometer constraint F(r,θ,T)=T-4r(1-r)sin^2(θ/2)=0, the bordered-Hessian Gaussian curvature K_G vanishes exactly at the design splitting ratio r=1/2 (where the gradient component ∂F/∂r vanishes and the constraint surface becomes locally cylindrical in the r-direction), and is nonzero with magnitude proportional to |r-1/2|^2 for r≠1/2.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["MZI constraint surface", "K_G"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Because the measured output power T enters the MZI constraint equation F(r,θ,T)=T-4r(1-r)sin^2(θ/2) linearly, every second partial derivative of F involving T vanishes identically (∂²F/∂T²=∂²F/∂T∂r=∂²F/∂T∂θ=0); since K_G is built entirely from second partial derivatives via the bordered Hessian, K_G is exactly invariant under perturbations of T, an exact structural consequence rather than an approximation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact invariance under output perturbation"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "K_G computed on the MZI constraint is invariant under all six permutations of the variable-role assignment among the coupling coefficient, differential phase, and cross-port power, citing a role-transposition invariance theorem established for the general three-variable coupling-relation framework.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["role transposition invariance"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/README.md",
+    "disposition": "excluded",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/patent_photonic_provisional_draft.docx",
+    "disposition": "reference-only",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/files.zip",
+    "disposition": "reference-only",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/Theorems and Papers Library/files/",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Active role transposition on a local three-variable relation F(D,S,P)=0 — re-solving for a different output variable and transporting the finite jet through the resulting inverse-function map — defines an exact birational representation of the symmetric group S3 on the finite-jet space localized at the role denominators, with generators satisfying s^2=t^2=(st)^3=e.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["active role transposition", "role-jet orbit calculus"],
+        "proposed_nomenclature": [
+          {"internal": "active role transposition / role-jet orbit calculus", "standard": "an S3 group action on the finite-jet space of an implicit three-variable relation, realized birationally by re-solving for each output and transporting jets through the induced inverse-function maps", "relationship": "novel", "nearest_neighbor": "group actions on jet bundles via coordinate change / monodromy-type actions on solution branches of a symmetric relation", "confidence": "medium", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf, Section 3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf"],
+        "subject_tags": ["dbp-framework", "differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A functional on the order-r jet space of a role-tagged relation is invariant under active role transposition exactly when it factors through the quotient of the jet space by the S3 active-role action (the Active Role-Jet Orbit Theorem); equivalently, the value of any such invariant at a point is a function of the active role-jet orbit of that point.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Active Role-Jet Orbit Theorem"],
+        "proposed_nomenclature": [
+          {"internal": "Active Role-Jet Orbit Theorem", "standard": "the standard orbit-invariant correspondence of classical invariant theory (a function is constant on orbits of a group action iff it factors through the orbit quotient), specialized to the S3 active-role action on finite jets", "relationship": "special-case-of", "nearest_neighbor": null, "confidence": "high", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf, Theorem 1 (Section 4)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf"],
+        "subject_tags": ["dbp-framework"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Gaussian curvature of a hypersurface relation admits an additive channel decomposition K_G = κ_c + κ_int + κ_s (pure-coupling, interaction, and pure-self terms) obtained from a channel-density polynomial built from the bordered determinant of tH_c+uH_s, where the Hessian H splits into off-diagonal (H_c) and diagonal (H_s) parts in a distinguished coordinate basis; a gauge or chart change may redistribute weight among the three channels within the affine plane Σκ=K_G but cannot change K_G itself.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["channel decomposition of Gaussian curvature", "channel-density polynomial"],
+        "proposed_nomenclature": [
+          {"internal": "channel decomposition of Gaussian curvature (κ_c, κ_int, κ_s)", "standard": "an additive decomposition of the second fundamental form's contribution to Gaussian/Gauss–Kronecker curvature into off-diagonal and diagonal Hessian-block terms", "relationship": "generalization-of", "nearest_neighbor": "the Gauss–Kronecker curvature formula for an implicit hypersurface", "confidence": "medium", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf, Section 6.2-6.3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For any local graph z=h(x,y) with α=h_x, β=h_y, L=h_xx, M=h_xy, N=h_yy, Q=1+α^2+β^2, the graph-channel formula gives κ_c=-M^2/Q^2, κ_s=LN/Q^2, κ_int≡0 identically, so K_G=(LN-M^2)/Q^2, recovering the classical Monge-patch Gaussian curvature formula; the interaction channel κ_int is nonzero only in non-graph (implicit) gauges.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["graph-channel formula"],
+        "proposed_nomenclature": [
+          {"internal": "graph-channel formula K_G=(LN-M^2)/Q^2", "standard": "Gaussian curvature of a Monge-patch surface z=h(x,y), K=(LN-M^2)/(1+h_x^2+h_y^2)^2", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf, Section 6.4 (matches the standard textbook Monge-patch curvature formula)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf"],
+        "subject_tags": ["differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The coupling-carrier map (A,B,C)↦(κ_c^(P),κ_c^(D),κ_c^(S)) built from the three output-role coupling channels has Jacobian determinant 8Λ_PΛ_DΛ_S/q_0^6, so it is a local diffeomorphism — and hence a complete order-2 invariant kernel separating active role orbits — exactly off the loci where a coupling numerator Λ_ρ vanishes.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling carrier", "faithfulness corollary"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf"],
+        "subject_tags": ["dbp-framework", "differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.tex",
+    "disposition": "reference-only",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.pdf",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a thermodynamic fundamental relation Φ(E^a), the Weinhold metric H_ab=∂²Φ/∂E^a∂E^b and the geometrothermodynamics (GTD) equilibrium metrics G^I,G^II,G^III (Legendre-invariant conformal rescalings ω·η·H of the Hessian, per the established geometrothermodynamics literature) are the classical constructions used as the comparison baseline.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Weinhold metric", "GTD equilibrium metric"],
+        "proposed_nomenclature": [
+          {"internal": "Weinhold / GTD equilibrium metric", "standard": "Weinhold metric (Weinhold 1975) and its Legendre-invariant geometrothermodynamics generalizations (Quevedo 2007, 2010)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf, Section 2.2 (transcribed from cited literature)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf"],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the Kerr black hole fundamental relation M(S,J)=sqrt(S/4π+πJ²/S), the Gaussian curvature of the conventional GTD-II metric is a rational function of (S,J) whose denominator factors exactly as S(48π^4J^4+24π^2J^2S^2-S^4)^2 — a double pole located exactly on the Davies (heat-capacity-divergence) locus M_SS=0 — and this denominator is not divisible by the extremal factor S^2-4π^2J^2, so the GTD-II curvature stays finite on the extremal (T=0) boundary.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["GTD-II curvature blindness to extremal boundary"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf"],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A parallel metric g^DBP=-h^{-1} is built as the negative-definite inverse of a channel-inverse tensor h=Σκ_{c,i}dE^i⊗dE^i assembled from the DBP output-role coupling curvatures, making g^DBP positive-definite and S3-symmetric by construction; on the Kerr surface its Gaussian curvature is finite (≈-0.043) on the Davies transition but diverges as an order-3 pole on the extremal boundary and an order-4 pole on the Schwarzschild (reflection-symmetry-fixed) boundary.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DBP channel-inverse metric g^DBP"],
+        "proposed_nomenclature": [
+          {"internal": "g^DBP channel-inverse metric", "standard": "a Hessian-derived Riemannian metric built from off-diagonal coupling-channel data rather than the raw Hessian, in the style of the Weinhold/Ruppeiner constructions", "relationship": "novel", "nearest_neighbor": "Weinhold metric", "confidence": "medium", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf, Section 6.1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf"],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Across three physical fundamental relations (Kerr spin, Reissner-Nordström charge, van der Waals fluid), the singular locus of the conventional GTD-II curvature (an order-2 pole on the instability/transition locus) and the singular locus of the g^DBP curvature (an order-3 pole on generic role boundaries, promoted to order 4 at reflection-symmetry-fixed boundaries) are disjoint sets, a complementarity holding uniformly across the gravitational and classical thermodynamic surfaces examined.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["curvature complementarity law"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf"],
+        "subject_tags": ["thermodynamic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The coupling anisotropy A_c=Σ(κ_{c,i}-κ_{c,j})^2 over the three output-role coupling curvatures of a DBP surface equals 3‖P_2κ_c‖^2, the squared norm of the projection of the channel vector onto the standard 2-dimensional irreducible representation of S3 in the permutation representation R^3=1⊕2, and equivalently equals 9·Var(κ_{c,P},κ_{c,D},κ_{c,S}), the classical identity relating summed squared pairwise differences to variance.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling anisotropy A_c"],
+        "proposed_nomenclature": [
+          {"internal": "coupling anisotropy A_c", "standard": "the squared norm of the standard-irrep component of a 3-vector under the S3 permutation representation (equivalently, 9× the sample variance / the classical sum-of-squared-pairwise-differences identity attributed to Gini 1912)", "relationship": "novel", "nearest_neighbor": "variance / Gini mean-difference-type dispersion statistic under a finite symmetric-group action", "confidence": "medium", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf, Section 2, Computational Result 1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf"],
+        "subject_tags": ["dbp-framework", "differential-geometry-constraints"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The role-isotropy locus Z_Σ={A_c=0} of a DBP surface has codimension 2-r at a point, where r=rank of the standard-irrep projection of the second fundamental form (r∈{0,1,2}), giving the dimension law dim_p Z_Σ = 2-r.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["dimension law for the role-isotropy locus"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf"],
+        "subject_tags": ["dbp-framework"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The invariant ring of the S3 permutation action on the three role-output coupling curvatures is Q[κ_{c,P},κ_{c,D},κ_{c,S}]^{S3}=Q[e1,e2,e3] by the fundamental theorem of symmetric polynomials, with the coupling anisotropy A_c=2(e1^2-3e2) the lowest non-trivial role-distinguishing invariant and e3=∏κ_{c,i} a signed (chiral) invariant.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["invariant ring of coupling curvatures"],
+        "proposed_nomenclature": [
+          {"internal": "invariant ring Q[κ_c,P,κ_c,D,κ_c,S]^{S3}", "standard": "fundamental theorem of symmetric polynomials, applied to the S3-orbit of the three role-output coupling curvatures", "relationship": "special-case-of", "nearest_neighbor": null, "confidence": "high", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf, Proposition 4"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf"],
+        "subject_tags": ["dbp-framework"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the Kerr black hole thermodynamic surface, the Davies point of heat-capacity divergence lies exactly on the locus where the energy-representation and entropy-representation coupling curvatures coincide in magnitude (κ_{c,D}=κ_{c,P}), a partial-isotropy condition, while the two role-singular loci of the construction reproduce exactly the extremal and Schwarzschild physical boundaries of the Kerr wedge.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Davies-point partial isotropy"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf"],
+        "subject_tags": ["thermodynamic-geometry", "dbp-framework"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Composing a directive-substrate-product constraint surface F(D,S,P)=0 with itself by identifying the product of stage one as the directive of stage two and eliminating the shared seam variable yields a single hypersurface F̃(D1,S1,S2,P2)=0 whose branched-cover monodromy group depends on which variable is treated as the base output — there is no single monodromy group for the composed relation, correcting a naive counting argument that would assign it S3×D4 (a group whose order, 48, is not divisible by the directive cover's transitive degree 9).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["self-glue construction", "per-output-role monodromy"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"],
+        "subject_tags": ["galois-branched-covers"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For F=D^{m_D}+DS+P^{m_P}-3 composed with itself, the product-role branched cover of the self-glued hypersurface is a full imprimitive wreath product Sym(m_P)≀Sym(m_P) with the seam value as block system, and the directive-role cover is Sym(m_D)≀Sym(m_D); at m_P=2 both are verified for specific instances (D4 of order 8 for the product cover; S3≀S3 of order 1296 for the directive cover when m_D=3, D4 of order 8 when m_D=2).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["imprimitive wreath monodromy of self-composed surfaces"],
+        "proposed_nomenclature": [
+          {"internal": "wreath monodromy of a self-composed constraint surface", "standard": "monodromy of an iterated/composed branched cover realized as an imprimitive wreath product of the factor monodromy groups", "relationship": "special-case-of", "nearest_neighbor": "classical wreath-product monodromy of composed covering maps", "confidence": "medium", "basis": "cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf, Section 4-5, Computational Results 2 and 5"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"],
+        "subject_tags": ["galois-branched-covers"],
+        "branch_point": {
+          "context": "Whether the standard 2-dimensional irreducible representation of S3 carrying the local role-coupling anisotropy invariant A_c (defined for a single constraint surface in the role-channel companion work) and the standard 2-dimensional irreducible representation of S3 carrying the cube-root monodromy phases of the directive cover's wreath product (defined for the self-composed surface here) are the same representation — i.e. whether local role-coupling geometry and global branched-cover monodromy structure are two readings of one underlying invariant-theoretic object.",
+          "taken": "The local differential-geometric channel-decomposition construction (coupling anisotropy A_c) and the global wreath-monodromy-of-composition construction were developed and computer-verified as two separate results, each on its own worked examples, without proving the conjectured identification.",
+          "untaken": "Proving the two S3 actions are conjugate/identified would unify the local role-jet curvature calculus with the global self-composition wreath-monodromy theory into a single invariant-theoretic object spanning both differential geometry and Galois theory of branched covers.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The monodromy group of the product-role cover of a self-composed DBP surface equals exactly the stabilizer in S4 of the seam-aligned partition {{D1,S1},{S2,P2}} of the four sheet labels, established independently by degree-spectrum, gradient-ratio, and direct lifted-monodromy computation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["seam-partition stabilizer"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"],
+        "subject_tags": ["galois-branched-covers"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The second-stage substrate coordinate S2 of a self-composed DBP surface satisfies ∂A/∂S2=0 and ∂C/∂S2=1 identically (where A,C are the stage-one and stage-two eliminants), so it moves the downstream product branch bijectively while leaving the seam value invariant — the unique coordinate among (D1,S1,S2,P2) with this property.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["omega substrate"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"],
+        "subject_tags": ["galois-branched-covers"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Over n iterated self-compositions of a DBP surface, the degree needed to reconstruct the root directive is m_D^n while the degree of the final product is m_P^n, so the recovery-arrow ratio deg(D1)/deg(Pn)=(m_D/m_P)^n; producing the product is monotonically cheaper than reconstructing the directive whenever m_D>m_P.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["recovery asymmetry"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"],
+        "subject_tags": ["galois-branched-covers"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The abelianisation of the directive cover's monodromy group S3≀S3 (order 1296, for the cubic self-composed surface) is the Klein four-group (Z/2)^2, so every one-dimensional (U(1)-character) reading of the monodromy is a sign, while the cube-root phases associated with the degree-3 root extraction lie in the non-abelian part of the group and carry no U(1) character, bounding a 'wave/phase' interpretation of the monodromy to the abelian quotient.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["abelianisation of directive monodromy"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"],
+        "subject_tags": ["galois-branched-covers"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/isotropy_locus_map.png",
+    "disposition": "excluded",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/self_glue_monodromy.pdf",
+    "disposition": "reference-only",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf",
+    "math_content": []
+  }
+]

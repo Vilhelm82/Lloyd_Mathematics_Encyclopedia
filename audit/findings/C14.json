@@ -1,0 +1,475 @@
+[
+  {
+    "file": "cella:archive/Reference_Material/README.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/framework_design/Cella_Kernal_design.txt",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For positive IEEE-754 floats a,b with ulp(a) >= ulp(b), the exact real difference a-b equals an integer multiple of ulp(b) (the Binade-Aligned Cancellation Lattice invariant).",
+        "significance": "minor",
+        "duplicate_of": "BACL invariant, Substrate Theorem 1 in cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+        "supersedes": null,
+        "internal_terms": ["BACL invariant"],
+        "proposed_nomenclature": [
+          {"internal":"BACL invariant","standard":"integer-multiple-of-ulp structure of exact floating-point subtraction (generalization of Sterbenz's lemma to non-exact cases)","relationship":"identical-to","nearest_neighbor":"Sterbenz's lemma / standard floating-point rounding-error analysis","confidence":"low","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 72 (bacl-invariant-audit); duplicated statement in v6.tex Substrate Theorem 1"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For f in the float64 normal range, correctly rounding sqrt(f) and then rounding its square never drops the result below the binade floor of f (no-binade-drop property, Conjecture C).",
+        "significance": "minor",
+        "duplicate_of": "Conjecture C, Substrate Theorem 2 in cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+        "supersedes": null,
+        "internal_terms": ["Conjecture C"],
+        "proposed_nomenclature": [
+          {"internal":"Conjecture C (no-binade-drop)","standard":"binade-preservation property of correctly-rounded IEEE-754 square root","relationship":"novel","nearest_neighbor":"monotonicity and correct-rounding properties of IEEE-754 sqrt","confidence":"medium","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md rows 75, 87, 97"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The reassociated cancellation routing c2 = round(V_n + (x_term - 1)) lands on an integer multiple of ulp(f) for radical degree n=2, with |j| <= 1 (the c2 integer-lattice property).",
+        "significance": "minor",
+        "duplicate_of": "c2 integer-lattice theorem, Substrate Theorem 3 in cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+        "supersedes": null,
+        "internal_terms": ["c2 integer-lattice property"],
+        "proposed_nomenclature": [
+          {"internal":"c2 integer-lattice property","standard":"integer-lattice residual structure of a reassociated floating-point cancellation chain","relationship":"novel","nearest_neighbor":"floating-point cancellation/rounding-error lattice analysis","confidence":"medium","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md rows 70-71, 76"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For all subnormal float64 inputs f < 2^-1022, rounding the square of the correctly-rounded square root of f returns f exactly (the subnormal square-root round-trip identity).",
+        "significance": "minor",
+        "duplicate_of": "subnormal square-root identity, section 5 of cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+        "supersedes": null,
+        "internal_terms": ["subnormal square-root identity"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Across several one-dimensional test functions with a simple algebraic zero (a Riemann-zeta simple zero, the Bessel function J0, the Airy function Ai), the local log-log blow-up exponent measured near the zero converges to 1.000, consistent with the classical fact that a simple zero has linear (order-1) local vanishing.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["blowup exponent sigma1"],
+        "proposed_nomenclature": [
+          {"internal":"blowup exponent sigma1","standard":"order (multiplicity) of a simple zero of an analytic function","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 89 (arc09-blowup-exponent-v4-audit)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["asymptotic-analysis","zeros-of-analytic-functions"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The second logarithmic derivative G2 = (2/ln2)(y''/y - (y'/y)^2) of an operand height function y is, by the chain rule, identically equal to the discrete second jet S2 of log2|base_operand| computed on the same trace whenever base_operand = 1 - x_term = y^2; consequently the coincidence of G2 and S2 across fixtures is a tautological identity, not an independently discovered cross-fixture geometric invariant.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cross-fixture geometric invariant claim implied by earlier substrate-invariant-search reports",
+        "internal_terms": ["G2/S2 substrate-jet identity"],
+        "proposed_nomenclature": [
+          {"internal":"G2/S2 substrate-jet identity","standard":"chain-rule identity for the second logarithmic derivative of a composed function","relationship":"identical-to","nearest_neighbor":"chain rule for logarithmic derivatives","confidence":"high","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 129 (substrate-invariant-search Phase A closeout)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["differential-identities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Euclidean curvature kappa = |y''|/(1+y'^2)^{3/2} is not recoverable as a univariate function of the second-order substrate jet channel S2/G2 alone across fixtures with matching S2 but differing operand height y; kappa is recoverable only from the full jet (S0,S1,S2) taken jointly, showing curvature information is lost under reduction to a single derivative channel.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["substrate jet (S0,S1,S2)"],
+        "proposed_nomenclature": [
+          {"internal":"substrate jet (S0,S1,S2)","standard":"discretized second-order jet of a curve parametrization","relationship":"variant-of","nearest_neighbor":"jet of a curve / Taylor coefficients used to reconstruct curvature","confidence":"medium","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 129"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["differential-geometry-curvature"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A dyadic-denominator collapse ('dyadic death') observed under repeated exact-rational refinement of an orbit coincides with the classical rule that an integer sequence collapses once its 2-adic valuation reaches the window size, i.e. the floating-point-derived exact-rational orbit inherits the same 2-adic valuation threshold law that governs the corresponding integer sequence.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["dyadic death"],
+        "proposed_nomenclature": [
+          {"internal":"dyadic death","standard":"2-adic valuation threshold (p-adic valuation cutoff) for orbit termination","relationship":"identical-to","nearest_neighbor":"2-adic valuation nu_2 of integer sequences","confidence":"medium","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md rows 133-134, 136 (precision-flow / difference-tower / beyond-the-cradle ARM I closeouts)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["number-theory-p-adic","exact-rational-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "In exact rational arithmetic sampled on a lattice, the observed defect in equality of mixed second partial derivatives of a bivariate function (the failure of Clairaut/Schwarz symmetry under finite sampling) is exactly equal to a signed difference of two residue sums, giving an exact algebraic accounting of the discretization defect with zero residual unexplained.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Clairaut defect / account gap"],
+        "proposed_nomenclature": [
+          {"internal":"Clairaut defect / account gap","standard":"discrete violation (finite-difference commutator) of the equality of mixed partial derivatives (Clairaut's/Schwarz's theorem)","relationship":"variant-of","nearest_neighbor":"Clairaut's theorem on symmetry of second partial derivatives; discrete/finite-difference commutator analysis","confidence":"medium","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 137 (beyond-the-cradle ARM M + CHARTER close)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["multivariable-calculus","exact-rational-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the projective line P^1(Q), an additive residue-representative construction is not well-defined at points requiring a chart change (representative-dependent at infinity), while the corresponding Mobius (PGL2) action correctly maps equal points to equal points; the additive construction's domain of validity is therefore bounded to a single affine chart (a free Q-module), not the whole projective line.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["additive residue boundary on P^1(Q)"],
+        "proposed_nomenclature": [
+          {"internal":"additive residue boundary on P^1(Q) / Mobius reconstruction","standard":"non-globality of an additive cocycle/representative under projective coordinate change, resolved by PGL2 (Mobius) transition maps","relationship":"variant-of","nearest_neighbor":"transition functions of sections over projective space; representative-dependence of additive constructions on P^1","confidence":"low","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 139 (the-shared-residual algebra arm, CL-W5)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["algebraic-geometry","projective-line"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A type-only structural predicate (D_static) on an operation-DAG expression was shown to biject with true algebraic factorability on a restricted operation class, together with an additive-closure analysis of a composition operator that holds on free Q-modules but fails at points at infinity of P^1(Q); this characterization line was set aside once a signed multi-channel curvature-style invariant was constructed directly at the object level and found to answer the same underlying structural question about an exact rational value-plus-residue account.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["D_static factorability predicate"],
+        "proposed_nomenclature": [
+          {"internal":"D_static factorability predicate","standard":"decidable structural predicate for algebraic factorability of an expression DAG","relationship":"novel","nearest_neighbor":"symbolic factorization decision procedures","confidence":"low","basis":"cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md row 139"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"],
+        "subject_tags": ["symbolic-computation"],
+        "branch_point": {
+          "context": "Which mathematical structure best characterizes the compositional and curvature-like properties of an exact rational (value+residue) accounting scheme for arithmetic operation graphs?",
+          "taken": "A three-channel signed curvature-like invariant constructed directly at the object level, which proved a single-scalar sign-impossibility result for the account.",
+          "untaken": "A type-only factorability predicate D_static on the operation DAG, plus an additive-closure/Mobius-reconstruction analysis on free Q-modules and P^1(Q); found internally consistent and correct but formally set aside as not adding structure beyond the multi-channel construction.",
+          "still_live_guess": "no"
+        },
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current.zip",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/current (1).zip",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "If a principal observable has controlled branch expansion g(f) = g0 + c f^alpha L(f)(1+r(f)) with c,alpha nonzero, L slowly varying and r a controlled remainder, and delta f / f -> 0, then the finite-difference transfer ratio Delta g / delta f is asymptotic to c f^{alpha-1} L(f)(alpha + o(1)), so its limiting log-log slope equals alpha - 1 (the robust branch transfer law, Theorem 1, proved by Taylor expansion and logarithmic differentiation).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the earlier g(f) = c f^alpha + O(f^{alpha+1}) statement, whose remainder lacked derivative control",
+        "internal_terms": ["controlled branch expansion", "robust branch transfer law", "Theorem 1"],
+        "proposed_nomenclature": [
+          {"internal":"controlled branch expansion","standard":"asymptotic expansion with a regularly-varying (slowly-varying times power) leading term and controlled remainder","relationship":"special-case-of","nearest_neighbor":"Karamata theory of regularly varying functions","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Definition 1 (controlled-branch)"},
+          {"internal":"robust branch transfer law (Theorem 1)","standard":"asymptotic differentiation of a regularly-varying function via finite differences","relationship":"variant-of","nearest_neighbor":"classical asymptotic expansion / L'Hopital-type differentiation of asymptotic series","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Theorem 1 and its proof"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["asymptotic-analysis"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For positive floats a,b with ulp(a) >= ulp(b), the exact real difference satisfies a - b = j*ulp(b) for some integer j (Binade-Aligned Cancellation Lattice invariant), scoped to float16/float32/float64 in normal and subnormal range.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["BACL invariant"],
+        "proposed_nomenclature": [
+          {"internal":"BACL invariant","standard":"integer-lattice structure of exact floating-point subtraction relative to the smaller operand's ulp","relationship":"identical-to","nearest_neighbor":"Sterbenz's lemma and standard IEEE-754 rounding-error analysis (folklore-level result per the source document)","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Substrate Theorem 1 (BACL invariant)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For f in [2^k, 2^{k+1}) in the float64 normal range and R = round(sqrt(f)), round(R*R) >= 2^k (Conjecture C, no-binade-drop), scoped to float64 normal range, n=2 sqrt, round-to-nearest-even.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Conjecture C"],
+        "proposed_nomenclature": [
+          {"internal":"Conjecture C (no-binade-drop)","standard":"binade-preservation property of correctly-rounded IEEE-754 square root","relationship":"novel","nearest_neighbor":"correct-rounding and monotonicity properties of IEEE-754 sqrt","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Substrate Theorem 2 (Conjecture C)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "In the float64 normal range with f_float >= 2^-1021, the reassociated routing c2 = round(V2 + (x_term - 1)) lands on an integer multiple of ulp(f), with |j| <= 1 for radical degree n=2 (the c2 integer-lattice theorem, conditional on Conjecture C).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["c2 integer-lattice theorem"],
+        "proposed_nomenclature": [
+          {"internal":"c2 integer-lattice theorem","standard":"bounded integer-lattice residual of a reassociated floating-point cancellation chain","relationship":"novel","nearest_neighbor":"floating-point cancellation/rounding-error lattice analysis","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Substrate Theorem 3 (c2 integer-lattice)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For radical degrees n >= 3 the zero-residual integer-lattice property holds independent of the sampling grid, but the observed spread (rank) of the integer multiplier j is route- and grid-dependent: numpy.cbrt composed with float64 cubing produces a markedly wider spread than pow(.,1/3) on the same grid, so only the qualitative route ordering, not a specific numeric bound, is asserted for n>=3.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "an earlier claim of a fixed numeric rank bound for n=3 cube roots",
+        "internal_terms": ["higher-degree c2 lattice rank"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": {
+          "context": "How should the rank (maximum residual multiplier) of the integer-lattice property be stated for radical degree n>=3, where different root-implementation routes give different observed spreads on different grids?",
+          "taken": "State only the qualitative route ordering (numpy.cbrt rank markedly exceeds pow(.,1/3) rank) as the finding.",
+          "untaken": "Assert a specific numeric maximum |j| bound for n=3, as earlier drafts did; abandoned because the maximum is shown to be a grid artifact rather than a substrate-derived bound.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "For IEEE-754 floats a,b of the same precision with a/2 <= b <= 2a, the difference a-b is computed exactly (Sterbenz's lemma, restated).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Sterbenz's lemma"],
+        "proposed_nomenclature": [
+          {"internal":"Sterbenz's lemma (restated)","standard":"Sterbenz's lemma","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Lemma (Sterbenz, restated)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Across four algebraic fixtures (Schwarzschild, special relativity, pure algebraic, cube-root), four algebraically-equivalent zero-valued routings F1..F4 of the identity R^n - f = 0 jointly exhibit: F3 exact silence at every cell; F2 residuals lying on a half-integer lattice in all four fixtures (the earlier reported 0.5-vs-0.25 distinction is a measurement-convention artifact, not a substrate distinction); F4 residuals lying on an integer lattice at float64; F1 and F2 signs agreeing with 100% frequency wherever both fire; and a directional density bias of F2 firings at the Sterbenz boundary in every fixture -- reported as an empirical classification-level observation, not a derived theorem.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "an earlier draft's classification of this pattern as a theorem ('Theorem 4' in the glossary numbering)",
+        "internal_terms": ["cross-fixture four-form classification invariants", "F1/F2/F3/F4"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Sterbenz exact-subtraction condition (R^n >= 1/2, i.e. R^n - 1 computed exactly) is a derivable, operand-dependent, path-specific mechanism contributing to the arithmetic-path conditioning amplitude b_k of the precision-scaling separation model, predicting and confirming a fixture-shifted directional density bias in every fixture; it is one identifiable component of b_k, not the whole.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Sterbenz boundary as a b_k component"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On a six-candidate Pareto audit of reassociations of the Sterbenz-blessed reference subtraction c1 = (R*R)-1+x against c2 = (R*R)+(x-1), c2 is the sole Pareto-frontier member, strictly dominating c1 on lattice class (integer vs non-integer) and maximum integer residual (0 vs 0.25) while tying on the conditioning amplitude b_k and operation-chain depth; a stronger pre-registered prediction that c1 be uniformly half/quarter-integer across four fixtures is refuted (c1 is 'irregular' in three of the four fixtures), leaving only the weaker claim that c2 dominates c1 on lattice class in all four fixtures.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "the stronger cross-fixture prediction that c1 is uniformly half/quarter-integer",
+        "internal_terms": ["sub-lattice alignment"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": {
+          "context": "Given two algebraically equivalent but differently-rounded arithmetic reassociations (c1, exact-subtraction-preferred, vs c2, lattice-aligned), which should be preferred as the canonical routing?",
+          "taken": "c2 adopted as Pareto-dominant under a burden policy that treats non-integer lattice grain as a cost to minimize.",
+          "untaken": "c1 retained as equally valid under an alternative policy that treats the lattice grain as carrying boundary information worth preserving; both readings are presented as honest substrate interpretations, and the choice between them is left open.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "If R(f) = C f^{alpha-1} L(f)(1+o(1)), the exponent alpha and total amplitude C alone cannot uniquely decompose R into a geometric component and an arithmetic-conditioning component sharing the same exponent, since any split C = A+B fits equally well (exponent-only non-identifiability lemma).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exponent-only non-identifiability lemma"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["asymptotic-analysis"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "If measurements at precision p and path k satisfy R_{p,k}(f) = (a + u_p b_k) f^{alpha-1} L(f)(1+o(1)) + o(u_p f^{alpha-1}L(f)), with a the path-invariant geometric amplitude and b_k the path-dependent conditioning amplitude, then the measured branch amplitude C_{p,k} satisfies C_{p,k} = a + u_p b_k, and with two or more distinct precisions a and b_k are identifiable per path by a linear fit in the unit roundoff u_p (precision-scaling separation, Theorem 2); the regular-region linear-in-u_p model fits at R^2=1.0 across all four fixtures and load-bearing paths.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["precision-scaling separation", "Theorem 2"],
+        "proposed_nomenclature": [
+          {"internal":"precision-scaling separation (Theorem 2)","standard":"separation of a geometric asymptotic amplitude from an arithmetic-conditioning amplitude via a linear model in unit roundoff across multiple working precisions","relationship":"variant-of","nearest_neighbor":"Richardson-extrapolation-style error decomposition using multiple precision/step-size strata","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Theorem 2 (precision-scaling separation test)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["asymptotic-analysis","floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "An exact-rational (Fraction-carried) re-measurement of the precision-scaling separation model in the Sterbenz-exact region on path F2 gives b_k^Sterbenz = 0.720 (R^2=1.0) versus b_k^regular = 0.400 (R^2=1.0), a ratio of 1.80, refuting the earlier prediction that b_k vanishes inside the Sterbenz region; however at every precision tier the F2 Sterbenz residual sits at that tier's own rounding floor (residual/u_p in {0,+-1}), so the measured b_k reflects the unit-roundoff floor coefficient rather than an emergent substrate boundary.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the prediction that b_k vanishes inside the Sterbenz-exact region",
+        "internal_terms": ["Sterbenz-region b_k vanishing prediction"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "If g(f) = g0 + c f^alpha(1 + a f^rho + O2(f^{rho+epsilon})) with alpha,rho,epsilon nonzero/positive and delta f/f = o(f^rho), then the measured log-log slope D log|g'(f)| = alpha - 1 + a*rho*(alpha+rho)/alpha * f^rho + higher-order terms (two-term finite-window bias proposition), so subleading terms do not change the limiting exponent but do shift measured slopes on finite sweeps.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["finite-window bias proposition"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["asymptotic-analysis"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A nested-window model-comparison diagnostic (constant-slope vs algebraic-subleading M_A vs logarithmic M_L vs essential/super-power M_E, compared by AIC/BIC) correctly classifies an iterated-logarithm test case as non-algebraic and recovers a known algebraic exponent exactly, but the stability verdict is window-count fragile (requiring at least 3 nested windows to avoid false-STABLE readings), and for f(x)=log^2(1/f) and f(x)=sqrt(f)log(1/f) the instantaneous local scaling exponent provably decays as O(1/t) with t=log(1/f) (proved by asymptotic Taylor analysis), which is model-selection-indistinguishable from an algebraic branch plus a slow power-law correction within binary64's finite dynamic range -- a proved, bounded blind spot of this particular diagnostic, not a claim about topological degeneracy in general.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "an earlier characterization of this blind spot as a 'proven topological degeneracy'",
+        "internal_terms": ["nested-window diagnostic", "finite-window blind spot"],
+        "proposed_nomenclature": [
+          {"internal":"nested-window bias model / diagnostic","standard":"model selection (AIC/BIC) among nested asymptotic-exponent models applied to local log-log slope estimates","relationship":"variant-of","nearest_neighbor":"Akaike/Bayesian information criterion model comparison for asymptotic regression models","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Section 5 (finite-window bias and non-algebraic discrimination)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["asymptotic-analysis","statistics-model-selection"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For subnormal float64 inputs f < 2^-1022, the canonical round-trip round(round(sqrt(f))^2) equals f exactly (j=0) because the intermediate root lies in the normal range with bounded absolute rounding error, and the resulting continuous squaring error is strictly smaller than the subnormal round-to-nearest threshold, so truncation annihilates it; this is proved analytically via a half-ULP bound argument, not merely observed by sampling.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["subnormal square-root identity"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For subnormal inputs, the cube-root round-trip residual (V3-f)/2^-1074 is an exact integer mapping predominantly to {-4,...,+1} (about 99% in one large sample) with excursions over {-7,...,+3}, and this spread is route-dependent because numpy.cbrt is not correctly rounded (27/64 divergences from an mpmath oracle on the tested grid); under a correctly-rounded cube root the spread tightens to {-1,0,1}.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["subnormal cube-root combinatorics"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Inverting an exact-subtraction (Sterbenz) node is a backward-only operation whose preimage interval carries relative uncertainty scaling by 2^{W(k)}, with W(k) = min(53, -floor(alpha*k + log2|c|)) the correct graded-floor functional form, derived from the binary exponent of the cancellation scale c f^alpha near 1; two competing forms proposed elsewhere (min(53,53+alpha k+C) and min(53,53-k)) are shown to be incorrect for k<0.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "two incorrect proposed forms for W(k): min(53,53+alpha k+C) and min(53,53-k)",
+        "internal_terms": ["information-loss function W(k)"],
+        "proposed_nomenclature": [
+          {"internal":"information-loss function W(k)","standard":"bit-loss bound for catastrophic cancellation under Sterbenz subtraction","relationship":"variant-of","nearest_neighbor":"classical cancellation error analysis (loss of significant bits under subtraction of nearby quantities)","confidence":"medium","basis":"cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex Section 6 (the information-loss function)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the V_n<1 side of the constraint, the late-reassociation residual takes only values in {-1/2,0,+1/2} ulp(1) with a large fraction exactly at +-1/2 ulp, while the V_n>1 side takes {-1,0,+1} ulp(1) with none at half-ulp (a one-sided parity-driven clustering, reproduced across four fixtures); separately, the Late-vs-Early reassociation optimum for lattice burden crosses over exactly at the Sterbenz boundary in all four fixtures, a binary64 lattice-burden phenomenon distinct from (and previously conflated with) the precision-scaling boundary.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "an earlier conflation of the Late/Early route-optimality crossover with a precision-scaling boundary",
+        "internal_terms": ["parity trap", "route-optimality inversion"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"],
+        "subject_tags": ["floating-point-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,682 @@
+[
+  {
+    "file": "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the quadric surface family with bordered Hessian B of the defining function F, det(B) reduces identically to 4(D^2+DS+P^2), which equals 12 on F=0, giving the Gaussian curvature K_G = -det(B)/q^2 = -12/q^2 at the keystone member.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["keystone", "bordered Hessian B", "channel-sum form"],
+        "proposed_nomenclature": [
+          {"internal": "channel-sum form K_G = -det(B)/q^2", "standard": "Gaussian curvature via the bordered Hessian of an implicitly defined surface", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "classical formula for the Gaussian curvature of a level set {F=0} in terms of the bordered Hessian of F"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md", "cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["differential-geometry", "curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the complete, genus-zero, two-cone-ended quadric surface with Euler characteristic zero, the total Gaussian curvature equals -2 times the arc length of the spherical link of the asymptotic cone, verified numerically to 19 significant digits.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["asymptotic-cone link", "reduction"],
+        "proposed_nomenclature": [
+          {"internal": "total curvature = -2 x asymptotic link arc length", "standard": "Cohn-Vossen theorem for the total curvature of a complete surface with conical ends", "relationship": "special-case-of", "nearest_neighbor": null, "confidence": "high", "basis": "the theorem of Cohn-Vossen bounding/computing total curvature of complete noncompact surfaces via end geometry"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md", "cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["differential-geometry", "curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The extremal squared eigen-coordinate of the asymptotic-cone link equals the Legendre elliptic modulus squared exactly: a_max^2 = (2-sqrt2)/4 = k^2.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Legendre modulus", "extremal eigen-coordinate"],
+        "proposed_nomenclature": [
+          {"internal": "Legendre modulus of the link", "standard": "modulus k of the Legendre elliptic integrals K, Pi", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "standard Legendre normal form of elliptic integrals"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The polar-dual conic of the asymptotic-cone link does not reproduce the same total-curvature reduction: its computed arc-length-based constant (-11.527...) disagrees numerically with the certified dual constant (-3.988...) and no branch shift reconciles them.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["polar-dual conic candidate"],
+        "proposed_nomenclature": [
+          {"internal": "polar-dual conic candidate for the Galois duality mechanism", "standard": "no standard correspondence (ruled-out ad hoc geometric analogy)", "relationship": "novel", "nearest_neighbor": "projective polar duality of conics", "confidence": "low", "basis": "the document's own numeric refutation"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"],
+        "subject_tags": ["algebraic-curves"],
+        "branch_point": {
+          "context": "how the Galois conjugation on the dual total-curvature constant acts geometrically",
+          "taken": "the conjugation acts inside the Legendre normalization of the arc-length integral (period swap on the same elliptic curve)",
+          "untaken": "the conjugation swaps to the polar-dual conic's link and its arc length",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Using the grid normalization q^((r+2)/2) (rather than the sigma-normalization q^(r/2)), the surface integral of every order-r channel curvature density kappa_{r;p,q} converges for all bidegrees and all r>=1 on the quadric.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["grid normalization", "sigma normalization", "channel density kappa_{r;p,q}"],
+        "proposed_nomenclature": [
+          {"internal": "grid normalization q^((r+2)/2)", "standard": "no standard name; a scale chosen to make higher-order curvature-type densities integrable on a noncompact quadric", "relationship": "novel", "nearest_neighbor": "normalized curvature integrand scalings in integral geometry", "confidence": "low", "basis": "definition given in this document and in arith_i_stageB_s1.py"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"],
+        "subject_tags": ["curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Whether the order-3 pure-coupling channel density e_3(P Hc P)/q^{5/2} is exact (the differential of an algebraic 1-form) on the quadric is posed as an open discriminating question, with a YES answer yielding a higher-order Cohn-Vossen theorem for channel densities and a NO answer identifying the r>=3 constants as interior periods of a double cover.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["higher Cohn-Vossen", "pure-coupling channel density"],
+        "proposed_nomenclature": [
+          {"internal": "higher Cohn-Vossen theorem for channel densities", "standard": "no classical analogue; a proposed generalization of the Cohn-Vossen/Gauss-Bonnet exactness phenomenon to elementary-symmetric-function curvature densities of restricted Hessian blocks", "relationship": "generalization-of", "nearest_neighbor": "Cohn-Vossen theorem, Chern-Gauss-Bonnet theorem", "confidence": "low", "basis": "the exactness question is posed by direct analogy to Gauss-Bonnet exactness in this document"}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"],
+        "subject_tags": ["curvature-invariants", "algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the one-parameter shear family F_s = D^2+sDS+P^2-3, the surface diagonalizes to a hyperboloid of one sheet with eigenvalues (1+-r)/2, r=sqrt(1+s^2), and its asymptotic-cone spherical link is an ellipse with closed-form semi-axes A(s) = 1/2 - 1/(2 sqrt(1+s^2)) and C(s) = (sqrt(1+s^2)-1)/(sqrt(1+s^2)+1).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["shear family F_s", "eigen-frame", "asymptotic-cone link ellipse"],
+        "proposed_nomenclature": [
+          {"internal": "shear parameter s", "standard": "one-parameter deformation of a quadric surface (family of hyperboloids)", "relationship": "novel", "nearest_neighbor": "pencil of quadrics", "confidence": "low", "basis": "definition of F_s in this document"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md", "cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["algebraic-geometry", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The squared arc-length speed function of the asymptotic-cone link, initially a four-term radical expression, collapses identically (proved as a symbolic identity) to a single ratio of quadratics speed^2(t) = (C+nu sin^2 t)/(1+nu sin^2 t) with nu=(A-C)/(1-A), reducing the link's arc-length integral to a standard elliptic integral form.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["algebraic collapse", "link speed^2"],
+        "proposed_nomenclature": [
+          {"internal": "algebraic collapse to ratio of quadratics", "standard": "reduction of an elliptic-integral integrand to Legendre normal form", "relationship": "special-case-of", "nearest_neighbor": null, "confidence": "high", "basis": "the reduced integrand is a standard rational function of sin^2 t underlying Legendre-form elliptic integrals"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The reduction total-curvature-integral(s) = -2 L(s) (L the asymptotic-link arc length) is corroborated by two independent numerical routes -- direct 2D surface quadrature of the curvature density and 1D quadrature of the collapsed link speed -- agreeing to 16-17 significant digits at s in {1/2, 1, 2}.",
+        "significance": "substantive",
+        "duplicate_of": "total curvature = -2 x asymptotic link arc length",
+        "supersedes": null,
+        "internal_terms": ["route alpha", "route beta"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["differential-geometry", "curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At the keystone member (s=1), the link arc length has the closed elliptic-integral form L(1) = 2^(3/4)[(3+2sqrt2) Pi(n;k^2) - (2+2sqrt2) K(k^2)] with characteristic n=(4-3sqrt2)/8 and modulus^2 k^2=(2-sqrt2)/4 both emerging from the reduction rather than being assumed inputs.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Booth normal form", "characteristic n"],
+        "proposed_nomenclature": [
+          {"internal": "Booth normal form for L(1)", "standard": "reduction of an elliptic (arc-length) integral to a linear combination of complete elliptic integrals of the first and third kind K, Pi", "relationship": "special-case-of", "nearest_neighbor": "Booth's lemniscate-of-Bernoulli elliptic-integral reductions", "confidence": "moderate", "basis": "the two-term K/Pi closed form matches the classical Booth reduction pattern named in this document and DUAL_CONSTANT_CLOSEOFF.md"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Legendre-modulus curve of the link (bare j-invariant j_lambda(s), value 10976 at s=1) is not literally the same curve as an independently registered j(s) curve (value 128 at s=1); the two are related by the classical modular polynomial identity Phi_2(128,10976)=0, i.e. a 2-isogeny, so a naive equality comparison between them would falsely register a mismatch.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["K-2 reconciliation", "register j(s)"],
+        "proposed_nomenclature": [
+          {"internal": "j_lambda(s) vs register j(s) reconciled by isogeny", "standard": "2-isogenous elliptic curves related by vanishing of the classical modular polynomial Phi_2", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "classical modular polynomial theory for level-2 isogenies"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md"],
+        "subject_tags": ["modular-curves", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION1.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the order-r pure-coupling channel density kappa_{r;r,0} = (-1)^r e_r(P Hc P)/q^((r+2)/2), where P = I - gg^T/q projects out the surface normal, the rank bound rank(P Hc P) <= n-1 forces e_3(P Hc P) to vanish identically on any 3-dimensional ambient (n=3) quadric, so the r=3 exactness question is vacuous at n=3 and only becomes nontrivial for n>=4.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["pure-coupling channel density", "rank obstruction"],
+        "proposed_nomenclature": [
+          {"internal": "pure-coupling channel density kappa_{r;r,0}", "standard": "an elementary symmetric function e_r of the projected off-diagonal Hessian block, normalized as a curvature-type density", "relationship": "variant-of", "nearest_neighbor": "higher-order mean curvatures / Newton-transformation curvature invariants of hypersurfaces", "confidence": "low", "basis": "definition given in this document via P, Hc, q"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION1.md", "cella:research/reports/arithmetic_track/arith_i_stageB_s1.py"],
+        "subject_tags": ["curvature-invariants", "linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the n=3 keystone quadric, the Gauss-Bonnet primitive of the Gaussian curvature is exhibited explicitly as the pullback under the Gauss map N=grad(F)/|grad(F)| of the area-form primitive of the unit sphere, eta = -N3(N1 dN2 - N2 dN1)/(N1^2+N2^2), satisfying d(eta) = K_G dA exactly except at the poles N1=N2=0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Gauss-Bonnet 1-form", "Gauss map pullback"],
+        "proposed_nomenclature": [
+          {"internal": "explicit Gauss-Bonnet 1-form via Gauss-map pullback", "standard": "the classical primitive of the area 2-form on S^2 pulled back by the Gauss map, exhibiting the Gauss-Bonnet integrand as an exact form away from umbilic/asymptotic singularities", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "standard construction: area form on S^2 = d(spherical-coordinate 1-form); pullback under Gauss map gives K_G dA = d(pullback)"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s1.py"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On a sample n=4 quadric with rank-3 coupling, the order-3 channel density e_3(P Hc P) is a nonzero rational function of position, confirming that the r=3 exactness question concerns a genuine nonvanishing integrable density rather than a trivial zero.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s1.py"],
+        "subject_tags": ["curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The n=3 keystone quadric's defining quadratic form does not have a recorded n-general closed formula in the surviving source material, so the specific n=4/n=6 quadric family on which the r=3 exactness question must be evaluated is left as an explicitly named open choice rather than assumed.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION1.md"],
+        "subject_tags": ["algebraic-geometry"],
+        "branch_point": {
+          "context": "which n=4/n=6 quadric family should carry the r=3 pure-coupling channel exactness test",
+          "taken": "left open in this document, pending reconstruction of the defining quadratic form",
+          "untaken": "candidate options named: an n-general form of the original construction, or a reconstructed canonical family with a verified Specht-module realization",
+          "still_live_guess": "no"
+        },
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION2.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the n=3 keystone quadric the order-2 pure-coupling channel density equals the Gaussian curvature weighted by the square of a coordinate: kc = e_2(P Hc P)/q = -4P^2/q^2 = (P^2/3) K_G, so its exactness is not automatically inherited from the Gauss-Bonnet exactness of K_G.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["channel density kc"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"],
+        "subject_tags": ["curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Exactness of the order-2 channel density on the keystone quadric depends on the choice of normalizing power of q: in the sigma-normalization q^(3/2) no algebraic primitive was found within the tested low-degree ansatz class, while in the grid normalization q^(5/2) an explicit exact algebraic primitive exists, eta_c = a/(q^(3/2) w) dD + b/(q^(3/2) w) dS with a,b given rational polynomials in D,S,P.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["grid channel primitive eta_c"],
+        "proposed_nomenclature": [
+          {"internal": "grid-normalized order-2 channel primitive", "standard": "an explicit closed 1-form (primitive) exhibiting exactness of a curvature-type density, analogous to a Gauss-Bonnet primitive", "relationship": "novel", "nearest_neighbor": "Gauss-Bonnet primitive 1-form", "confidence": "low", "basis": "explicit construction given in this document and arith_i_stageB_s2.py"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"],
+        "subject_tags": ["curvature-invariants", "differential-geometry"],
+        "branch_point": {
+          "context": "which normalization of the order-2 coupling channel density admits an algebraic primitive",
+          "taken": "the grid normalization q^((r+2)/2), for which an explicit exact primitive was found",
+          "untaken": "the sigma normalization q^(r/2), for which no low-degree primitive was found (a search result, not a nonexistence proof)",
+          "still_live_guess": "unsure"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The known Gauss-Bonnet primitive of the full Gaussian curvature, eta_K = -2P(S dD - D dS)/(sqrt(q) w) with w=(2D+S)^2+D^2, is independently re-derived by a linear-algebra ansatz search, validating the ansatz machinery intended for the r=3 case.",
+        "significance": "minor",
+        "duplicate_of": "explicit Gauss-Bonnet 1-form via Gauss-map pullback",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Hessian block H° entering the pure-coupling channel densities is confirmed to be specifically the off-diagonal Hessian Hc, not the full Hessian, so the r=3 channel question is distinct from the automatically-exact Gauss-Kronecker curvature question.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["H degree symbol", "off-diagonal Hessian Hc"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION2.md"],
+        "subject_tags": ["curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the elliptic curve Y^2=X^3-X^2+X-1=(X-1)(X^2+1) (discriminant -256, j-invariant 128), a keystone total-curvature constant I_primary and a Galois-conjugate constant I_dual are given by explicit combinations of the complete elliptic integrals of the first and third kind, I = -2^(7/4)[(3+-2sqrt2) Pi(n or n';k^2 or k'^2) - (2+-2sqrt2) K(k^2 or k'^2)], with I_primary retrodicting an independently standing 50-digit numeric constant exactly.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["I_primary", "I_dual", "Galois companion constant"],
+        "proposed_nomenclature": [
+          {"internal": "I_primary / I_dual Galois-companion total-curvature constants", "standard": "conjugate periods under a Galois action on the modulus of a family of complete elliptic integrals", "relationship": "special-case-of", "nearest_neighbor": "conjugate periods of an elliptic curve under field automorphisms", "confidence": "moderate", "basis": "the two constants arise from Galois-conjugate values of the elliptic modulus of the same underlying curve"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_certification_v2.py", "cella:research/reports/arithmetic_track/stage3_report_v2.json"],
+        "subject_tags": ["elliptic-integrals", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the third-kind differential omega = P dx/((1-n'x^2) y) on y^2=(1-x^2)(1-k'^2 x^2) with pole x0=1/sqrt(n'), the residue at x0 is proved exactly equal to 4 via a symbolic minimal-polynomial identity (minimal_polynomial(P*Res_bare) = x-4), fixing the sign and eliminating branch ambiguity in the associated principal-value integral; residues at the four curve points over +-x0 cancel pairwise.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["residue theorem (Stage 1)", "signed residue gate"],
+        "proposed_nomenclature": [
+          {"internal": "residue of the third-kind period differential at its pole", "standard": "residue of a third-kind Abelian differential on an elliptic curve", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "classical theory of differentials of the third kind on algebraic curves"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_certification_v2.py"],
+        "subject_tags": ["elliptic-curves", "algebraic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The dual constant's Cauchy-principal-value regularization I_dual_CPV is certified to 220 digits by two independent numerical routes (complex-contour integration and the regular interchange identity PV Pi(n';m) = K(m) - Pi(m/n';m)) agreeing to 3.2e-136, and an equivalent regular closed form avoiding any principal-value convention is given: I_dual = -2^(7/4)[K(k'^2) - (3-2sqrt2) Pi(2sqrt2-2;k'^2)].",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["I_dual_CPV", "regular closed form"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_certification_v2.py", "cella:research/reports/arithmetic_track/stage3_report_v2.json"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The two Galois-conjugate elliptic moduli satisfy lambda(1-lambda)=1/8, giving equal j-invariant 10976 for both, which is 2-isogenous (via the vanishing of the classical modular polynomial Phi_2(128,10976)=0) to the minimal j=128 model; since lambda -> 1-lambda is an isomorphism, the primary and dual Legendre curves are the same curve, and Galois conjugation acts on it as a swap of the two periods.",
+        "significance": "substantive",
+        "duplicate_of": "j_lambda(s) vs register j(s) reconciled by isogeny",
+        "supersedes": null,
+        "internal_terms": ["structural duality", "period swap"],
+        "proposed_nomenclature": [
+          {"internal": "period-swap mechanism of Galois conjugation", "standard": "action of a field automorphism on the periods of an elliptic curve, realized here through a 2-isogeny to the curve's minimal model", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "standard theory of Galois action on periods together with the verified isogeny relation"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_certification_v2.py"],
+        "subject_tags": ["elliptic-curves", "modular-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The claim that I_primary + I_dual spans the full period lattice (a complete topological homology basis) is refuted: an integer-relation (PSLQ) search over Q(2^(1/4)) at 100 decimal digits finds no relation placing either constant in the span of the two real periods omega_1, Im(omega_2), consistent with both constants being third-kind-dominated (differentials with poles) while two real numbers cannot span a rank-2 complex lattice.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["period lattice completion claim"],
+        "proposed_nomenclature": [
+          {"internal": "PSLQ integer-relation search", "standard": "PSLQ algorithm for integer relation detection", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "the PSLQ algorithm (Ferguson-Bailey-Arno) is a standard tool for detecting integer linear relations among real numbers"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_certification_v2.py", "cella:research/reports/arithmetic_track/stage3_report_v2.json"],
+        "subject_tags": ["elliptic-curves", "number-theory"],
+        "branch_point": {
+          "context": "what relation, if any, the two Galois-conjugate total-curvature constants bear to the elliptic curve's period lattice",
+          "taken": "a weaker, still-open candidate statement: the constants are principal-value third-kind period companions on the conjugate reduction, pending a full residue/quasi-period bilinear-relations treatment",
+          "untaken": "the originally reported claim that the two constants together complete a full topological period basis",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The claim that the dual constant represents curvature integrated over a classically forbidden or thermodynamic-shadow region of the surface is unsupported: no coordinate change connects the conjugated Legendre parameters to any region of the original surface, beyond the period-swap mechanism already established.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md"],
+        "subject_tags": ["elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The general-purpose numerical evaluation routine for the elliptic integral of the third kind on its singular path (mpmath's ellippi with characteristic n>1) loses approximately 25 internal digits of precision, causing a previously reported 220-digit constant to be wrong from the 40th digit onward; the corrected value is obtained only by two mutually independent computation routes.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["singular-path ellippi precision loss"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md", "cella:research/reports/arithmetic_track/stage3_certification_v2.py"],
+        "subject_tags": ["elliptic-integrals", "numerical-methods"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageA.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This script machine-verifies the shear-family eigenvalue algebra, the algebraic collapse of the asymptotic-link speed to a ratio of quadratics, the two-route numerical corroboration of total-curvature = -2 x link-arc-length at s in {1/2,1,2}, and the keystone Legendre/Booth closed form with characteristic n=(4-3sqrt2)/8.",
+        "significance": "substantive",
+        "duplicate_of": "For the one-parameter shear family F_s = D^2+sDS+P^2-3, the surface diagonalizes to a hyperboloid of one sheet with eigenvalues (1+-r)/2, r=sqrt(1+s^2), and its asymptotic-cone spherical link is an ellipse with closed-form semi-axes A(s) = 1/2 - 1/(2 sqrt(1+s^2)) and C(s) = (sqrt(1+s^2)-1)/(sqrt(1+s^2)+1).",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["differential-geometry", "elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageA_family.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The keystone-only Legendre reduction generalizes to a closed form valid for all shear values s: L(s) = 2g(s)[Pi(n(s);A(s)) - (1-C(s)) K(A(s))], with n(s)=(A(s)-C(s))/(1-C(s)) (always in the regular, non-singular range), g(s)=2 sqrt((1-A(s))/(C(s)(1-C(s)))), and k^2(s)=A(s) the proven elliptic modulus; the keystone Booth weights (3+2sqrt2), (2+2sqrt2) are recovered as the special values 4g(1) and 4g(1)(1-C(1)).",
+        "significance": "substantive",
+        "duplicate_of": "At the keystone member (s=1), the link arc length has the closed elliptic-integral form L(1) = 2^(3/4)[(3+2sqrt2) Pi(n;k^2) - (2+2sqrt2) K(k^2)] with characteristic n=(4-3sqrt2)/8 and modulus^2 k^2=(2-sqrt2)/4 both emerging from the reduction rather than being assumed inputs.",
+        "supersedes": "At the keystone member (s=1), the link arc length has the closed elliptic-integral form L(1) = 2^(3/4)[(3+2sqrt2) Pi(n;k^2) - (2+2sqrt2) K(k^2)] with characteristic n=(4-3sqrt2)/8 and modulus^2 k^2=(2-sqrt2)/4 both emerging from the reduction rather than being assumed inputs.",
+        "internal_terms": ["family-tier closed form", "Byrd-Friedman period constant"],
+        "proposed_nomenclature": [
+          {"internal": "family-tier closed form L(s)", "standard": "a parametrized reduction of a family of elliptic arc-length integrals to complete elliptic integrals of the first and third kind, via a Mobius substitution (Byrd-Friedman-type reduction)", "relationship": "special-case-of", "nearest_neighbor": "Byrd & Friedman's tables of elliptic-integral reductions", "confidence": "moderate", "basis": "the derivation cites the Byrd-Friedman period-constant structure explicitly"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_family.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageA_s2.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The classical modular polynomial Phi_2 vanishes identically in the shear parameter s on the pair (register j(s), differential-curve j_lambda(s)), establishing the 2-isogeny between the two curves across the entire family rather than only at the keystone value; the differential's curve modulus is proved to be lambda=A(s) exactly, via the cross-ratio of the four branch points of the arc-length differential's underlying curve y^2=(C+nu x^2)(1+nu x^2)(1-x^2).",
+        "significance": "substantive",
+        "duplicate_of": "j_lambda(s) vs register j(s) reconciled by isogeny",
+        "supersedes": "The Legendre-modulus curve of the link (bare j-invariant j_lambda(s), value 10976 at s=1) is not literally the same curve as an independently registered j(s) curve (value 128 at s=1); the two are related by the classical modular polynomial identity Phi_2(128,10976)=0, i.e. a 2-isogeny, so a naive equality comparison between them would falsely register a mismatch.",
+        "internal_terms": ["curve modulus", "cross-ratio of branch points"],
+        "proposed_nomenclature": [
+          {"internal": "curve modulus pinned via cross-ratio of branch points", "standard": "the Legendre modulus of a hyperelliptic/elliptic curve equals the cross-ratio of its branch points", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "standard fact relating the Legendre modulus to the cross-ratio of the four branch points of a genus-1 double cover"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"],
+        "subject_tags": ["modular-curves", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Two naive family-wide closed-form generalizations of the keystone Booth weights are refuted by direct computation: (a) substituting r=sqrt(1+s^2) into the keystone characteristic and weights reproduces the keystone but fails (becomes non-real) off it; (b) fitting the arc length as a low-degree-polynomial-weighted combination of K(r), E(A) fails with residual ~1e-3 on a held-out shear value.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["naive r-substitution", "K,E polynomial-weight ansatz"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": {
+          "context": "how to extend the keystone (s=1) Legendre/Booth closed form for the link arc length to a general closed form in the shear parameter s",
+          "taken": "a first-principles Mobius-substitution reduction giving L(s)=2g(s)[Pi(n(s);A(s))-(1-C(s))K(A(s))] (arith_i_stageA_family.py)",
+          "untaken": "naive substitution of r=sqrt(1+s^2) into the keystone n and weights, and a low-degree polynomial-in-r ansatz for (K,E) weights",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the canonical n=4 ellipsoid F = sum(y_i^2) + sum_{i<j}(y_i y_j) - c, the standard order-3 pure-coupling channel constant is proved in closed form: integral over the surface of kappa_{3;3,0} = -e_3(P Hc P)/q^{3/2} dA equals -2 pi^2/sqrt(5), for all c (scale-invariant), via a Gauss-map degree-1 argument reducing the surface integral to an integral over S^3 using det(P H P) = e_3(P H P), the identities e_3(P A P) = nu^T adj(A) nu (nu the unit Gauss map, adj the adjugate), adj(H)=5I-J, adj(Hc)=3I-J, and a spherical marginal-density computation giving integral over S^3 of dOmega/(5-sigma^2) = pi^2(1-1/sqrt5).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "an integral of -e_3(P Hc P)/q^{5/2} over the canonical n=4 surface equals -2 pi^2/5 (a rational multiple of vol(S^3))",
+        "internal_terms": ["standard channel constant", "Gauss map degree argument"],
+        "proposed_nomenclature": [
+          {"internal": "standard r=3 pure-coupling channel constant -2pi^2/sqrt5", "standard": "an integral invariant of a convex hypersurface computed via the degree of its Gauss map to S^{n-1}, analogous to total (Gauss-Kronecker) curvature but for a restricted elementary symmetric function of the off-diagonal Hessian block", "relationship": "variant-of", "nearest_neighbor": "Chern-Gauss-Bonnet / Gauss-Kronecker total curvature of a convex hypersurface", "confidence": "moderate", "basis": "the proof directly parallels the Gauss-Kronecker total curvature computation integral K_GK dA = 2pi^2 used as its control"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["curvature-invariants", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The order-3 pure-coupling channel density is nonzero (-2pi^2/sqrt5 != 0) on the compact n=4 ellipsoid, so it is not exact there; its value is an algebraic-irrational multiple of pi^2 (an odd-r parity factor sqrt(n+1)=sqrt5), not a classical elliptic period, resolving the r=3 exactness question in the negative for this standard normalization and family.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["curvature-invariants", "number-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The correct normalization for the standard order-r pure-coupling channel density is q^(r/2) (the engine's numerator-tower convention), not the auxiliary q^((r+2)/2)-normalized compression density used in an earlier computation; the two differ by exactly a factor of 1/q, verified via the bordered-minor identity det([[Hc,g],[g^T,0]]) = -q e_3(P Hc P).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["bordered-minor identity"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["linear-algebra", "curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageB_s1.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This script machine-verifies the rank obstruction e_3(P Hc P)=0 at n=3, the exact identity d(eta)=K_G dA for the explicit Gauss-map-pullback primitive on the n=3 keystone, and the nonvanishing of the r=3 channel density on a sample n=4 quadric.",
+        "significance": "substantive",
+        "duplicate_of": "For the order-r pure-coupling channel density kappa_{r;r,0} = (-1)^r e_r(P Hc P)/q^((r+2)/2), where P = I - gg^T/q projects out the surface normal, the rank bound rank(P Hc P) <= n-1 forces e_3(P Hc P) to vanish identically on any 3-dimensional ambient (n=3) quadric, so the r=3 exactness question is vacuous at n=3 and only becomes nontrivial for n>=4.",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s1.py"],
+        "subject_tags": ["curvature-invariants", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageB_s2.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This script machine-verifies the identity kc = e_2(P Hc P)/q = -4P^2/q^2 = (P^2/3) K_G, the re-derivation of the Gauss-Bonnet primitive eta_K via a linear-algebra ansatz, and the explicit exact grid-normalized channel primitive eta_c on the n=3 keystone.",
+        "significance": "substantive",
+        "duplicate_of": "On the n=3 keystone quadric the order-2 pure-coupling channel density equals the Gaussian curvature weighted by the square of a coordinate: kc = e_2(P Hc P)/q = -4P^2/q^2 = (P^2/3) K_G, so its exactness is not automatically inherited from the Gauss-Bonnet exactness of K_G.",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"],
+        "subject_tags": ["curvature-invariants"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the canonical n=4 surface F=sum(y_i^2)+sum_{i<j}(y_i y_j)-c, whose quadratic-form matrix (I+J)/2 has eigenvalues 5/2,1/2,1/2,1/2 (positive definite), the surface is a compact ellipsoid diffeomorphic to S^3, so exactness of a top-form reduces to vanishing of its surface integral; the Gauss-Kronecker curvature control integral over the surface of K_GK dA equals 2 pi^2 = vol(S^3), matching the Gauss-map-degree-1 form of the generalized Gauss-Bonnet theorem for convex hypersurfaces.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Gauss-Kronecker curvature K_GK", "exactness-via-integral-vanishing on compact manifolds"],
+        "proposed_nomenclature": [
+          {"internal": "K_GK = e_3(P H P)/q^{3/2}", "standard": "Gauss-Kronecker curvature of a hypersurface", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "classical definition of Gauss-Kronecker curvature as the determinant of the shape operator"},
+          {"internal": "integral of K_GK dA = 2pi^2 = vol(S^3)", "standard": "generalized Gauss-Bonnet theorem for a convex hypersurface via the degree of its Gauss map", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "classical theorem that the total Gauss-Kronecker curvature of a convex hypersurface equals the volume of the unit sphere times the Gauss map degree"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py"],
+        "subject_tags": ["curvature-invariants", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "This file's own object of study, an auxiliary 1/q-weighted density -e_3(P Hc P)/q^{5/2}, integrates to -2 pi^2/5 on the canonical n=4 ellipsoid at c=1 (scaling as 1/c under y -> a y), a rational multiple of vol(S^3) rather than an elliptic period; it is later identified as a nonstandard object distinct from the standard channel density -e_3(P Hc P)/q^{3/2} (which instead gives -2pi^2/sqrt5), though the qualitative verdict (nonzero, hence not exact) holds for both.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["auxiliary 1/q-weighted density"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py", "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["curvature-invariants"],
+        "branch_point": {
+          "context": "which normalization of the order-3 pure-coupling channel density is the intended object of the higher-Cohn-Vossen exactness question",
+          "taken": "the standard channel density -e_3(P Hc P)/q^{3/2}, giving -2 pi^2/sqrt5 (arith_i_stageB_proof.py, the corrected result)",
+          "untaken": "an auxiliary 1/q-weighted compression density -e_3(P Hc P)/q^{5/2}, giving -2 pi^2/5, computed in this file before the normalization correction",
+          "still_live_guess": "unsure"
+        },
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/stage3_certification_v2.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This script implements a 20-gate machine certification of the dual third-kind period constants for the elliptic curve Y^2=X^3-X^2+X-1, including symbolic exact-value gates, the signed-residue minimal-polynomial gate (G3a), curve-level residue antisymmetry (G3b), and an independent Carlson elliprf-based control computation of the true periods gated against the closed-form period identities (G9), with no evaluation of ellippi on its numerically unstable singular path anywhere in the certified computation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["certification gates", "Carlson elliprf control"],
+        "proposed_nomenclature": [
+          {"internal": "Carlson elliprf-based independent period control", "standard": "computation of elliptic periods via Carlson symmetric elliptic integrals (R_F)", "relationship": "identical-to", "nearest_neighbor": null, "confidence": "high", "basis": "Carlson's symmetric forms are a standard alternative representation of elliptic integrals used for high-precision numerical evaluation"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_certification_v2.py", "cella:research/reports/arithmetic_track/stage3_report_v2.json"],
+        "subject_tags": ["elliptic-integrals", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/arithmetic_track/stage3_report_v2.json",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This machine-generated data record reports 20/20 passing gates (exact symbolic identities, the residue theorem, the two-route certified CPV value, the period identities, and the isogeny/j-invariant structure) for the dual third-kind total-curvature constants, byte-stable across repeated runs.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gate report"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/stage3_report_v2.json", "cella:research/reports/arithmetic_track/stage3_certification_v2.py"],
+        "subject_tags": ["elliptic-integrals", "elliptic-curves"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

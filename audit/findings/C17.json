@@ -1,0 +1,941 @@
+[
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/00_MASTER_INDEX.md",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "The coupling-curvature results form a dependency chain: Theorem 8.1 (invariant completeness) governs the curvature-decomposition theorems (Theorems 1-3), which in turn govern gradient irreducibility, the bilinear coupling graph correspondence, interaction-curvature vanishing on explicit surfaces, and the symmetric-polynomial hierarchy of floors.",
+        "significance": "minor",
+        "duplicate_of": "structural summary of claims recorded individually under their own source files in this chunk",
+        "supersedes": null,
+        "internal_terms": ["Floor", "Tier classification"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Audit Report Mean Curvature Decomposition.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For an implicit constraint surface F(x1,x2,x3)=0 with Hessian H_F split into its zero-diagonal off-diagonal part H_c and its diagonal part H_s, the mean curvature H = (|g|^2 tr(H_F) - g^T H_F g)/(2|g|^3) decomposes exactly as H = H_c-component + H_s-component with no residual interaction term, by linearity of trace and bilinearity of the quadratic form g^T(.)g.",
+        "significance": "substantive",
+        "duplicate_of": "Floor 1 Mean Curvature Decomposition (Tier_1_Proven/Floor1_Mean_Curvature_Decomposition/Mean Curvature Decomposition.md)",
+        "supersedes": null,
+        "internal_terms": ["H_c", "H_s", "no-interaction claim"],
+        "proposed_nomenclature": [
+          {"internal": "H_c/H_s split of mean curvature", "standard": "additive decomposition of the mean curvature functional via linearity of trace", "relationship": "special-case-of", "nearest_neighbor": "mean curvature of an implicit surface", "confidence": "high", "basis": "the document derives H via the standard formula H=(|g|^2 tr(H_F)-g^T H_F g)/(2|g|^3) and shows the split follows purely from linear-algebra identities"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For any nonzero symmetric matrix M with all diagonal entries zero, rank(M) >= 2, proved by contradiction (a zero-diagonal rank-1 symmetric matrix lambda*v*v^T forces v=0).",
+        "significance": "substantive",
+        "duplicate_of": "rank(H_c) >= 2 Lemma (Tier_1_Proven/Rank_Hc_Lemma/(H_c) ≥ 2 Lemma.md)",
+        "supersedes": null,
+        "internal_terms": ["rank(H_c) >= 2 lemma"],
+        "proposed_nomenclature": [
+          {"internal": "rank(H_c) >= 2 Lemma", "standard": "rank lower bound for hollow (zero-diagonal) symmetric matrices", "relationship": "identical-to", "nearest_neighbor": "elementary linear algebra fact about hollow symmetric matrices", "confidence": "high", "basis": "the stated proof is the standard contradiction argument for symmetric rank-1 matrices"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On numerical spot-check of F = x1^2+x1x2+x3^2-3 at (1,1,1), the audit found the referenced production-engine output for H_mean (0.22908164863266695) deviates from the exact analytical value 6/(7*sqrt(14)) (≈ 0.22908107912443026) by about 5.7e-7, indicating a floating-point/finite-difference discrepancy in the implementation being audited (not in the mathematics).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Workbench H_mean output"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/GR_PAPER_BRIEF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For k >= 2 smooth compatibility conditions F1,...,Fk: R^n -> R with a regular (transverse) common zero p, the lifted hypersurface F_joint = sum F_i^2 - X^2 = 0 in R^(n+1) is singular at q=(p,0); its Hessian there has block form diag(2 J^T J, -2) where J is the k x n Jacobian of the F_i, giving rank k+1, signature (k positive, 1 negative, n-k zero), and the negative eigenvalue is exactly -2 independent of the F_i, n, k, or p.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lifted Compatibility Hypersurface", "compatibility point"],
+        "proposed_nomenclature": [
+          {"internal": "Lifted Compatibility Hypersurface / Universal Singularity Structure", "standard": "quadric cone singularity of the sum-of-squares lift of a transverse complete-intersection compatibility locus", "relationship": "novel", "nearest_neighbor": "Morse-theoretic normal form of a nondegenerate critical point / cone singularity of a quadratic form of given signature", "confidence": "high", "basis": "the proposition and proof sketch define F_joint, compute its Hessian block structure and signature directly"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/gr_verification.py"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Numerical verification of the singularity proposition across 327 points in four physics domains (Schwarzschild photon sphere and ISCO, Morris-Thorne wormhole throat, Kerr photon orbits and ISCO across a spin sweep, and Rayleigh-Bénard convection onset) found zero exceptions: the -2 eigenvalue, rank k+1, and signature held in every case, and near-extremal Kerr orbits approach the horizon with distinct power-law exponents (~(1-a)^{1/2} for photon orbits, ~(1-a)^{1/3} for the ISCO), reproducing known GR asymptotics from pure eigenvalue computation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["aspect ratio", "coupling graph at vertex", "null axis"],
+        "proposed_nomenclature": [
+          {"internal": "aspect ratio of the cone (Corollary 1)", "standard": "condition number of the Jacobian J of the compatibility map", "relationship": "identical-to", "nearest_neighbor": "matrix condition number sigma_max/sigma_min", "confidence": "high", "basis": "AR is defined explicitly as sigma_max(J)/sigma_min(J)"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/gr_verification.py"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/README.md",
+    "disposition": "excluded",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/geometric_taxonomy_of_distortion.html",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Modelling an audio distortion transfer function as an implicit constraint surface F(input, gain, output)=0 and computing its Gaussian curvature K_G and coupling/self decomposition (kappa_c, kappa_s) at a fixed operating point classifies five standard clipping topologies (asymmetric fuzz, cubic soft clip, exponential clip, sigmoid hard clip, tanh clip) into exactly two sign classes: K_G<0 saddle surfaces (coupling-dominated: asymmetric fuzz, cubic soft clip) and K_G>0 bowl surfaces (self-dominated: exponential, sigmoid, tanh clips), a division claimed to align with a perceptual harsh/reactive vs smooth/forgiving distinction.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["saddle species", "bowl species"],
+        "proposed_nomenclature": [
+          {"internal": "saddle/bowl species classification", "standard": "sign classification of Gaussian curvature (hyperbolic vs elliptic point)", "relationship": "special-case-of", "nearest_neighbor": "classical local surface classification by sign of Gaussian curvature", "confidence": "high", "basis": "the document explicitly ties K_G<0/>0 to saddle vs bowl shape, the standard hyperbolic/elliptic dichotomy"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/lloyd_recursive_report.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A diagnostic triple (D,S,P) satisfying D (op) S = P, together with five derived numbers (recovery-difficulty deltas delta_D/delta_S, a nonlinearity kappa, a closure error epsilon, and a round-trip holonomy K_hol), can itself be fed back in as a new triple (using D2=delta_D, S2=delta_S, P2=epsilon) to produce a second-order 'meta-holonomy'; applied to several test systems, this construction produces a nonzero meta-holonomy for the quantum Born-rule triple (meta-K_hol=0.75) even though its first-order holonomy is exactly zero, and produces different qualitative behaviour (convergent, oscillating, self-organising, resonant, decaying) under repeated self-application for different systems.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["meta-holonomy", "recursive diagnostic", "Framework²", "F ⊕ F = F self-residue"],
+        "proposed_nomenclature": [
+          {"internal": "holonomy K_hol of a round-trip D->S->P->D", "standard": "closure defect of a composite of forward/inverse maps of a coupling relation", "relationship": "novel", "nearest_neighbor": "monodromy/holonomy of a connection, used here informally on a finite-dimensional algebraic round trip rather than a fibre bundle", "confidence": "low", "basis": "K_hol is defined only operationally (residue of the D->S->P->D round trip) with no connection/curvature-form derivation given in this document"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/CWRU_Empirical_Validation/README.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the CWRU bearing vibration dataset, fitting a displacement-velocity-power constraint triplet, healthy bearing operation is 100% coupling-dominated (coupling ratio kappa_c/K_G = 1.000, self-curvature kappa_s = -0.0002), and introducing an inner-race fault raises kappa_s by 250x (to -0.048) while the coupling ratio drops to 0.882; the coupling ratio itself is empirically confirmed to be invariant under reference-gradient rescaling (KS statistic 0.574 unchanged with vs without normalisation), matching the theoretical prediction that the ratio is gradient-scaling invariant.",
+        "significance": "substantive",
+        "duplicate_of": "decomposition_integration_report.md §4.3-4.4 (both copies in this chunk)",
+        "supersedes": null,
+        "internal_terms": ["coupling ratio", "reference-gradient normalisation"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/D6_Interaction_Vanishing_Explicit_Surfaces/Interaction Curvature Vanishes on Explicit Surfaces.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For any explicit (Monge patch) constraint surface F = x_n - f(x_1,...,x_{n-1}), the interaction-curvature component kappa_int of the Gaussian-curvature decomposition K_G = kappa_c + kappa_s + kappa_int vanishes identically, because the Hessian of F has a zero n-th row/column that forces every H_c·H_s cross-product term to vanish; for n=3, kappa_c = -f_xy^2/(1+f_x^2+f_y^2)^2 and kappa_s = f_xx f_yy/(1+f_x^2+f_y^2)^2 give a clean closed-form two-way split of K_G with no cross term.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["interaction curvature kappa_int", "explicit surface"],
+        "proposed_nomenclature": [
+          {"internal": "kappa_c, kappa_s, kappa_int decomposition of K_G", "standard": "algebraic block-decomposition of the bordered-Hessian Gaussian-curvature formula by off-diagonal/diagonal Hessian content", "relationship": "novel", "nearest_neighbor": "no standard named decomposition of Gaussian curvature into inter-variable and per-variable Hessian contributions was found; nearest classical object is the second fundamental form itself", "confidence": "low", "basis": "closed-form expressions given in this file and in the Theorems 1-3 README are defined purely in terms of this document's own H_c/H_s split, not a classical construction"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "local-curvature-calculus-PFC"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Decomposition_Symmetry_Profile/Decomposition Symmetry Profile.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Under the curvature decomposition K_G = kappa_c + kappa_s + kappa_int, translation of coordinates preserves each component individually; uniform scaling by lambda scales every component by 1/lambda^2 (so all ratios kappa_c/K_G etc. are scale-invariant); and rotation preserves K_G exactly but redistributes kappa_c, kappa_s, kappa_int between each other (empirically: a 30-degree rotation of x^2+xy+z^2-3 changed the coupling ratio from 0.333 to 0.622 while K_G was preserved to 0.001%), so the individual components are coordinate-dependent while their sum is intrinsic (Theorema Egregium).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["D-13 coordinate dependence", "D-14 scale invariance"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Floor1_Mean_Curvature_Decomposition/Mean Curvature Decomposition.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The mean curvature H of an implicit constraint surface decomposes exactly as H = H_c-part + H_s-part with no interaction term, unlike the Gaussian-curvature decomposition K_G = kappa_c+kappa_s+kappa_int which does carry an interaction term; the asymmetry follows because the mean-curvature formula is linear in H_F while the Gaussian-curvature formula is quadratic in H_F. On the canonical test surface F=x1^2+x1x2+x3^2-3 at (1,1,1), H_c=-3/(14*sqrt(14)), H_s=15/(14*sqrt(14)), summing exactly to H=6/(7*sqrt(14)).",
+        "significance": "substantive",
+        "duplicate_of": "Audit Report Mean Curvature Decomposition.md",
+        "supersedes": null,
+        "internal_terms": ["Floor 1", "no interaction term"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Rank_Hc_Lemma/(H_c) ≥ 2 Lemma.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For any nonzero symmetric matrix M in Sym(n,R) with all diagonal entries zero, rank(M) >= 2 (proof by contradiction: a rank-1 symmetric matrix is lambda*v*v^T, whose zero diagonal forces v=0). Applied to the coupling Hessian block H_c (zero diagonal by construction), this shows rank(H_c) >= 2 always at n=3, which makes a proposed 'coupling-confinement' rank-selection rule for the curvature hierarchy structurally untestable at n=3 (its bound never engages until n=4).",
+        "significance": "substantive",
+        "duplicate_of": "Audit Report Mean Curvature Decomposition.md §3",
+        "supersedes": null,
+        "internal_terms": ["rank(H_c) >= 2 lemma"],
+        "proposed_nomenclature": [
+          {"internal": "rank(H_c) >= 2 Lemma", "standard": "rank lower bound for hollow (zero-diagonal) symmetric matrices", "relationship": "identical-to", "nearest_neighbor": "elementary linear algebra fact about hollow symmetric matrices", "confidence": "high", "basis": "the proof given is the standard rank-1-symmetric-matrix contradiction argument"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/README.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For F(x1,x2,x3)=0, the 4x4 bordered-Hessian determinant used in the classical Gaussian curvature formula K_G=-det(H_b)/|g|^4 expands exhaustively into pure-coupling, pure-self, and mixed monomial classes, giving an exact algebraic identity det(H_b) = Delta_c + Delta_s + Delta_m; independently, decomposing the shape operator as S_hat = S_hat_c + S_hat_s and applying the 2x2 determinant identity for Gaussian curvature gives K_G = kappa_c + kappa_s + kappa_int; the two routes are shown to produce identical closed-form expressions (kappa_c=-Delta_c/|g|^4 etc.), establishing uniqueness of the decomposition.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["bordered Hessian decomposition", "shape operator decomposition", "Theorems 1-3"],
+        "proposed_nomenclature": [
+          {"internal": "shape operator decomposition S_hat = S_hat_c + S_hat_s", "standard": "additive block-decomposition of the shape operator (Weingarten map) matrix into off-diagonal and diagonal Hessian parts", "relationship": "special-case-of", "nearest_neighbor": "shape operator / Weingarten map of an implicit hypersurface", "confidence": "high", "basis": "the shape operator itself is standard differential geometry; the coupling/self split of its matrix representation is this document's own construction"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The decomposition is coordinate-dependent (rotation redistributes kappa_c/kappa_s/kappa_int while preserving K_G) but its ratios are scale-invariant (each component scales by 1/lambda^2 under uniform scaling), and for explicit surfaces kappa_int=0 identically.",
+        "significance": "minor",
+        "duplicate_of": "Decomposition Symmetry Profile.md; D6_Interaction_Vanishing_Explicit_Surfaces",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The identity kappa_c+kappa_s+kappa_int=K_G was checked to machine precision on 17 analytical test surfaces (12 cross-checked via a live computation tool), including one surface, x1^2+x1x2+x3^2-3 at (1,1,1), where kappa_c=-1/49 and kappa_s=+1/49 individually cancel while kappa_int=-3/49 is the sole nonzero contributor to K_G=-3/49, demonstrating a regime where per-variable nonlinearity and inter-variable coupling geometrically mask each other and are only distinguishable via the interaction term.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["dominant source", "coupling fraction"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the constraint P - I^2*R = 0 (power law with a quadratic term I^2), the self-curvature component kappa_s is exactly zero despite the I^2 nonlinearity, because a single nonzero diagonal Hessian entry cancels identically in the shape-operator projection onto the tangent plane; all curvature in this surface comes from the I-R cross-derivative (coupling term) instead.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["kappa_s cancellation for single diagonal entry"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      },
+      {
+        "claim": "Applied to CWRU bearing-fault data, an explicit (Monge-patch) time-series fit P=f(D,S) makes kappa_int=0 automatically (per the D-6 explicit-surface theorem), giving a closed-form two-way split requiring no extra computation beyond the existing quadratic regression fit; using a fixed reference gradient from baseline data instead of the instantaneous gradient as the normalising denominator improved fault-detection KS statistics by 78-80% by removing operating-point drift from the curvature measurement.",
+        "significance": "minor",
+        "duplicate_of": "D6_Interaction_Vanishing_Explicit_Surfaces.md; CWRU_Empirical_Validation/README.md",
+        "supersedes": null,
+        "internal_terms": ["reference-gradient normalisation"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/geometric_fault_localization_paperREV1-2.docx",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Modelling a 2x2 directional coupler (beam splitter) as a directive-substrate-product constraint surface, K_G=0 is proved to be the exact geometric signature of a perfect 50:50 splitting ratio (a symmetry property of the coupled-mode constraint equation, not a calibrated threshold), and K_G is shown to be exactly invariant to perturbations of the measured output power because the output enters the constraint linearly (a Class-1 structural property); applied to a 4x4 Clements photonic mesh (6 Mach-Zehnder interferometers), the resulting per-component diagnostic achieves 100% fault localization accuracy (24/24 configurations) and, on a synthetic benchmark of 2352 directional couplers across 12 fault types, achieves AUC=0.908 at 1% measurement noise.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Class 1 structure", "splitting-ratio diagnostic"],
+        "proposed_nomenclature": [
+          {"internal": "K_G=0 as beam-splitter symmetry signature", "standard": "vanishing Gaussian curvature of the coupled-mode constraint surface as a zero-of-a-symmetric-function condition", "relationship": "special-case-of", "nearest_neighbor": "application of the corpus's own Bilinear Coupling Graph Correspondence (Theorem 5: K_G=0 iff coupling graph open/coupling polynomial factors) to the specific 2-variable coupled-mode beam-splitter equation", "confidence": "high", "basis": "the paper explicitly derives K_G=0 from the coupled-mode constraint equation's factorisation at the 50:50 point, matching the mechanism already proved in Theorem 5"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T4_Gradient_Irreducibility/Gradient_Irreducibility.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Writing Q = H_c^2 - (1/2)tr(H_c^2) I, the coupling curvature is kappa_c = g^T Q g/|g|^4; for any nonzero H_c, Q is never a scalar multiple of the identity (covering both the case of unequal cross-derivatives, where H_c^2 has unequal diagonal entries, and the case of equal cross-derivatives, where H_c^2 nonetheless has nonzero off-diagonal entries), so kappa_c genuinely depends on the gradient direction g and cannot be made gradient-independent by any reformulation of the coupling curvature.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gradient irreducibility", "Theorem 4"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T5_Bilinear_Graph_Correspondence/Bilinear Coupling Graph Correspondence.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a constraint surface with H_s = 0 everywhere (purely bilinear coupling in three variables), K_G = kappa_c everywhere, and kappa_c = 0 at generic points if and only if the coupling polynomial factors, which is equivalent to the associated coupling graph (edge i-j present iff a nonzero xi*xj cross term exists) having open (non-closed) topology; hence for bilinear systems K_G=0 iff the coupling graph is open, demonstrated by the progression additive surface (0 edges, K_G=0) -> open chain x1x2+x2x3 (K_G=0) -> closed triangle x1x2+x2x3+x3x1 (K_G=1/12) -> multiplicative x1x2x3 (K_G=1/3).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling graph closure", "Theorem 5"],
+        "proposed_nomenclature": [
+          {"internal": "coupling graph", "standard": "co-occurrence graph of a bilinear form's cross terms (a labelled graph on variables with an edge per nonzero bilinear coefficient)", "relationship": "novel", "nearest_neighbor": "support graph / interaction graph used in graphical-model and sparse-quadratic-form literature", "confidence": "low", "basis": "the document defines the graph purely from which cross-derivatives are nonzero, without citing a graphical-model correspondence"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The correspondence is restricted to bilinear coupling and n=3 variables: at n>3 graph topology and curvature invert (a 4-ring with 4 edges can have K=0; a disconnected pair x1x2+x3x4 with only 2 edges can have K nonzero), so factorability and open-graph topology no longer coincide with vanishing curvature at higher n; this is corrected in the Essential Dimension Conjecture, of which Theorem 5 is the special n=3 bilinear case.",
+        "significance": "minor",
+        "duplicate_of": "Essential Dimension Conjecture.md",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/README.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the coupling kernel K=(K_spec,K_hol,kappa) of a well-posed directive-substrate-product triple, every function that factors through K is invariant under the S3 role-relabelling action (transposition operator T); conversely (Theorem 8.1(iii)) every T-invariant, coupling-structural function factors through K, and every T-invariant function decomposes uniquely as a coupling-structural part (factoring through K) plus a value-symmetric part (factoring through the elementary symmetric polynomials e1,e2,e3), with no third category.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling kernel K", "DBP invariant", "T-invariance"],
+        "proposed_nomenclature": [
+          {"internal": "coupling kernel K, T-invariant / coupling-structural / value-symmetric functions, exhaustive K + symmetric-polynomial decomposition", "standard": "isotypic decomposition of an S3-invariant-ring problem into an 'orbit data' part and the symmetric-function (Reynolds-operator) part", "relationship": "novel", "nearest_neighbor": "classical invariant theory of a finite group action (Reynolds operator symmetrisation of a G-invariant function into isotypic components), specialised here to S3 acting on labelled triples with a coupling relation", "confidence": "low", "basis": "Corollary 2's proof explicitly constructs the value-symmetric part as the 6-fold S3-average (the Reynolds operator), matching classical invariant theory, but the coupling-structural complement (factoring through K) is this framework's own construction with no cited classical antecedent"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex", "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1_proof.py"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.pdf",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This standalone March-2026 proof document states Theorem 8.1 (parts i-iv, Corollaries 2 and 3) and proves part (iii), the reverse direction, by an argument here called 'maximality of K': it asserts without further justification that for a value-symmetric phi that is T-invariant, phi 'is not coupling-structural and hence does not factor through K unless it is constant on K-fibres, which is not guaranteed', and its Corollary 3 (nonlinear domains) asserts flatly that kappa>0 makes K 'generically' separate S3-orbits without stating the linear (kappa=0) case as a genuine exception.",
+        "significance": "substantive",
+        "duplicate_of": "theorem_8_1.pdf.march_build_20260615_191620.bak (byte-identical backup copy)",
+        "supersedes": null,
+        "internal_terms": ["maximality of K argument"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": {
+          "context": "How to prove Theorem 8.1 part (iii) (every coupling-structural, T-invariant function factors through the coupling kernel K): the argument needs to rule out a T-invariant, coupling-structural function that fails to factor through K.",
+          "taken": "The later (June 2026) revision (theorem_8_1.tex / theorem_8_1_proof.py) proves part (iii) via an exhaustive coupling-data/role-labelled-value dichotomy that never requires K to separate S3-orbits, and separately isolates the kappa=0 (linear) case as Corollary (Linear domains): with K constant, there are no nontrivial coupling-structural invariants at all, which is exactly the case the earlier route could not cover.",
+          "untaken": "This PDF's original 'maximality of K' route, which tried to argue directly that K separates S3-orbits (so that same-K triples are the same up to role permutation) and treated the kappa=0 case only via an unresolved 'not guaranteed' caveat in part (iv).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.pdf.march_build_20260615_191620.bak",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.pdf",
+    "math_content": [
+      {
+        "claim": "This file is byte-for-byte identical (cmp confirmed) to theorem_8_1.pdf, the superseded 'maximality of K' proof of Theorem 8.1 part (iii).",
+        "significance": "trivial",
+        "duplicate_of": "theorem_8_1.pdf",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.pdf.march_build_20260615_191620.bak", "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.pdf"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This June-2026-revised LaTeX source proves Theorem 8.1 part (iii) by an exhaustive dichotomy: at an operating point a function beyond the value-multiset {D,S,P} can depend only on (a) coupling data (captured entirely by K) or (b) role-labelled values (which value sits in the D/S/P slot); if it depends on (b), permuting the role assignment while holding the coupling and value-multiset fixed changes the function's value (worked example: for P=D*S^2 at (D,S)=(3,4), D*(dP/dD)=48 but the D<->S swap gives S*(dP/dS)=96), contradicting T-invariance; hence a coupling-structural, T-invariant function must factor through K, without ever needing K to separate S3-orbits.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "theorem_8_1.pdf part (iii) ('maximality of K' argument) and theorem_8_1.tex.pre_dichotomy_20260615_191620.bak",
+        "internal_terms": ["coupling-data / role-label dichotomy"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex", "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1_proof.py"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The revision adds a Linear-domains corollary: for kappa=0 (linear coupling), K is constant across parameter space, so there are no nontrivial coupling-structural invariants and every T-invariant function is value-symmetric; this is stated as precisely the case the abandoned 'K separates orbits' argument could not cover, making the coupling-structural qualifier in part (iii) load-bearing rather than removable.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Linear domains corollary"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex.pre_dichotomy_20260615_191620.bak",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This is the pre-revision state of theorem_8_1.tex: it proves part (iii) via the same 'maximality of K' argument found in theorem_8_1.pdf (dated March 2026, no dichotomy, no worked counterexample, no Linear-domains corollary, and Corollary (Nonlinear domains) asserts K 'generically' separates orbits without a measure-zero-exception caveat), confirming the PDF and this backup represent the abandoned proof route later superseded by the dichotomy argument.",
+        "significance": "minor",
+        "duplicate_of": "theorem_8_1.pdf (near-identical proof content, different only in file format)",
+        "supersedes": null,
+        "internal_terms": ["maximality of K argument"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex.pre_dichotomy_20260615_191620.bak"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1_proof.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A self-contained, dependency-free (numpy only) function illustrate_dichotomy() in this script numerically confirms the worked counterexample of the dichotomy proof: for the coupling P=D*S^2 at (D,S)=(3,4), the role-labelled quantity D*(dP/dD)=48 differs from its D<->S swap S*(dP/dS)=96, so this quantity is not T-invariant, while the elementary symmetric polynomials (e1,e2,e3) of (D,S,P) are confirmed invariant over all 6 value permutations.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "theorem_8_1_proof.py.pre_dichotomy_20260615_191620.bak",
+        "internal_terms": ["illustrate_dichotomy self-contained check"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1_proof.py"],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The script's fuller verify_theorem_computationally() (checking that same-K triples share invariants across role-transposition frames, and that different-K triples differ in some invariant) is gated behind an optional external 'lloyd_framework' package import and is explicitly documented in-file as supplementary, not part of the proof.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1_proof.py.pre_dichotomy_20260615_191620.bak",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This pre-revision script verifies the earlier 'maximality of K' version of Theorem 8.1 computationally, but its verification tests (same-K triples share invariants; different-K triples differ) depend throughout on external framework classes (OhmsLaw, DiodeCircuit, SignalProcessing, LloydFramework engine) rather than a self-contained numerical illustration, making it less directly re-runnable than the dichotomy-version script that superseded it.",
+        "significance": "minor",
+        "duplicate_of": "theorem_8_1_proof.py (superseded predecessor)",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Dual_Confinement/Dual Confinement.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Proposed (unproven) confinement hypothesis for the curvature-hierarchy elementary symmetric polynomials: if rank(H_s)=r_s then e_k(S_hat_s)=0 identically for all k>r_s (self-confinement, empirically checked on 2 surfaces of rank 0 and 1), and analogously if rank(H_c)=r_c then e_k(S_hat_c)=0 for k>r_c (coupling-confinement); because rank(H_c)>=2 always at n=3 (by the rank(H_c)>=2 lemma), the coupling-confinement half of the hypothesis is structurally untestable until n=4, and no formal proof has been produced for either half.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["self-confinement", "coupling-confinement", "selection rule"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Essential_Dimension_Conjecture/Essential Dimension Conjecture.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Conjecture: for a smooth polynomial hypersurface F(x1,...,xn)=0, the Gauss-Kronecker curvature K vanishes at all generic points if and only if the essential dimension of F (the minimum number of variables to which F can be reduced by an affine substitution) is strictly less than n. The 'if' direction is proved (essential dimension < n forces the surface to be a generalised cylinder, giving at least n-d vanishing principal curvatures hence K=0), but the 'only if' direction is falsified by the cone x^2+y^2-z^2=0, which has K_G=0 everywhere (it is ruled/developable) yet essential dimension 3=n (the polynomial does not reduce by any affine substitution).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["essential dimension"],
+        "proposed_nomenclature": [
+          {"internal": "essential dimension of a polynomial constraint", "standard": "minimal number of essential variables of a multivariate polynomial under affine change of coordinates", "relationship": "variant-of", "nearest_neighbor": "essential dimension of an algebraic variety/group action (Reichstein); more precisely this document's usage matches the classical notion of the number of 'essential variables' of a function", "confidence": "low", "basis": "the document defines essential dimension purely as reduction-by-affine-substitution, which is closer to the classical 'essential variables' concept than to Reichstein's essential-dimension-of-a-variety invariant; the mapping is not verified against either source in this chunk"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "arithmetic-geometry"],
+        "branch_point": {
+          "context": "How to restate the Essential Dimension Conjecture's 'only if' direction (K=0 at generic points implies essential dimension < n) after the cone counterexample showed it is false as stated, since ruled/developable surfaces can have K=0 without reducible essential dimension.",
+          "taken": "No restatement has been formally adopted in this document; both proposed corrected forms are left open.",
+          "untaken": "Two live candidate restatements are proposed but neither is chosen: Option 1 excludes developable surfaces by restricting the biconditional to non-developable hypersurfaces; Option 2 weakens the biconditional to a disjunction (K=0 at generic points implies essential dimension<n OR the surface is ruled/developable).",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Monge_Prohibition/Monge Prohibition.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For any explicit (Monge patch) surface F=x_n-f(x1,...,x_{n-1}): kappa_int=0 identically (a theorem, duplicate of the D-6 result), and separately, since kappa_c=-f_xy^2/(1+f_x^2+f_y^2)^2 is always <=0 (a negative square over a positive denominator) while kappa_s=f_xx*f_yy/(1+f_x^2+f_y^2)^2 has sign depending on f_xx*f_yy, kappa_c and kappa_s can never both be positive on a Monge patch -- a corollary that follows purely from the sign structure of the explicit-surface curvature formula, with no appeal to the Alexandrov-Fenchel inequality.",
+        "significance": "substantive",
+        "duplicate_of": "D6_Interaction_Vanishing_Explicit_Surfaces.md (the kappa_int=0 half)",
+        "supersedes": null,
+        "internal_terms": ["sign constraint (OE-5)"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": {
+          "context": "How to justify the observed sign constraint (kappa_c and kappa_s cannot both be positive on an explicit Monge-patch surface).",
+          "taken": "The constraint is derived directly and elementarily from the sign structure of the explicit-surface curvature formulas (kappa_c<=0 always; kappa_s's sign depends on f_xx*f_yy), requiring no additional machinery.",
+          "untaken": "The original formulation attributed the same sign constraint to the classical Alexandrov-Fenchel inequality for mixed volumes; this attribution was dropped because no derivation connecting Alexandrov-Fenchel to this specific discriminant/sign relation was ever produced.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Symmetric_Polynomial_Hierarchy/Symmetric Polynomial Hierarchy.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Conjectured general expansion: for an n-variable constraint surface, the k-th elementary symmetric polynomial of the shape-operator eigenvalues decomposes via the mixed-discriminant expansion e_k = e_k(S_hat_c) + sum_{p+q=k,p,q>=1} D_{(p,q)}(S_hat_c,S_hat_s) + e_k(S_hat_s), giving an (n-1)-floor hierarchy in which Floor 1 (mean curvature, k=1) has 2 components and no interaction term (independently audited) and Floor 2 (Gaussian curvature, k=2, n=3) has 3 components with 1 interaction term verified on 138 surfaces; Floor 3 and beyond (k>=3, requiring n>=4) are derived from the standard determinant-of-a-sum-of-matrices expansion but have not been computationally verified because no n>=4 engine implementation exists.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Floor", "mixed discriminant expansion"],
+        "proposed_nomenclature": [
+          {"internal": "mixed discriminant expansion D_{(p,q)}", "standard": "mixed-discriminant/polarization terms in the expansion of det(H_c+H_s) by degree in each summand", "relationship": "special-case-of", "nearest_neighbor": "classical mixed discriminants of a sum of symmetric matrices (as in the theory of elementary symmetric functions of matrix sums / Alexandrov-Fenchel mixed volumes)", "confidence": "low", "basis": "the document invokes 'the standard expansion of determinants of sums of matrices' by name but does not cite a specific classical reference or verify the correspondence beyond k<=2"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "local-curvature-calculus-PFC"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Two_Lights_Computation/Two Lights Computation Method.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Proposed numerically-stable alternative to the bordered-Hessian Gaussian-curvature formula K_G=-det(H_b)/|g|^4 (whose |g|^4 denominator catastrophically amplifies noise when the gradient is dominated by one component): eliminate the variable with the largest gradient component via the implicit function theorem to obtain an explicit surface z=f(x,y), then compute K=(f_xx f_yy - f_xy^2)/(1+f_x^2+f_y^2)^2, whose denominator is provably bounded in [1,9] since each |f_x|,|f_y|<=1 by construction (f_x=-g_i/g_k), removing the fourth-power amplification entirely; because the projection is an explicit surface, kappa_int=0 automatically by the D-6 theorem, guaranteeing a clean two-way decomposition. Mathematically justified but not implemented/tested end-to-end as of the source document.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Two Lights", "variant A/B/C"],
+        "proposed_nomenclature": [
+          {"internal": "Two Lights projection method", "standard": "curvature computation of an implicit surface via implicit-function-theorem elimination onto an explicit (Monge) patch", "relationship": "special-case-of", "nearest_neighbor": "standard technique of computing curvature from a locally explicit graph representation via the implicit function theorem", "confidence": "high", "basis": "the method as described (eliminate the largest-gradient variable, use z=f(x,y) curvature formula) is the classical implicit-function-theorem reduction of an implicit surface to a graph"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["local-curvature-calculus-PFC"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Alexandrov_Fenchel_Engagement/Alexandrov-Fenchel Engagement.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Hypothesised inequality: when both S_hat_c and S_hat_s are positive semidefinite, kappa_int^2 >= 4*kappa_c*kappa_s ('Alexandrov-Fenchel engagement'), with equality gap Delta_AF = kappa_int^2 - 4*kappa_c*kappa_s. On the S3-symmetric surface F=x1^2+x2^2+x3^2+a(x1x2+x2x3+x3x1)-3 at (1,1,1), exact saturation Delta_AF=0 holds for all a (verified symbolically: kappa_c=a^2/(3c^2), kappa_s=4/(3c^2), kappa_int=-4a/(3c^2), and kappa_int^2=4 kappa_c kappa_s exactly, with c=2+2a); on the Van der Waals critical-point surface, rank(H_s)=1 forces kappa_s=0 by self-confinement, so the AF bound is permanently disengaged there -- correctly predicted by the confinement hypothesis.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Delta_AF gap metric", "AF saturation"],
+        "proposed_nomenclature": [
+          {"internal": "kappa_int^2 >= 4 kappa_c kappa_s ('Alexandrov-Fenchel engagement')", "standard": "an unproven proposed analogue of the classical Alexandrov-Fenchel inequality for mixed volumes/mixed discriminants", "relationship": "novel", "nearest_neighbor": "Alexandrov-Fenchel inequality (mixed volumes / mixed discriminants of positive semidefinite forms)", "confidence": "low", "basis": "the document itself states 'no derivation connecting the Alexandrov-Fenchel inequality to this specific discriminant formula is provided' and instructs not to implement the tracker until a derivation exists; the naming is an unverified attribution, not an established mapping"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Essential_Dimension_Collapse_AF/Essential Dimension Collapse at AF Saturation.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the single S3-symmetric surface F=x1^2+x2^2+x3^2+a(x1x2+x2x3+x3x1)-3 at (1,1,1), at a=2 three phenomena coincide simultaneously: K_G=0 with the polynomial factoring as (x1+x2+x3)^2-3 (essential dimension drops 3->1), kappa_c=kappa_s exactly (perfect coupling-self balance), and the Alexandrov-Fenchel-style saturation Delta_AF=0 is maintained through the transition. This confluence is observed on only one maximally symmetric surface and is explicitly flagged as an invitation to investigate rather than an established structural connection.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["essential dimension collapse"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/Gr_Applications.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Unverified computed results recorded from earlier exploratory sessions: on the Schwarzschild metric constraint surface the coupling-to-self curvature ratio kappa_c/kappa_s is claimed constant at 12/5 for all radii; the Innermost Stable Circular Orbit is claimed to be a perfect three-way cancellation kappa_c+kappa_s+kappa_int=0 rather than a true curvature zero; the cosmological constant Lambda is classified as a 'Class 1 geometric passenger' that does not change the coupling class or decomposition ratios; and a 'Lloyd Exponent' a=+2 is claimed universal for real-coefficient ODE functions versus a=0 for the Riemann zeta function (with a companion exponent gamma=0 for real functions vs gamma≈7/6 for zeta), proposed as a geometric invariant distinguishing real from complex analytic zero structure.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lloyd Exponent", "Class 1 geometric passenger"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/gr_verification.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This sympy script computes symbolically, for Schwarzschild g_tt=1-2GM/(rc^2), that the mixed partial d^2P/dMdr of the proper-time-rate coupling P=sqrt(1-2GM/(rc^2)) is nonconstant (varies with r), and that its further r-derivative d^3g_tt/dM dr^2 is proportional to the Schwarzschild Riemann curvature component R_trtr, up to a parameterisation-dependent Jacobian factor (2/M)(1-r_s/r); it further argues that the full tensor generalisation, the second variation of the Einstein tensor delta^2 G_munu(h1,h2), has pair-exchange symmetry and a modified Bianchi identity but lacks Riemann's within-pair antisymmetry (because it acts on symmetric metric perturbations), concluding it is the symmetrised second variation of the Einstein tensor -- containing Riemann as its principal part and recoverable from it by antisymmetrisation, rather than being identical to Riemann.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["rectangular loop holonomy K_hol_path", "symmetrised second variation of the Einstein tensor"],
+        "proposed_nomenclature": [
+          {"internal": "rectangular loop holonomy K_hol_path in GR", "standard": "second-order (Gateaux) variation of the Einstein tensor, related to the Riemann tensor via symmetrisation over index pairs", "relationship": "variant-of", "nearest_neighbor": "second variation of scalar curvature / Riemann tensor in Riemannian geometry (Besse, Einstein Manifolds), specialised here to a discrete finite-difference 'rectangular loop' construction on a directive-substrate-product parameter grid rather than a continuum second variation", "confidence": "high", "basis": "the script's own symbolic derivation identifies delta^2 G_munu(h1,h2) with the standard second-variation-of-curvature object from differential geometry and explicitly checks its symmetry properties against the Riemann tensor's"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/gr_verification.py"],
+        "subject_tags": ["differential-geometry-constraint-surfaces", "arithmetic-geometry"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Gradient_Focusing_Classification/Gradient Focusing Classification.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Hypothesised fifth diagnostic fault class ('gradient focusing'), mechanistically distinct from coupling/self/interaction/gradient-modulation faults: since K_G = numerator/|g|^4, when |g| reaches a local minimum (one gradient component -> 0, e.g. at a thermodynamic phase-transition inflection) while the numerator stays approximately constant, K_G spikes purely from denominator shrinkage; observed on the Van der Waals critical point and consistent with earlier near-zero-gradient amplification findings, but explicitly flagged as untested across enough systems to be called a theorem.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gradient focusing", "five-fault taxonomy"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["local-curvature-calculus-PFC"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/coupling_field_theory_paper.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The 'Whole Fish' principle: for a bilinear coupling of three variables, each pairwise sub-surface (e.g. xy=1, yz=1, zx=1 individually) is intrinsically flat (K_G=0), but their union (xy+yz+zx=3) has K_G=1/12; the nonzero curvature of the closed coupling graph is an emergent property of the joint constraint that cannot be attributed to, or recovered from, the curvatures of any of the pairwise components individually.",
+        "significance": "minor",
+        "duplicate_of": "Bilinear Coupling Graph Correspondence.md (same open-chain-to-closed-triangle progression, restated under the 'Whole Fish' name)",
+        "supersedes": null,
+        "internal_terms": ["Whole Fish principle"],
+        "proposed_nomenclature": [
+          {"internal": "Whole Fish principle", "standard": "non-additivity of Gaussian curvature under union of coupling constraints (curvature is a property of the closed graph, not decomposable across sub-constraints)", "relationship": "special-case-of", "nearest_neighbor": "restatement of Theorem 5's graph-closure/K_G correspondence, framed as an emergence claim rather than a formula", "confidence": "high", "basis": "the numeric progression cited (open chain K_G=0 -> closed triangle K_G=1/12) is exactly Theorem 5's demonstration in Bilinear Coupling Graph Correspondence.md"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Five concrete, falsifiable open questions are posed for a putative 'field theory' of coupling geometry: (1) whether curvature evolution dK_G/dt along degradation trajectories is a self-determined geometric flow (analogous to Ricci flow) predictable from K_G and its spatial derivatives alone; (2) whether the trajectory extremises an action functional S[K_G] (a least-action principle); (3) whether system failure corresponds to a consistent geometric singularity (gradient vanishing, curvature blowup, essential-dimension drop, or a K_G sign change); (4) whether Noether-style conserved quantities exist under the framework's symmetries (coordinate invariance of K_G, the decomposition's internal structure, S3 centrifuge symmetry); (5) whether decomposition components (kappa_c/kappa_s/kappa_int) predict distinct physical fault mechanisms. None of these are answered in this document; each is stated with a pre-committed test protocol and success criterion.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["coupling field equations", "curvature flow"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/coupling_native_KG_hypothesis.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "This earlier (7 April 2026) investigation plan proposes, and pre-registers falsification criteria for, the same additive block-decomposition of the bordered-Hessian determinant into pure-coupling/pure-self/mixed monomial classes (here named K_coupling, K_self, K_mixed) that the later Theorems 1-3 established and renamed kappa_c, kappa_s, kappa_int; this document is the hypothesis-stage precursor of that later proved decomposition.",
+        "significance": "minor",
+        "duplicate_of": "Tier_1_Proven/T1-3_Curvature_Decomposition/README.md (same decomposition under different variable names, later proved)",
+        "supersedes": null,
+        "internal_terms": ["K_coupling, K_self, K_mixed"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Hypothesis 4 (untested in this chunk): the six K_G values produced by evaluating the same constraint surface's Gaussian curvature under all 6 S3 role permutations ('the centrifuge') may carry structural information about coupling geometry beyond any single K_G value, quantified via the elementary symmetric polynomials sigma_1..sigma_6 of the six-value spectrum; falsification criterion given (two geometrically distinct surfaces producing identical sigma_1..sigma_6 spectra would falsify it), but no result addressing this hypothesis appears elsewhere in this chunk.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["centrifuge spectrum", "Hypothesis 4"],
+        "proposed_nomenclature": [
+          {"internal": "centrifuge spectrum / permutation-symmetric invariants sigma_1..sigma_6", "standard": "elementary symmetric functions of the orbit {K_G(T_sigma(tau)) : sigma in S3} of a scalar invariant under a finite group action", "relationship": "novel", "nearest_neighbor": "orbit-averaged invariants under a finite group action, as used generically in invariant theory", "confidence": "low", "basis": "the six-value orbit and its symmetric functions are defined purely operationally in this document with no citation to a specific classical construction"}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/decomposition_integration_report.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md",
+    "math_content": [
+      {
+        "claim": "This root-level copy is word-for-word identical in content to the Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md copy in this same chunk; its mathematical content (the curvature-decomposition verification results, the P=I^2R zero-self-curvature finding, and the CWRU fault-detection results) is recorded once, under the Tier_1 copy, to avoid double-counting.",
+        "significance": "trivial",
+        "duplicate_of": "Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry-constraint-surfaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/Theorems and Papers Library/self_glue_monodromy.tex",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the self-composed directive-substrate-product surface F=D^{m_D}+D*S+P^{m_P}-3 glued to itself by identifying the first stage's product with the second stage's directive (D2:=P1), eliminating the shared 'seam' variable P1 yields a 4-variable hypersurface F~(D1,S1,S2,P2)=0; at m_P=2 the four role-output branched covers (solving for each variable in turn) have degrees (m_D^2, m_D, m_P, m_P^2) (symbolically verified for m_D in {2,3,4}), and there is no single monodromy group for F~ -- each role-output cover has its own group, and each is a full wreath product imprimitive with respect to the seam block system: the product cover is Sym(m_P) wr Sym(m_P) (computer-verified as D4 of order 8 at m_P=2, agreeing with three independent derivations of the seam-partition stabiliser), and at m_P=2 the directive cover is Sym(m_D) wr Sym(m_D), computer-verified as S3 wr S3 of order 1296 for the cubic (m_D=3) and D4 of order 8 for the keystone (m_D=m_P=2, an adversarial test that could have broken the pattern but did not).",
+        "significance": "substantive",
+        "duplicate_of": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex (presumed near-duplicate per the chunk manifest cross-reference; content not independently re-verified since that copy is outside this chunk)",
+        "supersedes": null,
+        "internal_terms": ["seam", "omega substrate", "role transposition", "DBP surface"],
+        "proposed_nomenclature": [
+          {"internal": "full wreath product imprimitive with respect to the seam", "standard": "imprimitive wreath-product monodromy/Galois group of an iterated (composed) branched cover, with the intermediate fibre as block system", "relationship": "identical-to", "nearest_neighbor": "classical monodromy/Galois theory of composed covers realizing wreath products Sym(m)≀Sym(n) as imprimitive permutation groups", "confidence": "high", "basis": "the paper's own construction (two stacked radical extractions glued at a seam, with the seam as block system) is the standard setup for wreath-product monodromy of a tower of covers"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-theory-branched-covers-wreath-structures"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The second-stage substrate S2 is identified as an 'omega role': it satisfies dA/dS2=0 and dC/dS2=1 (moves the downstream product branch one-to-one while leaving the seam invariant), a signature no other coordinate has (proved directly by partial differentiation); and iterated composition over n stages produces a recovery asymmetry in which reconstructing the root directive is degree m_D^n while producing the final product is only degree m_P^n (symbolically verified for n=3 on the cubic: 27 vs 8), with the abelianisation of the directive monodromy group S3≀S3 equal to (Z/2)^2, so its U(1) characters take only values +-1 and the order-3 (cube-root) structure is confined to the non-abelian part, bounding any 'phase/wave' reading of the monodromy to its abelian shadow.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["omega substrate", "recovery asymmetry", "abelian boundary"],
+        "proposed_nomenclature": [
+          {"internal": "recovery asymmetry (root-directive degree m_D^n vs final-product degree m_P^n)", "standard": "asymptotic growth-rate asymmetry between forward evaluation and inverse (root) recovery in an iterated branched cover / tower of radical extensions", "relationship": "novel", "nearest_neighbor": "degree growth of iterated field extensions/towers in Galois theory; the directive/substrate/product role framing is specific to this corpus", "confidence": "low", "basis": "the exponential-degree-growth fact (m_D^n vs m_P^n) follows from standard tower-of-extensions degree multiplicativity, but the 'recovery asymmetry' interpretation and role labelling are this corpus's own framing"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/Theorems and Papers Library/self_glue_monodromy.tex"],
+        "subject_tags": ["galois-theory-branched-covers-wreath-structures"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

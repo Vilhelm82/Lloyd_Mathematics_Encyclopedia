@@ -1,0 +1,518 @@
+[
+  {
+    "file": "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a diagonal surface metric ds^2 = E(t,y) dt^2 + G(t,y) dy^2 with E ~ e_2(y) t^{2m} and G ~ g_0(y) + g_l(y) t^l + ..., the Gaussian curvature has Laurent order 2m + 2 - l at t = 0.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["role-singular stratum", "role-boundary pole order"],
+        "proposed_nomenclature": [
+          {"internal": "role-singular stratum pole order", "standard": "order of pole of Gaussian curvature at a coordinate degeneracy of a warped 2-metric", "relationship": "special-case-of", "nearest_neighbor": "Laurent-series pole order of scalar curvature at a metric degeneracy", "confidence": "high", "basis": "section 6.1 diagonal-metric derivation"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a one-parameter family crossing a simple (m=1) generic role boundary of a Diagonal Boundary Pair (DBP) inverse-channel metric, the conjectured curvature pole order is 3, rising to 4 when the boundary is fixed by an involutive role-reflection symmetry.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Role-Singularity Valuation Law", "DBP metric", "role channel", "channel-inverse metric"],
+        "proposed_nomenclature": [
+          {"internal": "Role-Singularity Valuation Law", "standard": "valuation-theoretic (Laurent-order) classification of a metric singularity by local jet data of the defining map", "relationship": "novel", "nearest_neighbor": "stratified Morse/valuation theory of degenerating Riemannian metrics", "confidence": "low", "basis": "section 2.3-2.4 candidate theorem statement"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry", "curvature-singularities", "valuation-theory"],
+        "branch_point": {
+          "context": "Whether the pole-order law for role-boundary curvature singularities should be predicted by the dimension of a lost Specht module (representation-theoretic carrier) or by an explicit Laurent valuation ledger of channel/metric/Brioschi-numerator data.",
+          "taken": "explicit valuation ledger (channel valuation, inverse-metric valuation, Brioschi numerator valuation, plus a symmetry correction) as the mechanism computing the pole exponent",
+          "untaken": "pole order = dimension of the lost Specht module, rejected in section 5 as too crude and likely false since it cannot explain the 3-to-4 shift under reflection symmetry",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The n=2 Diagonal Boundary Pair channel formulas are Lambda_P = B, Lambda_D = (A b - a B)/a, Lambda_S = (C a - b B)/b, with kappa_{c,i} = -Lambda_i^2 / q_0^2 and q_0 = 1 + a^2 + b^2, where (a,b,A,B,C) are the first and second partials of an implicit two-role graph P = f(D,S).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["role channel", "Lambda_D", "Lambda_S", "chart norm q_0"],
+        "proposed_nomenclature": [
+          {"internal": "role channel Lambda_i", "standard": "normalized off-diagonal second-derivative (mixed-partial) invariant of an implicit function's jet, scaled by a graph/chart norm", "relationship": "novel", "nearest_neighbor": "second fundamental form component of a graph hypersurface, chart-normalized", "confidence": "low", "basis": "section 3.4 definition"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/verification/recert_role_channels.py"],
+        "subject_tags": ["jet-calculus", "role-channel-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/LEAD7_masscharge_zeros_theorem.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the outer physical wedge W_+ = {S,J,Q>0, U_S>0} of the Kerr-Newman graph M^2 = U(S,J,Q), every mass-charge coupling Lambda_{i,{M,j}} = d^2 E_i/(dM dJ_j) = 2M(U_ii U_j - U_i U_ij)/U_i^3 is finite and nonzero, and in the closure every zero or pole of these couplings lies on {J=0} union {Q=0} union {U_S=0}.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["mass-charge coupling", "role divisor", "outer physical wedge W_+"],
+        "proposed_nomenclature": [
+          {"internal": "mass-charge coupling zeros are exactly the role divisors", "standard": "vanishing locus of mixed second partials of an implicit graph equals its branch/singular locus on the physically admissible domain", "relationship": "novel", "nearest_neighbor": "critical-locus characterization of an implicitly defined function via its Hessian entries", "confidence": "low", "basis": "theorem statement and proof, sections 1-3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test4_masscharge_zeros.py"],
+        "subject_tags": ["implicit-function-theory", "black-hole-thermodynamics", "role-channel-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The mass-charge inverse-channel metric g_F(u=0)_ii = q_i^2 * sum over mass-charge pairs of 1/Lambda_{i,{M,j}}^2 has no interior curvature singularity on W_+ because det(g) is a finite nonzero product of analytic functions there.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["g_F(u=0) metric", "interior-cleanliness"],
+        "proposed_nomenclature": [
+          {"internal": "interior-cleanliness of g_F(u=0)", "standard": "regularity (finiteness) of curvature of a metric away from its designated singular divisors", "relationship": "special-case-of", "nearest_neighbor": "regularity of curvature scalar for a Riemannian metric on the complement of a normal-crossing divisor", "confidence": "medium", "basis": "curvature (analytic) paragraph"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test4_masscharge_zeros.py"],
+        "subject_tags": ["differential-geometry", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The domain of validity must be the outer branch W_+ = {U_S>0} rather than {disc>0}, since a specific rational point (S=pi*sqrt(3)/2, J=1/4, Q=1) on the inner branch (U_S<0) satisfies disc>0 yet has a vanishing mass-charge coupling numerator N_{J,S}, giving an explicit counterexample if the domain is taken too broadly.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["inner branch counterexample"],
+        "proposed_nomenclature": [
+          {"internal": "inner-branch counterexample", "standard": "domain-restriction counterexample for an implicit-function positivity theorem", "relationship": "identical-to", "nearest_neighbor": "standard counterexample technique bounding a theorem's domain of validity", "confidence": "high", "basis": "\"Why the domain must be W_+\" section"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/lead7_test4_masscharge_zeros.py"],
+        "subject_tags": ["implicit-function-theory", "black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/LEAD7_pole_orders.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the n=2 Kerr Diagonal Boundary Pair metric candidate A (paper diagonal g^DBP = diag(-1/kappa_c^D, -1/kappa_c^S)), the Gaussian curvature via the Brioschi formula has empirically measured pole order 3.0 at the extremal boundary and 4.0 at the Schwarzschild boundary, and is finite (~-2.8e-5) at the Davies point, matching the paper's order-3/order-4 law.",
+        "significance": "minor",
+        "duplicate_of": "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md#seed-evidence-table",
+        "supersedes": null,
+        "internal_terms": ["candidate A DBP metric"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Candidate B, the carrier-pullback metric g_ab = sum over role channels of (d kappa_c^rho/dE^a)(d kappa_c^rho/dE^b), yields curvature that diverges at order ~7.8 at the extremal boundary (not 3) and does not diverge at the Schwarzschild boundary, so metric-component divergence at a boundary is necessary but not sufficient for the curvature itself to exhibit the target pole order.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["carrier-pullback metric", "pole-order diagnostic"],
+        "proposed_nomenclature": [
+          {"internal": "metric-divergence is necessary but not sufficient for curvature pole order", "standard": "distinction between coordinate/metric-component singularities and curvature-invariant singularities of a Riemannian metric", "relationship": "identical-to", "nearest_neighbor": "classical distinction between coordinate singularities and curvature singularities in Riemannian/Lorentzian geometry", "confidence": "high", "basis": "\"Lesson (banked)\" section"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": [],
+        "subject_tags": ["curvature-singularities", "differential-geometry"],
+        "branch_point": {
+          "context": "Which candidate metric construction generalizes the n=2 DBP curvature pole-order law to n=3: the paper's diagonal channel-inverse metric, or a carrier-pullback metric factoring through the faithful channel map.",
+          "taken": "retain the diagonal channel-inverse construction as canonical since it alone reproduces the 3/4 pole-order law; generalize it directly to n=3",
+          "untaken": "carrier-pullback metric (dO)^T(dO), which is canonical, S3-equivariant, and generalizes cleanly to n=3, but was refuted because its curvature pole order (~7.8) does not match the target law",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/LEAD7_pullback_probe.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The carrier-pullback metric g_ab = sum over role channels of (d kappa_c^rho/dE^a)(d kappa_c^rho/dE^b), where kappa_c^rho is built from the role channels Lambda_P = B, Lambda_D = (Ab-aB)/a, Lambda_S = (Ca-bB)/b on the Christodoulou relation M(sigma,J), numerically diverges on both the extremal (sigma=J) and Schwarzschild (J=0) role boundaries and is finite at the Davies point, reproducing the Diagonal Boundary Pair complementarity pattern at the level of the metric (not the curvature).",
+        "significance": "minor",
+        "duplicate_of": "cella:research/reports/LEAD7_pole_orders.md#candidate-b",
+        "supersedes": null,
+        "internal_terms": ["carrier-pullback metric"],
+        "proposed_nomenclature": [
+          {"internal": "carrier-pullback metric", "standard": "pullback of the Euclidean metric on channel/carrier space via a faithful invariant map", "relationship": "special-case-of", "nearest_neighbor": "pullback metric of an immersion/embedding into Euclidean space", "confidence": "medium", "basis": "\"The candidate\" section formula g_ab=(dO)^T(dO)"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": [],
+        "subject_tags": ["curvature-singularities", "differential-geometry"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/LEAD7_retrodiction_n3.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the n=3 Kerr-Newman mass-charge inverse-channel metric g_F(u=0), the curvature R has exact integer Laurent pole order 3 at the extremal divisor (T=0), and exact integer pole order 4 at each of the two reflection-fixed divisors (Omega=0 and Phi_e=0), extending the n=2 order-3/order-4 complementarity law to three role variables with two reflection-fixed boundaries.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/reports/LEAD7_test3_candF_n3.md#T3-2",
+        "internal_terms": ["order law", "g_F(u=0)", "role divisor"],
+        "proposed_nomenclature": [
+          {"internal": "order law (n=3 realization)", "standard": "classification of curvature-singularity orders of an implicitly-defined thermodynamic metric by divisor type (generic vs. symmetry-fixed)", "relationship": "novel", "nearest_neighbor": "stratified classification of curvature blow-up rates by codimension-one boundary type", "confidence": "low", "basis": "\"The order law\" table"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test5_pole_orders_n3.py", "cella:research/verification/lead7_test6_pole_coeffs_n3.py", "cella:research/verification/lead7_test7_extremal_coeff_n3.py", "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py", "cella:research/verification/lead7_test9_corner.py", "cella:research/verification/lead7_test10_reflection_lemma.py"],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics", "valuation-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For a metric ds^2 = B x^2 dx^2 + x^{-2} * sum_{alpha=1}^{m} A_alpha dy_alpha^2 with B>0 and all A_alpha>0, the scalar curvature is exactly R = -m(m+5)/B * x^{-4}, independent of the transverse amplitudes A_alpha, verified by direct Ricci computation for m=1,2,3 giving R = -6,-14,-24 (times x^{-4}/B).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["parity-fixed normal form", "-m(m+5)/B lemma"],
+        "proposed_nomenclature": [
+          {"internal": "parity-fixed inverse-channel normal form / -m(m+5)/B lemma", "standard": "scalar curvature of a warped product metric R x flat R^m with a quadratically vanishing radial component and an inverse-square-diverging transverse block", "relationship": "novel", "nearest_neighbor": "curvature formula for a cone/warped-product metric with power-law warping function", "confidence": "medium", "basis": "\"The parity-fixed inverse-channel normal form\" section, general lemma"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test10_reflection_lemma.py"],
+        "subject_tags": ["differential-geometry", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The exact reflection-fixed leading Laurent coefficients of the n=3 Kerr-Newman curvature are closed rational functions C_Omega(S,Q) and C_Phi(S,J) of the form -14/B, where B is the closed-form leading coefficient of the collapsing metric component, and each coefficient vanishes exactly at the corner where its reflection divisor meets the extremal divisor.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["C_Omega", "C_Phi", "reflection-fixed coefficient"],
+        "proposed_nomenclature": [
+          {"internal": "reflection-fixed leading coefficient C_Omega, C_Phi", "standard": "leading Laurent coefficient of a curvature invariant at a symmetry-fixed divisor, expressed in closed rational form", "relationship": "novel", "nearest_neighbor": "residue/leading-coefficient computation in a Laurent expansion of a curvature scalar at a codimension-one singular locus", "confidence": "medium", "basis": "\"Exact reflection-fixed coefficients\" section"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test6_pole_coeffs_n3.py"],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The extremal-edge leading Laurent coefficient of the n=3 curvature is C_ext = (1/A_2) * d/dS[ln(g_JJ * g_QQ)] evaluated at the extremal surface, a rational function of (S,Q,pi) whose sign is proved strictly negative at every open point of the extremal edge by a coefficient-positivity argument reducing to two bounded-degree Sturm sign counts, so the order-3 pole holds unconditionally on the entire open extremal divisor.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/reports/LEAD7_retrodiction_n3.md#extremal-gate-earlier-sturm-reduction",
+        "internal_terms": ["C_ext", "N_ext gate", "extremal coefficient"],
+        "proposed_nomenclature": [
+          {"internal": "C_ext / N_ext gate", "standard": "sign-definiteness certificate of a rational Laurent coefficient via Sturm's theorem on a bounded polynomial", "relationship": "identical-to", "nearest_neighbor": "Sturm sequence sign-counting for real-root isolation and sign determination of a real algebraic function", "confidence": "high", "basis": "\"The N_ext gate\" paragraph, steps 1-3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test7_extremal_coeff_n3.py", "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py"],
+        "subject_tags": ["curvature-singularities", "algebraic-methods", "black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At the double-reflection (Schwarzschild) corner J=Q=0 where the two order-4 reflection faces meet, the curvature is not the sum of the two single-face residues (an excess mixed term of about -89.70 at the sample point (s,rho)=(1,1)), the balanced radial approach order is exactly 2 rather than 4, and along a general path J = rho*epsilon^a the pole order follows a Newton-wedge law m(a) = max(4a-2, 4-2a) with minimum value 2 on the balanced diagonal a=1.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["double-reflection corner", "Newton wedge", "mixed term"],
+        "proposed_nomenclature": [
+          {"internal": "Newton wedge law for the double-reflection corner", "standard": "Newton-Puiseux/Newton-polygon analysis of the pole order of a function along paths of varying weighted approach to a corner of two intersecting divisors", "relationship": "special-case-of", "nearest_neighbor": "Newton polygon method for determining orders of vanishing/poles of multivariate functions along monomial curves", "confidence": "medium", "basis": "\"The double-reflection (Schwarzschild) corner\" section"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/verification/lead7_test9_corner.py"],
+        "subject_tags": ["curvature-singularities", "algebraic-methods"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/LEAD7_test2_candD_n3.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the n=3 Kerr-Newman diagonal channel-inverse metric candidate D (sum-before-invert of squared mass-charge and charge-charge couplings), the 3D Ricci scalar and Kretschmann scalar diverge at the extremal boundary (order ~F^{-3}) but remain finite and bounded at both reflection-fixed boundaries Omega=0 and Phi_e=0, for every value of the free interpolation weight t, so candidate D correctly reduces to the n=2 metric but structurally fails to reproduce the reflection-fixed curvature divergence at n=3.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Candidate D", "diagonal channel-inverse metric"],
+        "proposed_nomenclature": [
+          {"internal": "Candidate D diagonal channel-inverse metric", "standard": "sum-of-squares (Frobenius-type) aggregation of Hessian-derived coupling invariants, inverted diagonally into a metric", "relationship": "novel", "nearest_neighbor": "diagonal metric built from a Frobenius-norm combination of second-fundamental-form components", "confidence": "low", "basis": "\"Construction (re-derived)\" section"}
+        ],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:research/verification/lead7_test2_candD_n3.py"],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics"],
+        "branch_point": {
+          "context": "How to assemble the n=3 mass-charge and charge-charge coupling invariants into a positive-definite channel-inverse metric so that curvature (not merely the metric) diverges on all three physical role boundaries.",
+          "taken": "abandon the sum-then-invert diagonal aggregation (Candidate D) after the curvature verdict showed it misses the two reflection-fixed boundaries for every value of the free weight t; move to an invert-then-sum (pair-channel) construction",
+          "untaken": "tuning the free weight t in the sum-then-invert diagonal family to try to restore the missing reflection-fixed divergence — explicitly shown not to work by a t-scan",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The 3D Ricci scalar computed from exact lambdified partial derivatives is validated against two closed-form test metrics: flat R^3 (Ricci scalar ~1.5e-41, i.e. numerically zero) and the round 3-sphere of radius a=2.3 (Ricci scalar 1.13422, matching the exact value 6/a^2).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["3D Ricci scalar machinery"],
+        "proposed_nomenclature": [
+          {"internal": "3-sphere Ricci scalar check", "standard": "scalar curvature of the round n-sphere of radius a equals n(n-1)/a^2", "relationship": "identical-to", "nearest_neighbor": "standard scalar curvature formula for the round sphere", "confidence": "high", "basis": "\"Curvature machinery — VALIDATED\" table"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/lead7_test2_candD_n3.py"],
+        "subject_tags": ["differential-geometry", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/LEAD7_test3_candF_n3.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Candidate F (invert-then-sum aggregation of elementary pair-channel couplings) with weight u=1 on the charge-charge term reproduces curvature divergence of order 3 at the extremal boundary and order 4 at both reflection-fixed boundaries (Omega=0, Phi_e=0), fixing candidate D's structural failure, because the mass-charge coupling Lambda_{Se,{M,J}} vanishes exactly on J=0 so inverting before summing forces a pole there where summing-before-inverting hid it.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/reports/LEAD7_test2_candD_n3.md#candidate-D",
+        "internal_terms": ["Candidate F(u=1)", "invert-then-sum"],
+        "proposed_nomenclature": [
+          {"internal": "Candidate F invert-then-sum metric", "standard": "harmonic-type (sum-of-reciprocal-squares) aggregation of Hessian-derived coupling invariants into a diagonal metric", "relationship": "novel", "nearest_neighbor": "harmonic mean type combination of curvature/coupling invariants, contrasted with a Frobenius sum-then-invert combination", "confidence": "low", "basis": "\"The two aggregation orders\" section"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/verification/lead7_test3_candF_n3.py"],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Candidate F(u=1) has a spurious interior curvature pole (order 2 in the vanishing charge-charge coupling) at an interior point (M=2, J=0.826, Q=1.6988) that is not on the Davies surface, because inverting the charge-charge coupling term before summing makes the metric diverge on the charge-charge channel-isotropy locus, an interior stratum unrelated to the physical role boundaries.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["charge-charge channel-isotropy stratum", "interior pole"],
+        "proposed_nomenclature": [
+          {"internal": "charge-charge channel-isotropy stratum", "standard": "vanishing locus of an off-diagonal (mixed charge-charge) Hessian coupling of an implicitly defined thermodynamic potential, interior to the physical domain", "relationship": "novel", "nearest_neighbor": "isotropy/degeneracy stratum of a quadratic form's off-diagonal block", "confidence": "low", "basis": "T3-3 section"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/verification/lead7_test3_candF_n3.py"],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics"],
+        "branch_point": {
+          "context": "Whether the n=3 channel-inverse metric should invert the charge-charge coupling term as well as the mass-charge terms, or only the mass-charge terms.",
+          "taken": "exclude the charge-charge coupling entirely (u=0), which retains every boundary divergence and removes the spurious interior pole, is uniquely both interior-clean and positive-definite among the F(u) family",
+          "untaken": "invert the charge-charge coupling too (u=1 or other u>0), which introduces a spurious interior curvature pole on the channel-isotropy stratum; u<0 was also rejected since it breaks positive-definiteness",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Candidate F with u=0 (mass-charge-only inverse-channel metric) reduces exactly to the n=2 paper metric A, reproduces curvature divergence of order 3 at extremal and order 4 at both reflection-fixed boundaries, remains finite at the Davies surface and across an interior scan of about 1300 points, and is the unique member of the F(u) family that is simultaneously interior-clean and positive-definite.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/reports/LEAD7_test3_candF_n3.md#F(u=1)",
+        "internal_terms": ["Candidate F(u=0)", "g_DBP,ii mass-charge inverse-channel metric"],
+        "proposed_nomenclature": [
+          {"internal": "g_DBP,ii = q_i^2 sum over mass-charge pairs 1/Lambda_{i,rho}^2", "standard": "mass-charge-restricted inverse-channel Riemannian metric on the n=3 role-boundary state space", "relationship": "novel", "nearest_neighbor": "Weinhold/Ruppeiner-style thermodynamic metric restricted to a distinguished subset of Hessian off-diagonal invariants", "confidence": "low", "basis": "Verdict section, final formula"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/verification/lead7_test3_candF_n3.py"],
+        "subject_tags": ["curvature-singularities", "black-hole-thermodynamics"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/RC5_SCOPING.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Under the rescale S = 2*pi*sigma, the Kerr Christodoulou relation M^2 = S/(4*pi) + pi*J^2/S becomes the polynomial constraint 2*sigma*M^2 - sigma^2 - J^2 = 0, making the fundamental relation, wedge (J <= sigma), and extremal/Davies loci fully rational, so the n=2 Diagonal Boundary Pair pipeline through the curvature scalar closes over Q at rational-M fixtures and over Q(sqrt(d)), d=M^2, at general rational points.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["tower closure", "rescaled frame", "exact-Q closure"],
+        "proposed_nomenclature": [
+          {"internal": "tower closure of the DBP pipeline under S=2*pi*sigma", "standard": "field-of-definition reduction of an algebraic construction by rationalizing a transcendental scale parameter", "relationship": "special-case-of", "nearest_neighbor": "rationalization of an algebraic variety by absorbing a transcendental constant into a coordinate rescaling", "confidence": "medium", "basis": "\"Tower verdict\" section"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": [],
+        "subject_tags": ["algebraic-methods", "exact-arithmetic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The rescale S=2*pi*sigma is a coordinate change of the extensive frame, so quantities computed in the rescaled (structure-tier) frame are a different gauge from the paper's original pi-frame retrodiction coefficients (e.g. C_ext, C_sch), requiring the verification programme to split into a frame-robust structure tier (exact Q, rescaled frame: existence, definiteness, boundary-degeneration orders) and a retrodiction tier (exact Q(pi), original frame: the pinned leading coefficients).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["structure tier", "retrodiction tier", "frame subtlety"],
+        "proposed_nomenclature": [
+          {"internal": "structure tier vs retrodiction tier", "standard": "distinction between gauge/scale-invariant qualitative invariants and scale-dependent quantitative coefficients of a family of curvature singularities", "relationship": "novel", "nearest_neighbor": "distinction between projective/scale-invariant curvature invariants and metric-normalization-dependent constants", "confidence": "low", "basis": "section 3, \"The frame subtlety\""}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["algebraic-methods", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/REVIEW_Exact_Role_Channel_Geometry.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The faithfulness determinant of the active role-jet orbit action on channels at order 2, n=3 equals 8 * Lambda_P * Lambda_D * Lambda_S / q_0^6, with exact-Q closure and t-denominator degrees [1,1,3,3,3], certifying the orbit action's channel realization.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["faithfulness determinant", "active role-jet orbit groupoid", "A_c telescoping"],
+        "proposed_nomenclature": [
+          {"internal": "faithfulness determinant 8*Lambda_P*Lambda_D*Lambda_S/q_0^6", "standard": "Jacobian/faithfulness determinant certifying that a groupoid orbit action on channel invariants is injective (non-degenerate)", "relationship": "novel", "nearest_neighbor": "faithfulness criterion for a group/groupoid action via non-vanishing of a Jacobian-type determinant", "confidence": "low", "basis": "point 1, \"The active role-jet groupoid\""}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/recert_role_channels.py"],
+        "subject_tags": ["role-channel-geometry", "groupoid-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The parity of the channel-spectrum carrier is proven: even-order carrier quantities lie in Q, odd-order carrier quantities lie in Q times a square root of a rational, identified as a Lovelock-type parity, with an exact radical carrier type (QSqrt) implementing the odd case, exemplified by a parity retrodiction sigma_1^2 = 72/343.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["channel-spectrum parity", "QSqrt radical carrier", "Lovelock parity"],
+        "proposed_nomenclature": [
+          {"internal": "channel-spectrum carrier parity", "standard": "even/odd field-of-definition dichotomy (Q vs Q(sqrt(q))) for coefficients of a curvature-invariant expansion, analogous to Lovelock-invariant parity in even/odd dimension", "relationship": "variant-of", "nearest_neighbor": "Lovelock invariants' parity behavior in curvature expansions", "confidence": "low", "basis": "point 3, \"The channel-spectrum carrier\""}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["algebraic-methods", "role-channel-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The Gauss-Lovelock elevation theorem establishes a nonlinearity wall: the ambient scalar curvature is nonlinear in the metric while the extrinsic second-fundamental-form contraction S wedge S is bilinear, hence only the extrinsic construction channelises, guarded by an armed kill condition (KC8), with the two-readings (GTD/DBP) complementarity law of universal pole orders 2/3/4 across Kerr, Reissner-Nordstrom, and van der Waals surfaces as its first physics instance.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["nonlinearity wall", "Gauss-Lovelock elevation", "channelisation"],
+        "proposed_nomenclature": [
+          {"internal": "nonlinearity wall (ambient nonlinear vs extrinsic bilinear channelisation)", "standard": "obstruction to writing an ambient (ombient ampient) curvature invariant as a channel/account decomposition, contrasted with the bilinear extrinsic second-fundamental-form invariant which does decompose", "relationship": "novel", "nearest_neighbor": "Gauss equation relating ambient and extrinsic curvature, used here to obstruct a linear decomposition of the ambient scalar", "confidence": "low", "basis": "point 4, \"Extrinsic channelisation vs ambient non-channelisability\""}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry", "role-channel-geometry"],
+        "branch_point": {
+          "context": "Whether ambient (bulk) scalar curvature or the extrinsic second-fundamental-form contraction is the correct object to decompose into role/channel accounts.",
+          "taken": "extrinsic S wedge S contraction, proven to channelise because it is bilinear in the second fundamental form",
+          "untaken": "ambient scalar curvature R-bar, shown not to channelise because it is nonlinear in the metric",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The classification theorem that algebraic chart failure implies characteristic channel/orbit behavior across a role-boundary (the role-singularity theorem) remains fully open at the time of this review, despite the existence of stratum-typed refusal tokens (ROLE_CHART_UNAVAILABLE, CHANNEL_ISOTROPIC) as named, witnessed engineering vocabulary.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["role-singularity classification theorem"],
+        "proposed_nomenclature": [
+          {"internal": "role-singularity classification theorem", "standard": "open classification problem: characterize curvature behavior at degeneracies of an implicitly-defined chart by the type of algebraic chart failure", "relationship": "novel", "nearest_neighbor": "classification of curvature singularity types at boundary strata of a moduli/parameter space", "confidence": "low", "basis": "point 2, \"Singular-strata theory\""}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["role-channel-geometry", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A depth theorem on the pure-coupling column of the kappa_{r;p,q} grid holds for the Specht module S^{(n-r,r)} at all orders, and a triangle/shadow law holds on the r=2 row via a Johnson-operator-times-scalar identity, while the mixed-bidegree interior of the grid for n>=4 remains unmapped.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["kappa_{r;p,q} grid", "depth theorem", "triangle/shadow law", "Johnson operator"],
+        "proposed_nomenclature": [
+          {"internal": "kappa_{r;p,q} grid depth theorem (Specht S^{(n-r,r)})", "standard": "representation-theoretic decomposition of a bidegree curvature-invariant grid using symmetric-group Specht modules S^{(n-r,r)}", "relationship": "special-case-of", "nearest_neighbor": "Specht module decomposition of symmetric group representations applied to a curvature-invariant lattice", "confidence": "low", "basis": "point 3, second bullet, \"the kappa_{r;p,q} grid for n>=4\""}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["representation-theory", "role-channel-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/neutral_sweep/latest-report.json",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "The neutral engine sweep benchmark encodes nine mathematical test oracles (catastrophic-cancellation rewrites, a rational binomial collapse, a Sophie Germain polynomial identity, a parity-fixed local normal form, a corner support-function computation, a degree-7 Hilbert-matrix determinant via exact-fraction Gaussian elimination, and a principal-branch log/exp(i*pi) recognition) used to cross-check a routing tool's decisions against flint_arb, mpmath, and sympy baselines.",
+        "significance": "trivial",
+        "duplicate_of": "cella:research/reports/LEAD7_retrodiction_n3.md#parity-fixed-normal-form",
+        "supersedes": null,
+        "internal_terms": ["neutral engine sweep", "pathfinder_route_plan"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": [],
+        "subject_tags": ["exact-arithmetic", "numerical-methods"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/reports/pathfinder_hostile/mvp-report.json",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "The hostile Pathfinder benchmark suite encodes fourteen test cases spanning arithmetic-cancellation rewrites, symbolic-swell normal forms, local-geometry pole predicates (parity-fixed pole, generic quadratic, corner wedge), Diagonal Boundary Pair channel predicates, and computational-hog cases replaying the LEAD-7 reflection coefficients, the Schwarzschild corner, and a vertex rule, used to benchmark a routing tool's decisions against flint_arb, mpmath, and sympy baselines.",
+        "significance": "trivial",
+        "duplicate_of": "cella:research/reports/LEAD7_retrodiction_n3.md#reflection-coefficients",
+        "supersedes": null,
+        "internal_terms": ["pathfinder hostile MVP suite", "dbp_channel predicate", "computational_hog"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": [],
+        "subject_tags": ["exact-arithmetic", "numerical-methods", "curvature-singularities"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "file": "cella:archive/pre-canon/E_ATOM_DERIVATION.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the elliptic-integral period pair (K,E) defined by the family J(a,e,d) = INT_0^1 x^a (1-x^2)^{e/2}(1-m x^2)^{d/2} dx, elimination via integration by parts over Q(m) produces a closed rank-2 first-order linear connection dK/dm = (E-(1-m)K)/(2m(1-m)), dE/dm = (E-K)/(2m).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["E atom", "period module", "the connection"],
+        "proposed_nomenclature": [
+          {"internal":"the connection (dK/dm, dE/dm system)","standard":"Picard-Fuchs equation for the Legendre family of elliptic integrals","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"archive/pre-canon/E_ATOM_DERIVATION.md, Stage 1 (\"the Picard-Fuchs system in rank-2 form\")"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The space of constant (m-independent) bilinear invariants of the 4-dimensional module spanned by K K~, K E~, E K~, E E~ (where K~(m)=K(1-m), E~(m)=E(1-m) carry the transported connection) is exactly 1-dimensional over Q, spanned by B = E K~ + E~ K - K K~, and dB/dm = 0 is an exact Q(m) identity.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["bilinear invariant", "the pinning form", "channel (ii) of the defect closure"],
+        "proposed_nomenclature": [
+          {"internal":"constant bilinear invariant of the connection module","standard":"Wronskian-type constant of a rank-2 Picard-Fuchs system (Abelian differential relation)","relationship":"variant-of","nearest_neighbor":"Wronskian invariance argument for second-order linear ODEs with regular singular points","confidence":"high","basis":"archive/pre-canon/E_ATOM_DERIVATION.md, Stage 2 (\"the Abel/Wronskian step\")"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The unique constant bilinear invariant B equals W0 = pi/2, the m=0 degenerate-fiber Wallis period, giving the identity E(m)K(1-m) + E(1-m)K(m) - K(m)K(1-m) = pi/2.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["the Legendre constant", "W0"],
+        "proposed_nomenclature": [
+          {"internal":"the Legendre constant / B = pi/2 identity","standard":"Legendre's relation for complete elliptic integrals","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"archive/pre-canon/E_ATOM_DERIVATION.md, Stage 3 (\"the Legendre constant IS the period of the m=0 fiber (pi/2)\")"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": {
+          "context": "Whether Legendre's relation must be imported as a classical fact or can be derived purely from the module's own algebraic/analytic structure (integration-by-parts elimination plus an Abel/Wronskian bilinear-invariant argument) without citing the literature identity.",
+          "taken": "The relation is derived as the unique (up to scale) constant bilinear invariant of the natively-constructed rank-2 connection, pinned by an exact boundary evaluation at m -> 0; two analytic obligations (elementary boundary vanishing; a log-growth majorant for K(1-m)) are stated but not independently written up as native derivations, and one non-load-bearing sympy antiderivative cross-check is used.",
+          "untaken": "A fully closed native write-up discharging both stated analytic obligations (O1, O2) without any oracle cross-check.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The E-atom bilinear pinning invariant (mass-free over the elliptic-period module) is asserted to be structurally the same theorem-shape as a separately-claimed Kerr-Newman charge-polynomial norm-pinning result, both instances of one general \"universal area/charge product\" pattern.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["structural echo of the KN result"],
+        "proposed_nomenclature": [
+          {"internal":"structural echo (E-atom pinning vs KN norm pinning)","standard":"no established classical correspondence identified","relationship":"novel","nearest_neighbor":"invariant-theoretic pinning/normalization laws across distinct module types","confidence":"low","basis":"archive/pre-canon/E_ATOM_DERIVATION.md, Consequences item 3"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:research/derivations/legendre_native.py"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": {
+          "context": "Whether the E-atom bilinear-invariant pinning theorem and a separately claimed Kerr-Newman norm-pinning result are two instances of one unified general theorem.",
+          "taken": "The correspondence is asserted by analogy only (\"same theorem-shape, two instances\"), with no unified statement or proof given in this record.",
+          "untaken": "Formulating and proving a single general theorem covering both instances.",
+          "still_live_guess": "unsure"
+        },
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/pre-canon/LEADS.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the curvature grid κ_{r;p,q}, the pure-coupling column κ_{r;r,0} realizes the Specht module S^(n-r,r) of the symmetric group, proved for all r and n >= 2r.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["depth theorem", "κ_{r;p,q} grid", "pure-coupling column"],
+        "proposed_nomenclature": [
+          {"internal":"depth theorem (pure-coupling column = Specht module)","standard":"decomposition of a symmetric-group representation into Specht modules S^(n-r,r)","relationship":"special-case-of","nearest_neighbor":"branching/decomposition of permutation representations into irreducible Specht modules","confidence":"high","basis":"archive/pre-canon/LEADS.md, LEAD-1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["representation-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At r=2 and general n the curvature-grid row is governed by a single scalar times the Johnson operator (the triangle/shadow law).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["triangle/shadow law", "Johnson operator"],
+        "proposed_nomenclature": [
+          {"internal":"triangle/shadow law","standard":"Johnson scheme adjacency-operator eigenstructure","relationship":"special-case-of","nearest_neighbor":"Johnson association scheme operators","confidence":"low","basis":"archive/pre-canon/LEADS.md, LEAD-1"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["combinatorics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The n=3 canonical DBP (inverse-channel) metric is g_F(u=0), the invert-then-sum-over-mass-role-couplings construction with role-role couplings excluded; two alternative candidate constructions (a carrier-pullback metric and a sum-then-invert metric) were refuted as producing wrong pole orders or missing reflection faces respectively.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/paper/lead7_kn_n3_dbp_metric.tex (canonical n=3 DBP metric selection)",
+        "supersedes": null,
+        "internal_terms": ["canonical n=3 DBP metric", "g_F(u=0)", "inverse-channel metric"],
+        "proposed_nomenclature": [
+          {"internal":"inverse-channel (DBP) metric","standard":"no direct classical analogue identified; a role-indexed harmonic-mean-type metric on a thermodynamic/geometric state space","relationship":"novel","nearest_neighbor":"Ruppeiner/Weinhold thermodynamic metrics","confidence":"low","basis":"archive/pre-canon/LEADS.md, LEAD-7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/lead7_kn_n3_dbp_metric.tex", "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py"],
+        "subject_tags": ["differential-geometry", "mathematical-physics"],
+        "branch_point": {
+          "context": "Which bilinear form on the carrier O generalizes the n=2 inverse-channel DBP metric to n=3 while satisfying the six canonicity constraints.",
+          "taken": "The invert-then-sum inverse-channel construction g_F(u=0), excluding role-role couplings, satisfies all constraints including the correct order-3/order-4 pole law.",
+          "untaken": "A carrier-pullback metric (dO)^T(dO), initially favored for its manifest S3-equivariance, was refuted (wrong pole orders); a sum-then-invert construction was refuted (misses reflection faces).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The scalar curvature of the n=3 canonical DBP metric has a pole of order 3 on the generic extremal locus T=0 and a pole of order 4 on the reflection-fixed loci Omega=0 and Phi_e=0, with all three leading Laurent coefficients given in exact closed form.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+        "supersedes": null,
+        "internal_terms": ["complementarity law", "order-3/order-4 pole law"],
+        "proposed_nomenclature": [
+          {"internal":"complementarity law (pole-order dichotomy)","standard":"generic vs. codimension-increased (reflection-fixed) pole-order dichotomy in Laurent expansions of curvature invariants at coordinate singularities","relationship":"novel","nearest_neighbor":"blow-up order laws for curvature invariants at metric degeneracy loci","confidence":"low","basis":"archive/pre-canon/LEADS.md, LEAD-7"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/lead7_kn_n3_dbp_metric.tex", "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py"],
+        "subject_tags": ["differential-geometry", "mathematical-physics"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the parity-fixed inverse-channel local curvature calculus with one collapsing coordinate and m transverse fiber directions, a generic quadratic collapse yields a pole of order 3 with coefficient (1/A)*sum(d/dx log P_alpha), while a parity-fixed reflection collapse yields a pole of order 4 with coefficient -m(m+5)/B, and a codimension-2 corner order is the support function of a Newton polytope built from the two single-face orders/residues, with the polar-vertex rule given in closed symbolic form.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/paper/pfc_normal_forms.tex",
+        "supersedes": null,
+        "internal_terms": ["PFC local curvature calculus", "vertex rule", "Newton-polygon wedge"],
+        "proposed_nomenclature": [
+          {"internal":"Newton-polygon wedge / vertex rule for corner pole orders","standard":"Newton polytope / toric valuation methods for asymptotic order of vanishing along multi-face approach directions","relationship":"variant-of","nearest_neighbor":"Newton-Puiseux / toric resolution order-of-vanishing calculus","confidence":"medium","basis":"archive/pre-canon/LEADS.md, LEAD-9"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/paper/pfc_normal_forms.tex", "cella:research/verification/pfc_test1_local_normal_forms.py", "cella:research/verification/pfc_test2_corner_valuation.py", "cella:research/verification/pfc_test3_vertex_rule.py"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the canonical n=4 compact-ellipsoid quadric surface family, the total-curvature-density integral for the r=2 channel is exact (has a closed-form primitive, kc=(P^2/3)K_G=-4P^2/q^2), while the r=3 channel integral is not exact and evaluates to INT_S kappa_{3;3,0} dA = -2 pi^2 / sqrt(5), an algebraic-irrational value carrying a square root of n+1 rather than being an elliptic period.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:archive/pre-canon/LEADS.md (an earlier auxiliary 1/q-weighted density value of -2 pi^2/5 for the same integral, corrected to -2 pi^2/sqrt(5) under the standard /q^{3/2} channel normalization)",
+        "internal_terms": ["higher Cohn-Vossen constant", "channel density exactness", "grid channel"],
+        "proposed_nomenclature": [
+          {"internal":"higher Cohn-Vossen constant (r=3 channel)","standard":"total absolute curvature invariant of a hypersurface, generalizing the Cohn-Vossen / Chern-Lashof total curvature theorem","relationship":"generalization-of","nearest_neighbor":"Chern-Lashof total absolute curvature; classical Cohn-Vossen inequality","confidence":"medium","basis":"archive/pre-canon/LEADS.md, LEAD-8"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md", "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": {
+          "context": "Whether the r=3 channel curvature density e_3(P Hc P)/q^{5/2} dA is exact (a total-derivative/end-data quantity) on the canonical quadric, generalizing the r=2 Gauss-Bonnet exactness.",
+          "taken": "Proved NOT exact: the integral evaluates to a nonzero algebraic-irrational constant -2 pi^2/sqrt(5), computed via a Gauss-map pushforward to an explicit rational integrand on S^3.",
+          "untaken": "The originally hoped-for higher Cohn-Vossen exactness theorem for the r=3 channel density (would have made the r=3 constant end-data, as for r=2).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "For the family of asymptotic-link period integrals in the arithmetic track, the modulus identity a_max^2 = k^2 holds exactly, and total curvature equals -2 times the asymptotic-link arc length (recorded as an empirical result to 19 digits, not yet given a closed-form proof in this record).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["modulus identity", "asymptotic-link arc length"],
+        "proposed_nomenclature": [
+          {"internal":"total curvature = -2 x asymptotic-link arc length","standard":"no standard identification given; an empirical geometric identity awaiting proof","relationship":"novel","nearest_neighbor":null,"confidence":"low","basis":"archive/pre-canon/LEADS.md, LEAD-8 \"What is banked\""}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": true
+      },
+      {
+        "claim": "A monodromy dichotomy is proved for degree-m branched covers built from pure-power versus trinomial defining equations: pure-power covers have cyclic monodromy C_m, trinomial covers have symmetric monodromy S_m, and the intermediate gcd(m,k) case interpolates as the wreath product C_gcd(m,k) wr S_{m/gcd(m,k)}, with the associated branch-recovery ambiguity graded by d=gcd(m,k) (one U(1) datum resolves the ambiguity per cyclic layer).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["monodromy wreath dichotomy", "phased vs scrambled ambiguity"],
+        "proposed_nomenclature": [
+          {"internal":"monodromy wreath dichotomy (C_m / S_m / C_d wr S_{m/d})","standard":"monodromy group of a branched cover / Galois group of a trinomial or pure-power extension","relationship":"special-case-of","nearest_neighbor":"classical computation of Galois groups of trinomials x^m + a x^k + b (Selmer, and general monodromy-of-covers theory)","confidence":"medium","basis":"archive/pre-canon/LEADS.md, Tier 3 lever \"Monodromy wreath dichotomy\""}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["galois-theory", "covering-spaces"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/pre-canon/LEVER_AUDIT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A fingerprint map (RoleChSpec) is proved to be a constructive faithful invariant: two states share the same fingerprint if and only if they agree up to representation-equivalence, on the regular locus and away from characteristic 2, with an exact closed-form Jacobian determinant 8*Lambda_P*Lambda_D*Lambda_S / q0^6 that has rank 3 exactly off the channel-isotropy loci Lambda_rho=0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["certified fingerprint identity", "RoleChSpec faithfulness", "channel-isotropy loci"],
+        "proposed_nomenclature": [
+          {"internal":"certified fingerprint identity (RoleChSpec)","standard":"complete invariant / moduli map with an explicit non-degeneracy (Jacobian rank) criterion, in the style of a local immersion criterion for a GIT quotient map","relationship":"novel","nearest_neighbor":"complete invariant theorems for group-orbit classification problems (e.g. moduli of tensors under a reductive group action)","confidence":"low","basis":"archive/pre-canon/LEVER_AUDIT.md, Tier 1 row \"Certified fingerprint identity\""}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A decidable structural factorability predicate over an operation-DAG (whether an object's computation graph admits a given factoring class) was internally proposed as the sole genuinely novel computational item in this audit, but its supporting evidence base was subsequently invalidated, reverting the predicate's status to an open re-derivation target.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["D_static", "factorability predicate", "operation-DAG"],
+        "proposed_nomenclature": [
+          {"internal":"factorability predicate over an operation-DAG","standard":"decidability of a structural/algebraic factoring property from a computation graph, akin to circuit-complexity decomposability questions","relationship":"novel","nearest_neighbor":"straight-line program factorization / circuit decomposability","confidence":"low","basis":"archive/pre-canon/LEVER_AUDIT.md, Tier 2 row \"Stratum typing of degeneracies\" and LEAD-6 cross-reference"}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["complexity-theory"],
+        "branch_point": {
+          "context": "Whether membership in a computational factoring class is decidable in advance from the operation-DAG (a structural gate) or only discoverable empirically by attempting the factoring (an experiment).",
+          "taken": "The predicate was proposed as decidable and rated the audit's most novel computational item.",
+          "untaken": "The claim's evidentiary basis was later found invalid, reverting the question to open; no biconditional proof or independent referee check survives in this record.",
+          "still_live_guess": "yes"
+        },
+        "orphan": true
+      },
+      {
+        "claim": "A depth theorem on the (r,n)-parameter plane of the curvature grid is recorded as proved, independent of and prior to the LEADS.md restatement of the same pure-coupling-column result.",
+        "significance": "minor",
+        "duplicate_of": "archive/pre-canon/LEADS.md::LEAD-1 depth theorem (Specht module realization)",
+        "supersedes": null,
+        "internal_terms": ["depth theorem"],
+        "proposed_nomenclature": [
+          {"internal":"depth theorem","standard":"see LEADS.md nomenclature entry for the same theorem","relationship":"special-case-of","nearest_neighbor":"branching/decomposition into Specht modules","confidence":"high","basis":"archive/pre-canon/LEVER_AUDIT.md, Tier 3 row \"Depth theorem on the (r,n)-plane\""}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": [],
+        "subject_tags": ["representation-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/pre-canon/README.md",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/pathfinder/BUILD_REPORT_2026-07-12.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A route-selection kernel is reported to natively reproduce, as exact-arithmetic checks rather than re-derivations, several previously established closed-form results: a static parity-matrix rank of 10 and a rotating parity-matrix rank of 15, a keystone channel-triple anchor value K = -1/5625 at jet parameters (5,7,2,3,4), the parity-fixed pole coefficient -m(m+5)/B evaluating to -14 at m=2, a Sturm-chain root count of 0 for a stated polynomial on the interval (1, infinity), a Newton-corner value A=-84 with balanced polytope support 2, and a Lorentzian signature (2,1) for the quadratic form 2I-J.",
+        "significance": "minor",
+        "duplicate_of": "cella:archive/pre-canon/LEADS.md::LEAD-9 (parity-fixed pole coefficient -m(m+5)/B = -14 at m=2)",
+        "supersedes": null,
+        "internal_terms": ["keystone channel triple anchor", "Newton corner value A=-84", "Lorentzian signature of 2I-J"],
+        "proposed_nomenclature": [
+          {"internal":"Lorentzian signature of 2I-J","standard":"signature of a quadratic form 2I-J (identity minus all-ones matrix), a standard Johnson-scheme-type quadratic form","relationship":"identical-to","nearest_neighbor":null,"confidence":"medium","basis":"docs/pathfinder/BUILD_REPORT_2026-07-12.md §2"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:engine/tests/gate_pathfinder_typed_core.py", "cella:engine/tests/gate_pathfinder_providers_geometry.py", "cella:engine/tests/gate_pathfinder_providers_kummer.py"],
+        "subject_tags": ["computer-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/pathfinder/BUILD_SPEC.md",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/pathfinder/GAP_LEDGER.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Eight specific mathematical gaps are identified as unresolved in the corpus at the time of writing: (1) a projective front-face coefficient classification for Newton-wedge directions that collect an entire polytope facet; (2) codimension >= 3 Newton-polytope corner laws (polar-vertex rule and support-function classification beyond two parity variables); (3) a theorem promoting generic augmented wreath closure to a rotated function-field closure; (4) the iterated intermediate wreath structure for non-coprime coupled trinomials (gcd(m_D,k) > 1); (5) nonemptiness of higher-codimension collision strata (a compactified discriminant scheme); (6) native certified (interval/exact-real) evaluation of complete elliptic integrals of the third kind; (7) a general-(n,r) loss-shape carrier decomposition for n >= 5 (only n=3, r=1,2 measured and n=4 carrier forms supplied); (8) a non-tame (wild, residue characteristic 2) local inertia classification.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Newton-wedge front-face coefficient", "codim >=3 corner laws", "closure monodromy over F(J)", "non-coprime self-glue coupling", "collision strata nonemptiness", "elliptic third-kind CPV pins", "carrier-required curvature classification n>=5", "wild inertia"],
+        "proposed_nomenclature": [
+          {"internal":"codim >=3 Newton-polytope corner laws","standard":"toric/Newton-Okounkov polyhedral valuation theory in higher codimension","relationship":"generalization-of","nearest_neighbor":"Newton-Okounkov bodies, higher-dimensional Newton polytope valuation","confidence":"medium","basis":"docs/pathfinder/GAP_LEDGER.md row 2, citing paper/pfc_normal_forms.tex"},
+          {"internal":"non-tame (wild) local inertia classification","standard":"wild ramification theory / higher ramification groups in mixed or equal characteristic p","relationship":"generalization-of","nearest_neighbor":"Hasse-Arf / higher ramification filtration for wildly ramified extensions","confidence":"medium","basis":"docs/pathfinder/GAP_LEDGER.md row 8"}
+        ],
+        "status_evidence": "open",
+        "evidence_artifacts": [],
+        "subject_tags": ["algebraic-geometry", "number-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:docs/pathfinder/OWNERSHIP_MAP.md",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:docs/pathfinder/REMAINING_ROUTE_FAMILY_TICKETS.md",
+    "disposition": "reference-only",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  }
+]

@@ -1,0 +1,1362 @@
+[
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/30_GLOSSARY_DISAMBIGUATION.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": [
+      {
+        "claim": "A terminology table distinguishes 'type channels' (kappa_c + kappa_int + kappa_s, a within-chart split) from 'role channels' (the output-role carrier A_c = (kappa_c^P, kappa_c^D, kappa_c^S)).",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["type channels", "role channels", "carrier O", "RoleChSpec"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/30_GLOSSARY_DISAMBIGUATION.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/THE_ENGINE_CLAIM_LEDGER.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The self-fault-blindness / scale-invariance / triangle-localization fault-semantics theorem for the coupling channel numerator kappa_c-hat and K-hat was certified against pinned fixtures, with the literal OG self-fault ratio-preservation clause refuted and replaced by numerator-exactness.",
+        "significance": "minor",
+        "duplicate_of": "CL-ENG2 fault semantics theorem (see CL_ENG2_FAULT_SEMANTICS.md)",
+        "supersedes": null,
+        "internal_terms": ["CL-ENG2", "OG ratio law"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/CL_ENG2_FAULT_SEMANTICS.md"],
+        "subject_tags": ["invariant-theory", "curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/__init__.cpython-314.pyc",
+    "disposition": "excluded",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/alt_scalar.cpython-314.pyc",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "Compiled Python bytecode (no source present); filename 'alt_scalar' suggests a computation of an alternating (sign/orientation) scalar invariant related to the constant-hunt / transcendental-period search documented in the Calc_logs (CALC-23..25).",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["alt_scalar"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/alt_scalar.cpython-314.pyc"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/dbp_total_curvature.cpython-314.pyc",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "Compiled Python bytecode (no source present); filename indicates the total-curvature integral computation for the DBP constraint surface, matching the Gauss-Bonnet elliptic-period result documented narratively in CALC-23.",
+        "significance": "trivial",
+        "duplicate_of": "the total-curvature non-CM elliptic period result in Calc_logs CALC-23",
+        "supersedes": null,
+        "internal_terms": ["dbp_total_curvature"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/dbp_total_curvature.cpython-314.pyc"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/run_constant_hunt.cpython-314.pyc",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "Compiled Python bytecode (no source present); filename indicates a driver script for the 'constant hunt' (PSLQ-style transcendental-constant identification) referenced narratively in Calc_logs CALC-23/24.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["constant hunt"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/constant_hunt_bytecode/run_constant_hunt.cpython-314.pyc"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Two explicit integer-matrix realizations of the coupling-numerator carrier map on Sym^2(Z^n) (pair-indexed L_int and flag-indexed L_flag) have kernel equal to the gauge subspace {v g^T + g v^T : v in Z^n} at g=(1,...,1), and image of rank C(n,2).",
+        "significance": "substantive",
+        "duplicate_of": "role-pair permutation module theorem, CALC-14 in Calc_logs",
+        "supersedes": null,
+        "internal_terms": ["coupling-carrier", "L_int", "L_flag", "gauge"],
+        "proposed_nomenclature": [
+          {"internal": "coupling-numerator carrier", "standard": "quotient map Sym^2(V)/(gauge subspace) onto the S_n-permutation module on 2-subsets", "relationship": "special-case-of", "nearest_neighbor": "Specht module M^{(n-2,2)} realized as a coinvariant quotient", "confidence": "high", "basis": "explicit kernel/rank computation matching CALC-14's proof (Sym^2(std) identification)"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py", "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py"],
+        "subject_tags": ["representation-theory-symmetric-group", "invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "An explicit integral map Phi: Sym^2(Z^n) -> std tensor std (via the equivariant quotient q: R^n -> R^n/<1>) restricts, on the symmetric-tensor half, to an isomorphism from the carrier quotient Sym^2(R^n)/gauge onto Sym^2(std).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["carrier_into_tensor", "sym_wedge_split_matrix"],
+        "proposed_nomenclature": [
+          {"internal": "carrier_into_tensor / sym_wedge_split_matrix", "standard": "the classical Sym^2(std)+Wedge^2(std) decomposition of std tensor std under the swap involution", "relationship": "identical-to", "nearest_neighbor": "classical symmetric/exterior square decomposition", "confidence": "high", "basis": "projectors P_+ = (I+tau)/2, P_- = (I-tau)/2 constructed exactly as the classical symmetrizer/antisymmetrizer"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py", "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stageA_sym_wedge_split.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Exact modular (mod-p) rank and nullspace routines and Smith-normal-form invariant-factor extraction are implemented for integer carrier matrices, supporting torsion/lattice analysis of the coupling carrier.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gf_rank", "gf_nullspace", "invariant_factors"],
+        "proposed_nomenclature": [
+          {"internal": "invariant_factors", "standard": "Smith normal form invariant factors of an integer matrix", "relationship": "identical-to", "nearest_neighbor": "classical Smith normal form", "confidence": "high", "basis": "calls sympy's exact SNF over ZZ"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/harness.py",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "A verdict-recording harness (PROVEN/COMPUTER_VERIFIED/REFUTED/BRANCHED/OPEN) stores exact-arithmetic records only, enforcing that no floating-point value is ever admitted into a graded verdict.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Recorder"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/harness.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/mutation_check.py",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "A mutation-testing suite deliberately corrupts the carrier map, the referee character function, and the involution tau, and confirms each corruption is caught (verdict flips to REFUTED/BRANCHED or an assertion fires) by the independent referee cross-check in rep_utils.py, establishing that the verification suite is non-tautological.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["mutation_check"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/mutation_check.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Irreducible characters of Specht modules S^lambda of S_n are computed exactly via the Murnaghan-Nakayama rule on beta-sets (abacus rim-hook removal), independently of any transcribed character table, and self-tested for orthonormality and known small character values (n=3,4) and dimensions up to S^(4,2).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["specht_char", "_mn_beta"],
+        "proposed_nomenclature": [
+          {"internal": "specht_char", "standard": "Murnaghan-Nakayama rule for irreducible S_n character values", "relationship": "identical-to", "nearest_neighbor": "classical Murnaghan-Nakayama recursion", "confidence": "high", "basis": "beta-set rim-hook removal recursion with sign (-1)^legs, matching the classical formulation"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For n=3..8, Sym^2(std_n) decomposes as triv + std + S^{(n-2,2)} and Wedge^2(std_n) decomposes as S^{(n-2,1,1)}, verified by exact character decomposition against explicit integer matrices of the standard representation.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["chi_sym2_of", "chi_wedge2_of"],
+        "proposed_nomenclature": [
+          {"internal": "Sym^2(std) = triv + std + S^{(n-2,2)}", "standard": "classical plethysm decomposition of the symmetric square of the standard representation of S_n", "relationship": "identical-to", "nearest_neighbor": "Young's rule / classical plethysm for Sym^2 of the standard S_n-representation", "confidence": "high", "basis": "exact character-theoretic decomposition, cross-checked n=3..8"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At n=4, Wedge^2(std_4) is isomorphic to std_4 tensor sign, i.e. to the Specht module S^{(2,1,1)}, verified both by character decomposition and by pointwise character equality.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Wedge^2(std_4)"],
+        "proposed_nomenclature": [
+          {"internal": "Wedge^2(std_4) = std (x) sign", "standard": "classical low-rank exceptional isomorphism for S_4 representations", "relationship": "identical-to", "nearest_neighbor": "classical S_4 representation theory (exceptional at n=4 due to S_4/V_4 = S_3)", "confidence": "high", "basis": "exact character computation"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For n=3..8, rank(L_flag)=rank(L_int)=C(n,2) and the character of Im(L) equals both the elementary role-pair character C(fix,2)+#2-cycles and the referee character of Sym^2(std_n), and Im(L) decomposes as triv + std + S^{(n-2,2)} (S^{(n-2,2)} absent at n=3) — the role-pair permutation-module theorem for the coupling carrier, verified by three independent routes.",
+        "significance": "substantive",
+        "duplicate_of": "Calc_logs CALC-14 (proof: Im(L) isomorphic to role-pair module)",
+        "supersedes": null,
+        "internal_terms": ["P0.1", "chi_pair_elementary", "engine_chi_imL"],
+        "proposed_nomenclature": [
+          {"internal": "Im(L)", "standard": "the S_n-permutation module on unordered pairs of {1,...,n}, i.e. M^{(n-2,2)}", "relationship": "identical-to", "nearest_neighbor": "classical permutation module on 2-element subsets, decomposed via Young's rule", "confidence": "high", "basis": "exact rank/character agreement across three independent computation routes"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py", "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py", "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The loss component S^{(n-2,2)} has dimension n(n-3)/2, is absent at n=3, and for n=4 the permutation representation of S_4 on the three 2+2 vertex-partitions decomposes as triv + S^{(2,2)}, exhibiting S^{(2,2)} as the standard representation of S_4/V_4.",
+        "significance": "substantive",
+        "duplicate_of": "Calc_logs CALC-08/CALC-10/CALC-14",
+        "supersedes": null,
+        "internal_terms": ["P0.2", "loss law"],
+        "proposed_nomenclature": [
+          {"internal": "V4 corroboration on 2+2 partitions", "standard": "the exceptional isomorphism S_4/V_4 = S_3 acting on the three ways to pair four points", "relationship": "identical-to", "nearest_neighbor": "classical S_4 exceptional structure (V_4 normal, quotient S_3)", "confidence": "high", "basis": "exact character computation, decomposition matches triv+S^{(2,2)}"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The faithfulness margin of the S_n-action on S^{(n-2,2)} (distance in character value from the nearest non-identity class to the identity) is exactly 0 with kernel V_4 at n=4, and exactly 2(n-3) with trivial kernel for n=4..12 (tested), the least-faithful element being a transposition for n>=7.",
+        "significance": "substantive",
+        "duplicate_of": "Calc_logs CALC-13",
+        "supersedes": null,
+        "internal_terms": ["P0.3", "faithfulness margin"],
+        "proposed_nomenclature": [
+          {"internal": "faithfulness margin", "standard": "minimal character-value gap of an irreducible S_n-representation from its identity value, a novel diagnostic quantity for this Specht module family", "relationship": "novel", "nearest_neighbor": "classical faithfulness/kernel computations for symmetric-group Specht modules", "confidence": "high", "basis": "explicit character-value computation via Murnaghan-Nakayama, margin defined and computed as a new invariant"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stageA_sym_wedge_split.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For n=3..8 the projectors P_+ = (I+tau)/2 and P_- = (I-tau)/2 on std tensor std are verified idempotent, orthogonal, and summing to the identity, with ranks n(n-1)/2 and (n-1)(n-2)/2 respectively, matching dim Sym^2(std) and dim Wedge^2(std).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["P-A2", "projectors"],
+        "proposed_nomenclature": [
+          {"internal": "P_+, P_-", "standard": "symmetrizer and antisymmetrizer projectors for the swap involution on V tensor V", "relationship": "identical-to", "nearest_neighbor": "classical symmetric/exterior square projectors", "confidence": "high", "basis": "explicit rank/idempotency verification"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stageA_sym_wedge_split.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For n=3..8 the image of the coupling carrier L lies entirely in the symmetric half of std tensor std (P_-(Im L)=0, P_+(Im L)=Im L), proven by two independent routes: character orthogonality of Im(L) against Wedge^2(std) (Schur's lemma, assumption-free), and the explicit q(x)q embedding being annihilated by P_-.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["P-A3", "symmetric half"],
+        "proposed_nomenclature": [
+          {"internal": "carrier lands in the symmetric half", "standard": "the coupling carrier map factors through Sym^2 rather than Wedge^2 of the standard representation", "relationship": "novel", "nearest_neighbor": "classical Sym/Wedge decomposition of tensor squares, applied to this specific gauge-quotient carrier", "confidence": "high", "basis": "double independent proof: character orthogonality and explicit projector annihilation"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stageA_sym_wedge_split.py"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/CL_ENG2_FAULT_SEMANTICS.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Every functional of the coupling block H_c alone (the full elementary-symmetric-function tower e_r(P H_c P), r=1..n-1, hence the coupling density Delta_c, the top-order ratio kappa_c-hat, and every triangle channel Delta_S) is exactly invariant under any perturbation supported only on the diagonal (self-fault) of H, because such a perturbation does not enter H_c at all.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["numerator exactness", "self-fault"],
+        "proposed_nomenclature": [
+          {"internal": "numerator exactness", "standard": "a coupling functional depending only on the off-diagonal block of a Hessian is exactly invariant under perturbations of the diagonal block", "relationship": "novel", "nearest_neighbor": "trivial consequence of functional dependence, elevated to a diagnostic invariance law for the DBP curvature channels", "confidence": "high", "basis": "the functionals are defined as elementary symmetric functions of P H_c P, which is independent of diag(H) by construction"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_eng2.json"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The projector P = I - g g^T/q depends on the gradient g only through its ray, so every q-cleared channel functional e_r(P H_c P) and e_r(P H P) is invariant outright under uniform rescaling g -> t g, strictly stronger than mere ratio-invariance.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["scale invariance"],
+        "proposed_nomenclature": [
+          {"internal": "scale invariance of P", "standard": "projective invariance of the orthogonal-complement projector under positive rescaling of the defining vector", "relationship": "identical-to", "nearest_neighbor": "standard fact that I - vv^T/|v|^2 depends only on the line spanned by v", "confidence": "high", "basis": "direct algebraic verification, P(tg)=P(g)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The classical OG clause 'kappa_c/K_G is invariant under uniform gradient scaling; self-faults preserve the ratio' is literally FALSE as a self-fault statement — it is refuted exactly at the n=3 keystone (d/dt[kappa_c-hat/K-hat] = 1/18 under a vertex-0 self-fault) — but its operational content survives in corrected, sharper form as numerator exactness (the self-fault invariant is kappa_c-hat itself, not the ratio).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the literal OG ratio-invariance-under-self-fault clause (OG_lloyd_decomposition.md section 10.2)",
+        "internal_terms": ["OG ratio law", "correction"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_ENG2.md"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": {
+          "context": "whether to keep the classical self-fault ratio-invariance claim or replace it with a stronger, corrected numerator-exactness claim",
+          "taken": "numerator exactness of kappa_c-hat (and the full coupling tower) under self-faults, proved and machine-checked at all tested fixtures",
+          "untaken": "the original ratio-invariance clause, retained only as a superseded historical statement",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Under a single-edge coupling fault at edge e*, the set of triangle channels Delta_S (from the I.3b decomposition) that move is exactly {S : S contains e*}; the fault's edge is recoverable from which triangle channels move, giving a localization sensor absent from the scalar OG ratio.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["localization", "triangle channel"],
+        "proposed_nomenclature": [
+          {"internal": "localization sensor", "standard": "support-detection of a rank-one perturbation via which summands of a combinatorial (triangle-indexed) decomposition are affected", "relationship": "novel", "nearest_neighbor": "no direct classical analogue named; related in spirit to support-recovery in sparse/compressed sensing but specific to this triangle decomposition", "confidence": "low", "basis": "support-inclusion is immediate from the triangle decomposition (SHADOW_LAW_THEOREM.md Lemma 3), non-vanishing certified at pinned fixtures n>=4"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_eng2.json"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_BPRIME.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The predeclared prediction that the S_n-isotypic averaged image (shadow) of the coupling quadratic form Q_nu equals a scalar multiple of (n-2)I - A_1, where A_1 is the Johnson scheme J(n,2) adjacency matrix on pairs sharing one vertex, was stated as a testable hypothesis prior to computation.",
+        "significance": "minor",
+        "duplicate_of": "the proven Shadow Law theorem in SHADOW_LAW_THEOREM.md",
+        "supersedes": null,
+        "internal_terms": ["shadow", "Q_univ", "Johnson scheme"],
+        "proposed_nomenclature": [
+          {"internal": "Q_univ(n) = (n-2)I - A_1", "standard": "a scalar multiple of the classical Johnson association scheme J(n,2) adjacency operator", "relationship": "special-case-of", "nearest_neighbor": "Delsarte/Bannai-Ito Johnson scheme spectral theory", "confidence": "high", "basis": "A_1 explicitly identified as Johnson-scheme adjacency, spectrum classical"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_BPRIME.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_DRAFT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A draft prediction stated that the coupling form Delta_c^(n) is an exact S_n-invariant quadratic form decomposing as c_triv*m2_triv + c_std*m2_std + c_shape*m2_shape at fixed g for n=4,5; this v1 prediction was later shown definitionally impossible for n>=4 because the true general-n coupling channel kappa_c = det(hat S_c) has degree n-1 in the coupling entries, not degree 2, and the v1 formulation was superseded before any battery ran.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DF-B2 v1", "PB.1"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": {
+          "context": "how to define the general-n succession object generalizing the n=3 coupling form Delta_c so that it is exactly quadratic in the coupling entries at every n",
+          "taken": "the e_2(P H_c P)-based definition (PREREG_v2 DF-B2), which is genuinely quadratic in H_c at every n by construction",
+          "untaken": "the v1 fixed-degree-2 ansatz tied to the Strong_Spec determinant object, which has degree n-1 for n>=4 and is not quadratic",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_ENG2.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The keystone anchor values kappa_c-hat = -2/7, K-hat = -6/7, kappa_c-hat/K-hat = 1/3 at the n=3 fixed reference point were predeclared and confirmed as regression sanity checks for the fault-semantics theorem.",
+        "significance": "trivial",
+        "duplicate_of": "keystone anchor values reported in dbp four role calc log.md CALC-01/02",
+        "supersedes": null,
+        "internal_terms": ["keystone anchor"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The general-n coupling form is defined as Delta_c^(n) := -q * e_2(P H_c P), where e_2(M) = (tr(M)^2 - tr(M^2))/2 is the second elementary symmetric function of the coupling shape operator; at n=3 this is symbolically identical, for all g and all H_c, to the previously certified Strong_Spec section-4 coupling form.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "PREREG_DRAFT.md's v1 quadratic-form ansatz for the general-n coupling object",
+        "internal_terms": ["Delta_c^(n)", "DF-B2"],
+        "proposed_nomenclature": [
+          {"internal": "Delta_c^(n) = -q e_2(P H_c P)", "standard": "second elementary symmetric function (mixed-discriminant-type invariant) of the off-diagonal block of a Hessian projected onto the tangent hyperplane of a level surface", "relationship": "novel", "nearest_neighbor": "second elementary symmetric function / mixed discriminant of a projected symmetric operator", "confidence": "low", "basis": "definition given; explicit prior-art posture flags mixed discriminants as nearest classical territory, novelty unswept"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/stageB_battery.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At all four pinned n=4,5 fixtures the isotypic-projector span-membership test failed for both predeclared coupling-vector weight normalizations (W-prod and W-sum), refuting the hypothesis that Q_nu(g) lies exactly in the span of the three isotypic projectors for n>=4 at fixed generic g; the observed isotypic shadow direction (c_triv:c_std:c_shape) = (-(n-2):2:n) was g-independent at every tested n, foreshadowing the later Shadow Law theorem.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["PB.1", "isotypic shadow direction"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/stageB_battery.py", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/prediction_verdicts.json"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": {
+          "context": "whether the fixed-g coupling form lies exactly in the 3-dimensional isotypic span (a clean quadratic-layer bridge) or only its orbit-averaged shadow does",
+          "taken": "the shadow (orbit-averaged) reading, later proven exactly via the triangle decomposition and Johnson-scheme shadow law (SHADOW_LAW_THEOREM.md)",
+          "untaken": "the stronger fixed-g exact span-membership claim, refuted at n>=4 for both weight normalizations",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For symmetric M with tr(M)=0 and P=I-gg^T/q idempotent, tr(PMP)=-g^T M g/q and e_2(PMP) = g^T M^2 g/q - tr(M^2)/2, giving the closed form Delta_c^(n)(h) = q*sum(h_e^2) - |Mg|^2, proved by direct trace expansion and confirmed against the n=3 keystone.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma 1", "closed form"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "In the normalized coupling vector nu = h/W (W_e = product of g_k over k not in e), the coupling quadratic form decomposes as an explicit sum over 3-subsets S of [n]: Q_nu = sum_{|S|=3} T_S * (2I-J)_S, where T_S = 1/prod_{m not in S} g_m^2, and (2I-J)_S is the n=3 keystone form planted on the triangle S; proved by direct matrix-entry matching and verified symbolically (n=4) and at 15 fixtures (n=4,5,6).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lemma 3", "triangle decomposition"],
+        "proposed_nomenclature": [
+          {"internal": "triangle decomposition of the coupling form", "standard": "a weighted decomposition of a symmetric-group-invariant quadratic form on pairs into a sum of rank-2 keystone forms indexed by 3-subsets", "relationship": "novel", "nearest_neighbor": "no classical name identified; structurally resembles a weighted association-scheme expansion", "confidence": "low", "basis": "explicit closed-form derivation and machine verification; prior-art sweep flagged as owed in the source document"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_stageB.json", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_bprime.json"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The commutant (Johnson-scheme adjacency algebra span{I, A_1, A_2}) orbit-average projection of a single triangle keystone form (2I-J)_S equals (1/C(n,3)) * [(n-2)I - A_1], and hence for all n>=3, shadow(Q_nu) = s(g) * [(n-2)I - A_1] with s(g) = e_3(g^2)/(C(n,3)*e_n(g^2)); proved by linearity of the shadow over the triangle decomposition plus this single-triangle computation, machine-verified at n=4 (symbolic) and all 15 banked fixtures.",
+        "significance": "substantive",
+        "duplicate_of": "the CERTIFIED direction law of PREREG_BPRIME / STAGE_BPRIME_REPORT, here upgraded from certified-at-fixtures to proved for all n",
+        "supersedes": "PREREG_v2's refuted exact-span-membership claim for Q_nu(g)",
+        "internal_terms": ["shadow law", "THEOREM"],
+        "proposed_nomenclature": [
+          {"internal": "shadow(Q_nu) = s(g)[(n-2)I - A_1]", "standard": "orbit-averaged projection of a coupling-invariant quadratic form onto the commutant of the Johnson association scheme, expressed via elementary symmetric functions of g^2", "relationship": "special-case-of", "nearest_neighbor": "Johnson scheme (Delsarte, Bannai-Ito) spectral/commutant theory; the specific coupling-channel triangle decomposition producing this shadow is novel", "confidence": "high", "basis": "proof via classical commutant averaging on a classical association scheme, applied to a purpose-built quadratic form"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The residual R = Q_nu - shadow(Q_nu) equals exactly the fluctuation of the triangle weights T_S about their mean (Sigma_S (T_S - T-bar)(2I-J)_S plus a cross-orbit residue term); no further 'covariant completion' object is missing, closing the previously open question of what completes the bridge between the coupling form and its isotypic shadow.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the open 'covariant completion' question posed after Stage B'/PREREG_BPRIME",
+        "internal_terms": ["residual structure", "covariant completion"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/STAGE_BPRIME_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The direction law shadow(Q_nu^{W-prod}(g)) = s(g)*[(n-2)I - A_1] was certified at fixed n=4,5 (symbolic) and n=6 (multi-g exact numeric); the residual R(g) = Q_nu - s*Q_univ is full rank at every tested fixture (not a low-rank correction), with the triv-triv block identically zero at all 15 fixtures.",
+        "significance": "substantive",
+        "duplicate_of": "SHADOW_LAW_THEOREM.md's proved general-n version",
+        "supersedes": null,
+        "internal_terms": ["direction law", "residual"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_battery.py", "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_verdicts.json"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The n=3 coincidence that the isotypic-shadow direction coefficients are the constants (-1,2) is explained structurally: the scalar factor s(g) collapses to exactly 1 at n=3 (e_3/e_3), so I.3a is simply the n=3 member of the general-n direction family, not a separate accident.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["n=3 miracle"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_battery.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/STAGE_B_REPORT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The hypothesis that the fixed-g coupling quadratic form Q_nu(g) lies exactly in the span of the three isotypic projectors (a clean fixed-g bridge) fails at every n>=4 fixture for both predeclared weight normalizations, refuting a 'quadratic-layer, fixed-g span membership' bridge; the surviving empirical structure is a g-independent isotypic-shadow direction (-(n-2):2:n), later proved exactly by the Shadow Law theorem.",
+        "significance": "minor",
+        "duplicate_of": "PREREG_v2.md's PB.1 refutation and SHADOW_LAW_THEOREM.md's resolution",
+        "supersedes": null,
+        "internal_terms": ["K-B1", "quadratic-layer bridge"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/stageB_battery.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_battery.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Exact-fraction and symbolic (sympy) implementations independently confirm shadow(Q_nu) = s(g)*[(n-2)I - A_1] at n=4,5 symbolically and at 9 fresh generic-g fixtures for n=4,5,6 exactly in Q, plus confirm s(g) is symmetric and homogeneous of degree 6-2n.",
+        "significance": "minor",
+        "duplicate_of": "SHADOW_LAW_THEOREM.md's proved theorem",
+        "supersedes": null,
+        "internal_terms": ["shadow", "s(g) homogeneity"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_battery.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_verdicts.json",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Machine-verdict record confirming all five direction-law predictions passed, certifying shadow(Q_nu) = s(g)((n-2)I - A_1_Johnson) at n=4,5 symbolically and n=6 numerically.",
+        "significance": "trivial",
+        "duplicate_of": "SHADOW_LAW_THEOREM.md",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_verdicts.json"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Exact-Fraction polynomial-interpolation checks confirm, at pinned fixtures n=3,4,5, that self-fault families leave kappa_c-hat and Delta_c exactly constant in the fault parameter t, that scaling g by t=2,3 leaves the ratio kappa_c-hat/K-hat invariant, that coupling-fault families move the ratio nonzero, and that the triangle channels moved by a single-edge fault at (0,1) are exactly those triangles containing both vertices 0 and 1.",
+        "significance": "minor",
+        "duplicate_of": "CL_ENG2_FAULT_SEMANTICS.md",
+        "supersedes": null,
+        "internal_terms": ["PE.1-PE.5"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/eng2_battery.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_bprime.json",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Nine pinned rational-gradient fixtures (n=4,5,6) used as fresh test inputs for the shadow-law direction check.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_bprime.json"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_eng2.json",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Pinned test fixtures (n=3,4,5) with exact rational gradients and coupling/self Hessian entries, plus predeclared fault-family perturbation rules (single-edge coupling, generic coupling, single-vertex self, generic self), used as inputs for the fault-semantics theorem's machine verification.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_eng2.json"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_stageB.json",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The n=3 keystone fixture records the exact values Delta_c=4, kappa_c=-1/49, q=14 for the coupling form on the reference surface, plus six pinned n=4,5,6 fixtures used throughout the Stage B / B-prime / Shadow Law verification chain.",
+        "significance": "trivial",
+        "duplicate_of": "keystone values reported elsewhere (Calc_logs CALC-01, PREREG_ENG2.md)",
+        "supersedes": null,
+        "internal_terms": ["keystone_n3"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/fixtures_stageB.json"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/freeze_pins.sha256",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "SHA-256 content-integrity pins for the frozen Stage B prereg, fixtures, and referenced spec documents; no mathematical content, a provenance-locking record.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/freeze_pins.sha256"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/freeze_pins_bprime.sha256",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "SHA-256 content-integrity pins for the frozen Stage B-prime prereg and fixtures; no mathematical content.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/freeze_pins_bprime.sha256"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/freeze_pins_eng2.sha256",
+    "disposition": "reference-only",
+    "exclude_reason": "no-math-content",
+    "math_content": [
+      {
+        "claim": "SHA-256 content-integrity pins for the frozen ENG2 prereg, fixtures, and the Shadow Law theorem document; no mathematical content.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/freeze_pins_eng2.sha256"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/prediction_verdicts.json",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Machine-verdict record confirming PB.0 passed (regression sanity) and PB.1 failed at every n>=4 fixture for both weight normalizations, confirming the isotypic-span-membership hypothesis is dead at the quadratic layer, with the surviving observed direction law (c_triv:c_std:c_shape) ~ (-(n-2):2:n) recorded as unfrozen observation.",
+        "significance": "trivial",
+        "duplicate_of": "PREREG_v2.md / STAGE_B_REPORT.md",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/prediction_verdicts.json"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Symbolic (n=4) and exact-fraction (all 15 banked fixtures, n=4,5,6) verification confirms the triangle decomposition Q_nu = sum_S T_S*(2I-J)_S and the Lemma-1 closed form Delta_c = q*sum(h^2) - |Mg|^2, plus that the diagonal mean of Q_nu equals s(g)*(n-2), certifying the Shadow Law theorem's constituent identities.",
+        "significance": "minor",
+        "duplicate_of": "SHADOW_LAW_THEOREM.md (this is its verification script)",
+        "supersedes": null,
+        "internal_terms": ["V1-V4"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/stageB_battery.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Exact-Fraction and symbolic verification confirms that at n=3 the coupling form -q*e_2(P H_c P) is identically equal (all g, all H_c) to the previously certified Strong_Spec section-4 coupling form Delta_c, and confirms the isotypic-projector rank/idempotency/orthogonality/partition-of-identity gates at n=4,5,6 (ranks 1, n-1, n(n-3)/2).",
+        "significance": "minor",
+        "duplicate_of": "PREREG_v2.md DF-B2 certification",
+        "supersedes": null,
+        "internal_terms": ["PB.0"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/stageB_battery.py"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/gauge_channel_transport_probe.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the n=3 three-channel curvature decomposition K_G = kappa_c + kappa_s + kappa_i, under the gauge transformation H -> H + g a^T + a g^T (fixing the gradient g and hence the surface's first-order data), kappa_c is exactly invariant (shift 0) while the shifts of kappa_s and kappa_i sum to zero, verified exactly in Q against a closed-form transport formula in the gauge parameters (u,v,w) for several explicit gauge vectors, and along a one-parameter kappa_c-preserving family w = -2uv/(u+3v+1).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gauge-channel transport law", "kappa_c, kappa_s, kappa_i"],
+        "proposed_nomenclature": [
+          {"internal": "gauge-channel transport law", "standard": "invariance of the coupling curvature channel under a gauge (defining-function rescaling) shift of the Hessian, with the self/interaction channels absorbing a canceling redistribution", "relationship": "novel", "nearest_neighbor": "gauge-invariance results for curvature channels of implicit constraint surfaces are specific to this DBP three-channel decomposition; no direct classical analogue named", "confidence": "low", "basis": "explicit closed-form gauge-shift formula verified exactly in Q at multiple gauge vectors"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/gauge_channel_transport_probe.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/BRIEF_v1_DRAFT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A research plan proposes that the S_n-invariant quadratic forms on the pair module (dimension n(n-1)/2) decompose as exactly three isotypic moments (m2_triv, m2_std, m2_shape) for n>=5 by multiplicity-freeness of triv+std+shape, and that the degree-2 invariant supply is insufficient by dimension count to separate S_n-orbits on sigma-fibers, forcing the invariant ladder to climb to degree 3.",
+        "significance": "minor",
+        "duplicate_of": "the theorem later proved in shape_witness/PROOF_CL_F1.md",
+        "supersedes": null,
+        "internal_terms": ["CL-F1", "sigma-fibration", "shape readout"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/shape_witness/BRIEF_v1_DRAFT.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/CLAIM_LEDGER.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The claim ledger records: CL-F1 (the three quadratic isotypic moments form a basis) proved; CL-F2 (m2_shape generically separates conjugation pairs with nonzero shape-delta) empirically confirmed 120/120 with zero ties; CL-F3 (local fiber completeness of degree-<=3 invariants at n=5) partial-by-scope, with conjugation orbits shown open in sigma-fibers; CL-F4 (n-uniform closed-form invariant counts a1=1, a2=3, a3=8 stabilizing at n=2d) proved; CL-F5 (transport bridge) resolved by the Shadow Law theorem (triangle decomposition).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CL-F1..CL-F5", "a_d(n) stabilization"],
+        "proposed_nomenclature": [
+          {"internal": "a_d(n) = d-edge multigraph classes with support <= n, stabilizing at n=2d", "standard": "representation-stability of graded invariant-ring Hilbert functions for S_n acting on the pair module (an FI-module-type stabilization phenomenon)", "relationship": "special-case-of", "nearest_neighbor": "representation stability theory (Church-Farb-Wodzicki style FI-modules) applied to this specific invariant ring", "confidence": "low", "basis": "the stabilization statement 'a_d(n) constant for n>=2d, PROVEN all n,d' matches the representation-stability pattern, though not framed in that language in the source"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/shape_witness/PROOF_CL_F1.md", "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WALL_VERDICT.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "P-F3 (existence of a pair tied on all three quadratic moments simultaneously) remained OPEN after an 8-slice exact-rational-point-free elimination search; a norm-law investigation of a related resultant-degree quantity produced structural sub-results (a 352+352 split law and a square-lead law) whose underlying mechanism was left unresolved at the time of this record.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["P-F3"],
+        "proposed_nomenclature": [],
+        "status_evidence": "open",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/shape_witness/CLAIM_LEDGER.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": true
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/PROOF_CL_F1.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For n>=5, {m2_triv, m2_std, m2_shape} is a basis of the space of S_n-invariant quadratic forms on the pair module M^{(n-2,2)} = triv + std + S^{(n-2,2)}, proved via Schur's lemma (dim of invariant bilinear forms on a multiplicity-free module = number of irreducible summands = 3), the Frobenius-Schur indicator +1 of every real S_n-irreducible forcing all three invariant forms to be symmetric (not alternating), and trace-orthogonality of the three isotypic projectors establishing linear independence.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CL-F1"],
+        "proposed_nomenclature": [
+          {"internal": "CL-F1 quadratic basis theorem", "standard": "the dimension of the space of invariant quadratic forms on a multiplicity-free representation equals the number of its irreducible summands (a direct consequence of Schur's lemma and Frobenius-Schur indicators)", "relationship": "identical-to", "nearest_neighbor": "classical invariant theory / Schur orthogonality applied to the S_n pair module", "confidence": "high", "basis": "the proof cites and uses only classical representation theory (Young's rule, Schur's lemma, Frobenius-Schur indicator) with no novel machinery"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/shape_witness/PROOF_CL_F1.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WALL_VERDICT.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Exact Molien-series graded invariant counts for the pair module were computed and recorded as a1=1, a2=3, a3=8 at both n=6 and n=7, an n-stable value across the tested range, feeding directly into the later CL-F4 n-uniformity theorem.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Molien series", "a1,a2,a3"],
+        "proposed_nomenclature": [
+          {"internal": "Molien graded invariant count", "standard": "classical Molien series computation for the graded ring of S_n-invariants of a permutation module", "relationship": "identical-to", "nearest_neighbor": "classical Molien series / graded invariant theory", "confidence": "high", "basis": "described as an exact Molien computation"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WALL_VERDICT.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WITNESS_PREDECL.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A predeclared construction proposes a g-stabilizing rational Cayley rotation conjugation (R = (I-A)(I+A)^{-1} for skew A with Rg=g) under which the full sigma-spectrum of bordered-minor curvature invariants is claimed to be exactly preserved (because the tangential projector commutes with R), while the S_n-adapted shape component of the pair-module obstruction is expected to move, realizing by explicit construction the dimension-count gap between sigma-invariants and shape-invariants at n=5.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["shape witness", "Cayley rotation conjugation"],
+        "proposed_nomenclature": [
+          {"internal": "g-stabilizing Cayley conjugation witness", "standard": "an explicit orthogonal-group orbit construction (via the Cayley transform) exhibiting two objects with identical invariants under one group action but differing invariants under a finer subgroup action", "relationship": "novel", "nearest_neighbor": "the general technique (Cayley parametrization of orthogonal matrices fixing a vector) is classical; its use here to build a two-state degeneracy witness for this specific curvature/shape invariant pair is purpose-built", "confidence": "high", "basis": "explicit mechanism given: P commutes with R because Rg=g, forcing sigma_r(g,H1)=sigma_r(g,H2) for all r"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WITNESS_PREDECL.md"],
+        "subject_tags": ["invariant-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/theorem_8_1_curvature_orbit_probe.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a generic n=3 implicit second jet, the total-curvature channel spectrum (kc+ks+ki, kc, ks, ki) is exactly invariant under passive coordinate permutations of the three roles (the full S_3 orbit collapses to a single tuple), verified exactly in Q on a generic example.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["passive_orbit", "channel_spectrum"],
+        "proposed_nomenclature": [
+          {"internal": "passive coordinate-permutation invariance of the channel spectrum", "standard": "coordinate-independence (covariance) of a curvature invariant under relabeling of the ambient coordinate roles", "relationship": "identical-to", "nearest_neighbor": "standard tensorial covariance of curvature invariants under coordinate permutation", "confidence": "high", "basis": "exact verification that permuting roles leaves the spectrum unchanged"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/theorem_8_1_curvature_orbit_probe.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For an n=3 active role-jet, the six ordered role-charts obtained by transposing which variable is treated as dependent collapse to exactly three distinct output-role curvature spectra (charts pair up under a residual symmetry), and the total curvature (sum of the three channels) is identical across all six charts, verified exactly in Q on a generic example with the total curvature value -1/5625.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["active role charts", "graph_channels"],
+        "proposed_nomenclature": [
+          {"internal": "six ordered role charts collapse to three output-role spectra", "standard": "a symmetry (order-2 stabilizer per output role) of the implicit-function role-transposition action on second-order curvature invariants of a hypersurface", "relationship": "novel", "nearest_neighbor": "related to classical role-symmetry/implicit-function reparametrization invariance in the DBP curvature-channel framework; no external name identified", "confidence": "low", "basis": "explicit exact computation of the six-chart collapse and total-curvature invariance"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/theorem_8_1_curvature_orbit_probe.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/theorem_8_1_role_jet_probe.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The role-transposition action on first-, second-, and third-order implicit jets (s: swap coordinates, t: invert the implicit function relation) satisfies the exact S_3 group relations s^2=id, t^2=id, (st)^3=id, verified exactly in Q on explicit generic jets up to third order, with closed-form transformation formulas for t at each jet order.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["role-jet transposition", "s1/t1, s2/t2, s3/t3"],
+        "proposed_nomenclature": [
+          {"internal": "role-jet transposition group action", "standard": "an explicit S_3-action (realizing the classical group of the anharmonic ratio / cross-ratio permutation group PGL_2-adjacent structure) on the coefficients of a Taylor jet of an implicitly defined function, extended order-by-order via the chain rule for implicit differentiation", "relationship": "generalization-of", "nearest_neighbor": "the classical anharmonic-group (S_3 order-6 group of the cross-ratio, generated by z->1/z and z->1-z) acting on first-order jets; this extends the same abstract group action to second- and third-order jets via explicit implicit-differentiation formulas", "confidence": "high", "basis": "the first-order case (s1,t1) matches the classical anharmonic group action of S_3 on a single ratio a/b; higher orders are explicit novel extensions verified to satisfy the same group relations"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/theorem_8_1_role_jet_probe.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the first-order projective invariants I1 = e1*e2/e3, I2 = e1^3/e3, Delta = (a-b)^2(a+1)^2(b+1)^2 built from elementary symmetric functions of a jet pair (a,b), and for the degree spectrum of the six-chart exponent orbit, explicit exact-Q values are computed and checked against hand-verified examples.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["first_projective_invariants", "degree_spectrum"],
+        "proposed_nomenclature": [
+          {"internal": "first_projective_invariants I1, I2, Delta", "standard": "invariants of the classical anharmonic-group action, analogous to the j-invariant-type invariants of the six-element cross-ratio orbit", "relationship": "special-case-of", "nearest_neighbor": "classical cross-ratio / anharmonic group invariant theory", "confidence": "high", "basis": "I1, I2 constructed from elementary symmetric functions of the S_3-orbit exactly as in classical anharmonic-group invariant theory"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/theorem_8_1_role_jet_probe.py"],
+        "subject_tags": ["curvature-channels"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "THEOREM (CALC-14, all n>=3): the realizable coupling carrier Im(L) is isomorphic as an S_n-representation to the role-pair permutation module M^{(n-2,2)} = triv + std(n-1,1) + S^{(n-2,2)}, proved via ker(L) = the defining-function gauge {v tensor g + g tensor v} (explicit construction), Im(L) isomorphic to Sym^2(R^n)/gauge isomorphic to Sym^2(std), and the character of Sym^2(std) equal to the role-pair character C(fix,2)+#2cycles; load-bearing steps computer-verified n=4..9.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the CALC-11/CALC-12/CALC-13 all-n conjecture that Im(L) = triv + std + S^{(n-2,2)}",
+        "internal_terms": ["CALC-14", "Im(L)", "coupling carrier"],
+        "proposed_nomenclature": [
+          {"internal": "Im(L) = role-pair permutation module", "standard": "the S_n-permutation module on 2-element subsets, M^{(n-2,2)}, decomposed via Young's rule as triv + S^{(n-1,1)} + S^{(n-2,2)}", "relationship": "identical-to", "nearest_neighbor": "classical Young's-rule decomposition of the permutation module on k-subsets (here k=2)", "confidence": "high", "basis": "explicit isomorphism proof (gauge kernel identification + character match) plus computer verification n=4..9"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For n=4 the S_4-representation loss (the part of Im(L) not recoverable from per-chart magnitude summaries) is the 2-dimensional irreducible S^{(2,2)}, which factors through the exceptional quotient S_4/V_4 (V_4 the Klein four-group of double transpositions); this V_4 coincides with the second derived subgroup of S_4 and with the kernel of the S^{(n-2,2)} action at n=4, unifying three independently-observed appearances of V_4.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["(2,2) shape doublet", "V_4 accident"],
+        "proposed_nomenclature": [
+          {"internal": "the (2,2) shape doublet governed by S_4/V_4", "standard": "the exceptional isomorphism S_4/V_4 = S_3 acting via its standard representation, realized here as the Specht module S^{(2,2)}", "relationship": "identical-to", "nearest_neighbor": "classical exceptional structure of S_4 (V_4 normal, quotient S_3)", "confidence": "high", "basis": "exact character/permutation-representation computation matches the classical S_4/V_4=S_3 quotient structure"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The derived series of S_3 and S_4 terminate (solvable) while the derived series of S_5 stalls at the (perfect, non-solvable) A_5, computed directly on the role groups' own commutators rather than cited from Abel-Ruffini; the carrier-shape transition (S^{(n-2,2)} going from absent at n=3, to quotient at n=4, to faithful for n>=5) is shown to be a strictly finer invariant than solvability, since it also detects the n=3-to-4 transition where solvability is blind.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["derived series", "solvability wall", "Lattice frame"],
+        "proposed_nomenclature": [
+          {"internal": "solvability wall measured on our own commutators", "standard": "the classical fact that S_n is solvable for n<=4 and non-solvable for n>=5 (via A_n simple for n>=5), here independently re-derived by direct derived-series computation rather than cited", "relationship": "identical-to", "nearest_neighbor": "classical Galois theory fact about symmetric-group solvability", "confidence": "high", "basis": "explicit derived-series computation matches the classical result"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": {
+          "context": "how to read the n=4-to-5 boundary where the coupling carrier's structure changes qualitatively",
+          "taken": "an independently-measured normal-subgroup-lattice / derived-series account, which additionally detects the n=3-to-4 transition that classical Abel-Ruffini solvability is blind to",
+          "untaken": "citing classical Abel-Ruffini solvability directly as the explanation for the observed wall",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The faithfulness margin of S_n acting on S^{(n-2,2)} grows linearly as 2(n-3) for n>=5 with kernel trivial, dips to margin 0 with kernel V_4 exactly at n=4 (a singular collapse below the extrapolated line), and this same V_4 is identified as the shape-quotient kernel, the resolvent-quotient kernel, and the second derived subgroup S_4''.",
+        "significance": "substantive",
+        "duplicate_of": "the faithfulness-margin computation later re-verified in stage0_regression.py",
+        "supersedes": null,
+        "internal_terms": ["faithfulness margin"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The resolvent S_3 governing the n=4 shape doublet is identified as the canonical quotient S_4/V_4 (realized concretely as the Galois group of the resolvent cubic of x^4-x-1), and is proved distinct from an independently-acting monodromy S_3 found elsewhere in the framework, because the resolvent S_3 acts on partitions canonically determined by the roles, while a genuinely independent S_3 would need to act on objects (root-sheets) with no canonical role-bijection.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["resolvent S_3", "quotient vs independent"],
+        "proposed_nomenclature": [
+          {"internal": "resolvent S_3 as S_4/V_4", "standard": "classical resolvent-cubic Galois theory of the quartic (the resolvent cubic's Galois group equals S_4/V_4 when the quartic's Galois group is S_4)", "relationship": "identical-to", "nearest_neighbor": "classical Galois theory of the quartic and its resolvent cubic", "confidence": "high", "basis": "explicit computation: resolvent cubic y^3+4y-1 irreducible, discriminant -283 non-square, Galois group S_3 = S_4/V_4"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v2 .md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Repeats verbatim the base-file content (CALC-01 through CALC-14: the role-pair permutation-module theorem, the n=4 V4 shape-doublet accident, the measured solvability wall, and the faithfulness-margin law) and additionally records CALC-15 through CALC-24: a proved order-r field-parity law (coefficients in Q for even order, Q(sqrt q) for odd order, explained as the q^((r+2)/2) normalization rather than a deep arithmetic fact); an all-n verification that the gauge/carrier dimension is C(n,2) in every field characteristic (with a 'phantom' g g^T restoring the dimension lost at characteristic 2); and the discovery that the total Gaussian curvature integral of the DBP constraint surface D^2+DS+P^2=3 is a genuine non-CM elliptic period (j-invariant 128, on the curve y^2=w(1-w)(1+w^2)) with closed form in terms of Legendre elliptic integrals K and Pi.",
+        "significance": "substantive",
+        "duplicate_of": "identical or near-identical content is in dbp four role calc log v8.md (CALC-01..24), which is the superset/later version",
+        "supersedes": null,
+        "internal_terms": ["CALC-15..24"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["representation-theory-symmetric-group", "periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v3.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Content and section headers (CALC-01 through CALC-24) are essentially identical to dbp four role calc log v2 .md, an intermediate snapshot preceding the superset v8 file that adds CALC-26 through CALC-36.",
+        "significance": "trivial",
+        "duplicate_of": "dbp four role calc log v8.md and dbp four role calc log v2 .md",
+        "supersedes": null,
+        "internal_terms": [],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["representation-theory-symmetric-group", "periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "THEOREM (CALC-14, restated): for all n>=3, Im(L) is isomorphic as an S_n-representation to the role-pair permutation module M^{(n-2,2)} = triv + std + S^{(n-2,2)}; this file is the superset/final version of the calc-log lineage, including all content of the base file and v2/v3, plus CALC-15 through CALC-36.",
+        "significance": "substantive",
+        "duplicate_of": "dbp four role calc log.md CALC-14",
+        "supersedes": "dbp four role calc log v2 .md and dbp four role calc log v3.md as the authoritative version of this lineage",
+        "internal_terms": ["CALC-14"],
+        "proposed_nomenclature": [
+          {"internal": "Im(L) = role-pair permutation module", "standard": "Young's-rule decomposition of the S_n-permutation module on 2-subsets", "relationship": "identical-to", "nearest_neighbor": "classical permutation-module decomposition via Young's rule", "confidence": "high", "basis": "explicit isomorphism proof, computer-verified n=4..9"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "THEOREM (all n, complete): the total Gaussian curvature integral of the DBP constraint surface D^2+DS+P^2=3 equals a genuine non-CM elliptic period on the curve y^2=w(1-w)(1+w^2), j-invariant exactly 128 (rational, hence not among the finite class-number-1 CM j-values, hence provably non-CM); the period is given in closed form as a combination of the complete elliptic integrals of the first and third kind, K((2-sqrt2)/4) and Pi((4-3sqrt2)/8; (2-sqrt2)/4), derived via a proven period relation J1+J2=2J3 established through an explicit curve involution, and cross-validated to 60+ digits by three mutually independent computational routes.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CALC-23", "total curvature period", "non-CM"],
+        "proposed_nomenclature": [
+          {"internal": "the DBP total-curvature period", "standard": "a period of a non-CM elliptic curve, provably not expressible via pi, radicals, logarithms, or Gamma-values at rational arguments (no Chowla-Selberg evaluation)", "relationship": "identical-to", "nearest_neighbor": "classical theory of elliptic periods and the Chowla-Selberg formula (which applies only to CM curves); this curve is shown structurally non-CM so the classical formula does not apply", "confidence": "high", "basis": "j-invariant computed exactly as the rational number 128, checked against the finite list of 13 class-number-1 CM j-invariants and shown absent, with the closed-form period given via classical Legendre elliptic integrals"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Parametrizing the coupling strength s of a family of DBP surfaces Q_s = x^2+s*xy+z^2, the total-curvature elliptic curve's j-invariant j(s) = (1728s^6-1728s^4+576s^2-64)/(s^6+2s^4+s^2) is a proven monotone increasing function of s from -infinity to 1728, so every rational j-value corresponds to a unique coupling strength s; the classical CM j-invariants (j=0 equianharmonic/Gamma(1/3), j=1728 lemniscatic/Gamma(1/4)) occur exactly at the degenerate limits s=1/sqrt3 and s->infinity, with the generic keystone s=1 giving the non-CM j=128 strictly between them, and the complete class-number-1 CM ladder (discriminants -3,-7,-11,-19,-27,-43,-67,-163) is shown to occupy only the weak-coupling band s<1/sqrt3, each pinned by an explicit rational-coefficient cubic equation in s^2 (with d=-7 the only closed-form rung, s=1/(3*sqrt7)).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CALC-24", "anisotropy arithmetic landscape", "CM ladder"],
+        "proposed_nomenclature": [
+          {"internal": "the CM ladder / anisotropy arithmetic landscape", "standard": "a one-parameter family of elliptic curves whose j-invariant traces a monotone path through the classical CM points of class number 1, applied here to a specific curvature-coupling family", "relationship": "special-case-of", "nearest_neighbor": "classical CM theory / j-invariant classification (Heegner numbers, class-number-1 discriminants), applied to a novel one-parameter geometric family arising from DBP curvature", "confidence": "high", "basis": "explicit closed-form j(s), monotonicity proof (dj/ds sign computation), and exact matching of CM j-values via the classical list of 13 class-number-1 discriminants"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The scalar j-invariant is proved to be blind to the V_4 subgroup structure of S_4 (it is the S_4-symmetric modular invariant of the curve's four branch points, hence invariant under all of S_4 including V_4), while the self-glue monodromy cubic (a distinct algebraic object, the directive-cubic Galois group) independently reaches the same Gamma(1/3) wall at its own degeneration locus S=0, establishing that curvature and monodromy are two disjoint registers of the same underlying arithmetic skeleton, with CM/Gamma walls coinciding with coupling-degeneration loci in both registers.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CALC-24 Part B/C/D", "curvature vs monodromy registers"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["periods-elliptic", "representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Generalizing the curvature-period construction to an asymmetric (a not equal c) quadratic form M=[[A,h,0],[h,b,0],[0,0,G]], the total-curvature period curve is proven to be y^2=(1-C^2)(alpha*C^2+beta*C+gamma) with alpha, beta, gamma explicit rational functions of A,h,b,G; the decoupled role's self-scale G is shown (not merely conjectured) to enter the period curve nontrivially and to be the unique parameter that can drive the j-invariant past the Gamma(1/4) lemniscatic ceiling j=1728, refuting an earlier working hypothesis that a decoupled role is arithmetically inert (spectator).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the CALC-24 Part E.3 working hypothesis that the invariant reduces to a single mixing angle sigma=tan(2theta) on the coupled block alone",
+        "internal_terms": ["CALC-24 Part E.4", "spectator role"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["periods-elliptic"],
+        "branch_point": {
+          "context": "whether a decoupled role's self-energy term is arithmetically inert (a spectator) with respect to the total-curvature CM/period diagnostic",
+          "taken": "the general a!=c elliptic-section analysis, proving the decoupled role's self-scale IS a live, unique ceiling-breaking parameter",
+          "untaken": "the earlier a=c-only tan(2theta) diagnostic, which incorrectly implied the decoupled role was inert",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The mod-2 representation-theoretic 'collision' of the symmetric shape module S^{(n-2,2)} and the alternating module S^{(n-2,1,1)} is characterized exactly for n=4..7 as [S^{(n-2,1,1)}] = [S^{(n-2,2)}] + [D^{(n)}] in the mod-2 Grothendieck group (D^{(n)} the trivial module), computed via James's modular decomposition-number machinery; the n=4 V_4 phenomenon is shown to be the n=4 special case of this generic collision rather than its cause.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["CALC-22", "modular collision", "decomposition numbers"],
+        "proposed_nomenclature": [
+          {"internal": "modular collision [S^{(n-2,1,1)}]=[S^{(n-2,2)}]+[D^{(n)}]", "standard": "a 2-modular decomposition-number identity between two Specht modules of S_n in the mod-2 Grothendieck group", "relationship": "special-case-of", "nearest_neighbor": "classical modular representation theory of the symmetric group (James's decomposition matrices)", "confidence": "high", "basis": "computed using James polytabloid Gram-form rank and dominance-order decomposition-number peeling, standard modular representation theory techniques"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The gauge-invariant Hessian quotient (obstruction O, dimension n(n-1)/2) is identified as exactly the pair module M^{(n-2,2)}, and the threshold at which the (n-1) scalar bordered-minor invariants sigma_r suffice to resolve the shape component S^{(n-2,2)} is proved to be a pure dimension-counting inequality n-1 >= n(n-3)/2, equivalent to n<=4; for n>=5 the sigma_r-Jacobian on the shape is rank-deficient by dimension alone, coinciding exactly with the independently-derived carrier-faithfulness threshold n>=5.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "an earlier over-generalized claim (from CALC-23/25) that scalar invariants are always blind to the shape",
+        "internal_terms": ["CALC-27", "dimension threshold n<=4"],
+        "proposed_nomenclature": [],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["invariant-theory", "representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "THEOREM (complete, all r>=2 and all n>=2r): the order-r pure-coupling channel kappa_{r;r,0} (the r x r coupling minor of the graph Hessian) realizes the depth-r two-row Specht module S^{(n-r,r)}, proved via an explicit chart-forget map Phi, a deletion-map kernel identification ker(partial)=S^{(n-r,r)}, and closed-form pairing witnesses (nonzero for all r not equal 4 via a star-potential witness, and for r=4 and the n=2r threshold via explicit rank-one/linear-form witnesses); this completes, as a proved theorem with no remaining gaps, the order-axis analogue of the role-axis role-pair-module theorem (CALC-14).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "the CALC-31/32/33 partial (screen-only, then case-by-case r=3..6) results, now subsumed by the complete all-(r,n) proof",
+        "internal_terms": ["CALC-34", "CALC-35", "order-r realization theorem", "S^{(n-r,r)}"],
+        "proposed_nomenclature": [
+          {"internal": "order-r coupling minor realizes S^{(n-r,r)}", "standard": "a realizability theorem for a specific nonlinear (degree-r) equivariant map from a Hessian-derived module into the flag-permutation module of S_n, showing its image contains the two-row Specht module S^{(n-r,r)} for every admissible (r,n)", "relationship": "novel", "nearest_neighbor": "uses classical tools (Kostka-number dominance for the target-containment half, and explicit combinatorial pairing/deletion-map arguments for the realizability half); the overall realizability theorem for this specific nonlinear map is a new result", "confidence": "high", "basis": "full proof chain: CALC-31 dominance theorem (classical Kostka numbers), CALC-33 engine collapse and monomial-independence nonvanishing (proved), CALC-34/35 closed-form pairing witnesses (proved and computer-verified exactly, r=2..7)"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Two S_3 subgroups appearing in the framework — the 'local' role-permutation S_3 acting on the three output charts of an n=3 hypersurface, and the 'global' within-block S_3 that is the Galois group of the directive cubic D^3+DS+P^2-3=0 solved for D — are proved distinct: a structural obstruction shows no canonical bijection can exist between role-charts and directive-cubic roots, and a functional-independence computation shows the anisotropy invariant A_c and the directive-cubic discriminant have a rank-2 (nonzero) Jacobian, so they carry independent information; this resolves a standing open question ('are the two S_3's the same?') negatively.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "an earlier (CALC-29-era) framing that conflated the within-block S_3 with the CALC-25 S_4/V_4 aliasing-triple monodromy S_3",
+        "internal_terms": ["CALC-36", "same S3 question", "role S3 vs directive-cubic Galois S3"],
+        "proposed_nomenclature": [
+          {"internal": "within-block S_3 (directive-cubic Galois group)", "standard": "the Galois group of a cubic resolvent of an algebraic surface equation, here realized as S_3 with discriminant -112 (non-square) at the keystone point", "relationship": "identical-to", "nearest_neighbor": "classical Galois theory of a cubic equation", "confidence": "high", "basis": "explicit discriminant computation confirming Galois group S_3"}
+        ],
+        "status_evidence": "proved",
+        "evidence_artifacts": ["cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"],
+        "subject_tags": ["representation-theory-symmetric-group"],
+        "branch_point": {
+          "context": "whether the local role-permutation S_3 (acting on output charts of the n=3 DBP surface) and the global within-block S_3 (Galois group of the directive cubic) are 'the same' group in a canonical, non-vacuous sense",
+          "taken": "proving they are distinct: no canonical role-chart-to-directive-root bijection exists, and the two associated invariants (A_c and the directive discriminant) are functionally independent (Jacobian rank 2)",
+          "untaken": "the earlier working hypothesis that shared abstract isomorphism type (both S_3) implied a canonical identification",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence.zip",
+    "disposition": "reference-only",
+    "exclude_reason": "duplicate-of:cella:research/campaigns/CV_curvature_valence/README.md",
+    "math_content": []
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/CLAIMS.md",
+    "disposition": "excluded",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a diagonal collapsing metric germ with exponents p_a on the transverse coordinates, the local curvature classification is governed by a single quadratic form C(p) = -1/2(sum p_a^2 + sum_{a<b} p_a p_b - (p0+2) sum p_a) that simultaneously gives the single-face monomial leading coefficient, the codim-2 corner vertex coefficients, and the vanishing (cancellation) locus of the leading term.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["master quadric", "C(p)"],
+        "proposed_nomenclature": [
+          {"internal":"master quadric C(p)","standard":"leading-coefficient quadratic form for a monomial (toric) curvature germ","relationship":"novel","nearest_neighbor":"vertex coefficients in Newton-polyhedron curvature asymptotics (Varchenko-Kouchnirenko-Khovanskii type)","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md defines C(p) as one object serving three roles (coefficient, corner evaluation, vanishing locus); no classical name given to this specific quadratic form"}
+        ],
+        "status_evidence":"demonstrated",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The vanishing locus of the master quadric C(p) contains, besides generic faces, the scalar-flat isotropic exponents p_a = 4/(m+1), for which the metric dr^2 + sum r^{4/(m+1)} dy^2 has scalar curvature identically zero, verified exactly rather than only to leading order.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["scalar-flat isotropic exponents"],
+        "proposed_nomenclature": [
+          {"internal":"scalar-flat isotropic exponents","standard":"Ricci-flat/scalar-flat cone exponent family for warped-product metrics","relationship":"special-case-of","nearest_neighbor":"scalar-flat Kasner-type warped products","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md"}
+        ],
+        "status_evidence":"demonstrated",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the parity-fixed pure model, the metric-distance normalization gives R*d^2 = -m(m+5)/4 identically (a pure number, independent of amplitudes) on parity faces, and an intrinsic blow-up rate d^{-3/2} on generic faces, establishing a coordinate-free (chart-independent) form of the local curvature law.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py claim: metric-distance normalization R*d^2 identity",
+        "supersedes": null,
+        "internal_terms": ["intrinsic gauge (Lemma E2)"],
+        "proposed_nomenclature": [
+          {"internal":"intrinsic gauge / canonical gauge","standard":"proper-distance (geodesic-distance) normalization of a curvature blow-up law","relationship":"variant-of","nearest_neighbor":"conformally/metrically invariant asymptotic curvature laws near a boundary divisor","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": {
+          "context": "Across the fan wall where a spectator role's exponent crosses a=1 in the KN corner geometry, does the measured leading wedge-edge coefficient follow sector weights (giving -28) or balanced weights (giving -84)?",
+          "taken": "Not yet measured at time of this record; both candidate coefficients (-84 sector-balanced vs -28 sector-weighted) are derived from the master quadric and named as a pre-registered fork (P-A/P-B), with a third outcome (P-C, neither) treated as falsifying the conjectured composition law.",
+          "untaken": "Either single value could not be adopted without the measurement; both routes remain open pending the described experiment.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/LOG.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The diagonal-metric Lamé scalar-curvature engine lemma (E1) and the boundary-adapted canonical-gauge lemma (E2, giving R*d^2 = -m(m+5)/4 on parity faces and intrinsic rate 3/2 on generic faces) are the two Stage-0 mathematical inputs defining the local divisor-valued scalar-curvature calculus for diagonal inverse-channel metric germs.",
+        "significance": "minor",
+        "duplicate_of": "restated in cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py and cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py",
+        "supersedes": null,
+        "internal_terms": ["E1 Lamé formula", "E2 canonical gauge"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py","cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/README.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/sweeps/README.md",
+    "disposition": "reference-only",
+    "exclude_reason": "external-reference",
+    "math_content": [
+      {
+        "claim": "The local curvature-valuation calculus is positioned against three external asymptotic theories: Newton-polyhedron curvature asymptotics (Varchenko-Kouchnirenko-Khovanskii), multiply warped-product curvature formulas (Dobarro-Ünal), and Kasner-type cone/horn blow-up rates, with the half-integer d^{-3/2} intrinsic rate flagged as a possible distinguishing fingerprint.",
+        "significance": "trivial",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["O1 Varchenko sweep","O2 Dobarro-Ünal sweep","O3 Kasner/horn sweep"],
+        "proposed_nomenclature": [],
+        "status_evidence":"open",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/sweeps/README.md"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a diagonal metric g = sum_i H_i^2 (dx^i)^2 with Lamé coefficients H_i and beta_ij = (d_i H_j)/H_i, the scalar curvature equals R = -2 * sum_{i<j} (1/(H_i H_j)) [d_i beta_ij + d_j beta_ji + sum_{k!=i,j} beta_ki beta_kj], verified by exact symbolic agreement against a first-principles Christoffel/Ricci computation for a fully general diagonal 3-metric and a fixed polynomial diagonal 4-metric.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Lamé diagonal scalar-curvature formula"],
+        "proposed_nomenclature": [
+          {"internal":"Lamé diagonal scalar-curvature formula","standard":"Lamé's formula for the scalar curvature of an orthogonal (diagonal) coordinate metric via rotation coefficients","relationship":"identical-to","nearest_neighbor":"classical Lamé/Darboux-Bianchi rotation-coefficient curvature formulas for triply/multiply orthogonal systems","confidence":"high","basis":"cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py — the formula is stated in exactly the classical Lamé rotation-coefficient form and verified against the Christoffel/Ricci definition of R for general n=3 and a polynomial n=4 case"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the parity-fixed pure model ds^2 = B x^2 dx^2 + x^{-2}(A1 dy1^2 + A2 dy2^2), under the boundary-adapted reparametrization x = c(y1) xp + k xp^2, the pole order 4 in xp is invariant, its coefficient is -14/Bp with Bp = B c(y1)^4 (form-invariant when B is read from the transformed germ), and an odd xp^{-3} term with coefficient 56k/(B c^5) appears exactly when the change breaks parity (k != 0), so absence of the odd pole is invariant precisely under parity-preserving boundary changes.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["boundary robustness (E2, part A)"],
+        "proposed_nomenclature": [
+          {"internal":"boundary-adapted robustness","standard":"invariance of a pole-order/leading-coefficient law under a chart change adapted to the boundary divisor","relationship":"novel","nearest_neighbor":"gauge-invariance results for asymptotic curvature expansions near a boundary stratum","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the m-dimensional parity-fixed pure model, the metric-distance normalization gives R*d^2 = -m(m+5)/4 identically for m in {2,3} (a pure number independent of the amplitude B), while the generic truncated model (m=2) has intrinsic blow-up rate d^{3/2} with limit R*d^{3/2} = (P11/P10 + P21/P20) A^{-1/4}/2^{3/2} and lim R*d^2 = 0, both confirmed by exact symbolic limits against the Christoffel/Ricci scalar curvature.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["metric-distance normalization (E2, part B)"],
+        "proposed_nomenclature": [
+          {"internal":"metric-distance normalization / intrinsic rate","standard":"proper-distance asymptotic curvature blow-up rate","relationship":"novel","nearest_neighbor":"Kasner/cone-singularity curvature blow-up rates expressed in geodesic distance","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G10_jets_carrier/BRIEF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a codim-1 constraint block with exact order-2 jet (g, H), the gauge-invariant carrier O_ij = H_ij - g_i H_jj/(2 g_j) - g_j H_ii/(2 g_i) (i<j) is the off-diagonal part of a canonical gauge-normal decomposition H = H_perp + (g a^T + a g^T) that is unique and invariant under the gauge transformation H -> H + g a^T + a g^T for arbitrary a, general n, certified against hand-derived pins at n=3,4,5 and against degenerate-input refusal typing.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["carrier O", "gauge-normal form H_perp"],
+        "proposed_nomenclature": [
+          {"internal":"carrier O / gauge-normal form H_perp","standard":"trace-free (gauge-invariant) part of a constraint Hessian under the tangential reparametrization group of a level-set jet","relationship":"novel","nearest_neighbor":"second fundamental form of a level hypersurface restricted to the tangent space, expressed in an explicit off-diagonal coordinate formula","confidence":"low","basis":"cella:research/campaigns/G10_jets_carrier/BRIEF.md and cella:research/campaigns/G10_jets_carrier/PREREG.md define O via the explicit gauge-quotient formula and certify its gauge invariance and normal-form canonicality"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/carrier.py","cella:engine/src/cella/jet.py","cella:engine/tests/gate_10.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","jets-carrier"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G10_jets_carrier/PREREG.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The carrier O and gauge-normal form H_perp satisfy, for every tested fixture at n=3,4,5 and every gauge row a, the exact identity D := H - H_perp, a_i := D_ii/(2 g_i) implies D_ij == g_i a_j + a_i g_j for all i,j, i.e. the diagonal part of H under the gauge action is exactly reconstructible from H_perp, confirming that the gauge orbit of H is parametrized exactly by a in this decomposition.",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G10_jets_carrier/BRIEF.md carrier/gauge-normal claim",
+        "supersedes": null,
+        "internal_terms": ["normal form canonicality", "decomposition witness"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/carrier.py","cella:engine/tests/gate_10.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","jets-carrier"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The carrier construction has a purity property under a two-species decomposition of Hessian perturbations: a symmetric perturbation of the gauge form (g a^T + a g^T) leaves the carrier O unchanged, while a symmetric perturbation E outside that gauge image (a nonzero off-diagonal residue) moves O by exactly a value computable from E, and O is exactly recovered after subtracting the correctly reconstructed residue.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["purity wiring", "two-species account", "R-motion / M-defect"],
+        "proposed_nomenclature": [
+          {"internal":"purity wiring (R-motion / M-defect / M-correction)","standard":"decomposition of a symmetric perturbation into a gauge (reparametrization) component and a genuine residual (defect) component","relationship":"novel","nearest_neighbor":"gauge/physical decomposition of perturbations, analogous to pure-gauge vs physical perturbation splitting","confidence":"low","basis":"cella:research/campaigns/G10_jets_carrier/PREREG.md P6"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/carrier.py","cella:engine/tests/gate_10.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","jets-carrier"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G11_invariant_tower/BRIEF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a codim-1 constraint block with exact jet (g,H), g != 0, the elementary symmetric functions sigma_1..sigma_{n-1} of the shape operator A = P H P (P = I - g g^T/q the tangential projector) are computed exactly for generic n: even orders lie in Q, odd orders lie in Q*sqrt(q) (rational exactly when q is a rational square or the value vanishes), the whole tower is identically gauge-invariant because P annihilates the gauge image g a^T + a g^T, and sigma_2 cross-routes exactly against an independently certified labeled channel decomposition at n=3.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["sigma tower", "shape operator A = PHP"],
+        "proposed_nomenclature": [
+          {"internal":"sigma tower (elementary symmetric functions of principal curvatures)","standard":"higher-order mean curvatures / elementary symmetric functions of the principal curvatures (Newton's symmetric curvature invariants of a hypersurface's shape operator)","relationship":"identical-to","nearest_neighbor":"classical r-th mean curvature H_r of a hypersurface, sigma_r(kappa_1,...,kappa_{n-1})","confidence":"high","basis":"cella:research/campaigns/G11_invariant_tower/PREREG.md defines sigma_r = (-1)^r e_r(A)/q^{r/2} with A the projected Hessian (shape operator), the standard definition of the r-th elementary symmetric curvature invariant of a level hypersurface"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/tower.py","cella:engine/tests/gate_11.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","invariant-tower"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G11_invariant_tower/PREREG.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The sigma tower is pinned by two independent exact computational routes — principal-r-minor sums of A = PHP, and coefficients of the Faddeev-LeVerrier characteristic polynomial of A — asserted and verified equal on every corpus fixture, with geometric sanity confirmed on spheres/cylinder and cross-checked against two independently certified values (a keystone squared-tower value and a saddle Gaussian curvature value).",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G11_invariant_tower/BRIEF.md sigma tower claim",
+        "supersedes": null,
+        "internal_terms": ["Faddeev-LeVerrier cross-route"],
+        "proposed_nomenclature": [
+          {"internal":"Faddeev-LeVerrier cross-route","standard":"Faddeev-LeVerrier algorithm for characteristic polynomial coefficients","relationship":"identical-to","nearest_neighbor":"classical Faddeev-LeVerrier recursion","confidence":"high","basis":"cella:research/campaigns/G11_invariant_tower/PREREG.md names the algorithm directly and uses it in its standard form as an independent cross-check route"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/tower.py","cella:engine/tests/gate_11.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","invariant-tower"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A chart/regularity distinction is established: the sigma tower requires only g != 0 for the underlying invariants to be defined, whereas the carrier/channel cross-check additionally requires every component g_i != 0 (a chart condition); on fixtures with a zero gradient component the tower computes while the carrier-based cross-check refuses, demonstrating these are genuinely different strata of degeneracy, not the same regularity condition under two names.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["chart condition vs regularity condition asymmetry"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/tower.py","cella:engine/tests/gate_11.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","invariant-tower"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/BRIEF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Three diagnostic sensors are proposed on the carrier/tower substrate — a numerator tower strictly dominating a prior ratio-based sensor (same coupling sensitivity, exact self-fault blindness, scale invariance without a quotient), a shape-moment isotypic invariant capturing exactly the invariant content at its degree (with scalars provably insufficient at n>=5), and a localization-channel sensor with an exact support theorem {S : moved} = {S contains e*} on a covered class — each stated as a killable claim with independently derived reference values.",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/CLOSE.md closes these same three claims",
+        "supersedes": null,
+        "internal_terms": ["numerator tower","shape moment","localization channels"],
+        "proposed_nomenclature": [],
+        "status_evidence":"conjectured",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/BRIEF.md"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/CLOSE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The numerator tower kappa_r = e_r(P Hc P)/q^{r/2} (r=2..n-1, Hc the off-diagonal Hessian) is parity-typed (even orders rational, odd orders in Q(sqrt q)), satisfies kappa_2 == the certified coupling channel as an identity that holds even under gauge, is exactly self-fault blind because it factors through the off-diagonal Hessian, and is invariant under the physical rescaling F -> tF, computable even on component-zero gradients via the projector route.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/G12_sensor_set/BRIEF.md numerator tower target claim",
+        "internal_terms": ["numerator tower kappa_r"],
+        "proposed_nomenclature": [
+          {"internal":"numerator tower kappa_r","standard":"normalized elementary symmetric functions of the off-diagonal (coupling) part of the projected Hessian, scale-invariant under F -> tF","relationship":"novel","nearest_neighbor":"mixed/coupling curvature invariants (elementary symmetric functions restricted to an off-diagonal block of the shape operator)","confidence":"low","basis":"cella:research/campaigns/G12_sensor_set/stage_a/NORMALIZATION.md defines kappa_r = e_r(P Hc P)/q^{r/2} and proves its scale-invariance and cross-route identity to the certified coupling channel"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/sensors.py","cella:engine/tests/gate_12.py","cella:research/verification/recert_numerator_tower.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The shape moment sensor is defined as the S_n-isotypic norms of the carrier O; its (n-2,2)-shape component vanishes identically at n=3 and is nonzero at n=4, i.e. the shape moment inherits the chart refusal of the carrier and adds genuinely new invariant content only from n>=4.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/G12_sensor_set/BRIEF.md shape moment target claim",
+        "internal_terms": ["shape moment"],
+        "proposed_nomenclature": [
+          {"internal":"shape moment","standard":"isotypic (irreducible-representation) decomposition of a symmetric-group-equivariant carrier tensor","relationship":"special-case-of","nearest_neighbor":"isotypic decomposition of a permutation-group representation (classical representation theory, e.g. Fulton-Harris)","confidence":"high","basis":"cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md computes standard character-theoretic isotypic projectors P_lambda for the S_4 action on the carrier's flag module and verifies idempotency, symmetry and completeness — a textbook isotypic decomposition"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/sensors.py","cella:engine/tests/gate_12.py","cella:research/verification/recert_shape_moment.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The localization sensor's triangle channels satisfy an exact support theorem {S : d Delta_S/dt != 0} == {S containing the faulted edge e*}, with the moved-support family tracking the fault edge exactly across n=4,5 fixtures.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/G12_sensor_set/BRIEF.md localization target claim",
+        "internal_terms": ["localization channels", "support theorem"],
+        "proposed_nomenclature": [
+          {"internal":"localization support theorem","standard":"exact support characterization of a fault's effect on a decomposed sensitivity functional","relationship":"novel","nearest_neighbor":"support/sensitivity localization theorems in perturbation analysis","confidence":"low","basis":"cella:research/campaigns/G12_sensor_set/stage_0/RC8_LOCALIZATION_NOTE.md"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/sensors.py","cella:engine/tests/gate_12.py","cella:research/verification/recert_localization.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The fingerprint sensor's faithfulness determinant is det = 8*Lambda_P*Lambda_D*Lambda_S/q0^6 (an n=3-fenced invariant), with two distinct degeneration strata: CHANNEL_ISOTROPIC (a channel amplitude vanishes, rank drop) and ROLE_CHART_UNAVAILABLE (a component-zero gradient); both are certified as reachable, distinguishable degeneracy strata.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["fingerprint faithfulness determinant","CHANNEL_ISOTROPIC stratum"],
+        "proposed_nomenclature": [
+          {"internal":"fingerprint faithfulness determinant","standard":"Jacobian/faithfulness determinant of an invariant-valued map, with its vanishing locus stratified by degeneracy type","relationship":"novel","nearest_neighbor":"discriminant loci of a moment/invariant map","confidence":"low","basis":"cella:research/campaigns/G12_sensor_set/CLOSE.md"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:engine/src/cella/sensors.py","cella:engine/tests/gate_12.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/PREREG.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The shape-moment isotypic norms of a specific n=4 witness perturbation decompose as (triv, std, (2,2), (2,1,1), sgn) = (147, 153, 24, 0, 0) with Parseval total 324, reproducible by two independent routes (a character-table Specht-module referee and a Murnaghan-Nakayama beta-set recomputation).",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md restates this witness computation",
+        "supersedes": null,
+        "internal_terms": ["isotypic quintuple witness"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/verification/recert_shape_moment.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_0/RC6_NUMERATOR_TOWER_NOTE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The numerator tower's exact self-fault blindness is proved structurally: because the tangential projector P satisfies offdiag(H + D) = offdiag(H) for every diagonal perturbation D, the whole coupling tower e_r(P Hc P) is identically unchanged under diagonal (self-fault) perturbations, whereas the ratio kappa_c/Kh built from the full Hessian is not blind (its derivative under a self-fault is nonzero), showing the numerator-only construction strictly dominates the ratio construction on this clause.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact self-fault blindness"],
+        "proposed_nomenclature": [
+          {"internal":"self-fault blindness","standard":"exact vanishing of a functional's derivative under a restricted (diagonal-only) perturbation class, by structural factorization through an off-diagonal projection","relationship":"novel","nearest_neighbor":"blind-spot/invariance results for sensitivity functionals under a restricted perturbation subgroup","confidence":"low","basis":"cella:research/campaigns/G12_sensor_set/stage_0/RC6_NUMERATOR_TOWER_NOTE.md gives the structural proof offdiag(H+D)=offdiag(H)"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/verification/recert_numerator_tower.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The tangential projector P(g) = I - g g^T/q is invariant under the rescaling g -> t*g for all t != 0, so the raw (un-normalized) coupling numerator e_r(P Hc P) is scale-invariant on its own without any curvature-style quotient by q, which is exactly why the numerator sensor needs no denominator.",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/stage_a/NORMALIZATION.md restates and generalizes this scale-invariance",
+        "supersedes": null,
+        "internal_terms": ["P(tg) = P(g) scale invariance"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/verification/recert_numerator_tower.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Scalars (the sigma tower) resolve the full shape content of the Hessian data iff (n-1) >= dim S^{(n-2,2)} = n(n-3)/2, equivalently n <= 4, so for n >= 5 scalar invariants are provably insufficient and a dimension-counting kernel of size at least (n-1)(n-2)/2 - (n-1) exists that only the isotypic shape moment resolves; n=4 is an accidental (Klein four-group) coincidence where scalars still suffice.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["dimension threshold n<=4"],
+        "proposed_nomenclature": [
+          {"internal":"scalar-insufficiency dimension threshold","standard":"dimension-counting obstruction to resolving a group representation by scalar invariants alone","relationship":"special-case-of","nearest_neighbor":"classical dimension-counting arguments for invariant theory (a representation with a nontrivial non-one-dimensional isotypic component cannot be resolved by fewer scalars than its multiplicity-weighted dimension)","confidence":"high","basis":"cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md derives the inequality n^2-5n+2<=0 from dim S^{(n-2,2)}=n(n-3)/2 versus the (n-1) available scalar slots"}
+        ],
+        "status_evidence":"proved",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md","cella:research/verification/recert_shape_moment.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the S_4 action on the 12-dimensional flag module of shape-moment carriers, the sign-isotypic and (2,1,1)-isotypic components of any Hessian-difference vector are structurally zero (not witness-dependent) because the module image of the shape-moment construction lies exactly in triv ⊕ std ⊕ (2,2), so the shape content resolved is exactly the (2,2)-doublet that the per-chart magnitude (a scalar) is blind to.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["structural vanishing of sgn/(2,1,1) isotypic components"],
+        "proposed_nomenclature": [],
+        "status_evidence":"proved",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_0/RC8_LOCALIZATION_NOTE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For triangle channels Delta_S = T_S * nu^T (2I-J)_S nu built from an edge functional nu_e depending on the excluded gradient components, a coupling fault on a single edge e* moves only nu_{e*}, and the induced derivative d/dt Delta_S vanishes structurally (exactly, on every fixture) whenever e* is not contained in S, and is nonzero (checked on all pinned fixtures, no accidental vanishing) whenever e* is contained in S, giving the exact support theorem {S : moved} = {S containing e*}.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/CLOSE.md restates the closed support theorem",
+        "supersedes": null,
+        "internal_terms": ["triangle channel support theorem"],
+        "proposed_nomenclature": [
+          {"internal":"triangle channel support theorem","standard":"exact structural support/independence law for a bilinear sensitivity functional under a single-parameter fault","relationship":"novel","nearest_neighbor":"support theorems in sensitivity/perturbation analysis of quadratic forms","confidence":"low","basis":"cella:research/campaigns/G12_sensor_set/stage_0/RC8_LOCALIZATION_NOTE.md"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/verification/recert_localization.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_a/NORMALIZATION.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The correct scale-invariant normalization of the numerator tower under the physical rescaling F -> tF (which scales both g -> tg and H -> tH) is kappa_r = e_r(P Hc P)/q^{r/2}, since e_r scales as t^r and q as t^2, so q^{r/2} exactly cancels the t^r factor for every r, generalizing the earlier r=2-only normalization by /q (which coincidentally works only because r/2=1 at r=2); the parity split (even r rational, odd r in Q(sqrt q)) falls out of this normalization rather than being separately imposed.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "an earlier normalization kappa_r = e_r/q used uniformly for all r, shown wrong for r != 2 by an explicit control gate",
+        "internal_terms": ["numerator-tower normalization kappa_r = e_r(P Hc P)/q^{r/2}"],
+        "proposed_nomenclature": [
+          {"internal":"kappa_r normalization","standard":"weight-matched normalization of a degree-r symmetric-function invariant under a uniform rescaling of the defining data","relationship":"novel","nearest_neighbor":"homogeneous-degree normalization of elementary symmetric curvature invariants","confidence":"low","basis":"cella:research/campaigns/G12_sensor_set/stage_a/NORMALIZATION.md and cella:research/campaigns/G12_sensor_set/stage_a/normalization_pin.py"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/stage_a/normalization_pin.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": {
+          "context": "How should the numerator tower e_r(P Hc P) be normalized to be an invariant of the surface under the physical rescaling F -> tF: divide uniformly by q (as first assumed), or by q^{r/2} matching the degree-r scaling of e_r?",
+          "taken": "kappa_r = e_r(P Hc P)/q^{r/2}, verified F->tF-invariant for all n,r and cross-routed to the certified coupling channel at r=2.",
+          "untaken": "The uniform /q normalization, which is F->tF-invariant only at r=2 and demonstrably moves under rescaling for r=3 at n=4 (explicit control gate).",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_a/REFERENCE_VALUES.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the n=3 corpus, the numerator channel kappa_2 = e_2(P Hc P)/q equals the certified coupling channel kc on every regular fixture (an identity, not a coincidence), the curvature channel sigma_2 = e_2(P H P)/q equals the certified Gaussian curvature K_G, and their sum decomposition kc+kint+ks == sigma_2 holds on all regular surfaces, while on the cylinder fixture (a zero gradient component) the numerator channel still computes via the projector route (returning 0) while the carrier/fingerprint route refuses, exhibiting the same chart/regularity asymmetry established for the sigma tower.",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/CLOSE.md numerator tower claim; cella:research/campaigns/G11_invariant_tower/PREREG.md chart/regularity asymmetry claim",
+        "supersedes": null,
+        "internal_terms": ["reference-value cross-route table"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/stage_a/reference_values.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_a/normalization_pin.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The normalization kappa_r = e_r(P Hc P)/q^{r/2} is proven invariant under F -> tF by exact symbolic verification of e_r((tH)_c) == t^r e_r(H_c) and q(tg) == t^2 q(g) for t=2,3 on n=3,4,5 fixtures, cross-routes to the certified kappa_2 = -1/49 = kc and K = -3/49 = K_G at the keystone fixture, exhibits the predicted rational/Q(sqrt q) parity split, and a control test confirms the naive e_r/q normalization is invariant only at r=2, moving under rescaling at r=3, n=4.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/stage_a/NORMALIZATION.md restates this result narratively",
+        "supersedes": null,
+        "internal_terms": ["normalization gates G1-G4"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/stage_a/normalization_pin.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G12_sensor_set/stage_a/reference_values.py",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the four-surface n=3 corpus (keystone, sphere, saddle, cylinder), the numerator channel kappa_2 = e_2(P Hc P)/q equals the certified coupling channel kc, the curvature channel sigma_2 equals the certified Gaussian curvature K_G, the cross-route kc+kint+ks == sigma_2 holds, and a falsification control shows that computing the numerator from the full Hessian H instead of its off-diagonal part Hc returns sigma_2 (= K_G, -3/49 at the keystone) rather than kc (-1/49), confirming the off-diagonal restriction is load-bearing.",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/G12_sensor_set/stage_a/REFERENCE_VALUES.md restates this result narratively",
+        "supersedes": null,
+        "internal_terms": ["reference-value gates A-D"],
+        "proposed_nomenclature": [],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/campaigns/G12_sensor_set/stage_a/reference_values.py"],
+        "subject_tags":["differential-geometry-constraint-surfaces","sensor-set"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "At n=3 (Kerr-Newman), the mass-charge inverse-channel metric g_DBP,ii = q_i^2 * sum_{mass-charge pairs rho of chart i} 1/Lambda_{i,rho}^2 (excluding charge-charge couplings) is the canonical generalization of the n=2 thermodynamic-geometry DBP metric g^DBP = -h^{-1}: it is uniquely selected among a family of candidates by requiring simultaneous interior-cleanliness (no spurious curvature pole away from the physical boundary) and positive-definiteness, reduces exactly to the n=2 construction, and reproduces the full three-boundary complementarity (curvature diverges on all three Kerr-Newman role-boundary divisors T=0, Omega=0, Phi_e=0, and stays finite on the interior Davies surface).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["DBP metric","mass-charge inverse-channel metric","Candidate F (u=0)"],
+        "proposed_nomenclature": [
+          {"internal":"DBP metric g^DBP = -h^{-1}","standard":"inverse-channel (harmonic-mean-type) Hessian metric on a thermodynamic state space","relationship":"variant-of","nearest_neighbor":"Ruppeiner/Weinhold Hessian metrics of thermodynamic geometry, here built from an inverted coupling-channel decomposition rather than the raw Hessian","confidence":"low","basis":"cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md defines g^DBP as the inverse of a channel-decomposed Hessian h, distinct from the classical Ruppeiner metric (inverse of the raw entropy Hessian) by construction"}
+        ],
+        "status_evidence":"demonstrated",
+        "evidence_artifacts":["cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md","cella:research/reports/LEAD7_masscharge_zeros_theorem.md","cella:research/verification/lead7_test3_candF_n3.py","cella:research/verification/lead7_test4_masscharge_zeros.py"],
+        "subject_tags":["arithmetic-geometry","dbp-metric","curvature-valence"],
+        "branch_point": {
+          "context": "Which S3-equivariant, canonically-defined n=3 generalization of the diagonal channel-inverse DBP metric reproduces the paper's n=2 complementarity law: the diagonal channel-inverse (Candidate A, ambiguous at n=3), the carrier-pullback information metric (dO)^T(dO) (Candidate B), the output-channel norm-inverse (Candidate D), or the full invert-before-sum mass-and-charge channel metric (Candidate F)?",
+          "taken": "Candidate F restricted to mass-charge couplings only (u=0) is uniquely selected: it is the only member of the u-family that is simultaneously interior-clean and positive-definite, and it reproduces the full three-boundary complementarity with exact pole orders 3/4/4.",
+          "untaken": "Candidate B (carrier-pullback (dO)^T(dO)) is canonical by construction (forced by the faithful carrier map, automatically S3-equivariant and factoring through O) and generalizes to all n with zero ambiguity, but its n=3 Kerr-Newman complementarity test (constraint 6) was not completed in this record; Candidate D (diagonal norm-inverse) was tested and refuted (finite curvature on two of three physical boundaries); Candidate A has no canonical n=3 form at all.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "The parity-fixed pure warped-product curvature law R = -m(m+5)/(B x^4) (m the transverse fibre dimension) is proven for general m from first-principles Ricci computation, with m(m+5) = 6m + m(m-1) decomposing into a radial-focusing term (6m) and a transverse-fibre-shear term (m(m-1)); consequently the Kerr-Newman reflection-face leading coefficients C_Omega = -14/B_J and C_Phi = -14/B_Q at m=2 are forced by this general law, not symbolic coincidences of the specific black-hole metric.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/PFC_local_calculus/BRIEF.md restates and generalizes this as PFC-1/PFC-2",
+        "supersedes": null,
+        "internal_terms": ["general parity-fixed normal form","-m(m+5)/B law"],
+        "proposed_nomenclature": [
+          {"internal":"-m(m+5)/B parity-fixed reflection law","standard":"leading-order scalar curvature blow-up coefficient of a warped-product metric with an even (parity-fixed) collapsing direction","relationship":"novel","nearest_neighbor":"curvature blow-up rates of Kasner-type / cone warped products near a degenerating fibre","confidence":"low","basis":"cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md Test 10, and cella:research/campaigns/PFC_local_calculus/BRIEF.md PFC-1/2"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/verification/pfc_test1_local_normal_forms.py"],
+        "subject_tags":["arithmetic-geometry","dbp-metric","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "For the Kerr-Newman mass-charge inverse-channel metric, the pole orders of the scalar curvature at the three role-boundary divisors are exactly the integers 3 (extremal, T=0, generic collapse) and 4 (Omega=0 and Phi_e=0, reflection-fixed collapse), with the reflection-face leading coefficients given in exact closed rational-function form C_Omega(S,Q) and C_Phi(S,J) (matched to direct curvature computation to ~20 digits) and the extremal coefficient C_ext(S,Q) similarly closed and shown strictly negative at every open point of the extremal divisor by an explicit Sturm-sequence positivity certificate, establishing the full n=3 complementarity law as a fully symbolic (no fitted exponents) result.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["KN retrodiction tier: pole orders and coefficients"],
+        "proposed_nomenclature": [
+          {"internal":"pole-order/coefficient retrodiction","standard":"exact leading-order asymptotic expansion (order and coefficient) of a scalar curvature invariant near a coordinate-hyperplane divisor","relationship":"identical-to","nearest_neighbor":"classical Laurent-expansion asymptotics of curvature invariants near a metric degeneracy","confidence":"high","basis":"cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md gives explicit Laurent-order and leading-coefficient computations validated against direct numerical curvature to ~20 digits"}
+        ],
+        "status_evidence":"proved",
+        "evidence_artifacts":["cella:research/reports/LEAD7_retrodiction_n3.md","cella:research/verification/lead7_test6_pole_coeffs_n3.py","cella:research/verification/lead7_test7_extremal_coeff_n3.py","cella:research/verification/lead7_test8_extremal_gate_graphnorm.py","cella:research/paper/lead7_kn_n3_dbp_metric.tex"],
+        "subject_tags":["arithmetic-geometry","dbp-metric","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At the corner where the two reflection-fixed divisors Omega=0 and Phi_e=0 meet (the Schwarzschild point of the Kerr-Newman family), the scalar curvature is milder, not wilder, than at either individual face: along the balanced approach path the radial pole order is exactly 2 (strictly below the order-4 single-face poles), because the two order-4 contributions partially cancel; the corner curvature is shown not to be the naive sum of the two face contributions, exhibiting a genuine mixed cross term.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["double-reflection (Schwarzschild) corner", "milder-corner phenomenon"],
+        "proposed_nomenclature": [
+          {"internal":"milder-corner phenomenon","standard":"partial cancellation of curvature poles at a corner where two divisors with the same blow-up order meet along a balanced direction","relationship":"special-case-of","nearest_neighbor":"Newton-polytope corner-valuation phenomena for anisotropic blow-up (a k=2 instance of the corner-valuation theorem)","confidence":"low","basis":"cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md Test 9, cross-referenced by cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md"}
+        ],
+        "status_evidence":"demonstrated",
+        "evidence_artifacts":["cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md"],
+        "subject_tags":["arithmetic-geometry","dbp-metric","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A canonically-defined carrier-pullback candidate metric g_ab = sum_rho (d kappa_c^rho/dE^a)(d kappa_c^rho/dE^b) = (dO)^T(dO), pulled back via the faithful carrier map O, is forced (not chosen) by the faithful-carrier orbit calculus, is automatically S3-equivariant and factors through O, degenerates exactly on the isotropy/role-boundary loci (Lambda_rho = 0), generalizes to every n without any coupling-arrangement ambiguity, and numerically reproduces the same qualitative Kerr complementarity as the paper's original n=2 DBP metric.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["carrier-pullback metric (dO)^T(dO)"],
+        "proposed_nomenclature": [
+          {"internal":"carrier-pullback (information) metric","standard":"pullback metric via an invariant (moment) map, i.e. a Fisher-information-type pullback of the flat metric under a faithful invariant coordinatization","relationship":"variant-of","nearest_neighbor":"Fisher information metric / pullback metrics via a moment map in geometric invariant theory","confidence":"low","basis":"cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md defines g_ab as the pullback of the flat metric on carrier-space via O, the standard construction of an information-metric pullback"}
+        ],
+        "status_evidence":"demonstrated",
+        "evidence_artifacts":["cella:research/reports/LEAD7_pullback_probe.md"],
+        "subject_tags":["arithmetic-geometry","dbp-metric","curvature-valence"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/PFC_local_calculus/BRIEF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A dimension-general local curvature classification of parity-fixed inverse-channel metric germs (one collapsing coordinate x against an m-dimensional flat transverse fibre) has three local types: generic collapse (metric linear-drift in x, pole order 3, coefficient (1/A) sum_alpha d_x log(P_alpha) at 0), asymptotic/pure parity-fixed reflection (metric even in x, pole order 4, coefficient -m(m+5)/B(y) independent of the transverse amplitudes), and higher-codimension corners (several parity variables vanishing together, blow-up rate given by a Newton-polygon support function); the odd order (3) of the generic face arises from parity-breaking linear drift while the even parity-fixed face has R even in x, forcing order 4.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md general parity-fixed normal form claim; cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py",
+        "supersedes": null,
+        "internal_terms": ["parity-fixed inverse-channel calculus", "PFC-1/2/3 local types"],
+        "proposed_nomenclature": [
+          {"internal":"parity-fixed inverse-channel local calculus","standard":"local (germ-level) asymptotic curvature classification of warped-product metrics near a codimension-1 degenerating fibre, by parity of the leading transverse expansion","relationship":"generalization-of","nearest_neighbor":"Kasner-type / multiply warped product curvature asymptotics (Dobarro-Ünal formulas), generalized here to a parity-typed local classification with an explicit dimension-general leading law","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/sweeps/README.md positions this calculus explicitly against Dobarro-Ünal multiply warped product formulas as the differentiator"}
+        ],
+        "status_evidence":"machine-verified",
+        "evidence_artifacts":["cella:research/verification/pfc_test1_local_normal_forms.py"],
+        "subject_tags":["curvature-valence","local-curvature-calculus"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At a codimension-2 corner where two faces with single-face orders p_x,p_y and corner-residue weights r_x,r_y meet, the leading curvature blow-up along an approach path x~rho*eps^{a_x}, y~eps^{a_y} is exactly the support function m(a) = max(p_x a_x - r_y a_y, p_y a_y - r_x a_x) of a two-vertex polar Newton polytope with vertices v_x=(-p_x,r_y), v_y=(r_x,-p_y), proved in general by an explicit closed symbolic vertex-coefficient identity for germs g_i = h_i(s) x^{p_i} y^{q_i} u_i, with an exact cancellation condition for when a vertex vanishes.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md restates the same corner-valuation theorem in full detail",
+        "supersedes": null,
+        "internal_terms": ["corner-valuation theorem", "codim-2 vertex rule"],
+        "proposed_nomenclature": [
+          {"internal":"corner-valuation theorem","standard":"Newton-polyhedron (toric) valuation/support-function law for the leading asymptotic order of a curvature invariant at a codimension-k coordinate corner","relationship":"generalization-of","nearest_neighbor":"Varchenko-Kouchnirenko-Khovanskii Newton-polyhedron asymptotics, specialized/extended here to scalar curvature at a multi-face corner","confidence":"low","basis":"cella:research/campaigns/CV_curvature_valence/sweeps/README.md explicitly frames O1 as asking whether a curvature analogue of Varchenko-Kouchnirenko-Khovanskii Newton-polyhedron asymptotics exists; the PFC-4 corner-valuation theorem is exactly that analogue"}
+        ],
+        "status_evidence":"proved",
+        "evidence_artifacts":["cella:research/verification/pfc_test2_corner_valuation.py","cella:research/verification/pfc_test3_vertex_rule.py","cella:research/paper/pfc_normal_forms.tex"],
+        "subject_tags":["curvature-valence","local-curvature-calculus"],
+        "branch_point": {
+          "context": "Does an early PFC-4 draft's claim that the single-monomial ('toric') germ is non-generic (fails to realize the polytope) hold, or is this an artifact of a swapped x,y weight labeling?",
+          "taken": "With the correct weight labeling (p_x = p_1+2, r_y = -q_1, etc.), the single-monomial germ does realize the polytope; raw weights and face data are equivalent inputs, and the cancellation condition is exactly A=0 or B=0 in the explicit vertex-coefficient formulas.",
+          "untaken": "The original (erroneous) claim that the toric germ is structurally non-generic is recorded as a corrected labeling error, not pursued further.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      },
+      {
+        "claim": "Applying the parity-fixed inverse-channel local calculus to Kerr-Newman identifies each of its four physical divisors with a PFC local type: the extremal divisor T=0 as generic quadratic collapse (order 3), the spin divisor Omega=0 and charge divisor Phi_e=0 as parity-fixed reflections (order 4 each, coefficients -14/B_J and -14/B_Q), and the Schwarzschild corner Omega=Phi_e=0 as a double-reflection corner (wedge, minimum order 2, a mixed stratum).",
+        "significance": "minor",
+        "duplicate_of": "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md KN retrodiction claims",
+        "supersedes": null,
+        "internal_terms": ["KN-PFC dictionary"],
+        "proposed_nomenclature": [],
+        "status_evidence":"proved",
+        "evidence_artifacts":["cella:research/verification/pfc_test1_local_normal_forms.py","cella:research/verification/pfc_test2_corner_valuation.py"],
+        "subject_tags":["curvature-valence","local-curvature-calculus"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a codimension-2 curvature corner with single-face orders p_x,p_y and residue weights r_x,r_y, the corner order m(a) is the support function of the two-vertex polar Newton polytope v_x=(-p_x,r_y), v_y=(r_x,-p_y); the theorem's minimum order over all approach directions can be strictly below min(p_x,p_y) (the milder-corner phenomenon), the leading coefficient at a balanced (facet-parallel) direction is a genuine mixed facet sum not visible from either single face alone, and the exact cancellation locus where a vertex disappears is A=0 or B=0 for explicit polynomial expressions A(p0,p1,p2), B(q0,q1,q2) in the germ exponents, verified on Kerr-Newman face data, a synthetic (4,4) corner, and a synthetic (4,3) corner via direct curvature computation.",
+        "significance": "substantive",
+        "duplicate_of": "cella:research/campaigns/PFC_local_calculus/BRIEF.md corner-valuation theorem claim",
+        "supersedes": null,
+        "internal_terms": ["corner-valuation theorem", "front-face coefficient", "cancellation condition"],
+        "proposed_nomenclature": [
+          {"internal":"cancellation condition (vertex-disappearance locus)","standard":"vanishing locus of a Newton-polytope vertex's leading coefficient","relationship":"generalization-of","nearest_neighbor":"degeneracy loci in Newton-polyhedron (toric) asymptotic expansions","confidence":"low","basis":"cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md acceptance criterion 5, with the exact formula A(p0,p1,p2) given"}
+        ],
+        "status_evidence":"proved",
+        "evidence_artifacts":["cella:research/verification/pfc_test2_corner_valuation.py","cella:research/verification/pfc_test3_vertex_rule.py"],
+        "subject_tags":["curvature-valence","local-curvature-calculus"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The corner-valuation theorem's open frontier is the codimension >=3 case (a Newton polytope in R^k, k>=3, not yet proved) and the general classification of the front-face (facet-sum) coefficient as a function of the balanced-direction data, of which the Kerr-Newman mixed term M is only the k=2 instance.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["codimension>=3 open frontier"],
+        "proposed_nomenclature": [],
+        "status_evidence":"open",
+        "evidence_artifacts":["cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md"],
+        "subject_tags":["curvature-valence","local-curvature-calculus"],
+        "branch_point": {
+          "context": "Does the codim-2 corner-valuation support-function law (Newton polytope in R^2) extend to codimension k>=3 corners (Newton polytope in R^k) with a general front-face coefficient classification?",
+          "taken": "Not resolved in this record; the codim-2 case is fully proved (general vertex rule, pfc_test3_vertex_rule.py) and stands alone.",
+          "untaken": "The codim>=3 generalization and a general (not case-by-case) classification of front-face coefficients remain unproved.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,691 @@
+[
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/BRIEF.md",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A one-parameter quadric family F_s = D^2 + s*D*S + P^2 - 3 is proposed whose keystone s=1 is a genus-1 surface admitting a Cohn-Vossen-type total-curvature reduction with Booth-normal-form modulus k^2(1)=(2-sqrt2)/4 and characteristic n(1)=(4-3sqrt2)/8.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["quadric family F_s", "Booth normal form", "characteristic n"],
+        "proposed_nomenclature": [
+          {"internal":"Booth normal form","standard":"Legendre third-kind elliptic integral normal form (Byrd-Friedman Pi(n;k))","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"BRIEF target claim T-A referencing k^2(s), n(s), weights(s) as elliptic-integral parameters"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry", "elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the quadric family F_s = D^2 + s*D*S + P^2 - 3, the total Gauss curvature integral over the surface equals -2L(s) where L(s) = 2g[Pi(n;A) - (1-C)K(A)] with k^2(s)=A(s)=1/2 - 1/(2*sqrt(1+s^2)), n(s)=(A-C)/(1-C), g(s)=2*sqrt((1-A)/(C(1-C))), C(s)=(sqrt(1+s^2)-1)/(sqrt(1+s^2)+1), reproducing the certified keystone constants at s=1 (n=(4-3sqrt2)/8, weights (3+2sqrt2),(2+2sqrt2)).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["quadric family F_s", "Booth weights", "curve modulus k^2(s)"],
+        "proposed_nomenclature": [
+          {"internal":"total Gauss curvature integral over quadric surface","standard":"Cohn-Vossen theorem / total absolute curvature of a non-compact surface","relationship":"special-case-of","nearest_neighbor":"Cohn-Vossen inequality/equality for surfaces of revolution","confidence":"low","basis":"CLOSE.md states the r=2 reduction as a first-principles algebraic analogue of Cohn-Vossen/Gauss-Bonnet"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_family.py"],
+        "subject_tags": ["differential-geometry", "elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The classical modular polynomial Phi_2(j_reg(s), j_lambda(s)) vanishes identically in s, showing the arithmetic-track register curve j_reg(s) is 2-isogenous to the differential curve's modular curve j_lambda(s) for every shear s, generalizing the keystone isogeny Phi_2(128,10976)=0.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["register curve j_reg(s)", "differential curve j_lambda(s)", "2-isogeny"],
+        "proposed_nomenclature": [
+          {"internal":"2-isogeny between j_reg(s) and j_lambda(s)","standard":"modular curve X_0(2) correspondence between elliptic curves related by a degree-2 isogeny","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"CLOSE.md's explicit statement Phi_2(j_reg(s),j_lambda(s))≡0 using the classical level-2 modular polynomial"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"],
+        "subject_tags": ["elliptic-curves", "modular-forms"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the compact ellipsoid F=sum y_i^2 + sum_{i<j} y_i y_j - c (n=4), the standard order-3 pure-coupling channel density kappa_{3;3,0} = -e_3(P Hc P)/q^{3/2} integrates to -2*pi^2/sqrt(5), a nonzero algebraic-irrational multiple of pi^2 (not an elliptic period), proving the density is not exact on the quadric.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md#earlier-value",
+        "internal_terms": ["channel density kappa_{3;3,0}", "compact ellipsoid exactness test"],
+        "proposed_nomenclature": [
+          {"internal":"channel density exactness test on compact manifold","standard":"a top-degree differential form on a compact oriented manifold is exact iff its integral vanishes (de Rham cohomology H^m(M)≅R via integration)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"CLOSE.md and STAGE_B_VERDICT.md invoke this standard fact directly"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["differential-geometry", "curvature-integrals"],
+        "branch_point": {
+          "context": "Whether the r>=3 channel density on the quadric family is exact (higher Cohn-Vossen, end data) or represents an interior transcendental period.",
+          "taken": "Neither of the BRIEF's staked dichotomy branches: on the compact n=4 ellipsoid the density is not exact and its constant is an algebraic-irrational multiple of pi^2 (species change to a Gauss-Kronecker-type volume integral).",
+          "untaken": "C1 (higher Cohn-Vossen theorem for channel densities as end data) and C2 (r>=3 constants as transcendental interior periods of a double cover, classified by PSLQ) were both premised on the non-compact n=3 2-surface picture and dissolve once n>=4 compactness is recognized.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
+    "math_content": [
+      {
+        "claim": "The spherical-link speed-squared for the r=2 quadric reduction collapses exactly to (C+nu*sin^2 t)/(1+nu*sin^2 t) with nu=(A-C)/(1-A), an identity verified symbolically, and this exact collapse is the algebraic signature that the r=2 curvature density is exact (i.e. a total derivative).",
+        "significance": "minor",
+        "duplicate_of": "arith-i-stageA-r2-exactness-signature",
+        "supersedes": null,
+        "internal_terms": ["spherical-link speed^2 collapse"],
+        "proposed_nomenclature": [
+          {"internal":"speed^2 collapse identity","standard":"reduction of an arc-length integrand to a rational function of sin^2(t) (elliptic-integral parametrization)","relationship":"variant-of","nearest_neighbor":"standard Legendre-form substitution for elliptic integrals","confidence":"low","basis":"CLOSE_STAGE_A.md SA-2 sympy identity"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA.py"],
+        "subject_tags": ["elliptic-integrals", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A naive generalization n=(4-3r)/8 with Booth weights (3+2r),(2+2r) for r=sqrt(1+s^2) reproduces the keystone at s=1 but fails at s=2 (differs by a factor of 144, in fact complex), refuting the naive r-substitution as the correct family-tier closed form.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["naive Booth r-substitution"],
+        "proposed_nomenclature": [],
+        "status_evidence": "refuted",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"],
+        "subject_tags": ["elliptic-integrals"],
+        "branch_point": {
+          "context": "Whether the keystone Booth characteristic n(1)=(4-3sqrt2)/8 generalizes to the shear family by simple substitution r=sqrt(1+s^2) for sqrt(2).",
+          "taken": "The correct general closed form n(s)=(A(s)-C(s))/(1-C(s)) derived via full Legendre reduction (established later in STAGE_A_COMPLETE.md).",
+          "untaken": "Naive substitution n=(4-3r)/8, weights (3+2r),(2+2r); refuted numerically at s=2.",
+          "still_live_guess": "no"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CORRECTION_2026-07-06_channel_normalization.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The bordered-minor identity det[[Hc,g],[g^T,0]] = -q * e_3(P Hc P) shows that the grid-normalized bordered channel density equals e_3(P Hc P)/q^{3/2}, not the auxiliary e_3(P Hc P)/q^{5/2} obtained by applying the bordered-minor grid power q^{(r+2)/2} directly to the compression object.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md#auxiliary-normalization-value",
+        "internal_terms": ["bordered-minor identity", "compression object e_3(P Hc P)", "grid normalization q^{(r+2)/2}"],
+        "proposed_nomenclature": [
+          {"internal":"bordered-minor identity det[[Hc,g],[g^T,0]]=-q*e_3(PHcP)","standard":"Schur-complement / bordered Hessian determinant identity relating a bordered determinant to a compressed (projected) elementary symmetric function of the Hessian","relationship":"special-case-of","nearest_neighbor":"bordered Hessian determinant tests in constrained optimization","confidence":"low","basis":"CORRECTION file's explicit identity, verified in arith_i_stageB_proof.py"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["linear-algebra", "curvature-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The corrected r=3 standard channel constant on the canonical n=4 ellipsoid is integral_S kappa_{3;3,0} dA = -2*pi^2/sqrt(5), scale-invariant, replacing the earlier auxiliary-normalized rational value -2*pi^2/5; the exactness verdict (not exact) is unchanged but the value's arithmetic character changes from pi^2-rational to pi^2 times an algebraic irrational carrying the odd-parity factor sqrt(5)=sqrt(n+1).",
+        "significance": "substantive",
+        "duplicate_of": "arith-i-r3-channel-constant",
+        "supersedes": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md#value--2pi2-5",
+        "internal_terms": ["odd-r parity law", "scale-invariance diagnostic"],
+        "proposed_nomenclature": [
+          {"internal":"scale-invariance diagnostic for curvature-type densities","standard":"homogeneity degree-0 requirement for a genuine curvature integrand under uniform scaling","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"CORRECTION file's 'two tells' section on scale invariance under y->alpha*y"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["curvature-integrals", "elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CORRECTION_2026-07-06_fabricated_stop_condition.md",
+    "disposition": "excluded",
+    "exclude_reason": "process-narrative",
+    "math_content": []
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The total-curvature elliptic-period phenomenon is bonded to the n=3-role, 2-surface geometry: for n>=4 roles the analogous surface is (n-1)-dimensional and the relevant curvature invariant changes species to a Gauss-Kronecker / Chern-Gauss-Bonnet type object rather than remaining a Riemann-surface period.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["species change of curvature invariant with role count n"],
+        "proposed_nomenclature": [
+          {"internal":"species change: elliptic period (n=3) to Gauss-Kronecker volume integral (n>=4)","standard":"dimensional analogue of Gauss-Bonnet: 2-surface total curvature (elliptic/modular) versus Gauss-Kronecker curvature integral of a hypersurface (topological degree of the Gauss map)","relationship":"generalization-of","nearest_neighbor":"Chern-Gauss-Bonnet theorem for even-dimensional hypersurfaces / Gauss-Kronecker curvature","confidence":"high","basis":"OPEN_B1_RESOLVED.md's reframing paragraph naming Gauss-Kronecker/Chern-Gauss-Bonnet explicitly"}
+        ],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["differential-geometry", "curvature-integrals"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "On the canonical n=4 surface F=sum y_i^2+sum_{i<j} y_i y_j-c, the order-3 pure-coupling channel density e_3(P Hc P) is a well-defined nonzero function; exact-rational pointwise evaluations (e.g. y=(1,0,0,0) gives e_3=-4/7, q=7) can be computed instantly even though the symbolic form causes computer-algebra blowup, enabling a point-sampling/linear-algebra strategy (analogous to a GF(p)/Q point-rank method) for testing exactness of the associated top-form.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["point-sampling exactness test", "canonical n=4 surface"],
+        "proposed_nomenclature": [
+          {"internal":"point-sampling ansatz exactness test","standard":"linear-algebra/interpolation method for testing whether a differential form is exact by evaluating at rational sample points and solving a linear system for potential coefficients","relationship":"novel","nearest_neighbor":"finite-point interpolation methods in computational algebraic geometry","confidence":"low","basis":"OPEN_B1_RESOLVED.md 'Density is concrete' section"}
+        ],
+        "status_evidence":"demonstrated",
+        "evidence_artifacts": [],
+        "subject_tags": ["curvature-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For the family F_s=D^2+s*D*S+P^2-3, the bordered-Hessian determinant satisfies det B = 4*s^2*(D^2+s*D*S+P^2), so on F_s=0, det B is identically 12*s^2, giving Gauss curvature K_G = -12*s^2/q^2 with q=|grad F_s|^2, reducing to the certified keystone K_G=-12/q^2 at s=1.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["bordered-Hessian determinant det B", "family Gauss curvature K_G(s)"],
+        "proposed_nomenclature": [
+          {"internal":"K_G = -det B/q^2","standard":"Gaussian curvature formula for an implicitly-defined surface via bordered Hessian of the defining function","relationship":"identical-to","nearest_neighbor":"classical bordered-Hessian formula for Gaussian curvature of a level set","confidence":"high","basis":"PREREG.md family definition section"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/arith_i_open_pins.py"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The family-wide closed form for the total Gauss curvature of the quadric family F_s=D^2+s*D*S+P^2-3 is INT_S K_G dA = -2L(s), L(s)=2g(s)[Pi(n(s);k^2(s)) - (1-C(s))K(k^2(s))], derived by an explicit Legendre reduction of INT (C+nu*v) dv / sqrt(v(1-v)(1+nu*v)(C+nu*v)) via the Mobius substitution v=sin^2(phi)/(u+w*sin^2(phi)), obtaining w=|nu| and n=nu/(1+nu)=(A-C)/(1-C) exactly, with the keystone s=1 reproducing n(1)=(4-3sqrt2)/8 and the certified Booth weights as derived outputs rather than assumed forms.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md#family-tier-parked",
+        "internal_terms": ["family-tier closed form L(s)", "third-kind characteristic n(s)", "Byrd-Friedman period constant g(s)"],
+        "proposed_nomenclature": [
+          {"internal":"family-tier closed form via Legendre reduction to K, Pi(n;k)","standard":"reduction of an elliptic integral to the standard Legendre complete elliptic integrals of the first and third kind K(k), Pi(n;k) via a Mobius (fractional-linear) substitution","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"STAGE_A_COMPLETE.md derivation steps 1-4, standard Byrd & Friedman elliptic-integral reduction technique"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_family.py"],
+        "subject_tags": ["elliptic-integrals", "differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The curve modulus k^2(s) equals A(s) exactly, proven by computing the cross-ratio of the four branch points of the elliptic curve Y^2=(C+nu*x^2)(1+nu*x^2)(1-x^2) associated to the r=2 arc-length differential.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["curve modulus via branch-point cross-ratio"],
+        "proposed_nomenclature": [
+          {"internal":"modulus k^2 as cross-ratio of branch points","standard":"Legendre modulus of an elliptic curve computed from the cross-ratio (lambda invariant) of its four Weierstrass/branch points","relationship":"identical-to","nearest_neighbor":"classical lambda-modular-function relation between branch-point cross-ratio and elliptic modulus","confidence":"high","basis":"STAGE_A_COMPLETE.md item 2, citing SB-2"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"],
+        "subject_tags": ["elliptic-curves", "elliptic-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md",
+    "disposition": "excluded",
+    "exclude_reason": "duplicate-of:cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+    "math_content": [
+      {
+        "claim": "The canonical n=4 quadratic form M=(I+J)/2 has eigenvalues {5/2,1/2,1/2,1/2}, positive definite, so the surface F=sum y_i^2+sum_{i<j} y_i y_j - c is a compact ellipsoid diffeomorphic to S^3, in contrast to the non-compact hyperboloid at the n=3 keystone.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["canonical n=4 surface eigenvalue structure"],
+        "proposed_nomenclature": [
+          {"internal":"canonical n=4 surface = compact ellipsoid","standard":"positive-definite quadratic form defines a compact ellipsoid (topologically a sphere)","relationship":"identical-to","nearest_neighbor":null,"confidence":"high","basis":"STAGE_B_VERDICT.md structural key section"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py"],
+        "subject_tags": ["differential-geometry"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "A numeric conjecture is staked that INT_S kappa_{r;r,0} dA / INT_S K_GK dA = -1/(n+1) for general n, matching -1/5 at n=4 to 7 digits; not proven symbolically at time of writing.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["general-n channel-to-Gauss-Kronecker ratio conjecture"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py"],
+        "subject_tags": ["curvature-integrals"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A full symbolic proof establishes INT_S kappa_{3;3,0} dA = -2*pi^2/sqrt(5) via: (L1) the compression-determinant lemma e_3(P A P) = nu^T adj(A) nu for a rank-1 complement projector P=I-nu*nu^T; (L2) the Gauss map nu=g/sqrt(q) as a diffeomorphism from a convex compact surface S to S^3, pulling back the volume form; (L3) adj(H)=5I-J, adj(Hc)=3I-J giving e_3(PHP)=5-sigma^2, e_3(PHcP)=3-sigma^2 with sigma the sum of Gauss-map coordinates; (L4) the elementary integral INT dtheta/(1+4cos^2 theta)=pi/sqrt(5) reducing the S^3 integral to 2*pi^2/sqrt(5).",
+        "significance": "substantive",
+        "duplicate_of": "arith-i-r3-channel-constant",
+        "supersedes": null,
+        "internal_terms": ["compression-determinant lemma", "Gauss map pullback", "adjugate matrix identity"],
+        "proposed_nomenclature": [
+          {"internal":"compression-determinant lemma e_{n-1}(PAP) = nu^T adj(A) nu","standard":"identity expressing the (n-1)-th elementary symmetric function of eigenvalues of a rank-(n-1) compression of a symmetric matrix A via the adjugate/cofactor matrix of A","relationship":"identical-to","nearest_neighbor":"standard adjugate-matrix identity relating principal minors and cofactors","confidence":"high","basis":"SYMBOLIC_PROOF_HANDOFF.md section 2, L1"},
+          {"internal":"Gauss map degree / integral pullback to S^3","standard":"Gauss map of a convex hypersurface as a diffeomorphism to the unit sphere, used to pull back integrals (classical differential geometry / Gauss-Kronecker curvature theory)","relationship":"identical-to","nearest_neighbor":"Gauss-Kronecker curvature and the spherical image map","confidence":"high","basis":"SYMBOLIC_PROOF_HANDOFF.md section 2, L2"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"],
+        "subject_tags": ["curvature-integrals", "linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The general-n top-order channel constant is staked to satisfy INT_S kappa dA = -INT_{S^{n-1}} ((n-1)-sigma^2)/((n+1)-sigma^2) dOmega, predicted to carry a sqrt(n+1) odd-parity factor for every n, with n=5 not yet numerically confirmed at time of writing.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md#void-general-n-formulas",
+        "internal_terms": ["general-n odd-parity channel constant formula"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["curvature-integrals"],
+        "branch_point": {
+          "context": "The general-n closed form for the top-order channel constant, previously computed with an incorrect 1/q-weighted normalization.",
+          "taken": "The standard q^{(n-1)/2}-normalized formula phi=-((n-1)-sigma^2)/((n+1)-sigma^2), giving -2pi^2/sqrt5 at n=4.",
+          "untaken": "The earlier auxiliary-normalized formulas -(n-2)/(2(n+1)) and -1/(n+1), declared void.",
+          "still_live_guess": "yes"
+        },
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
+    "disposition": "excluded",
+    "exclude_reason": "no-math-content",
+    "math_content": []
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/BRIEF.md",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A conjectural two-species account algebra is proposed decomposing Sym_3(Q) into the gauge image Im(G_g), G_g(a)=g*a^T+a*g^T (representation-defect/group-action species), and a complementary carrier O_ij = H_ij - g_i*H_jj/(2*g_j) - g_j*H_ii/(2*g_i) (measurement-defect species), with target properties reconstruction, purity, and owned holonomy.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["two-species account", "gauge image Im(G_g)", "carrier O_ij"],
+        "proposed_nomenclature": [
+          {"internal":"two-species account (M/R decomposition)","standard":"direct-sum decomposition of a symmetric-matrix jet space into a group-orbit tangent subspace (Im of an infinitesimal group action) and a complementary invariant subspace, with an associated additive error-accounting law","relationship":"novel","nearest_neighbor":"gauge-fixing / slice theorem in equivariant geometry combined with error/residual accounting in numerical analysis","confidence":"low","basis":"BRIEF.md target claim and mathematical-objects section"}
+        ],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "Channel displacements do not compose additively: dC(a1+a2) = (12/49,-23/49,11/49) is not equal to dC(a1)+dC(a2) = (6/49,-11/49,5/49), witnessed and re-certified in-repo (T6).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["channel displacement non-additivity witness T6"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"],
+        "subject_tags": ["linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_0/RC2_NORMAL_FORM_NOTE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "On the regular locus (all g_i != 0) of Sym_n(Q), the gauge-image map a* -> a*_i = H_ii/(2*g_i) is the unique diagonal-killing gauge, H_perp = H - G_g(a*) has zero diagonal with off-diagonal entries exactly the carrier O_ij = H_ij - g_i*H_jj/(2*g_j) - g_j*H_ii/(2*g_i); O is linear in H, gauge-invariant (O(H+G_g(b))=O(H)), ker(O) = Im(G_g), and Sym_n = Im(G_g) direct-sum ZeroDiag, giving Sym_n/Im(G_g) isomorphic to Q^{n(n-1)/2} via O, verified symbolically at n=3,4,5 with a general-n index-local argument.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["gauge-normal form", "carrier O", "zero-diagonal complement ZeroDiag"],
+        "proposed_nomenclature": [
+          {"internal":"gauge-normal form / carrier O as complete same-g invariant","standard":"slice/normal-form decomposition of a vector space under a linear group action, exhibiting a linear section (gauge-fixing map) and complementary invariant quotient coordinates","relationship":"special-case-of","nearest_neighbor":"linear gauge-fixing (Coulomb-gauge-type slice) for the group action a -> g*a^T+a*g^T on symmetric matrices","confidence":"low","basis":"RC2_NORMAL_FORM_NOTE.md statements NF1-NF8 and consequences"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/recert_normal_form.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_0/RC3_HOLONOMY_NOTE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For two routes A, B computing the same true quantity via different association orders (a Clairaut-type mixed-difference commutator over four observed nodes), the value discrepancy v_A - v_B equals exactly the difference of the routes' residue (error) accounts, rho_B - rho_A, in Q; three certified fixture classes exist (nonzero holonomy/nonzero residues; zero holonomy/nonzero residues, i.e. routes can coincide bit-for-bit while every ledger entry is nonzero; and the trivially exact flat/integer-lattice class with everything zero), establishing that zero holonomy does not imply a flat/trivial ledger.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["route holonomy = account gap", "commuting class defined by account equality"],
+        "proposed_nomenclature": [
+          {"internal":"route holonomy equals residue-account difference (v_A-v_B=rho_B-rho_A)","standard":"an exact error-cancellation identity analogous to path-independence obstructions (holonomy) in discrete/finite-precision computation, using compensated summation (TwoSum) error-free transformations","relationship":"novel","nearest_neighbor":"holonomy of a connection measuring path-dependence, applied here to floating-point rounding-error accounting via TwoSum EFT identities","confidence":"low","basis":"RC3_HOLONOMY_NOTE.md law statement and TwoSum/EFT certificate"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/verification/recert_holonomy.py"],
+        "subject_tags": ["numerical-analysis"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_a/PREREG.md",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For exact regular g, a staked set of predictions (TA-P1..P6) asserts that every interleaving of M-translations (by E in Sym_n) and R-translations (by G_g(a)) yields a canonical account H_final = H_0 + sum E_k + G_g(sum a_j), with M-corrected reconstruction O(H_final - rho_M)=O(H_0), purity of invariants from rho_R, and a pedigree-vs-splitting interconversion alpha(D) = sum a + a*(sum E).",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact-parameter theorem predictions TA-P1..P6"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_a/STAGE_A_CLOSE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For exact regular g, the two-species account exists and is canonical: every interleaving of M-translations (measurement defects, additive on Sym_n) and R-translations (representation-parameter translations acting through G_g) produces H_final = H_0 + rho_M + G_g(rho_R), independent of ordering; the M-corrected carrier O(H_final - rho_M) = O(H_0) exactly (reconstruction); invariants derived from the M-corrected state are free of rho_R (purity, symbolic at O-level and exact at K_G-level for n=3); the pedigree account and the geometric RC-2 splitting are exactly interconvertible via alpha(D) = rho_R + a*(rho_M), Z(D) = (rho_M)_perp; and this exact-parameter class has zero holonomy (order-independent accounts) -- proven symbolically at n=3,4,5 and via all 720 interleavings of a 3-M+3-R exact-Q chain at n=3.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact-parameter theorem T-A", "pedigree-vs-splitting interconversion", "zero holonomy of exact-parameter class"],
+        "proposed_nomenclature": [
+          {"internal":"exact-parameter theorem T-A (canonical additive account)","standard":"a translation/group-action commutativity and reconstruction theorem for a direct-sum decomposition under a free abelian group of translations acting on a vector space, i.e. an equivariant additive cocycle identity","relationship":"novel","nearest_neighbor":"cocycle/coboundary identities in group cohomology for abelian translation actions","confidence":"low","basis":"STAGE_A_CLOSE.md Result section, TA-P1 through TA-P5"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The geometric splitting alone cannot recover the pedigree account whenever the diagonal of the summed measurement defects is nonzero (witnessed a*(SumE) = (-1/6, 1/2, 1)), because an M-defect's diagonal entries leak into the gauge (R) direction -- identified as the exact-tier precursor to the Stage-B cross-term phenomenon under a defective base point.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["diagonal leak from M-defect into gauge direction"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"],
+        "subject_tags": ["linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The battery script implements and machine-verifies (byte-stable across two runs) TA-P1 through TA-P6: symbolic canonical-form identities at n=3,4,5, exact-rational verification over all 720 orderings of a 3-M+3-R chain at n=3, K_G-purity via a bordered-determinant Gauss curvature implementation, and three adversarial mutants (false-alarm R-typed-as-M, non-additive displacement ledger, dropped-residue reconstruction failure) all correctly caught.",
+        "significance": "minor",
+        "duplicate_of": "arith-i or g02-stage-a-battery-verification-artifact",
+        "supersedes": null,
+        "internal_terms": ["Stage A battery mutant tests"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"],
+        "subject_tags": ["linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_b/PREREG.md",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "For a base-point defect g' = g+e with wedge w_ij = g_i*e_j - g_j*e_i, the carrier difference is staked to satisfy an exact closed form O_g'(H)_ij - O_g(H)_ij = (w_ij/2)*[H_jj/(g_j*g'_j) - H_ii/(g_i*g'_i)], depending only on diag(H); the base defect is staked to decompose into an invisible radial part (e parallel to g) and a visible wedge part; and gauge steps executed at the defective base are staked to be genuine (unrecoverable-as-R) state damage.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["staked closed forms F1, F2, F3"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_b/STAGE_B_CLOSE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The base-point-defect carrier discrepancy has an exact (not merely first-order) closed form O_{g+e,ij}(H) - O_{g,ij}(H) = (w_ij/2)*[H_jj/(g_j*g'_j) - H_ii/(g_i*g'_i)] where w_ij = g_i*e_j - g_j*e_i, proven symbolically at n=3,4,5, depending only on the diagonal entries of H (off-diagonal data never contaminates a reading through a defective base).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["exact base-defect cross-term formula F1"],
+        "proposed_nomenclature": [
+          {"internal":"exact base-defect cross-term formula F1","standard":"exact (non-perturbative) sensitivity formula for a gauge-normal-form projection under perturbation of the gauge-defining vector, expressed via the wedge (determinant-2) of the true and perturbed vectors","relationship":"novel","nearest_neighbor":"first-order perturbation formulas for gauge-slice coordinates, here computed to all orders in closed form","confidence":"low","basis":"STAGE_B_CLOSE.md item 1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The carrier O(H;g) depends only on the ray of g (O(H;lambda*g)=O(H;g) for all nonzero lambda), so a base-point defect decomposes into an invisible radial component and a visible wedge component, recursing the two-species pattern into the parameter slot itself; and a gauge step G_e(a) executed at the true base g satisfies O_g(G_e(a)) not identically zero, proving by RC-2 (ker O = Im G_g) that this execution defect is not representable as pure representation motion.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["radial/wedge decomposition of base-point defect", "attribution theorem"],
+        "proposed_nomenclature": [
+          {"internal":"radial invisibility / wedge control of base-point defect","standard":"scale-invariance of the gauge slice under rescaling the group-orbit-defining vector, with sensitivity controlled by the wedge (antisymmetric bilinear/exterior) product","relationship":"novel","nearest_neighbor":"projective/ray-invariance in gauge-fixing constructions","confidence":"low","basis":"STAGE_B_CLOSE.md item 2 and TB-P2"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The battery script implements and machine-verifies (byte-stable across two runs) the Stage B closed forms F1/F2/F3 symbolically at n=3,4,5 and exactly in Q at n=3, including the attribution theorem folding cross-terms into the M-ledger, exactness typing (all quantities stay rational), and three mutants (first-order approximation, R-contamination, dropped-correction) all correctly caught.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Stage B battery mutant tests"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py"],
+        "subject_tags": ["linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_c/PREREG.md",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "A set of adversarial predictions (TC-P1..P6) is staked, including an asymmetry law (defective gauge-parameter direction stays R-species while defective base generates M-species), a no-multiplicative-escape claim for relative-error and mu*F multiplicative chains at the covered class, a fixed-base additivity claim for the state quotient with base drift crossed exactly by the Stage-B F1 correction, and an owned-holonomy claim for mixed float/exact chains.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["adversarial predictions TC-P1..P6"],
+        "proposed_nomenclature": [],
+        "status_evidence": "conjectured",
+        "evidence_artifacts": [],
+        "subject_tags": ["linear-algebra", "gauge-theory", "numerical-analysis"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_c/STAGE_C_CLOSE.md",
+    "disposition": "included",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "Defective gauge-parameter direction (a' = a+d at exact base) stays representation(R)-species: G_g(a') = G_g(a) + G_g(d) with G_g(d) in Im(G_g), leaving state reconstruction and rho_M untouched; by contrast a defective base point generates measurement(M)-species contamination (Stage B), so the two parameter slots of the account have provably opposite species under the same construction.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["asymmetry law: gauge-parameter defect is R, base-point defect is M"],
+        "proposed_nomenclature": [
+          {"internal":"asymmetry law for defect species by parameter slot","standard":"structural distinction between perturbations tangent to a group orbit (pure gauge motion, invisible to invariants) and perturbations transverse to the orbit (genuine state change)","relationship":"novel","nearest_neighbor":"tangent-vs-normal decomposition relative to a group orbit in equivariant differential geometry","confidence":"low","basis":"STAGE_C_CLOSE.md item 1, TC-P1"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "No multiplicative escape from additive M-accounting occurs on the covered class: relative-error chains v=T*(1+delta) compose additively exactly when residues are evaluated at the current input (the cross-term T*delta1*delta2 is automatically captured; an original-truth-evaluated mutant misses exactly this cross-term), and multiplicative perturbation at the function level (mu=1+a^T x acting on F=g^T x + (1/2)x^T H x) lands additively at the Hessian/jet level: Hess(mu*F)|_0 = H + g*a^T + a*g^T, verified symbolically at n=3,4,5.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["multiplicative-escape adversarial test", "current-input-evaluated residue composition"],
+        "proposed_nomenclature": [
+          {"internal":"current-input residue composition for relative-error chains","standard":"exact backward-error/relative-error composition identity for chained multiplicative perturbations, capturing second-order cross-terms exactly when errors are evaluated at the perturbed (current) rather than unperturbed input","relationship":"variant-of","nearest_neighbor":"backward error analysis in numerical linear algebra","confidence":"low","basis":"STAGE_C_CLOSE.md item 3, TC-P3"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"],
+        "subject_tags": ["numerical-analysis", "linear-algebra"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "At fixed regular base g the state quotient is additive (O_g((H2+E2)-(H1+E1)) = O_g(E2)-O_g(E1) for representatives of the same state), so representative-dependence of the quotient (the inherited 'carrier/direct-sum universality' question) cannot occur at fixed base; the genuine quotient obstruction is base drift, which is crossed exactly by applying the Stage-B F1 correction (verified exactly in Q), while an uncorrected base-mixing computation fails.",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["fixed-base additivity of state quotient", "base-drift crossing via F1"],
+        "proposed_nomenclature": [
+          {"internal":"fixed-base quotient additivity / base-drift crossing by F1","standard":"a quotient map is linear (hence additive on representative differences) at a fixed choice of gauge slice; the failure mode under changing the slice is resolved by the transition cocycle (here F1)","relationship":"novel","nearest_neighbor":"transition-function/cocycle corrections when comparing quotient coordinates across different local trivializations of a fiber bundle","confidence":"low","basis":"STAGE_C_CLOSE.md item 4, TC-P4"}
+        ],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "In mixed float/exact chains (round-then-gauge vs gauge-then-round, entrywise, TwoSum-tracked), the R-ledger (recorded gauge parameters) is order-invariant while the value difference between orders equals the M-ledger (residual) gap exactly, v1-v2 = rho2-rho1 in Q per entry, with a nonzero witness case and a dyadic control case of exactly zero holonomy, establishing owned holonomy (clause iii of the G0.2 conjecture) at the mixed float/exact tier.",
+        "significance": "substantive",
+        "duplicate_of": "g02-owned-holonomy-mixed-tier",
+        "supersedes": null,
+        "internal_terms": ["owned holonomy at mixed float/exact tier"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"],
+        "subject_tags": ["numerical-analysis"],
+        "branch_point": null,
+        "orphan": false
+      },
+      {
+        "claim": "The G0.2 two-species-account conjecture is demonstrated on the covered class (order-2 symmetric-tensor slot, translation group actions, rational data, fixed or drifting base with the F1 correction), certified across Stages 0/A/B/C with every dependency re-proven in-repo and byte-stable double-run verification throughout, with zero unresolved defects, unblocking a residue.py implementation built on two ledgers (R-slot = group parameter, cross-terms computed by F1/F3 and folded into M by criterion).",
+        "significance": "substantive",
+        "duplicate_of": null,
+        "supersedes": "cella:research/campaigns/G02_two_species_account/BRIEF.md#target-claim",
+        "internal_terms": ["G0.2 conjecture, demonstrated"],
+        "proposed_nomenclature": [],
+        "status_evidence": "demonstrated",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py", "cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py", "cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"],
+        "subject_tags": ["linear-algebra", "gauge-theory"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  },
+  {
+    "file": "cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py",
+    "disposition": "reference-only",
+    "exclude_reason": null,
+    "math_content": [
+      {
+        "claim": "The battery script implements and machine-verifies (byte-stable across two runs) TC-P1 through TC-P6: symbolic asymmetry-law, multiplicative-chain, and fixed-base-additivity identities at n=3,4,5, plus exact-Q verification of two-epoch chains, base-drift crossing via F1, mixed float/exact TwoSum holonomy tracking, and four adversarial mutants (false-alarm, miss, original-truth multiplicative, uncorrected base-mixing) all correctly caught.",
+        "significance": "minor",
+        "duplicate_of": null,
+        "supersedes": null,
+        "internal_terms": ["Stage C battery mutant tests"],
+        "proposed_nomenclature": [],
+        "status_evidence": "machine-verified",
+        "evidence_artifacts": ["cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"],
+        "subject_tags": ["linear-algebra", "numerical-analysis"],
+        "branch_point": null,
+        "orphan": false
+      }
+    ]
+  }
+]
