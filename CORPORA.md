@@ -7,7 +7,7 @@ is pushed to a host, and re-run `python3 tools/build_site.py`.
 
 | namespace | root | web-base | status |
 |-----------|------|----------|--------|
-| cella | /home/wlloyd/Cella Framework | REPLACE_ME | audited (this build) |
+| cella | /home/wlloyd/Cella Framework | https://github.com/Vilhelm82/Cella_Framework/blob/main | audited (this build) |
 | lev4  | /home/wlloyd/Lloyd_Engine_V4 | REPLACE_ME | follow-up (not yet audited) |
 
 ## Setting `web-base`
