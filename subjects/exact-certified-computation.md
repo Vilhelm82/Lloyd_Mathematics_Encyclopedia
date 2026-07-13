@@ -187,55 +187,9 @@ an exhibited intertwiner.
 - The G0.2 two-species-account conjecture is demonstrated on its covered class (order-2 symmetric-tensor slot, translation actions, rational data, fixed or F1-corrected drifting base) with every dependency re-proven and byte-stable double runs throughout. Status: demonstrated. Evidence: `cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py` · `cella:research/campaigns/G02_two_species_account/stage_c/STAGE_C_CLOSE.md`
 - The proposed identification of the Kummer parity matrix as a holonomy matrix of one gauge-fibre operator unifying the cover, gauge and chart arms was withdrawn: resemblance without an exhibited intertwiner does not license identification, and each arm's content is scoped to its own domain. Status: refuted. Evidence: `cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md` · `cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md`
 
-## Newly catalogued results
+## Catalogued results & reusable formulas
 
-### Theorems, propositions, corollaries, lemmas
-
-**U-0759 · Good-specialization certificate route** — a carefully chosen good rational specialization can give an independent certificate route: if a specialized closure group reaches the full permitted upper bound, then, after recording good-specialization hypotheses, it forces generic maximality; useful as a certificate but not a replacement for the generic divisor/Kummer explanation.
-Tag: (none recorded)
-Source: `cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
-
-**U-0829 · Holonomy is not literally $A_c$** — the earlier conjecture that holonomy equals $A_c$ cannot hold literally because $A_c$ is continuous while monodromy is discrete; the honest bridge would relate $A_c$'s residue near a boundary to monodromy cycle type.
-Tag: (none recorded)
-Source: `cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md`
-
-### Definitions and notation
-
-**U-1212 · Scoring axes** — Proof (PROVEN / CERTIFIED / EMPIRICAL / OPEN), Transfer (distance from theorem to running sensor, 0-3), Blindness statement (ships a provable can't-see set), Invariance (ships a provable can't-move-it group), Prior-art (CLEAR / ADJACENT / SWEEP OWED), and Reuse (how many engine layers consume it).
-Tag: (none recorded)
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-**U-1228 · Standing selection rule (high-lever criterion)** — the tell for a high lever is derived impossibility plus constructive completion in one object; candidates are scored against that pattern first, and levers with only elegance and no blindness statement are presumption, not product; re-rank at every proof-status change.
-Tag: (none recorded)
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-### Formulas, constructions, examples
-
-**U-1205 · ROI formula** — $\mathrm{ROI} = \text{novelty potential} + \text{proof accessibility} + \text{structural depth} + \text{reuse} - \text{ambiguity}$.
-Tag: (none recorded)
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-**U-0764 · T·S sheet certificate** — $T_+S_+ = -T_-S_- = \sqrt\Delta/2M$, verified True/True.
-Tag: "verified"
-Source: `cella:docs/files/RESEARCH_LOG.md`
-
-**U-1266 · Two-species residue account (M + R)** — transport is PROVEN; single-account composition is a design conjecture; scored at Transfer 0 (is the substrate of the layer), Blindness "yes by construction," Prior-art ADJACENT (arithmetic known, account discipline candidate-new), Reuse L0 (everything); Gate G0.2 certifies or refutes it, the highest structural stake in Layer 0.
-Tag: "transport PROVEN; single-account composition = DESIGN CONJECTURE"
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-## The shelf — reusable formulas, definitions & notation
-
-**U-1205 · ROI formula** (formula) — $$\mathrm{ROI} = \text{novelty potential} + \text{proof accessibility} + \text{structural depth} + \text{reuse} - \text{ambiguity}.$$
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-**U-1212 · Scoring axes** (definition) — **Proof** — status of the load-bearing statement: PROVEN / CERTIFIED (exact, finite) / EMPIRICAL / OPEN. **Transfer** — distance from theorem to running sensor: 0 (is the sensor) → 3 (research programme away). **Blindness stmt** — does the lever ship a provable can't-see set? (Required for the credibility story.) **Invariance** — does it ship a provable can't-move-it group? **Prior-art** — proximity of adjacent literature: CLEAR / ADJACENT (named) / SWEEP OWED. **Reuse** — how many engine layers consume it.
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-**U-1228 · Standing selection rule (high-lever criterion)** (definition) — The tell for a high lever is **derived impossibility + constructive completion** in one object. Score candidates against that pattern first; levers with only elegance and no blindness statement are presumption, not product. Re-rank at every proof-status change; an OPEN → PROVEN move in Tier 2 usually outranks polishing anything in Tier 1.
-Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
-
-**U-0764 · T·S sheet certificate** (formula) — $$T_+S_+ = -T_-S_- = \frac{\sqrt\Delta}{2M},$$ verified True/True.
-Source: `cella:docs/files/RESEARCH_LOG.md`
+The complete itemised inventory for this subject — every catalogued result, definition, notation, and reusable formula, semantically consolidated — lives in the **[inventory](../inventory/exact-certified-computation.md)** (see also the [master inventory](../INVENTORY.md)). The prose above is the consolidated current-state account; the inventory is the itemised, lookup-oriented companion.
 
 ## Open problems & live directions
 
