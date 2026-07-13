@@ -396,6 +396,21 @@ def _rewrite_internal_links(html_text: str, top_anchor_map: dict) -> str:
     return _MD_HREF_RE.sub(repl, html_text)
 
 
+_ANCHOR_LINK_RE = re.compile(r'<a href="#([^"]+)">(.*?)</a>', re.DOTALL)
+
+
+def _prune_dead_anchors(html_text: str) -> str:
+    """Unwrap in-page links whose target id doesn't exist, keeping the link
+    text. Cross-ref ids (E-/B-/N-/G-/VF-) get linkified wherever they appear,
+    but only some render as heading anchors; the rest would be dead links."""
+    ids = set(re.findall(r'id="([^"]+)"', html_text))
+
+    def repl(m: re.Match) -> str:
+        return m.group(0) if m.group(1) in ids else m.group(2)
+
+    return _ANCHOR_LINK_RE.sub(repl, html_text)
+
+
 _POINTER_CODE_RE = re.compile(r"<code>((?:cella|lev4):[^<]+)</code>")
 
 
@@ -517,6 +532,7 @@ def render_site(src_dir: Path) -> str:
     top_anchor_map = {fn.split("/")[-1]: _slugify(label) for fn, label in TOP_DOCS}
     main_html = _rewrite_internal_links(main_html, top_anchor_map)
     main_html = _linkify_pointers(main_html, _corpus_web_bases(src_dir))
+    main_html = _prune_dead_anchors(main_html)
 
     return _HTML_TEMPLATE.format(
         title=html.escape(title, quote=False),
@@ -534,104 +550,447 @@ def render_site(src_dir: Path) -> str:
 # ---------------------------------------------------------------------------
 
 _CSS = """
+/* ═══════════════════════════════════════════════════════════════
+   Lloyd Encyclopedia — Sexy Modern Dark Theme
+   Bigger math • Smooth interactions • Mobile-first
+   ═══════════════════════════════════════════════════════════════ */
+
 :root {
-  --bg: #ffffff;
-  --fg: #1a1a1a;
-  --muted: #5a5a5a;
-  --border: #dcdcdc;
-  --link: #1a4fa0;
-  --code-bg: #f4f4f4;
-  --sidebar-bg: #fafafa;
+  /* Dark sexy base */
+  --bg: #0b0f19;
+  --bg-elevated: #111827;
+  --fg: #e2e8f0;
+  --muted: #94a3b8;
+  --border: #1e293b;
+  --link: #38bdf8;
+  --link-hover: #7dd3fc;
+  --code-bg: #1e293b;
+  --sidebar-bg: #0f172a;
+  --accent: #22d3ee;
+  --accent-soft: rgba(34, 211, 238, 0.12);
+  --card: #1e293b;
+  --shadow: 0 4px 24px -4px rgba(0,0,0,0.5);
+  --radius: 12px;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-serif: Georgia, 'Times New Roman', serif;
 }
+
+/* Light theme override */
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-elevated: #ffffff;
+  --fg: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --link: #0284c7;
+  --link-hover: #0369a1;
+  --code-bg: #f1f5f9;
+  --sidebar-bg: #ffffff;
+  --accent: #0ea5e9;
+  --accent-soft: rgba(14, 165, 233, 0.1);
+  --card: #ffffff;
+  --shadow: 0 4px 24px -4px rgba(0,0,0,0.08);
+}
+
 * { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
   margin: 0;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--font-sans);
   color: var(--fg);
   background: var(--bg);
   display: flex;
   min-height: 100vh;
+  line-height: 1.65;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
 }
+
+/* ─── Sidebar ─── */
 nav.sidebar {
-  width: 260px;
+  width: 280px;
   flex-shrink: 0;
   background: var(--sidebar-bg);
   border-right: 1px solid var(--border);
-  padding: 1rem;
+  padding: 1.25rem 1rem 2rem;
   overflow-y: auto;
   position: sticky;
   top: 0;
   height: 100vh;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 50;
 }
+
 nav.sidebar h1 {
   font-size: 1.05rem;
-  margin: 0 0 1rem 0;
+  font-weight: 700;
+  margin: 0 0 1.25rem 0;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--accent), #a78bfa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1.3;
 }
+
 nav.sidebar .nav-group h3 {
-  font-size: 0.8rem;
+  font-size: 0.7rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
   color: var(--muted);
-  margin: 1rem 0 0.35rem 0;
+  margin: 1.4rem 0 0.4rem 0;
+  opacity: 0.85;
 }
+
 nav.sidebar .nav-group div {
-  margin: 0.15rem 0;
-  font-size: 0.9rem;
+  margin: 0.12rem 0;
+  font-size: 0.875rem;
 }
-nav.sidebar a { color: var(--link); text-decoration: none; }
-nav.sidebar a:hover { text-decoration: underline; }
+
+nav.sidebar a {
+  color: var(--fg);
+  text-decoration: none;
+  display: block;
+  padding: 0.35rem 0.6rem;
+  border-radius: 8px;
+  transition: all 0.15s ease;
+  opacity: 0.9;
+}
+
+nav.sidebar a:hover {
+  background: var(--accent-soft);
+  color: var(--link);
+  opacity: 1;
+  text-decoration: none;
+}
+
+/* ─── Main content ─── */
 main {
   flex: 1;
-  padding: 2rem 3rem;
-  max-width: 900px;
+  padding: 2.5rem 3.5rem 4rem;
+  max-width: 920px;
+  width: 100%;
 }
-main section { margin-bottom: 3rem; }
-main h1, main h2, main h3, main h4 { font-family: Georgia, serif; }
+
+main section {
+  margin-bottom: 3.5rem;
+}
+
+main h1, main h2, main h3, main h4 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--fg);
+  line-height: 1.25;
+}
+
+main h1 {
+  font-size: 2.1rem;
+  margin: 0 0 1rem;
+  background: linear-gradient(135deg, #e2e8f0 0%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="light"] main h1 {
+  background: linear-gradient(135deg, #0f172a 0%, var(--accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+main h2 {
+  font-size: 1.55rem;
+  margin: 2.5rem 0 0.9rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+main h3 {
+  font-size: 1.2rem;
+  margin: 1.8rem 0 0.6rem;
+  color: var(--accent);
+}
+
+main h4 {
+  font-size: 1.05rem;
+  margin: 1.4rem 0 0.5rem;
+}
+
+main p {
+  margin: 0.8rem 0;
+  color: var(--fg);
+}
+
+main ul, main ol {
+  padding-left: 1.4rem;
+  margin: 0.8rem 0;
+}
+
+main li {
+  margin: 0.35rem 0;
+}
+
+main a {
+  color: var(--link);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.15s ease;
+}
+
+main a:hover {
+  color: var(--link-hover);
+  border-bottom-color: var(--link-hover);
+}
+
+/* ─── Code & Pre ─── */
 main code, main pre code {
-  font-family: "Courier New", monospace;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
   background: var(--code-bg);
-  padding: 0.1rem 0.3rem;
-  border-radius: 3px;
+  padding: 0.15rem 0.4rem;
+  border-radius: 6px;
 }
+
 main pre {
   background: var(--code-bg);
-  padding: 0.75rem 1rem;
+  padding: 1rem 1.25rem;
   overflow-x: auto;
-  border-radius: 4px;
-}
-main pre code { padding: 0; background: none; }
-main table {
-  border-collapse: collapse;
-  width: 100%;
-  margin: 1rem 0;
-}
-main table th, main table td {
+  border-radius: var(--radius);
   border: 1px solid var(--border);
-  padding: 0.4rem 0.6rem;
+  margin: 1.2rem 0;
+  box-shadow: var(--shadow);
+}
+
+main pre code {
+  padding: 0;
+  background: none;
+  font-size: 0.88em;
+  line-height: 1.55;
+}
+
+/* ─── Tables ─── */
+main table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  margin: 1.5rem 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  font-size: 0.92rem;
+}
+
+main table th, main table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.7rem 1rem;
   text-align: left;
 }
-main table th { background: var(--code-bg); }
-a { color: var(--link); }
+
+main table th {
+  background: var(--card);
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+main table tr:last-child td {
+  border-bottom: none;
+}
+
+main table tr:hover td {
+  background: var(--accent-soft);
+}
+
+/* ─── Badges ─── */
 .badge {
   display: inline-block;
-  padding: 0.1rem 0.5rem;
+  padding: 0.18rem 0.65rem;
   border-radius: 999px;
-  font-size: 0.8rem;
-  font-family: Arial, sans-serif;
-  font-weight: bold;
+  font-size: 0.72rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
   color: #fff;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
 }
-.badge-machine-verified { background: #1a7f37; }
-.badge-proved { background: #2f6fed; }
-.badge-demonstrated { background: #9a6b00; }
-.badge-conjectured { background: #6e6e6e; }
-.badge-refuted { background: #b3261e; }
-.badge-open { background: #7a4fd6; }
 
+.badge-machine-verified { background: linear-gradient(135deg, #059669, #10b981); }
+.badge-proved { background: linear-gradient(135deg, #2563eb, #3b82f6); }
+.badge-demonstrated { background: linear-gradient(135deg, #d97706, #f59e0b); }
+.badge-conjectured { background: linear-gradient(135deg, #64748b, #94a3b8); }
+.badge-refuted { background: linear-gradient(135deg, #dc2626, #ef4444); }
+.badge-open { background: linear-gradient(135deg, #7c3aed, #a78bfa); }
+
+/* ─── Bigger, prettier KaTeX ─── */
+.katex {
+  font-size: 1.28em !important;
+}
+
+.katex-display {
+  font-size: 1.42em !important;
+  margin: 1.6rem 0 !important;
+  padding: 1rem 1.25rem;
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+  border-left: 3px solid var(--accent);
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.katex-display > .katex {
+  font-size: 1em !important;
+}
+
+/* Inline math slightly larger too */
+.katex .base {
+  font-size: 1.05em;
+}
+
+/* ─── Mobile toggle & header bar ─── */
+.top-bar {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: var(--sidebar-bg);
+  border-bottom: 1px solid var(--border);
+  z-index: 60;
+  align-items: center;
+  padding: 0 1rem;
+  gap: 0.75rem;
+}
+
+.menu-btn, .theme-btn {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.15rem;
+  transition: all 0.15s ease;
+}
+
+.menu-btn:hover, .theme-btn:hover {
+  background: var(--accent);
+  color: #0b0f19;
+}
+
+.top-bar-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Theme toggle floating (desktop) */
+.theme-toggle-float {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 40;
+  background: var(--card);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.3rem;
+  box-shadow: var(--shadow);
+  transition: all 0.2s ease;
+}
+
+.theme-toggle-float:hover {
+  transform: scale(1.08);
+  background: var(--accent);
+  color: #0b0f19;
+}
+
+/* Overlay for mobile sidebar */
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 45;
+  backdrop-filter: blur(4px);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 900px) {
+  .top-bar { display: flex; }
+  
+  body {
+    padding-top: 56px;
+  }
+  
+  nav.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    transform: translateX(-100%);
+    box-shadow: 8px 0 32px rgba(0,0,0,0.4);
+    height: 100vh;
+    padding-top: 1.5rem;
+  }
+  
+  nav.sidebar.open {
+    transform: translateX(0);
+  }
+  
+  .sidebar-overlay.visible {
+    display: block;
+  }
+  
+  main {
+    padding: 1.5rem 1.25rem 3rem;
+    max-width: 100%;
+  }
+  
+  .theme-toggle-float { display: none; }
+  
+  main h1 { font-size: 1.7rem; }
+  .katex-display { font-size: 1.25em !important; }
+}
+
+/* ─── Print ─── */
 @media print {
-  nav.sidebar { display: none; }
-  body { display: block; }
+  nav.sidebar, .top-bar, .theme-toggle-float, .sidebar-overlay { display: none !important; }
+  body { display: block; padding: 0; background: white; color: black; }
   main { max-width: none; padding: 0; }
+  .katex-display {
+    background: none;
+    border: none;
+    padding: 0.5rem 0;
+  }
+  a { color: #000; text-decoration: underline; }
+}
+
+/* Subtle selection */
+::selection {
+  background: var(--accent);
+  color: #0b0f19;
 }
 """
 
@@ -642,26 +1001,106 @@ _HTML_TEMPLATE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <link rel="stylesheet" href="{katex_css}" crossorigin="anonymous">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script defer src="{katex_js}" crossorigin="anonymous"></script>
 <script defer src="{katex_autorender_js}" crossorigin="anonymous"
   onload="renderMathInElement(document.body, {{
     delimiters: [
       {{left: '$$', right: '$$', display: true}},
       {{left: '$', right: '$', display: false}}
-    ]
+    ],
+    throwOnError: false
   }});"></script>
 <style>
 {css}
 </style>
 </head>
 <body>
-<nav class="sidebar">
+<!-- Mobile top bar -->
+<div class="top-bar">
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  <div class="top-bar-title">Lloyd Mathematics Encyclopedia</div>
+  <button class="theme-btn" id="themeBtnMobile" aria-label="Toggle theme">☾</button>
+</div>
+
+<!-- Overlay -->
+<div class="sidebar-overlay" id="overlay"></div>
+
+<nav class="sidebar" id="sidebar">
 <h1>{title}</h1>
 {nav}
 </nav>
 <main>
 {main}
 </main>
+
+<!-- Floating theme toggle (desktop) -->
+<button class="theme-toggle-float" id="themeBtn" aria-label="Toggle light/dark theme" title="Toggle theme">☾</button>
+
+<script>
+(function() {{
+  const root = document.documentElement;
+  const sidebar = document.getElementById('sidebar');
+  const overlay = document.getElementById('overlay');
+  const menuBtn = document.getElementById('menuBtn');
+  const themeBtn = document.getElementById('themeBtn');
+  const themeBtnMobile = document.getElementById('themeBtnMobile');
+
+  // Theme persistence
+  const saved = localStorage.getItem('lloyd-theme');
+  if (saved === 'light') {{
+    root.setAttribute('data-theme', 'light');
+    updateIcons('light');
+  }} else {{
+    root.setAttribute('data-theme', 'dark');
+    updateIcons('dark');
+  }}
+
+  function updateIcons(theme) {{
+    const icon = theme === 'light' ? '☀' : '☾';
+    if (themeBtn) themeBtn.textContent = icon;
+    if (themeBtnMobile) themeBtnMobile.textContent = icon;
+  }}
+
+  function toggleTheme() {{
+    const current = root.getAttribute('data-theme');
+    const next = current === 'light' ? 'dark' : 'light';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('lloyd-theme', next);
+    updateIcons(next);
+  }}
+
+  if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
+  if (themeBtnMobile) themeBtnMobile.addEventListener('click', toggleTheme);
+
+  // Mobile sidebar
+  function openSidebar() {{
+    sidebar.classList.add('open');
+    overlay.classList.add('visible');
+    document.body.style.overflow = 'hidden';
+  }}
+  function closeSidebar() {{
+    sidebar.classList.remove('open');
+    overlay.classList.remove('visible');
+    document.body.style.overflow = '';
+  }}
+
+  if (menuBtn) menuBtn.addEventListener('click', () => {{
+    if (sidebar.classList.contains('open')) closeSidebar();
+    else openSidebar();
+  }});
+  if (overlay) overlay.addEventListener('click', closeSidebar);
+
+  // Close sidebar when a link is clicked (mobile)
+  sidebar.querySelectorAll('a').forEach(a => {{
+    a.addEventListener('click', () => {{
+      if (window.innerWidth <= 900) closeSidebar();
+    }});
+  }});
+}})();
+</script>
 </body>
 </html>
 """

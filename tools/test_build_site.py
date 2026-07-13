@@ -55,12 +55,26 @@ def test_cross_link_anchor(tmp_path):
     subj = tmp_path / "subjects" / "periods-elliptic.md"
     subj.write_text(
         "# Elliptic integrals & periods\n\n"
+        "### E-012 · The E-atom\n\n"
         "### E-014 · The bilinear pinning invariant\n"
         "**Connections.** E-012 · B-003 · subject: periods-elliptic\n"
     )
     html = build_site.render_site(tmp_path)
     assert 'id="E-014"' in html
+    # a cross-ref whose target entry exists becomes a live in-page anchor
     assert 'href="#E-012"' in html
+    # a cross-ref with no target (B-003 here) is pruned to plain text, not a dead link
+    assert 'href="#B-003"' not in html
+
+
+def test_dead_anchor_pruned(tmp_path):
+    (tmp_path / "subjects").mkdir()
+    (tmp_path / "subjects" / "s.md").write_text(
+        "# S\n\n### E-001 · x\n**Connections.** N-999\n"
+    )
+    html = build_site.render_site(tmp_path)
+    assert 'href="#N-999"' not in html  # no id="N-999" target -> unwrapped
+    assert "N-999" in html  # text preserved
 
 
 def test_html_escaped_in_text_nodes(tmp_path):

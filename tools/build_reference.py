@@ -99,7 +99,8 @@ def rebuild_all(root: Path):
     for name, iid, sub, kind in idx:
         first = name[0].upper() if name and name[0].isalpha() else "#"
         if first != cur: L.append(f"\n### {first}\n"); cur = first
-        L.append(f"- **{name}** — {iid} · [{subj_title.get(sub, sub)}]({kind}s/{sub}.md)")
+        d = "subjects" if kind == "subject" else "inventory"
+        L.append(f"- **{name}** — {iid} · [{subj_title.get(sub, sub)}]({d}/{sub}.md)")
     (root / "INDEX.md").write_text("\n".join(L))
 
     # ----- evidence index -----
