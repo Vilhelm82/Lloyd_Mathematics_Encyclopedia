@@ -1,6 +1,6 @@
 # Nomenclature
 
-_346 internal terms → externally-recognised terminology. Deprecated jargon (MR-003) marked; used only as historical alias._
+_346 internal terms → externally-recognised terminology. Deprecated jargon marked; historical alias only._
 
 | Internal term | Standard term / description | Relationship | |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Inventory — Elliptic integrals, periods and isogenies
 
-_116 consolidated items (44 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/periods-elliptic.md)._
+_116 consolidated items (44 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/periods-elliptic.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/periods-elliptic.md)
 

@@ -1,6 +1,6 @@
 # Inventory — Inverse-channel metrics on thermodynamic state spaces
 
-_70 consolidated items (41 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/thermodynamic-inverse-channel-geometry.md)._
+_70 consolidated items (41 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/thermodynamic-inverse-channel-geometry.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/thermodynamic-inverse-channel-geometry.md)
 

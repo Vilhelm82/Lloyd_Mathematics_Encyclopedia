@@ -1,6 +1,6 @@
 # Inventory — Kummer theory, wreath closures and ramification of horizon towers
 
-_115 consolidated items (71 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/kummer-wreath-towers.md)._
+_115 consolidated items (71 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/kummer-wreath-towers.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/kummer-wreath-towers.md)
 

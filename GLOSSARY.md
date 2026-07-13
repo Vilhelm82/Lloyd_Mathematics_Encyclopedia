@@ -1,6 +1,6 @@
 # Glossary
 
-_Any term — internal or standard — and its counterpart._
+_Any term and its counterpart._
 
 ## Internal → standard
 

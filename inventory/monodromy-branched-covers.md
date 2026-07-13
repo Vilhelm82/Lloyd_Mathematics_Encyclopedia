@@ -1,6 +1,6 @@
 # Inventory — Monodromy of branched covers and Galois obstructions
 
-_131 consolidated items (65 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/monodromy-branched-covers.md)._
+_131 consolidated items (65 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/monodromy-branched-covers.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/monodromy-branched-covers.md)
 

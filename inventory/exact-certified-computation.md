@@ -1,6 +1,6 @@
 # Inventory — Exact computation as mathematics: certificates and error algebra
 
-_7 consolidated items (0 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/exact-certified-computation.md)._
+_7 consolidated items (0 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/exact-certified-computation.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/exact-certified-computation.md)
 

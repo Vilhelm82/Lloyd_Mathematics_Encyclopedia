@@ -1,8 +1,8 @@
 # Master Inventory
 
-The complete itemised catalogue of the corpus — every distinct mathematical result, definition, notation, and reusable formula, semantically consolidated (duplicates and restatements folded into their canonical item). The lookup-oriented companion to the prose [encyclopedia](README.md).
+The complete itemised catalogue — every distinct result, definition, notation, and reusable formula, semantically consolidated. Companion to the prose [encyclopedia](README.md).
 
-**1151 consolidated items** across 13 subjects (665 duplicate/restated units folded in). 🔧 marks reusable-shelf items.
+**1151 consolidated items** across 13 subjects (665 duplicate/restated units folded). 🔧 marks reusable-shelf items.
 
 | Subject | Items | Folded | |
 |---|--:|--:|---|

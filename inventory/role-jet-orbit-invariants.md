@@ -1,6 +1,6 @@
 # Inventory — Role-jet orbit invariants and equivariant theory
 
-_111 consolidated items (73 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/role-jet-orbit-invariants.md)._
+_111 consolidated items (73 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/role-jet-orbit-invariants.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/role-jet-orbit-invariants.md)
 
@@ -107,8 +107,6 @@ Source: `cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/
 ### U-0444 · Necessity of value-plus-jet orbit for coupling-structural invariants (M_{1,1} counter-pressure)
 If the original `K` excludes values, then `M_{1,1}` is a coupling-structural DBP invariant that does **not** factor through `K`. Therefore the theorem is safest only when either: 1. `K` includes the value-plus-jet orbit, or 2. the allowed invariant class excludes all value-jet contractions.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0508 · Passive role permutations are trivial · 🔧 shelf
@@ -194,8 +192,6 @@ Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log
 ### U-1254 · Third-order Euler consistency gate identity · 🔧 shelf
 The third-order consistency gate is \[ \mathcal E_3\mathcal E_1=\mathcal E_2^2-2\mathcal E_1\mathcal E_2. \]
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 
@@ -241,8 +237,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LL
 
 ### U-0250 · Gate F — exact invariance criterion · 🔧 shelf
 For a candidate scalar `φ`, compute \[ \{\phi(\mathcal T_\sigma\tau):\sigma\in S_3\}. \] Then: DBP invariant iff the six exact values are equal. No tolerance. No numerics. Exact fractions only.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -298,8 +292,6 @@ Source: `cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex`
 
 ### U-1177 · Projective normal coordinates (u,v,w) · 🔧 shelf
 g=(F_D,F_S,F_P)=(-a,-b,1). Let (u,v,w)=(-a,-b,1).
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -376,8 +368,6 @@ Source: `cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex`
 ### U-0586 · role_orbit_fingerprint named operation · 🔧 shelf
 `role_orbit_fingerprint` — canonical exact hash of a coupling point.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0614 · Six ordered role charts · 🔧 shelf
@@ -450,15 +440,11 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LL
 I_1={e_1e_2\over e_3}
 ={ (1-a-b)(ab-a-b)\over ab},
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0234 · First-jet normal discriminant Δ_n · 🔧 shelf
 \Delta_n=(u-v)^2(u-w)^2(v-w)^2
 =(a-b)^2(a+1)^2(b+1)^2. `Δ_n=0` detects a nontrivial role stabilizer: equal input elasticities/sensitivities, or a derivative equal to the inverse-role boundary `−1`.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -493,14 +479,10 @@ Source: `cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex`
 ### U-0542 · q_PPP third-order role-jet formula · 🔧 shelf
 q_{PPP}={3A^2-aE\over a^5},
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0543 · q_PPS third-order role-jet formula · 🔧 shelf
 q_{PPS}={-3A^2b+3aAB+abE-a^2F\over a^5},
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -509,16 +491,12 @@ q_{PSS}={
 3A^2b^2-6aABb+a^2AC+2a^2B^2-ab^2E+2a^2bF-a^3G
 \over a^5},
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0545 · q_SSS third-order role-jet formula · 🔧 shelf
 q_{SSS}={
 -3A^2b^3+9aABb^2-3a^2ACb-6a^2B^2b+3a^3BC+ab^3E-3a^2b^2F+3a^3bG-a^4H
 \over a^5}.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -548,8 +526,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LL
 ### U-1213 · Second scale-free jet invariant I_2 · 🔧 shelf
 I_2={e_1^3\over e_3}
 ={ (1-a-b)^3\over ab}.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -593,8 +569,6 @@ Source: `cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_O
 ### U-1276 · Value Vandermonde discriminant Δ_x · 🔧 shelf
 \Delta_x=(D-S)^2(D-P)^2(S-P)^2.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 
@@ -602,8 +576,6 @@ Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New
 
 ### U-0014 · Alternating (anti-Reynolds) projection A[m] · 🔧 shelf
 \mathcal A[m]={1\over 6}\sum_{\sigma\in S_3}\operatorname{sgn}(\sigma)m(\mathcal T_\sigma\tau). `A[m]` is a signed role detector. Squaring it gives an invariant.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -627,8 +599,6 @@ Source: `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
 
 ### U-0196 · Exact-ℚ probe implementation for first/second-order role maps and projective invariants · 🔧 shelf
 Python module defining s1 (first-order input swap), t1 (role swap D<->P for chart D=q(P,S), raising ZeroDivisionError when a=0), s2 and t2 (second-order analogues), compose, assert_s3_jet2 (checks s2∘s2=id, t2∘t2=id, (s2∘t2)^3=id), and first_projective_invariants(a,b) returning I1, I2, Delta computed via e1=1-a-b, e2=ab-a-b, e3=ab with a ZeroDivisionError guard when e3=0.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -689,8 +659,6 @@ Source: `cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_O
 \sigma\in S_3
 \right\}.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0555 · Reconciliation: session results are the general-n lift of the n=3 spine papers (CALC-29)
@@ -712,21 +680,15 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LL
  \sigma\in S_3
 \right\}.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0587 · role_transpose_jet2 primitive · 🔧 shelf
 role_transpose_jet2(a,b,A,B,C, sigma) -> exact Fraction tuple
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0590 · RoleEulerTower_r · 🔧 shelf
 RoleEulerTower_r = multiset over all role charts of (E1,E2,...,Er)
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -866,14 +828,10 @@ Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log
 ### U-1810 · Gate C — third-order group law test
 For random exact rational third jets, verify the third-order formulas also satisfy the `S_3` relations.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-1032 · Gate E — Euler tower pins
 For `P=D^mS^n`, verify in the forward chart: \[ \mathcal E_2/\mathcal E_1=m+n \] when `m+n≠1`, and verify the third-order identity \[ \mathcal E_3\mathcal E_1=\mathcal E_2^2-2\mathcal E_1\mathcal E_2. \]
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 

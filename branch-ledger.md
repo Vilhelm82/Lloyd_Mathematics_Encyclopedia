@@ -1,8 +1,8 @@
 # Open Problems & Live Directions
 
-_Forks where a valuable route was left untaken, plus open conjectures and directions surfaced from the corpus. Ratifiable into the STATE gap ledger._
+_Forks where a valuable route was left untaken, plus open conjectures/directions. Ratifiable into the STATE gap ledger._
 
-## Forks (route taken vs abandoned-but-valuable)
+## Forks
 
 - **B-001** — How the Galois conjugation on the dual total-curvature constant acts geometrically. · *still-live:* no
 - **B-002** — How to evaluate a Cauchy principal value through a simple pole of a third-kind differential with cer · *still-live:* no

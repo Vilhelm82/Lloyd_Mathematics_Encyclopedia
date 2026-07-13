@@ -1,6 +1,6 @@
 # Inventory — Computational algebraic geometry of the branch-incidence cover
 
-_11 consolidated items (9 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/branch-stratification-computational.md)._
+_11 consolidated items (9 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/branch-stratification-computational.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/branch-stratification-computational.md)
 

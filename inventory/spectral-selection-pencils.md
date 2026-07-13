@@ -1,6 +1,6 @@
 # Inventory — Definite pencils, total reality and physical-root selection
 
-_74 consolidated items (49 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/spectral-selection-pencils.md)._
+_74 consolidated items (49 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/spectral-selection-pencils.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/spectral-selection-pencils.md)
 

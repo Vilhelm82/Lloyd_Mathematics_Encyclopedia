@@ -1,6 +1,6 @@
 # Inventory — Total-curvature integrals of quadric families
 
-_15 consolidated items (1 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/curvature-integrals-quadrics.md)._
+_15 consolidated items (1 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/curvature-integrals-quadrics.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/curvature-integrals-quadrics.md)
 

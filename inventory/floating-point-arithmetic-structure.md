@@ -1,6 +1,6 @@
 # Inventory — Arithmetic structure of floating-point rounding
 
-_45 consolidated items (9 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/floating-point-arithmetic-structure.md)._
+_45 consolidated items (9 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/floating-point-arithmetic-structure.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/floating-point-arithmetic-structure.md)
 

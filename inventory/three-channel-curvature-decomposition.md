@@ -1,6 +1,6 @@
 # Inventory — Three-channel curvature decomposition
 
-_339 consolidated items (164 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/three-channel-curvature-decomposition.md)._
+_339 consolidated items (164 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/three-channel-curvature-decomposition.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/three-channel-curvature-decomposition.md)
 
@@ -214,8 +214,6 @@ Source: `cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong
 ### U-1051 · Homogeneous-degree Euler identities for E1,E2,E3 · 🔧 shelf
 If `f` is homogeneous of degree `r`, then on the graph `z=f(x,y)`: \[ \mathcal E_1=(1-r)z, \] \[ \mathcal E_2=-r(r-1)z, \] \[ \mathcal E_3=-r(r-1)(r-2)z. \]
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0475 · Parity law extended to the ambient · 🔧 shelf
@@ -349,8 +347,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Pro
 ### U-0836 · Local degree recovery r=E2/E1 · 🔧 shelf
 If `r\neq 1`, then the degree is locally recoverable by \[ r={\mathcal E_2\over \mathcal E_1}. \]
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0478 · Part 2 — sign constraint on κ_c and κ_s · 🔧 shelf
@@ -395,8 +391,6 @@ Source: `cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Ma
 
 ### U-1279 · Vanishing mixed holonomy terms for separable charts
 For separable charts, all mixed terms vanish.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -474,8 +468,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/coupling_f
 ### U-0989 · Euler tensor contractions E1,E2,E3 · 🔧 shelf
 \mathcal E_1=z-xf_x-yf_y, \mathcal E_2=-\left(x^2f_{xx}+2xyf_{xy}+y^2f_{yy}\right), \mathcal E_3=-\left(x^3f_{xxx}+3x^2yf_{xxy}+3xy^2f_{xyy}+y^3f_{yyy}\right).
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0213 · Explicit surface (Monge patch) · 🔧 shelf
@@ -486,8 +478,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Der
 ### U-1020 · Finite rectangle holonomy Δ_{h,k}f · 🔧 shelf
 \Delta_{h,k}f
 =f(x+h,y+k)-f(x+h,y)-f(x,y+k)+f(x,y).
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -712,14 +702,10 @@ G=f_{DSS},
 \qquad
 H=f_{SSS}.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0655 · Three-channel spectrum and general elementary curvature channel spectrum · 🔧 shelf
 For `n=3`, the channel spectrum is \[ (K_G,\kappa_c,\kappa_s,\kappa_{int}). \] For higher dimension, replace it by the full elementary curvature channel spectrum \[ \{\sigma_{r;p,q}\}. \]
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -857,8 +843,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LL
 ### U-0968 · Elementary symmetric coordinates e1,e2,e3 · 🔧 shelf
 e_1=u+v+w=1-a-b, \qquad e_2=uv+uw+vw=ab-a-b, \qquad e_3=uvw=ab.
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0187 · Exact kappa_c(u,v,w) transport law · 🔧 shelf
@@ -939,8 +923,6 @@ Source: `cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Ma
 More generally, \[ \mathcal E_k=-r^{\underline k}z
 \quad (k\ge 2). \]
 
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
-
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
 ### U-0276 · General mixed-discriminant form D_(p,q) · 🔧 shelf
@@ -1012,8 +994,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LL
 \Delta_{h,k}f
 =
 \sum_{i,j\ge 1}{h^ik^j\over i!j!}\partial_x^i\partial_y^jf.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 
@@ -2157,8 +2137,6 @@ Source: `cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Pro
 
 ### U-0945 · DegSpec for cubic mixed power P=D^2S
 For `P=D^2S`, `(m,n)=(2,1)`, \operatorname{DegSpec}(2,1)=\{3,3,0,0,-1,-1\}. This distinguishes it sharply from ordinary multiplication despite both being purely monomial.
-
-> ⚠ scope-corrected: §13 (per the correction note's own scoping)
 
 Source: `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
 

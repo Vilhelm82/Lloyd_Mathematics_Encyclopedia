@@ -1,6 +1,6 @@
 # Inventory — Symmetric-group representation theory of coupling carriers
 
-_43 consolidated items (48 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/symmetric-group-carriers.md)._
+_43 consolidated items (48 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/symmetric-group-carriers.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/symmetric-group-carriers.md)
 

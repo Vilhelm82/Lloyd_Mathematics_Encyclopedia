@@ -1,6 +1,6 @@
 # Inventory — Local curvature asymptotics at metric degeneracies
 
-_74 consolidated items (91 duplicate/restated units folded in as cross-references). Itemised, lookup-oriented companion to the [subject article](../subjects/local-curvature-asymptotics.md)._
+_74 consolidated items (91 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/local-curvature-asymptotics.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/local-curvature-asymptotics.md)
 
