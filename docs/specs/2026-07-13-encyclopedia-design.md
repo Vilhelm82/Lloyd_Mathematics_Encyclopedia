@@ -155,11 +155,19 @@ document reflects what is present, not what was guessed. Seed subjects:
 - Exact computational methodology as mathematics (certificate schemas,
   refusal typing) — included only where the method is a mathematical object.
 
-Each subject page has three parts:
+The encyclopedia is **curated to substance, not indexed per file**: the audit
+reads every file, but only mathematically significant, deduplicated content is
+elevated. Significance is three-tier — `substantive` → a full entry; `minor` →
+a one-line "further results" item; `trivial` → manifest only, no page presence.
+Duplicated/superseded claims collapse to one entry with the rest as notes.
+
+Each subject page has four parts:
 1. **Teaching overview** — what this field is, what the corpus contributes to it,
    in the layered register.
-2. **Entries** — its `E-NNN` records.
-3. **Open problems & live directions** — a short section linking the `B-NNN`
+2. **Entries** — its `E-NNN` records (the `substantive` results).
+3. **Further established results** — one line + evidence pointer per `minor`
+   result: kept for completeness, not expanded into full entries.
+4. **Open problems & live directions** — a short section linking the `B-NNN`
    (branch ledger) and `G-NNN` (gap) items tagged to this subject, so a reader
    sees not just what is settled but where the live frontier is. Each item: one
    plain sentence + its ledger link. This makes the subject page self-contained
