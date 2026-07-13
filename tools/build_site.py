@@ -1,0 +1,556 @@
+#!/usr/bin/env python3
+"""build_site.py — stdlib-only single-file HTML generator for the Lloyd
+Mathematics & Science Encyclopedia.
+
+Renders the markdown corpus (TAXONOMY.md, NOMENCLATURE.md, GLOSSARY.md,
+branch-ledger.md, subjects/*.md) into ONE self-contained HTML file with a
+sidebar nav, status badges, in-page cross-link anchors, and client-side
+KaTeX math rendering (CDN). No third-party imports — Python standard
+library only.
+
+Usage:
+    python3 tools/build_site.py            # writes site/index.html
+"""
+from __future__ import annotations
+
+import html
+import re
+import sys
+from pathlib import Path
+
+# ---------------------------------------------------------------------------
+# Constants
+# ---------------------------------------------------------------------------
+
+STATUS_VALUES = (
+    "machine-verified",
+    "proved",
+    "demonstrated",
+    "conjectured",
+    "refuted",
+    "open",
+)
+
+KATEX_VERSION = "0.16.9"
+KATEX_CSS = f"https://cdn.jsdelivr.net/npm/katex@{KATEX_VERSION}/dist/katex.min.css"
+KATEX_JS = f"https://cdn.jsdelivr.net/npm/katex@{KATEX_VERSION}/dist/katex.min.js"
+KATEX_AUTORENDER_JS = (
+    f"https://cdn.jsdelivr.net/npm/katex@{KATEX_VERSION}"
+    "/dist/contrib/auto-render.min.js"
+)
+
+TOP_DOCS = [
+    ("TAXONOMY.md", "Taxonomy"),
+    ("NOMENCLATURE.md", "Nomenclature"),
+    ("GLOSSARY.md", "Glossary"),
+    ("branch-ledger.md", "Branch Ledger"),
+    ("gaps-handoff.md", "Gaps Handoff"),
+    ("README.md", "About"),
+]
+
+# ---------------------------------------------------------------------------
+# Math-span protection
+#
+# The markdown->HTML converter must not mangle the contents of $...$ / $$...$$
+# spans (e.g. escaping underscores as italics, or HTML-escaping in a way that
+# breaks KaTeX). We pull math spans out into placeholders before running the
+# rest of the converter, then splice the (HTML-escaped, otherwise untouched)
+# LaTeX back in at the end.
+# ---------------------------------------------------------------------------
+
+_MATH_SPAN_RE = re.compile(
+    r"(?P<dollar2>\$\$.+?\$\$)|(?P<dollar1>\$[^\n$]+?\$)",
+    re.DOTALL,
+)
+
+
+def _extract_math_spans(text: str) -> tuple[str, list[str]]:
+    """Replace $...$ / $$...$$ spans with placeholders; return (text, spans)."""
+    spans: list[str] = []
+
+    def _replace(m: re.Match) -> str:
+        spans.append(m.group(0))
+        return f"\x00MATHSPAN{len(spans) - 1}\x00"
+
+    return _MATH_SPAN_RE.sub(_replace, text), spans
+
+
+def _restore_math_spans(text: str, spans: list[str]) -> str:
+    for i, span in enumerate(spans):
+        # Escape HTML inside the math span itself (LaTeX may contain < > &)
+        # but keep the literal $ delimiters intact for KaTeX auto-render.
+        text = text.replace(f"\x00MATHSPAN{i}\x00", html.escape(span, quote=False))
+    return text
+
+
+# ---------------------------------------------------------------------------
+# Cross-link / entry-id handling
+#
+# Entry ids (E-014), branch ids (B-003), nomenclature rows (N-014), gap ids
+# (G-014), and verification-followup ids (VF-003) become in-page anchors
+# when they appear as headings, and in-page links wherever they are
+# referenced in prose (e.g. a "Connections." line).
+# ---------------------------------------------------------------------------
+
+_ID_RE = re.compile(r"\b((?:E|B|N|G|VF)-\d+)\b")
+
+
+def _linkify_ids(escaped_text: str) -> str:
+    """Turn bare entry/branch/etc ids into anchor links.
+
+    Must run on text that has ALREADY been HTML-escaped (so we don't
+    re-escape or double-process markup), and must not touch text inside
+    already-formed tags/attributes — since escaped_text has no raw '<' or
+    '>' from user content at this point, only ids sit in plain runs, this
+    is safe as a global replace over the escaped chunk.
+    """
+    return _ID_RE.sub(lambda m: f'<a href="#{m.group(1)}">{m.group(1)}</a>', escaped_text)
+
+
+# ---------------------------------------------------------------------------
+# Status badge handling
+# ---------------------------------------------------------------------------
+
+_STATUS_LINE_RE = re.compile(
+    r"^\*\*Status\.\*\*\s*(" + "|".join(re.escape(s) for s in STATUS_VALUES) + r")\s*$",
+    re.MULTILINE,
+)
+
+
+def _badge_span(status: str) -> str:
+    return f'<span class="badge badge-{status}">{status}</span>'
+
+
+# ---------------------------------------------------------------------------
+# Minimal stdlib markdown -> HTML converter
+#
+# Supports: headings (# .. ######), bold (**x**), italic (*x* / _x_),
+# unordered/ordered lists, links ([text](url)), inline code (`x`), fenced
+# code blocks (```), tables (GFM pipe tables), and paragraphs. LaTeX math
+# spans are protected before conversion and restored after. HTML is escaped
+# on all text nodes.
+# ---------------------------------------------------------------------------
+
+_HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
+_FENCE_RE = re.compile(r"^```(\w*)\s*$")
+_UL_ITEM_RE = re.compile(r"^(\s*)[-*]\s+(.*)$")
+_OL_ITEM_RE = re.compile(r"^(\s*)\d+\.\s+(.*)$")
+_TABLE_ROW_RE = re.compile(r"^\s*\|(.+)\|\s*$")
+_TABLE_SEP_RE = re.compile(r"^\s*\|?[\s:|-]+\|?\s*$")
+
+
+def _slugify(text: str) -> str:
+    text = re.sub(r"[^\w\s-]", "", text).strip().lower()
+    return re.sub(r"[\s_]+", "-", text)
+
+
+def _inline_markdown(escaped: str) -> str:
+    """Apply inline markdown formatting to already-HTML-escaped text."""
+    # inline code: `code`
+    escaped = re.sub(r"`([^`]+?)`", r"<code>\1</code>", escaped)
+    # links: [text](url)
+    escaped = re.sub(
+        r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', escaped
+    )
+    # bold: **text** or __text__
+    escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
+    escaped = re.sub(r"__(.+?)__", r"<strong>\1</strong>", escaped)
+    # italic: *text* or _text_ (single, not part of already-consumed bold)
+    escaped = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"<em>\1</em>", escaped)
+    escaped = re.sub(r"(?<!_)_(?!_)(.+?)(?<!_)_(?!_)", r"<em>\1</em>", escaped)
+    return escaped
+
+
+def markdown_to_html(md_text: str, id_prefix: str = "") -> str:
+    """Convert a markdown document to an HTML fragment.
+
+    id_prefix is unused directly (anchors are derived from heading text /
+    entry ids) but kept for future namespacing needs.
+    """
+    md_text, math_spans = _extract_math_spans(md_text)
+    lines = md_text.split("\n")
+
+    out: list[str] = []
+    i = 0
+    n = len(lines)
+
+    list_stack: list[str] = []  # stack of "ul"/"ol" currently open
+
+    def close_lists():
+        while list_stack:
+            out.append(f"</{list_stack.pop()}>")
+
+    while i < n:
+        line = lines[i]
+
+        # Fenced code block
+        fence_m = _FENCE_RE.match(line)
+        if fence_m:
+            close_lists()
+            lang = fence_m.group(1)
+            code_lines = []
+            i += 1
+            while i < n and not _FENCE_RE.match(lines[i]):
+                code_lines.append(lines[i])
+                i += 1
+            i += 1  # skip closing fence
+            code_escaped = html.escape("\n".join(code_lines), quote=False)
+            cls = f' class="language-{html.escape(lang)}"' if lang else ""
+            out.append(f"<pre><code{cls}>{code_escaped}</code></pre>")
+            continue
+
+        # Table
+        if _TABLE_ROW_RE.match(line) and i + 1 < n and _TABLE_SEP_RE.match(lines[i + 1]):
+            close_lists()
+            header_cells = [c.strip() for c in _TABLE_ROW_RE.match(line).group(1).split("|")]
+            out.append("<table>")
+            out.append("<thead><tr>" + "".join(
+                f"<th>{_inline_markdown(html.escape(c, quote=False))}</th>" for c in header_cells
+            ) + "</tr></thead>")
+            i += 2
+            out.append("<tbody>")
+            while i < n and _TABLE_ROW_RE.match(lines[i]):
+                row_cells = [c.strip() for c in _TABLE_ROW_RE.match(lines[i]).group(1).split("|")]
+                out.append("<tr>" + "".join(
+                    f"<td>{_inline_markdown(html.escape(c, quote=False))}</td>" for c in row_cells
+                ) + "</tr>")
+                i += 1
+            out.append("</tbody></table>")
+            continue
+
+        # Heading
+        heading_m = _HEADING_RE.match(line)
+        if heading_m:
+            close_lists()
+            level = len(heading_m.group(1))
+            raw_text = heading_m.group(2).strip()
+            escaped_text = html.escape(raw_text, quote=False)
+            # An entry/branch/etc id at the start of the heading becomes the
+            # anchor id (e.g. "### E-014 · The bilinear pinning invariant").
+            id_m = re.match(r"^((?:E|B|N|G|VF)-\d+)\b", raw_text)
+            anchor_id = id_m.group(1) if id_m else _slugify(raw_text)
+            rendered = _inline_markdown(escaped_text)
+            rendered = _linkify_ids(rendered) if not id_m else rendered
+            if id_m:
+                # Don't self-link the heading's own id.
+                rest = rendered[len(id_m.group(1)):]
+                rendered = id_m.group(1) + _linkify_ids(rest)
+            out.append(f'<h{level} id="{anchor_id}">{rendered}</h{level}>')
+            i += 1
+            continue
+
+        # List items
+        ul_m = _UL_ITEM_RE.match(line)
+        ol_m = _OL_ITEM_RE.match(line)
+        if ul_m or ol_m:
+            tag = "ul" if ul_m else "ol"
+            if not list_stack or list_stack[-1] != tag:
+                close_lists()
+                out.append(f"<{tag}>")
+                list_stack.append(tag)
+            item_text = (ul_m or ol_m).group(2)
+            escaped_item = html.escape(item_text, quote=False)
+            out.append(f"<li>{_linkify_ids(_inline_markdown(escaped_item))}</li>")
+            i += 1
+            continue
+        else:
+            close_lists()
+
+        # Blank line
+        if not line.strip():
+            i += 1
+            continue
+
+        # Paragraph line — check for Status./badge special-case first.
+        status_m = _STATUS_LINE_RE.match(line)
+        if status_m:
+            status = status_m.group(1)
+            out.append(
+                f'<p><strong>Status.</strong> {_badge_span(status)}</p>'
+            )
+            i += 1
+            continue
+
+        # Regular paragraph: gather contiguous non-blank, non-structural lines.
+        para_lines = [line]
+        i += 1
+        while (
+            i < n
+            and lines[i].strip()
+            and not _HEADING_RE.match(lines[i])
+            and not _FENCE_RE.match(lines[i])
+            and not _UL_ITEM_RE.match(lines[i])
+            and not _OL_ITEM_RE.match(lines[i])
+            and not _STATUS_LINE_RE.match(lines[i])
+            and not (_TABLE_ROW_RE.match(lines[i]) and i + 1 < n and _TABLE_SEP_RE.match(lines[i + 1]))
+        ):
+            para_lines.append(lines[i])
+            i += 1
+        para_text = " ".join(para_lines)
+        escaped_para = html.escape(para_text, quote=False)
+        escaped_para = _linkify_ids(_inline_markdown(escaped_para))
+        out.append(f"<p>{escaped_para}</p>")
+
+    close_lists()
+    html_fragment = "\n".join(out)
+    html_fragment = _restore_math_spans(html_fragment, math_spans)
+    return html_fragment
+
+
+# ---------------------------------------------------------------------------
+# Site assembly
+# ---------------------------------------------------------------------------
+
+_TITLE_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
+
+
+def _doc_title(md_text: str, fallback: str) -> str:
+    m = _TITLE_RE.search(md_text)
+    return m.group(1).strip() if m else fallback
+
+
+def _read_text(path: Path) -> str:
+    try:
+        return path.read_text(encoding="utf-8")
+    except (FileNotFoundError, IsADirectoryError):
+        return ""
+
+
+def render_site(src_dir: Path) -> str:
+    """Render the encyclopedia markdown corpus rooted at src_dir into one
+    self-contained HTML string. Robust to missing/empty subjects/ and to
+    missing top-level docs (renders an empty-state page for each)."""
+    src_dir = Path(src_dir)
+
+    nav_sections: list[str] = []
+    main_sections: list[str] = []
+
+    # --- Top-level docs (Taxonomy, Nomenclature, Glossary, Branch Ledger, ...)
+    top_nav_links = []
+    for filename, label in TOP_DOCS:
+        path = src_dir / filename
+        text = _read_text(path)
+        anchor = _slugify(label)
+        top_nav_links.append(f'<a href="#{anchor}">{html.escape(label, quote=False)}</a>')
+        if text.strip():
+            body = markdown_to_html(text)
+        else:
+            body = f"<p><em>No content yet for {html.escape(label, quote=False)}.</em></p>"
+        main_sections.append(
+            f'<section id="{anchor}" class="top-doc">\n{body}\n</section>'
+        )
+
+    nav_sections.append(
+        '<div class="nav-group"><h3>Reference</h3>' + "".join(
+            f"<div>{link}</div>" for link in top_nav_links
+        ) + "</div>"
+    )
+
+    # --- Subjects
+    subjects_dir = src_dir / "subjects"
+    subject_files = []
+    if subjects_dir.is_dir():
+        subject_files = sorted(subjects_dir.glob("*.md"))
+
+    if subject_files:
+        subject_links = []
+        for path in subject_files:
+            text = _read_text(path)
+            slug = path.stem
+            title = _doc_title(text, fallback=slug)
+            anchor = f"subject-{slug}"
+            subject_links.append(
+                f'<a href="#{anchor}">{html.escape(title, quote=False)}</a>'
+            )
+            body = markdown_to_html(text)
+            main_sections.append(
+                f'<section id="{anchor}" class="subject">\n{body}\n</section>'
+            )
+        nav_sections.append(
+            '<div class="nav-group"><h3>Subjects</h3>' + "".join(
+                f"<div>{link}</div>" for link in subject_links
+            ) + "</div>"
+        )
+    else:
+        main_sections.append(
+            '<section id="subjects-empty" class="subject">'
+            "<h2>Subjects</h2>"
+            "<p><em>No subject pages yet — the audit and authoring pipeline "
+            "populates <code>subjects/*.md</code>.</em></p>"
+            "</section>"
+        )
+        nav_sections.append(
+            '<div class="nav-group"><h3>Subjects</h3>'
+            "<div><em>none yet</em></div></div>"
+        )
+
+    title = "Lloyd Mathematics & Science Encyclopedia"
+    nav_html = "\n".join(nav_sections)
+    main_html = "\n".join(main_sections)
+
+    return _HTML_TEMPLATE.format(
+        title=html.escape(title, quote=False),
+        katex_css=KATEX_CSS,
+        katex_js=KATEX_JS,
+        katex_autorender_js=KATEX_AUTORENDER_JS,
+        nav=nav_html,
+        main=main_html,
+        css=_CSS,
+    )
+
+
+# ---------------------------------------------------------------------------
+# Templates (CSS is inline; only KaTeX is loaded from a CDN)
+# ---------------------------------------------------------------------------
+
+_CSS = """
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5a5a5a;
+  --border: #dcdcdc;
+  --link: #1a4fa0;
+  --code-bg: #f4f4f4;
+  --sidebar-bg: #fafafa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--fg);
+  background: var(--bg);
+  display: flex;
+  min-height: 100vh;
+}
+nav.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  padding: 1rem;
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+nav.sidebar h1 {
+  font-size: 1.05rem;
+  margin: 0 0 1rem 0;
+}
+nav.sidebar .nav-group h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin: 1rem 0 0.35rem 0;
+}
+nav.sidebar .nav-group div {
+  margin: 0.15rem 0;
+  font-size: 0.9rem;
+}
+nav.sidebar a { color: var(--link); text-decoration: none; }
+nav.sidebar a:hover { text-decoration: underline; }
+main {
+  flex: 1;
+  padding: 2rem 3rem;
+  max-width: 900px;
+}
+main section { margin-bottom: 3rem; }
+main h1, main h2, main h3, main h4 { font-family: Georgia, serif; }
+main code, main pre code {
+  font-family: "Courier New", monospace;
+  background: var(--code-bg);
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+}
+main pre {
+  background: var(--code-bg);
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  border-radius: 4px;
+}
+main pre code { padding: 0; background: none; }
+main table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+main table th, main table td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+main table th { background: var(--code-bg); }
+a { color: var(--link); }
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  color: #fff;
+}
+.badge-machine-verified { background: #1a7f37; }
+.badge-proved { background: #2f6fed; }
+.badge-demonstrated { background: #9a6b00; }
+.badge-conjectured { background: #6e6e6e; }
+.badge-refuted { background: #b3261e; }
+.badge-open { background: #7a4fd6; }
+
+@media print {
+  nav.sidebar { display: none; }
+  body { display: block; }
+  main { max-width: none; padding: 0; }
+}
+"""
+
+_HTML_TEMPLATE = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<link rel="stylesheet" href="{katex_css}" crossorigin="anonymous">
+<script defer src="{katex_js}" crossorigin="anonymous"></script>
+<script defer src="{katex_autorender_js}" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {{
+    delimiters: [
+      {{left: '$$', right: '$$', display: true}},
+      {{left: '$', right: '$', display: false}}
+    ]
+  }});"></script>
+<style>
+{css}
+</style>
+</head>
+<body>
+<nav class="sidebar">
+<h1>{title}</h1>
+{nav}
+</nav>
+<main>
+{main}
+</main>
+</body>
+</html>
+"""
+
+
+# ---------------------------------------------------------------------------
+# CLI entry point
+# ---------------------------------------------------------------------------
+
+def main() -> int:
+    repo_root = Path(__file__).resolve().parent.parent
+    html_out = render_site(repo_root)
+    site_dir = repo_root / "site"
+    site_dir.mkdir(parents=True, exist_ok=True)
+    out_path = site_dir / "index.html"
+    out_path.write_text(html_out, encoding="utf-8")
+    print(f"wrote {out_path} ({len(html_out)} bytes)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

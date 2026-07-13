@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lloyd Mathematics &amp; Science Encyclopedia</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {
+    delimiters: [
+      {left: '$$', right: '$$', display: true},
+      {left: '$', right: '$', display: false}
+    ]
+  });"></script>
+<style>
+
+:root {
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --muted: #5a5a5a;
+  --border: #dcdcdc;
+  --link: #1a4fa0;
+  --code-bg: #f4f4f4;
+  --sidebar-bg: #fafafa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--fg);
+  background: var(--bg);
+  display: flex;
+  min-height: 100vh;
+}
+nav.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+  padding: 1rem;
+  overflow-y: auto;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+nav.sidebar h1 {
+  font-size: 1.05rem;
+  margin: 0 0 1rem 0;
+}
+nav.sidebar .nav-group h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin: 1rem 0 0.35rem 0;
+}
+nav.sidebar .nav-group div {
+  margin: 0.15rem 0;
+  font-size: 0.9rem;
+}
+nav.sidebar a { color: var(--link); text-decoration: none; }
+nav.sidebar a:hover { text-decoration: underline; }
+main {
+  flex: 1;
+  padding: 2rem 3rem;
+  max-width: 900px;
+}
+main section { margin-bottom: 3rem; }
+main h1, main h2, main h3, main h4 { font-family: Georgia, serif; }
+main code, main pre code {
+  font-family: "Courier New", monospace;
+  background: var(--code-bg);
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+}
+main pre {
+  background: var(--code-bg);
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  border-radius: 4px;
+}
+main pre code { padding: 0; background: none; }
+main table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+main table th, main table td {
+  border: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+main table th { background: var(--code-bg); }
+a { color: var(--link); }
+.badge {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  color: #fff;
+}
+.badge-machine-verified { background: #1a7f37; }
+.badge-proved { background: #2f6fed; }
+.badge-demonstrated { background: #9a6b00; }
+.badge-conjectured { background: #6e6e6e; }
+.badge-refuted { background: #b3261e; }
+.badge-open { background: #7a4fd6; }
+
+@media print {
+  nav.sidebar { display: none; }
+  body { display: block; }
+  main { max-width: none; padding: 0; }
+}
+
+</style>
+</head>
+<body>
+<nav class="sidebar">
+<h1>Lloyd Mathematics &amp; Science Encyclopedia</h1>
+<div class="nav-group"><h3>Reference</h3><div><a href="#taxonomy">Taxonomy</a></div><div><a href="#nomenclature">Nomenclature</a></div><div><a href="#glossary">Glossary</a></div><div><a href="#branch-ledger">Branch Ledger</a></div><div><a href="#gaps-handoff">Gaps Handoff</a></div><div><a href="#about">About</a></div></div>
+<div class="nav-group"><h3>Subjects</h3><div><em>none yet</em></div></div>
+</nav>
+<main>
+<section id="taxonomy" class="top-doc">
+<h1 id="taxonomy">Taxonomy</h1>
+<p>The subject map — master table of contents. Seeded from known corpus content below, but the audit has final say: this taxonomy is <strong>rebuilt from the actual finding records</strong> in synthesis (Phase 2 / Task 4), so the document reflects what is present in the corpus, not what was guessed here. Full subject pages live at <code>subjects/&lt;slug&gt;.md</code>, each with a teaching overview, its <code>E-NNN</code> entries, a "further established results" list, and an "open problems" section linking <code>branch-ledger.md</code> / <code>gaps-handoff.md</code> items.</p>
+<h2 id="exact-arithmetic-number-towers">Exact arithmetic &amp; number towers</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: ℚ, ℚ(√q) towers, and dyadic certification of exact arithmetic.</p>
+<h2 id="residue-defect-algebra">Residue / defect algebra</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: two-species (residue/defect) accounting.</p>
+<h2 id="differential-geometry-of-constraint-surfaces">Differential geometry of constraint surfaces</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: jets, gauge-normal carriers, invariant/σ towers, and curvature of constraint surfaces.</p>
+<h2 id="elliptic-integrals-periods">Elliptic integrals &amp; periods</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: the Legendre relation, E(m)/K(m), and the DBP metric.</p>
+<h2 id="local-curvature-calculus-for-inverse-channel-metrics">Local curvature calculus for inverse-channel metrics</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: the PFC (local curvature) calculus for inverse-channel metrics.</p>
+<h2 id="galois-theory-branched-covers-wreath-structures">Galois theory, branched covers &amp; wreath structures</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: Kummer modules, inertia, and branch stratification.</p>
+<h2 id="arithmetic-geometry">Arithmetic geometry</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: higher Cohn-Vossen phenomena and global grid constants.</p>
+<h2 id="exact-computational-methodology-as-mathematics">Exact computational methodology as mathematics</h2>
+<p><em>seed — rebuilt from audit findings in Task 4</em> Scope: certificate schemas and refusal typing, included only where the method is itself a mathematical object.</p>
+</section>
+<section id="nomenclature" class="top-doc">
+<h1 id="nomenclature">Nomenclature</h1>
+<p>One row per internal term used in the corpus, mapping it to standard (externally-recognized) terminology with a typed relationship. This is the first-class deliverable that shows exactly where the work reconstructs the classical literature and where it departs — a direct statement of material value. Standard names are primary in every entry title and in prose; internal names are tracked here as aliases so evidence stays traceable to the artifacts, which use internal names.</p>
+<p>Rows are populated in Phase 4 (authoring) from mappings proposed in Phase 1 (extraction, see <code>audit/schema.md</code>'s <code>proposed_nomenclature</code> field) and verified in Phase 3 (adversarial verification) by comparing the corpus artifact's actual definition against the classical definition.</p>
+<p><strong>POPULATION-PENDING</strong> — rows below are populated from verified audit findings (Task 4/5).</p>
+<h2 id="row-template">Row template</h2>
+<pre><code class="language-markdown">## N-014 e-atom
+internal:      E-atom
+standard:      complete elliptic integral of the second kind, E(m)
+relationship:  special-case-of        # see the five typed values below
+justification: cella:research/derivations/legendre_native.py defines it as
+               ∫₀^{π/2}√(1−m sin²θ)dθ up to the stated normalization — identical
+               to E(m) on the stated domain.
+status:        verified                # verified | disputed-pending</code></pre>
+<p><strong>Typed <code>relationship</code> — exactly five values:</strong> <code>identical-to</code> · <code>special-case-of</code> · <code>generalization-of</code> · <code>variant-of</code> · <code>novel (nearest-neighbor: X)</code>.</p>
+<p><strong>Rules.</strong></p>
+<ol>
+<li>Standard names/descriptions are primary in every entry title and in prose.</li>
+<li>Every entry carries a <code>Corpus alias</code> line so evidence remains traceable</li>
+</ol>
+<p>   (the artifacts themselves use internal names).</p>
+<ol>
+<li>A <code>novel</code> object is NOT force-fit to a classical name — it gets a standard</li>
+</ol>
+<p>   <em>description</em>, its nearest classical neighbor named, and <code>relationship: novel</code>.    Misrepresenting novel work as a reinvention is as much a defect as hiding a    reinvention behind jargon.</p>
+<ol>
+<li>Mappings are <strong>claims and are verified</strong> (Phase 3): each is checked by</li>
+</ol>
+<p>   comparing the corpus artifact's actual definition against the classical    definition — not surface resemblance. Unresolved mappings ship as    <code>relationship: disputed-pending</code>, never silently guessed.</p>
+<ol>
+<li><code>GLOSSARY.md</code> teaches both directions: look up a leftover internal term, or</li>
+</ol>
+<p>   find where a familiar classical name lives in the corpus.</p>
+<h2 id="rows">Rows</h2>
+<p><em>(populated in Task 4/5)</em></p>
+</section>
+<section id="glossary" class="top-doc">
+<h1 id="glossary">Glossary</h1>
+<p>A both-directions lookup for the general reader:</p>
+<ul>
+<li>Look up a leftover internal corpus term (e.g. "E-atom", "DBP metric",</li>
+</ul>
+<p>  "cleanliness") to find its standard/classical name and where it is used.</p>
+<ul>
+<li>Look up a familiar classical name (e.g. "elliptic integral") to find where</li>
+</ul>
+<p>  it appears in the corpus and under what internal alias.</p>
+<p>This file is assembled from the verified, typed mappings in <code>NOMENCLATURE.md</code> — it is the reader-facing view of that ledger, not a separate source of truth.</p>
+<p><strong>POPULATION-PENDING</strong> — entries below are populated from verified nomenclature mappings (Task 4/5).</p>
+<h2 id="internal-term-standard-name">Internal term → standard name</h2>
+<p><em>(populated in Task 4/5)</em></p>
+<h2 id="standard-name-corpus-location">Standard name → corpus location</h2>
+<p><em>(populated in Task 4/5)</em></p>
+</section>
+<section id="branch-ledger" class="top-doc">
+<h1 id="branch-ledger">Branch Ledger</h1>
+<p>Records of mathematical decision points where one route was pursued and another abandoned-but-valuable was left untaken — framed <strong>mathematically</strong> as two candidate routes, never procedurally. Populated in Phase 4 (authoring) from branch points correlated across findings in Phase 2 (synthesis) — a branch point named in two different files with the same mathematical context collapses to one record here.</p>
+<p>Branches assessed still-live produce draft G-entries in <code>gaps-handoff.md</code>. Nothing enters the Cella <code>STATE/GAPS.md</code> until the user ratifies — the encyclopedia proposes, the maintainer disposes.</p>
+<p><strong>POPULATION-PENDING</strong> — records below are populated from audit findings (Task 4/5).</p>
+<h2 id="record-template">Record template</h2>
+<pre><code class="language-markdown">## B-007 · Extremal characterization: two candidate routes
+context:    &lt;the mathematical question and the two routes that diverge from it&gt;
+taken:      &lt;route pursued; what it yielded → E-NNN&gt;
+untaken:    &lt;the other route, stated mathematically&gt;
+still-live: YES — &lt;what it would yield; what resuming would require&gt;
+proposed:   G-draft in gaps-handoff.md   # awaiting user ratification</code></pre>
+<h2 id="records">Records</h2>
+<p><em>(populated in Task 4/5)</em></p>
+</section>
+<section id="gaps-handoff" class="top-doc">
+<h1 id="gaps-handoff">Gaps Handoff</h1>
+<p>Draft, ratifiable proposals for still-live mathematical branches recorded in <code>branch-ledger.md</code> (each <code>still-live: YES</code> record proposes exactly one draft here). Drafts are stated purely mathematically — what is open, what resolving it would yield — with no reference to how the encyclopedia's audit was conducted; that mirrors the process-agnostic mandate governing every other artifact in this repository.</p>
+<p><strong>Ratification is a separate, explicit maintainer action.</strong> Nothing here is written into the Cella repository's <code>STATE/GAPS.md</code> (or converted into that file's <code>G-NNN</code> schema) until the user reviews and approves each draft. This file is a proposal staging area, not a delivery mechanism.</p>
+<p><strong>POPULATION-PENDING</strong> — drafts below are populated from still-live branch-ledger records (Task 4/5).</p>
+<h2 id="draft-template">Draft template</h2>
+<pre><code class="language-markdown">## G-draft · &lt;slug&gt;
+from-branch:  B-NNN (branch-ledger.md)
+gap:          &lt;precise statement of the open mathematical question&gt;
+would-yield:  &lt;what resolving it would establish, mathematically&gt;
+status:       draft — pending user ratification into Cella STATE/GAPS.md</code></pre>
+<h2 id="drafts">Drafts</h2>
+<p><em>(populated in Task 4/5)</em></p>
+</section>
+<section id="about" class="top-doc">
+<h1 id="lloyd-mathematics-science-encyclopedia">Lloyd Mathematics &amp; Science Encyclopedia</h1>
+<p>A standalone, evidence-backed encyclopedia of the mathematical and scientific content of William Lloyd's research corpus — organized by subject, written for a layered audience, audited for completeness, and normalized to externally-recognized terminology. First corpus: the Cella Framework (<code>cella:</code> namespace, see <code>CORPORA.md</code>). A follow-up corpus, Lloyd<em>Engine</em>V4 (<code>lev4:</code>), extends the same structure without restructuring, and is out of scope for this build.</p>
+<p>The source of truth is the markdown in this repository. A generated, single-file HTML rendering lives at <code>site/index.html</code> (built by <code>tools/build_site.py</code>) — open that file for the browsable, cross-linked, KaTeX-rendered view; the markdown here is what is edited and reviewed.</p>
+<h2 id="the-three-reader-premise">The three-reader premise</h2>
+<p>This document is written to serve three readers from the same text, with no separate versions to keep in sync:</p>
+<ol>
+<li><strong>A curious non-specialist</strong> — wants to know, in general, what this work</li>
+</ol>
+<p>   covers and why it matters. Served by each entry's "In plain terms" and    each subject's teaching overview.</p>
+<ol>
+<li><strong>A technical evaluator</strong> — wants the exact claim, its precise</li>
+</ol>
+<p>   hypotheses and scope, and what backs it. Served by each entry's "Precise    statement", "Status", and "Evidence" lines.</p>
+<ol>
+<li><strong>A chat session</strong> — wants a machine-readable map of the corpus's content</li>
+</ol>
+<p>   and evidence pointers. Served by the entries' fixed schema and the    generated <code>evidence-index.md</code>.</p>
+<p>The document must stand on its own as complete, presentable evidence of the scope and material value of the work — a cold reader needs no other context.</p>
+<h2 id="how-to-read-an-entry-the-layered-register">How to read an entry — the layered register</h2>
+<p>Entries are the atomic unit of this encyclopedia; they live inline in their subject page (<code>subjects/&lt;slug&gt;.md</code>) under a fixed shape so the same artifact serves all three readers at once:</p>
+<pre><code class="language-markdown">### E-014 · The bilinear pinning invariant
+**Standard name.** &lt;externally-recognized term, or a standard *description* if novel&gt;
+**Corpus alias.** called the "E-atom / bilinear pinning" in source artifacts
+**In plain terms.** &lt;2–5 sentences anyone can read: what the object is, why it
+  matters, what is surprising or valuable about it.&gt;
+**Precise statement.** &lt;the mathematics exactly: definition/claim, hypotheses,
+  domain of validity, and explicit scope limits.&gt;
+**Status.** machine-verified            # one of the six values below
+**Evidence.** cella:research/derivations/legendre_native.py ·
+  cella:archive/pre-canon/E_ATOM_DERIVATION.md
+**Relationship to classical.** special-case-of → complete elliptic integral of the
+  second kind E(m); the pinning pairing is novel (nearest neighbor: Legendre
+  relation). See NOMENCLATURE row N-014.
+**Connections.** E-012 · B-003 · subject: periods-elliptic</code></pre>
+<p>Reading top to bottom moves from the plain-language register down to the fully precise, evidenced, cross-referenced one — a reader stops wherever their need is satisfied.</p>
+<h2 id="status-vocabulary-fixed-exactly-six-values">Status vocabulary (fixed, exactly six values)</h2>
+<ul>
+<li><code>machine-verified</code> — a re-runnable artifact exists and was confirmed present.</li>
+<li><code>proved</code> — a written proof exists (not machine-checked).</li>
+<li><code>demonstrated</code> — numerical/experimental evidence, no general proof.</li>
+<li><code>conjectured</code> — asserted, no proof artifact found.</li>
+<li><code>refuted</code> — disproved (recorded; negative results are scope too).</li>
+<li><code>open</code> — posed, unresolved.</li>
+</ul>
+<p>Status is always paired with an <code>Evidence.</code> line and is never upgraded by merely stating a claim. A <code>machine-verified</code> entry whose artifact does not resolve is a defect, not an entry — see <code>audit/verification-followups.md</code>, which tracks every such case and what would restore it. No mathematical content is ever removed for lack of evidence; only its status is downgraded.</p>
+<h2 id="relationship-vocabulary-fixed-exactly-five-values">Relationship vocabulary (fixed, exactly five values)</h2>
+<p>Every internal term tracked in <code>NOMENCLATURE.md</code> (and reflected in each entry's "Relationship to classical" line) carries exactly one of:</p>
+<p><code>identical-to</code> · <code>special-case-of</code> · <code>generalization-of</code> · <code>variant-of</code> · <code>novel (nearest-neighbor: X)</code>.</p>
+<p>Standard names/descriptions are primary in titles and prose; internal names are tracked as aliases. Novel work is presented as novel — never force-fit to a classical name — with its nearest classical neighbor named. Mappings are claims and are verified by comparing the corpus artifact's actual definition against the classical definition, not by surface resemblance; unresolved mappings carry <code>relationship: disputed-pending</code> rather than a silent guess.</p>
+<h2 id="process-agnostic-hard-mandate">Process-agnostic (hard mandate)</h2>
+<p><strong>No campaign, gate, session, lead, tooling, workflow, or biographical narrative appears in any entry, subject page, glossary, or nomenclature row.</strong> This document is about mathematics and science only. Corpus files are cited solely as evidence artifacts — never as process. Where a computational method is itself a mathematical object (e.g. exact dyadic bracket arithmetic), it appears as mathematics in its own right; the ban is on process <em>narrative</em>, not on mathematical content about computation. A cold reader needs no knowledge of how the research was conducted to read any entry here.</p>
+<h2 id="repository-map">Repository map</h2>
+<table>
+<thead><tr><th>Path</th><th>What it is</th></tr></thead>
+<tbody>
+<tr><td><code>CORPORA.md</code></td><td>namespace → absolute corpus root</td></tr>
+<tr><td><code>TAXONOMY.md</code></td><td>the subject map; master table of contents</td></tr>
+<tr><td><code>NOMENCLATURE.md</code></td><td>internal term → standard term → typed relationship</td></tr>
+<tr><td><code>GLOSSARY.md</code></td><td>both-directions term lookup for the general reader</td></tr>
+<tr><td><code>branch-ledger.md</code></td><td><code>B-NNN</code> records of mathematical forks</td></tr>
+<tr><td><code>gaps-handoff.md</code></td><td>ratifiable <code>G-</code>-draft proposals from still-live branches</td></tr>
+<tr><td><code>evidence-index.md</code></td><td>generated: entry → evidence artifacts</td></tr>
+<tr><td><code>subjects/&lt;slug&gt;.md</code></td><td>one page per subject; entries (<code>E-NNN</code>) live inline</td></tr>
+<tr><td><code>audit/schema.md</code></td><td>the finding-record JSON schema (audit interface)</td></tr>
+<tr><td><code>audit/manifest.md</code></td><td>every corpus file → disposition (completeness proof)</td></tr>
+<tr><td><code>audit/verification-followups.md</code></td><td>claims whose evidence didn't fully check out</td></tr>
+<tr><td><code>audit/illustrations.md</code></td><td>candidate figures per subject</td></tr>
+<tr><td><code>audit/findings/</code></td><td>structured extraction records (raw audit output)</td></tr>
+<tr><td><code>docs/specs/</code></td><td>the design spec and any future specs</td></tr>
+<tr><td><code>tools/build_site.py</code></td><td>self-contained HTML generator (stdlib only)</td></tr>
+<tr><td><code>site/</code></td><td>generated shareable HTML rendering — never hand-edited</td></tr>
+</tbody></table>
+<h2 id="current-state">Current state</h2>
+<p>This is the <strong>scaffold</strong>: schemas, templates, seed taxonomy, and this README are in place; no audit content has been written yet. Files marked <code>POPULATION-PENDING</code> are filled by the audit and authoring pipeline described in <code>docs/plans/2026-07-13-encyclopedia-build.md</code> and <code>docs/specs/2026-07-13-encyclopedia-design.md</code>.</p>
+</section>
+<section id="subjects-empty" class="subject"><h2>Subjects</h2><p><em>No subject pages yet — the audit and authoring pipeline populates <code>subjects/*.md</code>.</em></p></section>
+</main>
+</body>
+</html>
