@@ -375,6 +375,27 @@ def _corpus_web_bases(src_dir: Path) -> dict:
     return bases
 
 
+_MD_HREF_RE = re.compile(r'href="([^"#][^"]*?\.md)"')
+
+
+def _rewrite_internal_links(html_text: str, top_anchor_map: dict) -> str:
+    """Rewrite internal markdown file-path links (subjects/x.md, ../inventory/x.md,
+    README.md, ../INVENTORY.md, ...) into in-page #anchors, since the whole site is
+    one HTML file. Unknown .md targets are left untouched."""
+    def repl(m: re.Match) -> str:
+        href = html.unescape(m.group(1))
+        norm = href.lstrip("./")
+        base = norm.split("/")[-1]
+        if "subjects/" in ("/" + norm) and base.endswith(".md"):
+            return f'href="#subject-{base[:-3]}"'
+        if "inventory/" in ("/" + norm) and base.endswith(".md"):
+            return f'href="#inventory-{base[:-3]}"'
+        if base in top_anchor_map:
+            return f'href="#{top_anchor_map[base]}"'
+        return m.group(0)
+    return _MD_HREF_RE.sub(repl, html_text)
+
+
 _POINTER_CODE_RE = re.compile(r"<code>((?:cella|lev4):[^<]+)</code>")
 
 
@@ -493,6 +514,8 @@ def render_site(src_dir: Path) -> str:
     title = "Lloyd Mathematics & Science Encyclopedia"
     nav_html = "\n".join(nav_sections)
     main_html = "\n".join(main_sections)
+    top_anchor_map = {fn.split("/")[-1]: _slugify(label) for fn, label in TOP_DOCS}
+    main_html = _rewrite_internal_links(main_html, top_anchor_map)
     main_html = _linkify_pointers(main_html, _corpus_web_bases(src_dir))
 
     return _HTML_TEMPLATE.format(
