@@ -1,0 +1,1724 @@
+{
+ "subject": "thermodynamic-inverse-channel-geometry",
+ "title": "Inverse-channel metrics on thermodynamic state spaces",
+ "scope": "The DBP inverse-channel metric family on fundamental-relation hypersurfaces, its uniqueness/selection at n=3 (Kerr-Newman), the mass-charge zero-locus and interior-regularity theorems, the exact 3/4/4 complementarity law with Sturm-certified coefficients, corner wedge behaviour, and the contrast with Weinhold/Ruppeiner/GTD metrics.",
+ "entries": [
+  {
+   "id": "E-0088",
+   "claim_key": "c495dfadc00e",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "At the Schwarzschild corner Omega = Phi_e = 0 where the two order-4 reflection faces meet, approach along Q = eps, J = rho eps^a gives curvature order m(a) = max(4a-2, 4-2a) -- a Newton wedge with minimum order 2 attained only on the balanced diagonal -- so the corner is strictly milder than either face, and the balanced corner value is not the two-face superposition but carries a nonzero mixed-channel excess term.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test9_corner.py"
+   ],
+   "internal_terms": [
+    "double-reflection corner",
+    "Newton wedge",
+    "mixed-channel excess"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/LEAD7_retrodiction_n3.md",
+    "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+    "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf",
+    "cella:research/verification/lead7_test9_corner.py",
+    "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0089",
+   "claim_key": "de64907a6387",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "For the Kerr fundamental relation, the Gaussian curvature of the conventional GTD-II equilibrium metric has denominator factoring exactly as S(48 pi^4 J^4 + 24 pi^2 J^2 S^2 - S^4)^2 -- a double pole precisely on the Davies heat-capacity locus -- and is not divisible by the extremal factor S^2 - 4 pi^2 J^2, so GTD-II curvature is finite (blind) on the extremal boundary; the analogous n=3 computation gives a single physical double pole on the n=3 Davies locus with the same extremal blindness.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"
+   ],
+   "internal_terms": [
+    "GTD-II curvature",
+    "extremal blindness"
+   ],
+   "nomenclature_ids": [
+    "N-058"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf",
+    "cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0090",
+   "claim_key": "ae894a8245a1",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "Mass-charge coupling zero-locus theorem: on the outer physical wedge W_+ = {S,J,Q > 0, U_S > 0} of the Kerr-Newman relation M^2 = U(S,J,Q), every mass-charge coupling Lambda_{i,{M,j}} = 2M(U_ii U_j - U_i U_ij)/U_i^3 is finite and nonzero, with zeros and poles in the closure supported exactly on the role divisors {J=0} u {Q=0} u {U_S=0}, proved by positive-coefficient factorizations of all six numerators; the domain restriction is sharp -- an explicit inner-branch point with disc > 0 has a vanishing coupling numerator.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test4_masscharge_zeros.py"
+   ],
+   "internal_terms": [
+    "mass-charge coupling zeros",
+    "outer physical wedge"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-027"
+   ],
+   "sources": [
+    "cella:research/reports/LEAD7_masscharge_zeros_theorem.md",
+    "cella:research/verification/lead7_test4_masscharge_zeros.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0091",
+   "claim_key": "a8f3530f8e60",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "Rationality and interior regularity: on the outer physical wedge the selected metric entries G_S, G_J, G_Q are rational in (S,J,Q,pi) (all radicals from M = sqrt(U) cancel), the scalar curvature R[g_F] is finite and analytic on the open wedge including the Davies surface, and its singular support in the closure is exactly the role divisors T=0, Omega=0, Phi_e=0.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test4_masscharge_zeros.py",
+    "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf"
+   ],
+   "internal_terms": [
+    "rationality theorem",
+    "interior regularity"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+    "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf",
+    "cella:research/reports/LEAD7_masscharge_zeros_theorem.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0092",
+   "claim_key": "080e97da680f",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "Selection theorem at n=3 (Kerr-Newman): among the weighted invert-then-sum family g_F(u) of diagonal inverse-channel metrics, u=0 (mass-role channels only, role-role channel discarded) is the unique member that is simultaneously positive definite and free of interior curvature poles on the physical wedge -- sum-then-invert hides the reflection-face divergences, any u>0 creates a spurious interior pole at the role-role coupling's zero (a channel-isotropy stratum distinct from the Davies surface), and u<0 destroys positive-definiteness; g_F(0) reduces exactly to the n=2 metric and reproduces all three boundary divergences.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test3_candF_n3.py",
+    "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf"
+   ],
+   "internal_terms": [
+    "selection theorem u=0",
+    "g_F(u) family",
+    "channel-isotropy stratum"
+   ],
+   "nomenclature_ids": [
+    "N-075"
+   ],
+   "connections": [
+    "B-028"
+   ],
+   "sources": [
+    "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+    "cella:research/paper/lead7_kn_n3_dbp_metric.pdf",
+    "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf",
+    "cella:research/verification/lead7_test3_candF_n3.py",
+    "cella:research/reports/LEAD7_test3_candF_n3.md",
+    "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md",
+    "cella:archive/pre-canon/LEADS.md",
+    "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0093",
+   "claim_key": "daeeef560991",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The DBP channel-inverse metric g^DBP = -h^{-1} (h = sum kappa_{c,i} dE^i tensor dE^i built from output-role coupling curvatures) is positive-definite by construction and, across Kerr, Reissner-Nordstrom and van der Waals surfaces, its curvature diverges with order 3 on generic role boundaries and order 4 on reflection-fixed boundaries while staying finite at the Davies transition -- singular loci exactly disjoint from GTD-II's; on Kerr the structural facts (Christodoulou relation, boundary identifications, Davies criterion 3J^4+6J^2 sigma^2-sigma^4=0, positive-definiteness) are re-derived from independent code.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/recert_gtd_dbp_n2.py",
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"
+   ],
+   "internal_terms": [
+    "DBP metric g^DBP",
+    "complementarity law",
+    "Davies criterion"
+   ],
+   "nomenclature_ids": [
+    "N-028"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf",
+    "cella:archive/Reference_Material/Theorems and Papers Library/files/gtd_vs_dbp.pdf",
+    "cella:research/verification/recert_gtd_dbp_n2.py",
+    "cella:research/verification/lead7_test1_candD_n2.py",
+    "cella:research/reports/LEAD7_pole_orders.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0094",
+   "claim_key": "b9831cc4a7b5",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The Davies point of the Kerr surface lies exactly on the partial-isotropy locus where two output-role coupling curvatures coincide (kappa_{c,D} = kappa_{c,P}), while the two role-singular loci of the role-chart construction reproduce exactly the extremal and Schwarzschild physical boundaries -- the boundaries appear as chart singularities with no conformal-factor engineering.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf",
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"
+   ],
+   "internal_terms": [
+    "Davies partial isotropy",
+    "boundaries for free"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf",
+    "cella:archive/Reference_Material/Theorems and Papers Library/files/role_channel_anisotropy.pdf",
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0095",
+   "claim_key": "83ef20eb53f8",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The n=3 complementarity law: the scalar curvature of the Kerr-Newman mass-charge inverse-channel metric has exact integer pole orders 3 at the extremal divisor T=0 and 4 at each reflection-fixed divisor Omega=0 and Phi_e=0, with reflection coefficients C_Omega(S,Q) and C_Phi(S,J) in exact closed rational form (each of shape -14/B, vanishing exactly at the extremal corner) and the extremal coefficient C_ext = (1/A_2) d/dS ln(g_JJ g_QQ)|_ext proved strictly negative on the whole open extremal edge via positive-coefficient factorizations and Sturm-sequence certificates in the graph-normalized chart (which reproduces the pinned coefficient -0.0660176096 to 10 digits).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test5_pole_orders_n3.py",
+    "cella:research/verification/lead7_test6_pole_coeffs_n3.py",
+    "cella:research/verification/lead7_test7_extremal_coeff_n3.py",
+    "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py"
+   ],
+   "internal_terms": [
+    "3/4/4 complementarity law",
+    "C_ext",
+    "C_Omega",
+    "C_Phi",
+    "Sturm certificate"
+   ],
+   "nomenclature_ids": [
+    "N-017"
+   ],
+   "connections": [
+    "B-029"
+   ],
+   "sources": [
+    "cella:research/reports/LEAD7_retrodiction_n3.md",
+    "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+    "cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf",
+    "cella:research/verification/lead7_test5_pole_orders_n3.py",
+    "cella:research/verification/lead7_test6_pole_coeffs_n3.py",
+    "cella:research/verification/lead7_test7_extremal_coeff_n3.py",
+    "cella:research/verification/lead7_test8_extremal_gate.py",
+    "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py",
+    "cella:research/verification/lead7_test8_extremal_gate_replacement.py",
+    "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md",
+    "cella:research/reports/LEAD7_pole_orders.md",
+    "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0096",
+   "claim_key": "659f13ac0b54",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The sum-before-invert aggregation (Candidate D) is refuted as the n=3 generalization: for every value of its free weight its Ricci and Kretschmann scalars diverge at the extremal boundary but remain finite at both reflection-fixed boundaries, because summing squared channels masks an individually vanishing channel; and the carrier-pullback metric (dO)^T(dO) is refuted for producing the wrong valuation class (extremal blow-up order about 7.8 and no Schwarzschild divergence), establishing that metric-component divergence is necessary but not sufficient for a target curvature pole order.",
+   "significance": "substantive",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test2_candD_n3.py"
+   ],
+   "internal_terms": [
+    "Candidate D",
+    "carrier-pullback metric",
+    "zero-blind aggregation"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-028"
+   ],
+   "sources": [
+    "cella:research/reports/LEAD7_test2_candD_n3.md",
+    "cella:research/verification/lead7_test2_candD_n3.py",
+    "cella:research/reports/LEAD7_pole_orders.md",
+    "cella:research/reports/LEAD7_pullback_probe.md",
+    "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+    "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0097",
+   "claim_key": "e74752aed087",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "Under the rescale S = 2 pi sigma the Kerr Christodoulou relation becomes the polynomial constraint 2 sigma M^2 - sigma^2 - J^2 = 0, making the fundamental relation, wedge and extremal/Davies loci fully rational, so the n=2 inverse-channel pipeline through the curvature scalar closes over Q at rational fixtures and over Q(sqrt(d)) generally; quantities in the rescaled frame are a different gauge from the original pi-frame coefficients, splitting verification into a frame-robust structure tier and a frame-pinned retrodiction tier.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/RC5_SCOPING.md"
+   ],
+   "internal_terms": [
+    "tower closure",
+    "structure tier vs retrodiction tier"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/RC5_SCOPING.md"
+   ],
+   "notes": null
+  }
+ ],
+ "further": [
+  {
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "A family-relative selection statement for a one-parameter inverse-channel family (only the zero coupling weight is positive-definite and interior-regular with the desired boundary divergences) is recorded as realization-level with its full symbolic certificate owed.",
+   "claim_key": "cd6173ae75c0",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+   ]
+  },
+  {
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "For Kerr-Newman with the signature-twisted conformal factor, the GTD-II metric block-decouples with a nondegenerate (J,Q) block; the closed-form denominator of the n=3 curvature is not yet fully factored, though the structural facts do not depend on it.",
+   "claim_key": "10f20a2200ed",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf"
+   ]
+  },
+  {
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The 3D Ricci-scalar machinery is validated against closed forms: flat R^3 gives numerically zero and the round 3-sphere of radius a gives exactly 6/a^2.",
+   "claim_key": "1a6aeadea3dd",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test2_candD_n3.py"
+   ],
+   "sources": [
+    "cella:research/reports/LEAD7_test2_candD_n3.md"
+   ]
+  },
+  {
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The carrier-pullback metric (dO)^T(dO) is forced by the faithful carrier map, automatically S3-equivariant, degenerates exactly on the isotropy/role-boundary loci, generalizes to every n without coupling-arrangement ambiguity, and numerically reproduces the qualitative n=2 complementarity -- its n=3 Kerr-Newman complementarity test was never completed.",
+   "claim_key": "de9b52afb96d",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/reports/LEAD7_pullback_probe.md",
+    "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md"
+   ]
+  },
+  {
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "claim": "The no-'1+' chart-norm variant also satisfies the extremal sign gate, but is refuted as the correct metric because it fails to reproduce the pinned direct-curvature extremal coefficient (giving -0.0656... instead of -0.0660176096).",
+   "claim_key": "b0a809e7eec8",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test8_extremal_gate_replacement.py"
+   ],
+   "sources": [
+    "cella:research/verification/lead7_test8_extremal_gate_replacement.py"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-027",
+   "context": "On what domain the mass-charge coupling zero-locus theorem holds.",
+   "taken": "Restricted to the outer positive-temperature wedge {U_S > 0}, with an explicit inner-branch counterexample bounding the theorem.",
+   "untaken": "The naive domain {disc > 0} including the inner branch -- rejected.",
+   "still_live": "no",
+   "would_yield": "Settled.",
+   "subjects": [
+    "thermodynamic-inverse-channel-geometry"
+   ],
+   "sources": [
+    "cella:research/verification/lead7_test4_masscharge_zeros.py"
+   ]
+  },
+  {
+   "id": "B-028",
+   "context": "Which canonical n=3 generalization of the two-role inverse-channel metric reproduces the full complementarity law.",
+   "taken": "The invert-then-sum mass-role-only metric g_F(0), uniquely selected by interior-cleanliness plus positive-definiteness, with exact 3/4/4 pole law.",
+   "untaken": "The carrier-pullback information metric (dO)^T(dO) -- canonical, S3-equivariant, generalizing to all n with zero ambiguity -- whose n=3 complementarity test was never completed; a power-mean interpolation family remains on the bench; sum-then-invert and weighted variants are refuted.",
+   "still_live": "yes",
+   "would_yield": "If the carrier-pullback metric passes the n=3 complementarity test it would replace an ad hoc selection with a forced construction valid for every n; if it fails, uniqueness of g_F(0) is strengthened.",
+   "subjects": [
+    "thermodynamic-inverse-channel-geometry"
+   ],
+   "sources": [
+    "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md",
+    "cella:research/reports/LEAD7_pullback_probe.md",
+    "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+    "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md"
+   ]
+  },
+  {
+   "id": "B-029",
+   "context": "Which chart normalization (with or without the graph '1+' term) defines the correct n=3 metric.",
+   "taken": "The graph/ambient norm q_i = 1 + |grad f_i|^2, adopted because it reproduces the pinned direct-curvature extremal coefficient to 10 digits.",
+   "untaken": "The no-'1+' variant -- its sign gate also closes, but it is the wrong metric.",
+   "still_live": "no",
+   "would_yield": "Settled.",
+   "subjects": [
+    "thermodynamic-inverse-channel-geometry"
+   ],
+   "sources": [
+    "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py",
+    "cella:research/verification/lead7_test8_extremal_gate_replacement.py"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "kind": "construction",
+   "name": "Kerr--Newman weighted inverse-channel metric family $g_F(\\eta)$",
+   "statement": "For the Kerr--Newman relation $M^2=U(S,J,Q)$, each output coordinate $i$ carries two mass--coordinate couplings and one coordinate--coordinate coupling. Denote the coordinate--coordinate weight by $\\eta$: \\[ g_F(\\eta)_{ii} =q_i^2\\left( \\Lambda_{i,\\{M,j\\}}^{-2} +\\Lambda_{i,\\{M,k\\}}^{-2} +\\eta\\Lambda_{i,\\{j,k\\}}^{-2} \\right). \\] Let \\[ \\Wp=\\{S,J,Q>0:U_S>0\\} \\] be the outer physical wedge.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec.6, before Theorem 6.1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "claim_key": "a33944c2b5d4",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1653"
+  },
+  {
+   "kind": "theorem",
+   "name": "family-relative Kerr--Newman selection (thm:metricselection)",
+   "statement": "\\realization. Within the displayed weighted family: (i) each $\\eta>0$ produces an interior metric and curvature pole at a coordinate--coordinate coupling zero; (ii) each $\\eta<0$ loses positive definiteness near that zero; (iii) $\\eta=0$ is positive definite and interior-regular on $\\Wp$, while retaining the desired mass--coordinate boundary divergences. Thus $g_F(0)$ is the unique admissible member of this family.",
+   "tag_from_source": "Realization",
+   "reuse_shelf": false,
+   "loc": "Sec.6, Theorem 6.1 (thm:metricselection)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "claim_key": "17d03d60ebfb",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1632"
+  },
+  {
+   "kind": "corollary",
+   "name": "analytic corridor (cor:interior)",
+   "statement": "\\conditional. The scalar curvature of $g_F(0)$ is analytic on $\\Wp$, including the Davies surface, and its singular support in the closure is contained in \\[ \\{T=0\\}\\cup\\{\\Omega=0\\}\\cup\\{\\Phi_e=0\\}. \\]",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": false,
+   "loc": "Sec.6, Corollary 6.2 (cor:interior)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "claim_key": "cbedf975019a",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1586"
+  },
+  {
+   "kind": "theorem",
+   "name": "open-stratum inverse-channel complementarity (thm:344)",
+   "statement": "\\conditional. For the selected metric $g_F(0)$: (i) scalar curvature is analytic in the open outer wedge, including on the Davies surface; (ii) on the open generic extremal stratum $T=0$, away from its intersections with reflection faces, curvature has exact pole order three; (iii) on the open reflection-fixed strata $\\Omega=0$ and $\\Phi_e=0$, away from further intersections, curvature has exact pole order four and leading coefficient $-14/B$; (iv) the verified Schwarzschild intersection $\\Omega=\\Phi_e=0$ has a direction-dependent Newton wedge.",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": false,
+   "loc": "Sec.10, Theorem 10.1 (thm:344)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "claim_key": "06f347d4ecd6",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1681"
+  },
+  {
+   "kind": "construction",
+   "name": "Candidate D aggregation-then-inversion metric",
+   "statement": "C_i = sum of Λ_i,pair^2 / q_i^2\n\nand then inverts:\n\ng_ii = 1 / C_i",
+   "tag_from_source": "failed for a precise structural reason",
+   "reuse_shelf": true,
+   "loc": "§1 What Candidate D taught us",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "a32cbdac3c8a",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0902"
+  },
+  {
+   "kind": "prediction",
+   "name": "Reflection-fixed face conditions for Candidate D failure",
+   "statement": "the metric saw the extremal boundary but failed to make the intrinsic curvature diverge on the two reflection-fixed faces:\n\nΩ = 0\nΦ_e = 0",
+   "tag_from_source": "matches the Candidate D report",
+   "reuse_shelf": false,
+   "loc": "§1",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "ceebdf1e25ee",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1192"
+  },
+  {
+   "kind": "formula",
+   "name": "GTD-II curvature law",
+   "statement": "GTD-II curvature:\norder-2 poles on transition / Davies loci\nfinite on role boundaries",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§1",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "f675edb9bbd7",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0293"
+  },
+  {
+   "kind": "formula",
+   "name": "DBP curvature complementarity law",
+   "statement": "DBP curvature:\nfinite on transition / Davies loci\norder-3 poles on generic role boundaries\norder-4 poles at reflection-fixed role boundaries",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§1",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "4dcafb277403",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0145"
+  },
+  {
+   "kind": "prediction",
+   "name": "Diagnosis of Candidate D's reflection-face failure",
+   "statement": "Candidate D failing exactly at the reflection-fixed faces indicates that norm aggregation erased the channel-zero mechanism responsible for the order-4 pole.",
+   "tag_from_source": "indicates",
+   "reuse_shelf": false,
+   "loc": "§1",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "ed0518a7827d",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0158"
+  },
+  {
+   "kind": "construction",
+   "name": "Candidate B pullback metric",
+   "statement": "g_B = (dO)^T (dO)",
+   "tag_from_source": "failed for a structural reason too",
+   "reuse_shelf": true,
+   "loc": "§2 Do not repair Candidate B as a pullback metric",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "9213cd475c82",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0900"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Candidate B valuation scaling near role boundary",
+   "statement": "O_or_κ ~ t^(-2)\n\nThen:\n\ndO_or_dκ ~ t^(-3)\n\nSo the pullback metric behaves like:\n\ng_B ~ t^(-6)",
+   "tag_from_source": "typically behaves like",
+   "reuse_shelf": true,
+   "loc": "§2",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "475431993279",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1438"
+  },
+  {
+   "kind": "formula",
+   "name": "Paper (DBP/Candidate A) inverse-channel valuation",
+   "statement": "The paper metric instead uses inverse channel values, so the collapsing component behaves like:\n\ng_A ~ t^2",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§2",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "85c0e28aac14",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1513"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Candidate B extremal pole order mismatch",
+   "statement": "This difference explains why Candidate B produced an extremal pole around order 8 and missed Schwarzschild.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§2",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "efe08240fc26",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0899"
+  },
+  {
+   "kind": "prediction",
+   "name": "Inverse-channel valuation law principle",
+   "statement": "Carrier faithfulness is not enough to define the DBP metric.\n\nThe metric must preserve the inverse-channel valuation law.",
+   "tag_from_source": "Bank this lesson",
+   "reuse_shelf": true,
+   "loc": "§2",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "46ba6173ed58",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1490"
+  },
+  {
+   "kind": "definition",
+   "name": "Candidate F naming",
+   "statement": "Candidate F:\nelementary pair-channel inverse metric",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3 Candidate F — inverse-before-sum pair-channel metric",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "87110e58c03a",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0035"
+  },
+  {
+   "kind": "definition",
+   "name": "Output charge functional form and elementary pair couplings",
+   "statement": "For each output charge:\n\nE_i = f_i(M, E_j, E_k)\n\nthere are three input-pair couplings:\n\nΛ_i,{M,j}\nΛ_i,{M,k}\nΛ_i,{j,k}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "57252ada1e16",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0464"
+  },
+  {
+   "kind": "definition",
+   "name": "Elementary channel strength C_i,{a,b}",
+   "statement": "Define the positive elementary channel strengths:\n\nC_i,{a,b} = Λ_i,{a,b}^2 / q_i^2\n\nwith:\n\nq_i = 1 + |∇f_i|^2",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "6320a6cb91f4",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0171"
+  },
+  {
+   "kind": "formula",
+   "name": "Candidate D diagonal metric with weight t",
+   "statement": "Candidate D did:\n\ng_D,ii = 1 / ( C_i,{M,j} + C_i,{M,k} + t*C_i,{j,k} )",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "9bef9ce8ee49",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0903"
+  },
+  {
+   "kind": "formula",
+   "name": "Candidate F diagonal metric, weighted form",
+   "statement": "Candidate F instead does:\n\ng_F,ii =\n    w_MQ / C_i,{M,j}\n  + w_MQ / C_i,{M,k}\n  + w_QQ / C_i,{j,k}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "e47315831978",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0906"
+  },
+  {
+   "kind": "formula",
+   "name": "Candidate F diagonal metric, single relative weight u",
+   "statement": "or, with one relative weight:\n\ng_F,ii =\n    1 / C_i,{M,j}\n  + 1 / C_i,{M,k}\n  + u / C_i,{j,k}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "fd409a2c2025",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0905"
+  },
+  {
+   "kind": "formula",
+   "name": "Reciprocal channel-strength identity",
+   "statement": "Since:\n\n1 / C_i,{a,b} = q_i^2 / Λ_i,{a,b}^2",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "41a3f98da4d4",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0554"
+  },
+  {
+   "kind": "formula",
+   "name": "Candidate F metric expressed via Λ",
+   "statement": "this is:\n\ng_F,ii = q_i^2 * [\n    1 / Λ_i,{M,j}^2\n  + 1 / Λ_i,{M,k}^2\n  + u / Λ_i,{j,k}^2\n]",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "7961249483f9",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0907"
+  },
+  {
+   "kind": "construction",
+   "name": "First test case u = 1 (Frobenius-dual version)",
+   "statement": "Use the first test case:\n\nu = 1\n\nThis gives the simplest Frobenius-dual version.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§3",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "c39d92430361",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1022"
+  },
+  {
+   "kind": "prediction",
+   "name": "Candidate F reduces to paper metric at n = 2",
+   "statement": "At `n = 2`, each output chart has only one off-diagonal pair coupling, so Candidate F becomes:\n\ng_F,ii = 1 / C_i\n\nwhich is exactly the channel-inverse metric:\n\ng_DBP = -h^(-1)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§4 Why Candidate F is the right next test",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "e8586666d17e",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0037"
+  },
+  {
+   "kind": "prediction",
+   "name": "Candidate F preserves individual channel zeros",
+   "statement": "It also preserves the thing Candidate D erased:\n\nindividual channel zeros\n\nAt a reflection-fixed boundary, the order-4 divergence is tied to a symmetry-forced cross-derivative vanishing. Candidate D sums squared channels, so a zero channel can be masked. Candidate F inverts each elementary channel separately, so a zero elementary channel gives:\n\n1 / C_i,{a,b} -> infinity",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§4",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "3b428f7ecd24",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0036"
+  },
+  {
+   "kind": "prediction",
+   "name": "Repair principle: invert elementary channels before assembling",
+   "statement": "Do not invert the norm of the channels.\n\nInvert the elementary channel values first, then assemble.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§4",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "f7d717ca0a09",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0566"
+  },
+  {
+   "kind": "prediction",
+   "name": "Expected behavior: n=2 reduction",
+   "statement": "n = 2 reduction:\nexactly reproduces Candidate A / paper metric.",
+   "tag_from_source": "expected",
+   "reuse_shelf": false,
+   "loc": "§5 Expected behavior of Candidate F",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "c7ff62baacd3",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1000"
+  },
+  {
+   "kind": "prediction",
+   "name": "Expected behavior: extremal T=0 pole order",
+   "statement": "extremal T = 0:\nR diverges, expected generic order 3.",
+   "tag_from_source": "expected",
+   "reuse_shelf": false,
+   "loc": "§5",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "1471d934d4de",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0999"
+  },
+  {
+   "kind": "prediction",
+   "name": "Expected behavior: Ω=0 reflection-fixed pole order",
+   "statement": "Ω = 0:\nR diverges, expected reflection-fixed order 4.",
+   "tag_from_source": "expected",
+   "reuse_shelf": false,
+   "loc": "§5",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "30537f2e64b2",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1002"
+  },
+  {
+   "kind": "prediction",
+   "name": "Expected behavior: Φ_e=0 reflection-fixed pole order",
+   "statement": "Φ_e = 0:\nR diverges, expected reflection-fixed order 4.",
+   "tag_from_source": "expected",
+   "reuse_shelf": false,
+   "loc": "§5",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "00f8c7e55298",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1001"
+  },
+  {
+   "kind": "prediction",
+   "name": "Expected behavior: Davies D3 finiteness",
+   "statement": "Davies D3:\nR finite.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§5",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "0266ac966706",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0998"
+  },
+  {
+   "kind": "prediction",
+   "name": "Expected behavior: Kerr limit Q->0 reduction",
+   "statement": "Kerr limit Q -> 0:\nreduces cleanly to the n = 2 Kerr channel-inverse metric.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§5",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "751cc2d91baa",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0212"
+  },
+  {
+   "kind": "prediction",
+   "name": "Consequence if Candidate F passes",
+   "statement": "The correct n = 3 lift is not output-norm inverse.\n\nIt is elementary pair-channel inverse geometry.\n\nThe reflection-fixed order law forces preservation of individual channel zeros.",
+   "tag_from_source": "If Candidate F passes, it gives a stronger result than Candidate D",
+   "reuse_shelf": false,
+   "loc": "§5",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "475dc04c0c6d",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0095"
+  },
+  {
+   "kind": "proposition",
+   "name": "Theorem-shaped negative result on norm-before-inversion metrics",
+   "statement": "No norm-before-inversion diagonal metric can reproduce the full n = 3\nreflection-boundary complementarity law whenever the reflection singularity is\ncarried by an individual channel zero masked by another nonzero channel in the\nsame output chart.",
+   "tag_from_source": "theorem-shaped negative result",
+   "reuse_shelf": true,
+   "loc": "§6 The theorem hiding in Candidate D's failure",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "7f8e4ff3f757",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0651"
+  },
+  {
+   "kind": "corollary",
+   "name": "Simplified selection rule against Candidate D(t)",
+   "statement": "Reflection-fixed pole order requires zero-sensitive channel assembly.\n\nPositive norm aggregation is zero-blind.\n\nTherefore Candidate D(t)-type metrics cannot be the n = 3 DBP metric.",
+   "tag_from_source": "Simpler version",
+   "reuse_shelf": true,
+   "loc": "§6",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "bc5dd0e4368c",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0607"
+  },
+  {
+   "kind": "construction",
+   "name": "Candidate E: pair-channel incidence tensor",
+   "statement": "Candidate E:\npair-channel incidence tensor",
+   "tag_from_source": "should stay on the bench",
+   "reuse_shelf": true,
+   "loc": "§7 Candidate E — full pair-channel tensor, if F fails",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "029ed5da12ca",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0034"
+  },
+  {
+   "kind": "formula",
+   "name": "Candidate E tensor definition",
+   "statement": "Define:\n\ng_E =\nΣ_i Σ_{a<b in inputs(i)}\n    W_i,{a,b} * θ_i,{a,b} ⊗ θ_i,{a,b}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§7",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "f2b453602557",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0904"
+  },
+  {
+   "kind": "definition",
+   "name": "Candidate E weight choices",
+   "statement": "with either inverse-channel weights:\n\nW_i,{a,b} = 1 / C_i,{a,b}\n\nor direct-channel weights:\n\nW_i,{a,b} = C_i,{a,b}\n\ndepending on whether the channel should collapse or pole in that direction.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§7",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "03d063404b5f",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0033"
+  },
+  {
+   "kind": "notation",
+   "name": "Incidence one-forms θ_i,{M,j} and θ_i,{j,k}",
+   "statement": "The key unresolved choice is the incidence one-form:\n\nθ_i,{M,j}\n\nand:\n\nθ_i,{j,k}\n\nThe charge-charge pair should probably not be assigned only to:\n\ndE_i\n\nIt should likely carry an incidence form such as:\n\ndE_j - dE_k",
+   "tag_from_source": "unresolved choice",
+   "reuse_shelf": true,
+   "loc": "§7",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "853aeaf88085",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1057"
+  },
+  {
+   "kind": "construction",
+   "name": "First testable Candidate E version",
+   "statement": "A first testable Candidate E version:\n\nθ_i,{M,j} = dE_i\n\nθ_i,{M,k} = dE_i\n\nθ_i,{j,k} = dE_j - dE_k\n\nBut only open Candidate E if Candidate F fails.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§7",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "a36cd32cc8f3",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1023"
+  },
+  {
+   "kind": "prediction",
+   "name": "Interior-pole scan gate for Candidate F",
+   "statement": "Because it inverts each elementary channel separately, it will blow up wherever any elementary channel vanishes:\n\nΛ_i,{a,b} = 0\n\nThis could introduce interior singularities.\n\nThat is not automatically bad. It may mean those are real channel-isotropy strata. But for the GTD complementarity metric, spurious interior curvature poles would be a failure unless they coincide with known role, Davies, or phase strata.\n\nSo Candidate F must include this gate:\n\nInterior-pole scan:\nfactor or sample all Λ_i,{a,b}=0 loci inside the physical KN wedge.\n\nIf R[g_F] has interior singularities away from Davies/role strata:\n    Candidate F fails as the complementarity metric,\n    but identifies channel-isotropy singularities for LEAD-2.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§8 Watch for spurious interior poles",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "64f23a6a0b4e",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0340"
+  },
+  {
+   "kind": "formula",
+   "name": "Power-mean assembly family",
+   "statement": "g_i^(α) = [ Σ_p w_p * C_i,p^α ]^(-1/α)",
+   "tag_from_source": "controlled family",
+   "reuse_shelf": true,
+   "loc": "§9 Optional systematic family — power-mean assembly",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "914ea93cd1eb",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1164"
+  },
+  {
+   "kind": "formula",
+   "name": "Power-mean special case α=1 (Candidate D)",
+   "statement": "α = 1:\nCandidate D, norm-before-inversion.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§9",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "62a9d23aebc1",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1166"
+  },
+  {
+   "kind": "formula",
+   "name": "Power-mean special case α→-1 (harmonic assembly)",
+   "statement": "α -> -1:\nharmonic assembly, zero-sensitive.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§9",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "95a0db9b8ad5",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1167"
+  },
+  {
+   "kind": "formula",
+   "name": "Power-mean limiting case: direct reciprocal sum (Candidate F)",
+   "statement": "direct reciprocal sum:\nCandidate F, strongest zero-sensitive version.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§9",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "5610cda33c10",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1165"
+  },
+  {
+   "kind": "construction",
+   "name": "Test F0: n=2 identity check",
+   "statement": "Test F0:\nImplement Candidate F with u = 1.\n\nCheck n = 2:\nmust equal paper Candidate A exactly.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§10 Test ladder for Candidate F",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "1c16bf660739",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1242"
+  },
+  {
+   "kind": "prediction",
+   "name": "Test F1: Kerr-Newman boundary pole-order targets",
+   "statement": "Test F1:\nRun Kerr-Newman boundaries.\n\nTargets:\nT = 0      R pole order 3\nΩ = 0      R pole order 4\nΦ_e = 0    R pole order 4\nD3         R finite",
+   "tag_from_source": "Targets",
+   "reuse_shelf": false,
+   "loc": "§10",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "573607ffef62",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1243"
+  },
+  {
+   "kind": "prediction",
+   "name": "Test F2: Kretschmann scalar target",
+   "statement": "Test F2:\nRun Kretschmann.\n\nTarget:\nK diverges at all role boundaries,\nfinite on D3.",
+   "tag_from_source": "Target",
+   "reuse_shelf": false,
+   "loc": "§10",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "850b24bbb004",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0637"
+  },
+  {
+   "kind": "prediction",
+   "name": "Test F3: interior singularity scan target",
+   "statement": "Test F3:\nInterior singularity scan.\n\nTarget:\nno unapproved curvature poles in the physical wedge.",
+   "tag_from_source": "Target",
+   "reuse_shelf": false,
+   "loc": "§10",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "d34bd277163a",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1244"
+  },
+  {
+   "kind": "prediction",
+   "name": "Test F4: Q->0 Kerr reduction target",
+   "statement": "Test F4:\nQ -> 0 Kerr reduction.\n\nTarget:\nrecovers the n = 2 metric or conformal class strongly enough to preserve\nthe exact pole coefficients.",
+   "tag_from_source": "Target",
+   "reuse_shelf": false,
+   "loc": "§10",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "3acb1fbaf2a7",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0855"
+  },
+  {
+   "kind": "prediction",
+   "name": "Test F5: weight u sensitivity question",
+   "statement": "Test F5:\nIf F works, try weight u.\n\nQuestion:\nis u = 1 forced, or does every positive u work?\nIf every u works, find the canonical selector.",
+   "tag_from_source": "Question",
+   "reuse_shelf": false,
+   "loc": "§10",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "b8c5aed6955d",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1245"
+  },
+  {
+   "kind": "definition",
+   "name": "LEAD-7 brief: Candidate F primary designation",
+   "statement": "CANDIDATE F — elementary pair-channel inverse metric [PRIMARY NEXT]\n\nFor each output charge Ei, compute every elementary off-diagonal coupling channel\nin that output chart. Invert each elementary channel strength before assembling.\n\nThis is the direct n = 3 generalization of the paper's inverse-channel metric.\nIt preserves the role-boundary valuation law and reduces exactly to the n = 2\nmetric. Its risk is spurious interior poles from elementary channel zeros.",
+   "tag_from_source": "PRIMARY NEXT",
+   "reuse_shelf": false,
+   "loc": "§11 Recommended LEAD-7 brief update",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "e1795c0776e9",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0399"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Candidate B reclassification data",
+   "statement": "CANDIDATE B — carrier-pullback information metric [REFUTED for paper lift]\n\nFails n = 2 pole-order retrodiction:\nextremal order ~8, Schwarzschild no pole.\n\nUseful as a separate sensitivity geometry, not as the DBP complementarity metric.",
+   "tag_from_source": "REFUTED for paper lift",
+   "reuse_shelf": false,
+   "loc": "§11",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "4aed0bec2a51",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0030"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Candidate C reclassification data",
+   "statement": "CANDIDATE C — three-channel pullback [BENCH]\n\nComplementary but wrong extremal order.\nMay be a distinct geometry, not the paper metric.",
+   "tag_from_source": "BENCH",
+   "reuse_shelf": false,
+   "loc": "§11",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "cfab38660cc8",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0031"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Candidate D(t) reclassification data",
+   "statement": "CANDIDATE D(t) — output-channel norm inverse [REFUTED for full n = 3 complementarity]\n\nPasses n = 2 reduction and extremal n = 3 divergence.\nFails reflection-fixed faces Ω = 0 and Φ_e = 0 for all tested t.\n\nUseful as evidence that norm-before-inversion aggregation is zero-blind.",
+   "tag_from_source": "REFUTED for full n = 3 complementarity",
+   "reuse_shelf": false,
+   "loc": "§11",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "00e7eceff92e",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0032"
+  },
+  {
+   "kind": "prediction",
+   "name": "Bottom-line zero-sensitivity criterion",
+   "statement": "A valid n = 3 DBP complementarity metric must be zero-sensitive at the\nelementary pair-channel level.\n\nAggregating channels by a positive norm before inversion is too coarse.",
+   "tag_from_source": "theorem-shaped criterion",
+   "reuse_shelf": true,
+   "loc": "§12 Bottom line",
+   "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "claim_key": "029f06beab15",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0026"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:n2metric (n=2 DBP channel metric)",
+   "statement": "h=\\sum_i \\kappa_{c,i}\\,\\dd E^i\\otimes \\dd E^i,\\qquad g^{\\mathrm{DBP}}=-h^{-1}, where $\\kappa_{c,i}=-\\Lambda_i^2/q_i^2$ is the (single) coupling channel of chart $i$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:intro, eq:n2metric",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "72feeb4d0ad3",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0179"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:U (Kerr-Newman fundamental relation)",
+   "statement": "U(S,J,Q)=\\frac{S}{4\\pi}+\\frac{\\pi J^2}{S}+\\frac{Q^2}{2}+\\frac{\\pi Q^4}{4S}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:setup, eq:U",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "ac7e06587fc4",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0982"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:U1 (first derivatives of U and conjugate potentials)",
+   "statement": "U_S=\\frac{S^2-\\pi^2(4J^2+Q^4)}{4\\pi S^2},\\qquad U_J=\\frac{2\\pi J}{S},\\qquad U_Q=\\frac{Q(S+\\pi Q^2)}{S}. The conjugate potentials are $T=\\partial M/\\partial S=U_S/2M$, $\\Omega=U_J/2M$, $\\Phi_e=U_Q/2M$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:setup, eq:U1",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "9f2b92520932",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0983"
+  },
+  {
+   "kind": "definition",
+   "name": "def:wedge (Outer physical wedge)",
+   "statement": "\\Wp=\\{S,J,Q>0,\\ U_S>0\\}=\\{S,J,Q>0,\\ S^2>\\pi^2(4J^2+Q^4)\\}. Equivalently $\\Wp$ is the outer--horizon branch $S=\\Sp:=\\pi\\big(2M^2-Q^2+2\\sqrt{\\mathrm{disc}}\\,\\big)$, $\\mathrm{disc}:=M^4-M^2Q^2-J^2>0$, on which $T>0$; the inner branch is $S=\\Sm:=\\pi(2M^2-Q^2-2\\sqrt{\\mathrm{disc}}\\,)$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:setup, def:wedge",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "57f6807dcbfd",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0939"
+  },
+  {
+   "kind": "example",
+   "name": "rem:domain (Why Wp and not {disc>0})",
+   "statement": "The region $\\{\\mathrm{disc}>0\\}$ also contains the inner branch $S=\\Sm$, on which $U_S<0$; there some of the positivity below fails. For instance at $(S,J,Q)=(\\pi\\sqrt3/2,\\ \\tfrac14,\\ 1)$ one has $\\mathrm{disc}=\\tfrac1{48}>0$ but $U_S=-\\tfrac1{6\\pi}<0$, and a coupling numerator vanishes. All theorems are stated on $\\Wp$.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:setup, rem:domain",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "ed2a3ec4ae23",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1198"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:divisors (role divisors on Wp)",
+   "statement": "T=0\\iff U_S=0,\\qquad \\Omega=0\\iff J=0,\\qquad \\Phi_e=0\\iff Q=0.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:setup, eq:divisors",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "c58861cca314",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1469"
+  },
+  {
+   "kind": "definition",
+   "name": "def:davies (Davies surface)",
+   "statement": "The Davies surface referred to below is the fixed--$(J,Q)$ heat--capacity divergence locus, $\\partial_S T\\big|_{J,Q}=0\\quad\\Longleftrightarrow\\quad 2U\\,U_{SS}-U_S^2=0$, which lies in the interior of $\\Wp$ for the relevant parameter range. It serves here as an interior comparison locus---the transition where the $n=2$ information/GTD curvatures diverge---not as a role divisor.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:setup, def:davies",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "2d304bc52e2a",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0938"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:qi (chart norm and role-coupling numerators)",
+   "statement": "q_i=1+|\\nabla f_i|^2=1+\\frac{4U+U_a^2+U_b^2}{U_i^2}=\\frac{U_i^2+4U+U_a^2+U_b^2}{U_i^2},\\qquad D_{i,a}=U_{ii}U_a-U_iU_{ia}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:selection, eq:qi",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "50ce35fc31c9",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0180"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:couplings (mass-role coupling)",
+   "statement": "\\Lambda_{i,\\{M,a\\}}=\\frac{2M\\,D_{i,a}}{U_i^3},\\qquad\\text{so}\\qquad \\Lambda_{i,\\{M,a\\}}^2=\\frac{4U\\,D_{i,a}^2}{U_i^6}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:selection, eq:couplings",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "fb4e0910b604",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0177"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:rr (role-role coupling)",
+   "statement": "\\Lambda_{i,\\{a,b\\}}=\\frac{\\partial^2 f_i}{\\partial E_a\\partial E_b} =-\\frac{D_{i,\\{a,b\\}}}{U_i^3},\\qquad D_{i,\\{a,b\\}}=U_i^2U_{ab}-U_i\\big(U_aU_{ib}+U_bU_{ia}\\big)+U_aU_bU_{ii}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:selection, eq:rr",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "bdb919a2604b",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0181"
+  },
+  {
+   "kind": "construction",
+   "name": "eq:family (the weighted family g_F(u))",
+   "statement": "g_F(u)_{ii}=q_i^2\\Big(\\tfrac1{\\Lambda_{i,\\{M,j\\}}^2}+\\tfrac1{\\Lambda_{i,\\{M,k\\}}^2} +\\tfrac{u}{\\Lambda_{i,\\{j,k\\}}^2}\\Big). Both assembly rules reduce to \\eqref{eq:n2metric} at $n=2$ (a single mass--role pair, no role--role pair), so all satisfy the $n=2$ reduction constraint.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:selection, eq:family",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "ead43ed7010f",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0980"
+  },
+  {
+   "kind": "theorem",
+   "name": "thm:selection (Selection of u=0)",
+   "statement": "Sum--then--invert fails the complementarity law: its scalar curvature is finite on the reflection--fixed faces $\\Omega=0$ and $\\Phi_e=0$ for every role--role weight. Invert--then--sum with $u>0$ reproduces the boundary divergences with the correct orders $3/4/4$ but develops a spurious interior curvature pole on the locus $\\Lambda_{Q,\\{S,J\\}}=0$, which lies in the interior of $\\Wp$ and is distinct from the Davies surface. The choice $u=0$ removes the interior pole while retaining all boundary divergences, and is the unique member of \\eqref{eq:family} that is both positive definite and interior--regular on $\\Wp$: any $u>0$ develops a pole at the role--role zero, any $u<0$ loses positive definiteness there.",
+   "tag_from_source": "Certificate-assisted proof",
+   "reuse_shelf": false,
+   "loc": "sec:selection, thm:selection",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "4d3124ddad51",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0652"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:Gi (diagonal entries G_i of g_F)",
+   "statement": "G_i:=g_F{}_{ii}=q_i^2\\Big(\\Lambda_{i,\\{M,j\\}}^{-2}+\\Lambda_{i,\\{M,k\\}}^{-2}\\Big) =\\frac{(U_i^2+4U+U_a^2+U_b^2)^2\\,U_i^2}{4U}\\Big(\\frac1{D_{i,a}^2}+\\frac1{D_{i,b}^2}\\Big), the second equality being the radical--free form obtained from \\eqref{eq:qi}--\\eqref{eq:couplings} (the $M=\\sqrt U$ cancels).",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:selection, eq:Gi",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "0f2e28d161ef",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0981"
+  },
+  {
+   "kind": "theorem",
+   "name": "thm:rational (Rationality)",
+   "statement": "On $\\Wp$ the metric entries $G_S,G_J,G_Q$ of \\eqref{eq:Gi}, and hence the scalar curvature $R[g_F]$, are rational functions of $(S,J,Q,\\pi)$.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:clean, thm:rational",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "b91b96bf78eb",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1258"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:Dfactors (six mass-role numerator factorizations)",
+   "statement": "D_{S,J}=\\tfrac{J(4\\pi^2J^2+\\pi^2Q^4+S^2)}{2S^4},\\quad D_{S,Q}=\\tfrac{Q(4\\pi^2J^2Q^2+8\\pi J^2S+\\pi^2Q^6+2\\pi Q^4S+Q^2S^2)}{4S^4}, D_{J,S}=\\tfrac{4\\pi^2J^2-\\pi^2Q^4+S^2}{2S^3},\\quad D_{J,Q}=\\tfrac{2\\pi Q(S+\\pi Q^2)}{S^2}, D_{Q,J}=\\tfrac{2\\pi J(S+3\\pi Q^2)}{S^2},\\quad D_{Q,S}=\\tfrac{(S+\\pi Q^2)^3-4\\pi^2J^2(S+3\\pi Q^2)}{4\\pi S^3}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:clean, eq:Dfactors",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "041a6f7b7ef3",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0178"
+  },
+  {
+   "kind": "proposition",
+   "name": "prop:massfactor (Mass-role zeros occur only at role divisors)",
+   "statement": "On $\\Wp$ every mass--role coupling is finite and nonzero. In the closure $\\overline\\Wp$ the zero locus of each mass--role coupling, and the polar locus of each, is contained in $\\{J=0\\}\\cup\\{Q=0\\}\\cup\\{U_S=0\\}$.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:clean, prop:massfactor",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "47510b1d0f0d",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1521"
+  },
+  {
+   "kind": "proposition",
+   "name": "prop:chargezero (Role-role interior zero)",
+   "statement": "By \\eqref{eq:rr} with $U_{JQ}=0$, the $Q$--chart role--role coupling is $\\Lambda_{Q,\\{S,J\\}}=-D_{Q,\\{S,J\\}}/U_Q^3$ with $D_{Q,\\{S,J\\}}=-\\frac{J\\big(12\\pi^3J^2Q^2+4\\pi^2J^2S+3\\pi^3Q^6+5\\pi^2Q^4S+\\pi Q^2S^2-S^3\\big)}{2S^4}$. The bracket has indefinite sign (through the $-S^3$ term), so $\\Lambda_{Q,\\{S,J\\}}$ vanishes on an interior curve of $\\Wp$. On the $M=2$ slice this occurs at $J\\approx0.826$, $Q\\approx1.699$ (with $S=\\Sp\\approx28.266$, so $\\mathrm{disc}/M^4\\approx0.236$); on the same $M,J$ slice the Davies point occurs at $Q\\approx1.656$. The two loci are distinct: the role--role zero is a channel--isotropy stratum, not a role boundary.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:clean, prop:chargezero",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "1117d8ae6901",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0528"
+  },
+  {
+   "kind": "theorem",
+   "name": "thm:clean (Interior regularity)",
+   "statement": "$R[g_F]$ is finite and analytic on the interior of $\\Wp$; its only singular support in $\\overline\\Wp$ is $U_S\\,J\\,Q=0$, the three role divisors.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:clean, thm:clean",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "0d197dae8236",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1566"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:COmega (reflection coefficient C_Omega)",
+   "statement": "B_J=\\frac{D_{\\Omega,1}D_{\\Omega,2}^2}{256\\,Q^2S^5\\pi^3(S-\\pi Q^2)^2},\\quad D_{\\Omega,1}=(S-\\pi Q^2)^2+16\\pi^2Q^2S^2,\\ \\ D_{\\Omega,2}=D_{\\Omega,1}+16\\pi S^3, so that $C_\\Omega=-14/B_J$, i.e. C_\\Omega(S,Q)=-\\frac{3584\\,Q^2S^5\\pi^3(S-\\pi Q^2)^2}{D_{\\Omega,1}D_{\\Omega,2}^2}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:law, eq:COmega",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "8e8b1b9f0336",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0977"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:CPhi (reflection coefficient C_Phi)",
+   "statement": "C_\\Phi(S,J)=-\\frac{14336\\,J^2S^5\\pi^5(S-2\\pi J)^2(S+2\\pi J)^2(4\\pi^2J^2+S^2)}{D_{\\Phi,1}D_{\\Phi,2}^2}, with $D_{\\Phi,1}=(S^2-4\\pi^2J^2)^2+64\\pi^4J^2S^2$ and $D_{\\Phi,2}=D_{\\Phi,1}+64\\pi^3J^2S^3+16\\pi S^5$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:law, eq:CPhi",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "113f44bc4a29",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0978"
+  },
+  {
+   "kind": "proposition",
+   "name": "unnamed proposition (positivity of D_Omega, D_Phi and sign of C_Omega, C_Phi)",
+   "statement": "$D_{\\Omega,1},D_{\\Omega,2}>0$ and $D_{\\Phi,1},D_{\\Phi,2}>0$ for $S,J,Q>0$. Hence $C_\\Omega<0$ on $\\Omega=0$ away from the corner $S=\\pi Q^2$, and $C_\\Phi<0$ on $\\Phi_e=0$ away from the corner $S=2\\pi J$; at those corners---the intersections $\\Omega=0\\cap T=0$ and $\\Phi_e=0\\cap T=0$---the coefficient vanishes to second order.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:law, unlabeled proposition following eq:CPhi",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "e5a59461b061",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1571"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:A2 (extremal collapsing coefficient)",
+   "statement": "A_2=\\left.\\frac{(4U+U_J^2+U_Q^2)^2}{4U}\\Big(\\frac1{U_J^2}+\\frac1{U_Q^2}\\Big)\\right|_{S=\\Sext}>0, the $U_S^2$ term of $q_S$ dropping since $U_S=0$ at extremality.",
+   "tag_from_source": "certified symbolically (lead7_test7)",
+   "reuse_shelf": true,
+   "loc": "sec:extremal, eq:A2",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "1a5cdeeb99aa",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0975"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:Cext (extremal coefficient R_ext)",
+   "statement": "\\Rext=\\frac1{A_2}\\Big(\\frac{P_1}{P_0}+\\frac{R_1}{R_0}\\Big) =\\frac1{A_2}\\left.\\partial_S\\log(G_JG_Q)\\right|_{S=\\Sext}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:extremal, eq:Cext",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "542c6d51036f",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0976"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:denext (extremal denominator factorization)",
+   "statement": "\\mathrm{den}\\ \\propto\\ Q^2\\pi\\,(3Q^2\\pi+S)\\,(Q^4\\pi+Q^2S-Q^2\\pi+S)\\, (Q^4\\pi^2+4Q^2S^2\\pi^2-2Q^2S\\pi+S^2) \\times(Q^4\\pi^2+Q^2S\\pi-Q^2\\pi^2+2S^2+S\\pi)^3 \\times(Q^{10}\\pi^3+Q^8S\\pi^2-9Q^6S^2\\pi^3+3Q^4S^3\\pi^2+5Q^2S^4\\pi+S^5).",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:extremal, eq:denext",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "595ee5b03af8",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0979"
+  },
+  {
+   "kind": "proposition",
+   "name": "prop:denpos (Extremal denominator positivity)",
+   "statement": "Every factor of \\eqref{eq:denext} is positive on the open edge $S>\\pi Q^2$. In particular, with $t=S/(\\pi Q^2)>1$ the last factor equals $Q^{10}\\pi^3\\big[1+t+\\pi^2t^2\\,h(t)\\big]$ with $h(t)=t^3+5t^2+3t-9$; since $h(1)=0$ and $h'(t)=3t^2+10t+3>0$, one has $h(t)>0$ for $t>1$, so the bracket is a sum of positive terms.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:extremal, prop:denpos",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "ec76a90a72e7",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1178"
+  },
+  {
+   "kind": "worked-result",
+   "name": "rem:interlock (Interlock)",
+   "statement": "The degree--ten factor of \\eqref{eq:denext} is exactly the numerator factor carried by $R_0=G_Q|_{\\Sext}$ (certificate \\texttt{lead7\\_test7}): the same object whose positivity Prop.~\\ref{prop:denpos} settles via $h$ controls both the extremal denominator and the transverse metric value $P_0,R_0>0$ that Lemma~\\ref{lem:generic} needs. The order--$3$ conclusion is thus entirely symbolic: Lemma~\\ref{lem:generic} (the $\\delta^{-3}$ normal form) together with $A_2>0$ \\eqref{eq:A2} and $\\Rext<0$ (Prop.~\\ref{prop:W}) give exact order $3$ at every open point, with no fitted exponent.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:extremal, rem:interlock",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "6855c24a6dcf",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0761"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:Wsign (transverse monotonicity function W)",
+   "statement": "W(S,Q):=\\Big[\\partial_{\\tilde S}\\big(G_JG_Q\\big)(\\tilde S,J,Q)\\Big]_{\\tilde S=S,\\; J^2=(S^2-\\pi^2Q^4)/(4\\pi^2)},\\qquad S>\\pi Q^2 . Thus whether the order--$3$ extremal pole can cancel is exactly the question of whether the transverse metric product $G_JG_Q$ (the role--frame transverse density) has a critical point under outward entropy displacement from extremality.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:gate, eq:Wsign",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "46e018f80eb5",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0984"
+  },
+  {
+   "kind": "proposition",
+   "name": "prop:W (Transverse monotonicity)",
+   "statement": "On the open extremal edge, written as $Q>0$, $S>\\pi Q^2$ after eliminating $J$, one has $W(S,Q)<0$. Consequently $\\Rext<0$ there, and the extremal pole has exact order $3$ at every open point.",
+   "tag_from_source": "Certificate-assisted proof",
+   "reuse_shelf": false,
+   "loc": "sec:gate, prop:W",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "1f4c346a72b2",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1179"
+  },
+  {
+   "kind": "formula",
+   "name": "eq:cornermetric (corner metric limits on balanced diagonal a=1)",
+   "statement": "\\epsilon^6 G_S\\to \\frac{N_0^2\\,s^5}{\\pi\\,(s+8\\pi\\rho^2)^2} =\\frac{(16\\pi s+1)^2 s^5}{256\\pi^5(s+8\\pi\\rho^2)^2},\\quad G_J\\to \\frac{N_0^2\\pi\\rho^2}{s},\\quad G_Q\\to \\frac{N_0^2 s}{4\\pi\\rho^2}, so $G_S$ collapses as $\\epsilon^{6}$ while $G_J,G_Q$ are $\\epsilon$--independent and scale as $\\rho^{\\pm2}$ (their product $G_JG_Q\\to N_0^4/4$ is $\\rho$--independent).",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:corner, eq:cornermetric",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "338c48aeff2c",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1468"
+  },
+  {
+   "kind": "proposition",
+   "name": "prop:corner (Corner order and Newton wedge)",
+   "statement": "Along $Q=\\epsilon$, $J=\\rho\\epsilon^{a}$ the scalar curvature diverges as $R\\sim\\epsilon^{-m(a)}$ with m(a)=\\max\\bigl(4a-2,\\ 4-2a\\bigr), a Newton polygon with vertex $(a,m)=(1,2)$ and edges $m=4-2a$ ($0\\le a\\le1$, the $\\Phi_e$ side, $m(0)=4$) and $m=4a-2$ ($a\\ge1$, the $\\Omega$ side). The minimum over all directions is $m=2$, attained only on the balanced diagonal: $\\epsilon^2R\\to\\Rc(s,\\rho)<0$, finite. The double--reflection corner is thus the mildest point of the boundary---the two order--$4$ collapses partially cancel to order $2$.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:corner, prop:corner",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "55c169006d1a",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1520"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Corner residues and mixed-channel excess",
+   "statement": "\\kappa_\\Omega(s)=\\lim_{Q\\to0}\\frac{C_\\Omega}{Q^2}=-\\frac{3584\\,\\pi^3 s}{(16\\pi s+1)^2},\\qquad \\kappa_\\Phi(s)=\\lim_{J\\to0}\\frac{C_\\Phi}{J^2}=-\\frac{14336\\,\\pi^5}{s(16\\pi s+1)^2}, with $\\rho^4\\Rc\\to\\kappa_\\Omega(s)$ as $\\rho\\to0$ and $\\Rc/\\rho^2\\to\\kappa_\\Phi(s)$ as $\\rho\\to\\infty$. But $\\Rc$ is \\emph{not} the two--face superposition: $\\Rc(s,\\rho)-\\kappa_\\Omega(s)\\rho^{-4}-\\kappa_\\Phi(s)\\rho^2$ is a nonzero mixed--channel term (numerically $\\Rc(1,1)=-1801.25$ against the superposition $-1711.56$, an excess $-89.70$), the curvature signature of the cross term in $G_S$'s denominator that neither single face resolves.",
+   "tag_from_source": "certificate lead7_test9 (exact-partial curvature; the kappa's are exact residues of the closed forms C_Omega, C_Phi)",
+   "reuse_shelf": true,
+   "loc": "sec:corner, corner residues paragraph",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "14a977c77be9",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1452"
+  },
+  {
+   "kind": "theorem",
+   "name": "thm:law (n=3 complementarity law)",
+   "statement": "On the open wedge $\\Wp$, $R[g_F]$ is finite and analytic, including on the Davies surface. As one approaches the boundary role divisors in $\\overline{\\Wp}$, the scalar curvature has the leading behaviours R\\sim \\Rext\\,\\delta^{-3}\\ (T=0),\\qquad R\\sim C_\\Omega\\,J^{-4}\\ (\\Omega=0),\\qquad R\\sim C_\\Phi\\,Q^{-4}\\ (\\Phi_e=0), $\\Rext$ rational in $(S,Q,\\pi)$ with positive denominator and (Prop.~\\ref{prop:W}) $\\Rext<0$ on the open edge, and $C_\\Omega,C_\\Phi$ given by \\eqref{eq:COmega}--\\eqref{eq:CPhi}.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "sec:law, thm:law",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "19b19eccd447",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1567"
+  },
+  {
+   "kind": "construction",
+   "name": "Table of local singular types (divisor / local type / pole order / leading coefficient)",
+   "statement": "divisor & local type & pole order & leading coefficient\\\\ $T=0$ (extremal) & generic collapse & $3$ & $\\Rext=A_2^{-1}\\,\\partial_S\\log(G_JG_Q)|_{\\Sext}<0$\\\\ $\\Omega=0$ (spin) & parity--fixed reflection & $4$ & $C_\\Omega=-14/B_J$\\\\ $\\Phi_e=0$ (charge) & parity--fixed reflection & $4$ & $C_\\Phi=-14/B_Q$\\\\ $\\Omega=\\Phi_e=0$ (Schwarzschild) & double corner & wedge, $\\min 2$ & mixed stratum ($\\Rc$)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "sec:law, table of local types",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "e49930b55021",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1557"
+  },
+  {
+   "kind": "construction",
+   "name": "Output charts (appendix): outer branches S(M,J,Q), J(M,S,Q), Q(M,S,J)",
+   "statement": "S=\\pi\\Big(2M^2-Q^2+2\\sqrt{M^4-M^2Q^2-J^2}\\Big), J=\\sqrt{M^4-M^2Q^2-w^2},\\qquad w:=\\frac{S}{2\\pi}-M^2+\\frac{Q^2}{2}, Q=\\sqrt{-\\frac{S}{\\pi}+\\frac{2}{\\pi}\\sqrt{\\pi S M^2-\\pi^2J^2}}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "app:charts",
+   "source": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+   "claim_key": "e97257299b41",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1147"
+  },
+  {
+   "kind": "definition",
+   "name": "n=2 DBP channel-inverse metric",
+   "statement": "g_DBP = -h^(-1)\nh = Σ_i κ_{c,i} dE_i ⊗ dE_i",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "'Highest-value live directions' §1, lines 265-268",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "2ea294785bb9",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0428"
+  },
+  {
+   "kind": "proposition",
+   "name": "Metric positivity and singularity report (n=2)",
+   "statement": "this metric is positive-definite on the Kerr wedge, singular on the role boundaries, and that its curvature detects boundaries where conventional GTD-II is blind",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "'Highest-value live directions' §1, line 270 (footnote GTD-metric)",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "b137c55bc10e",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0414"
+  },
+  {
+   "kind": "proposition",
+   "name": "GTD-DBP complementarity law (n=2)",
+   "statement": "The complementarity law is already verified across Kerr, Reissner-Nordström, and van der Waals: GTD-II carries an order-2 pole on the instability/transition locus, while DBP carries order-3 poles on generic role boundaries and order-4 poles where a boundary is reflection-fixed.",
+   "tag_from_source": "verified",
+   "reuse_shelf": false,
+   "loc": "'Highest-value live directions' §1, line 272 (footnote GTD-complement)",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "3a068c126dfa",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0292"
+  },
+  {
+   "kind": "definition",
+   "name": "Canonicity criteria for candidate n=3 channel form h_3",
+   "statement": "1. reduce exactly to the n = 2 channel-inverse construction\n2. be S3-symmetric on the three charge roles\n3. factor through O or directional normal-curvature objects, not raw H\n4. have controlled sign / definiteness on the physical Kerr-Newman wedge\n5. degenerate or blow up on the physical role-boundary divisors:\n   T = 0, Ω = 0, Φ_e = 0\n6. be testable against the n = 3 Davies surface D3",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "'Highest-value live directions' §1, lines 288-298",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "31e616420dff",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0044"
+  },
+  {
+   "kind": "corollary",
+   "name": "Candidate B (carrier-pullback primary) refuted",
+   "statement": "the carrier-pullback primary below was REFUTED (Candidate B: wrong pole orders)",
+   "tag_from_source": "REFUTED",
+   "reuse_shelf": false,
+   "loc": "LEAD-7, lines 127-128",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "6761233f62ed",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0029"
+  },
+  {
+   "kind": "corollary",
+   "name": "Candidate D (sum-then-invert) refuted",
+   "statement": "as was sum-then-invert (Candidate D: misses the reflection faces)",
+   "tag_from_source": "REFUTED",
+   "reuse_shelf": false,
+   "loc": "LEAD-7, line 128",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "c31d364f711d",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0901"
+  },
+  {
+   "kind": "theorem",
+   "name": "Uniqueness of u=0 for the n=3 DBP metric",
+   "statement": "u=0 is uniquely selected.",
+   "tag_from_source": "RESOLVED (central question)",
+   "reuse_shelf": true,
+   "loc": "LEAD-7, line 129",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "69b2bec5d7f2",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0668"
+  },
+  {
+   "kind": "theorem",
+   "name": "Test 4 theorem — analyticity/positive-definiteness on W+",
+   "statement": "On the outer physical wedge `W₊={S,J,Q>0,U_S>0}` the metric is analytic positive-definite with finite curvature interior (Test 4 theorem)",
+   "tag_from_source": "Test 4 theorem",
+   "reuse_shelf": true,
+   "loc": "LEAD-7, lines 129-131",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "32c39b6e3ae8",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1241"
+  },
+  {
+   "kind": "corollary",
+   "name": "Order-4 pole on reflection-fixed loci Ω=0, Φ_e=0",
+   "statement": "its scalar curvature obeys the full complementarity law: order-3 pole on extremal `T=0` (generic), order-4 on `Ω=0` and `Φ_e=0` (reflection-fixed).",
+   "tag_from_source": "full complementarity law",
+   "reuse_shelf": true,
+   "loc": "LEAD-7, lines 131-132",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "e9c206f18c34",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1144"
+  },
+  {
+   "kind": "formula",
+   "name": "Universal −14/B identity and C_ext closed form",
+   "statement": "All three leading coefficients are in exact closed form (`C_Ω`, `C_Φ` via the universal −14/B identity; `C_ext` rational in `(S,Q,π)`)",
+   "tag_from_source": "exact closed form",
+   "reuse_shelf": true,
+   "loc": "LEAD-7, lines 132-134",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "f3f670ca92b1",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1272"
+  },
+  {
+   "kind": "corollary",
+   "name": "Extremal N_ext gate closed (C_ext<0 sign result)",
+   "statement": "the extremal `N_ext` gate is **CLOSED** — `C_ext<0` at every open point of `T=0` (`verification/lead7_test8_extremal_gate_graphnorm.py`, full-edge coefficient-positivity certificate, byte-stable ×2).",
+   "tag_from_source": "CLOSED, byte-stable ×2",
+   "reuse_shelf": true,
+   "loc": "LEAD-7, lines 134-136",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "4f1e195989d6",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0756"
+  },
+  {
+   "kind": "lemma",
+   "name": "Generic δ⁻³ Laurent lemma with A₂>0",
+   "statement": "extremal order-3 via the generic δ⁻³ Laurent lemma + A₂>0 (A₂ = δ²-coeff of G_S identically) + C_ext<0",
+   "tag_from_source": "fully symbolic (no fitted exponents)",
+   "reuse_shelf": true,
+   "loc": "LEAD-7, lines 137-139",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "3738b45aff53",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1042"
+  },
+  {
+   "kind": "worked-result",
+   "name": "RC-5 structure tier certified facts (n=2 GTD/DBP)",
+   "statement": "RC-5 structure tier DONE (`verification/recert_gtd_dbp_n2.py` `d047d21b`, 11/11 ×2: Christodoulou, Davies, jet+channels at fixture (8,6), radical cancellation, `g^DBP` pos-def, boundary=chart-singularity).",
+   "tag_from_source": "DONE, 11/11 ×2",
+   "reuse_shelf": true,
+   "loc": "LEAD-7 [Historical], lines 144-146",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "c221cf321453",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0553"
+  },
+  {
+   "kind": "definition",
+   "name": "Six canonicity constraints for h_3",
+   "statement": "Canonicity constraints (all six bind): (1) exact reduction to the n=2 construction; (2) S3-symmetry on the three roles; (3) factors through the carrier O, never raw H; (4) controlled sign/definiteness on the physical Kerr-Newman wedge; (5) degenerates or blows up exactly on the role-boundary divisors T=0, Ω=0, Φ_e=0; (6) testable against the Kerr-Newman Davies surface D3.",
+   "tag_from_source": "canonicity constraints",
+   "reuse_shelf": true,
+   "loc": "LEAD-7 [Historical], lines 160-164",
+   "compressed": true,
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "f785970a9928",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0613"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Numerical complementarity confirmation for carrier-pullback candidate on Kerr",
+   "statement": "Complementarity CONFIRMED numerically on Kerr (diverges on extremal & Schwarzschild, finite on Davies; `reports/LEAD7_pullback_probe.md`).",
+   "tag_from_source": "CONFIRMED numerically",
+   "reuse_shelf": false,
+   "loc": "LEAD-7 [Historical], lines 150-152",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "c715d9796751",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0454"
+  },
+  {
+   "kind": "worked-result",
+   "name": "RC-5 scoping — no tower obstruction, exact-ℚ fixture",
+   "statement": "no tower obstruction — π absorbs by frame rescale, the radical closes (fixture demonstrated exact-ℚ end-to-end through K[g^DBP] at (σ,J)=(8,6)); frame subtlety recorded (structure tier in ℚ vs retrodiction tier in ℚ(π))",
+   "tag_from_source": "PRICED",
+   "reuse_shelf": true,
+   "loc": "LEAD-7 [Historical], lines 170-174",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "b7644fa3284d",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0552"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Deficit audit rows (coupled-system spectra; thermodynamic-geometry summaries)",
+   "statement": "Deficit audit rows (coupled-system spectra; thermodynamic-geometry summaries) | pattern CERTIFIED once (shape moment); rows OPEN | 2 | Each row matures the category-making meta-layer; the GTD row is the physics-novelty channel. **Priority #3.** | audit layer, discovery loop",
+   "tag_from_source": "pattern CERTIFIED once (shape moment); rows OPEN",
+   "reuse_shelf": false,
+   "loc": "Tier 2 table, line 36",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "f123379baf9c",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-0940"
+  },
+  {
+   "kind": "notation",
+   "name": "Omega",
+   "statement": "Thermodynamic differential/covariant data",
+   "tag_from_source": "LEAD",
+   "reuse_shelf": true,
+   "loc": "§3.3 table",
+   "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "claim_key": "7d277dcc6792",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1140"
+  },
+  {
+   "kind": "definition",
+   "name": "REM-003",
+   "statement": "Thermodynamic meaning of invariants and anti-invariants",
+   "tag_from_source": "EVIDENCE",
+   "reuse_shelf": false,
+   "loc": "§4 Repeated remainder table",
+   "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "claim_key": "da110701e6ee",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1197"
+  },
+  {
+   "kind": "definition",
+   "name": "NS-005 Covariants",
+   "statement": "Odd and mixed branch-oriented thermodynamic quantities",
+   "tag_from_source": "EVIDENCE",
+   "reuse_shelf": true,
+   "loc": "§5 Native structure register",
+   "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "claim_key": "86c36f571324",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1132"
+  },
+  {
+   "kind": "theorem",
+   "name": "THM-002",
+   "statement": "Sheet-oriented thermodynamic data transforms as covariants under the deck action",
+   "tag_from_source": "PROVED in both founding realizations [v0.2]: `tau(Shat_±)=Shat_∓`, `tau(T_+)=T_-` (mixed), `Theta=S*T` anti-invariant; native form LEAD",
+   "reuse_shelf": false,
+   "loc": "§7 Native theorem register",
+   "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "claim_key": "61417493af3b",
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "id": "U-1256"
+  }
+ ]
+}

@@ -1,0 +1,1530 @@
+{
+ "subject": "symmetric-group-carriers",
+ "title": "Symmetric-group representation theory of coupling carriers",
+ "scope": "The role-pair permutation-module carrier theorem, the shape module S^(n-2,2) and its faithfulness/dimension thresholds, the order-r Specht depth theorem, isotypic moments, the triangle decomposition and Johnson-scheme shadow law, and modular (characteristic-2) phenomena.",
+ "entries": [
+  {
+   "id": "E-0069",
+   "claim_key": "09ade3f3137f",
+   "subject": "symmetric-group-carriers",
+   "claim": "At n=3 the coupling channel Delta_c(nu) = nu^T (2I-J) nu is a signed isotypic moment: (2I-J) has eigenvalue +2 on the standard 2-dimensional S3-representation and -1 on the trivial one, so Delta_c = 2||pi_std nu||^2 - ||pi_triv nu||^2, exhibiting the n=3 transport law as the base case of the general-n isotypic-moment family (the scalar s(g) collapses to 1 at n=3).",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"
+   ],
+   "internal_terms": [
+    "signed isotypic moment"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/STAGE_BPRIME_REPORT.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0070",
+   "claim_key": "586065aa8c24",
+   "subject": "symmetric-group-carriers",
+   "claim": "Carrier theorem: for all n >= 3 the realizable coupling carrier Im(L) is isomorphic as an S_n-representation to the permutation module on 2-element role subsets, M^{(n-2,2)} = triv (+) std (+) S^{(n-2,2)}, via ker(L) = the defining-function gauge {v g^T + g v^T} and Im(L) ~ Sym^2(R^n)/gauge ~ Sym^2(std), with the character matching the role-pair character C(fix,2) + #2-cycles (load-bearing steps machine-verified for n = 4..9).",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py"
+   ],
+   "internal_terms": [
+    "coupling carrier Im(L)",
+    "role-pair module"
+   ],
+   "nomenclature_ids": [
+    "N-101"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+    "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0071",
+   "claim_key": "c86a67b6ac64",
+   "subject": "symmetric-group-carriers",
+   "claim": "For n >= 5 the space of S_n-invariant quadratic forms on the pair module M^{(n-2,2)} has dimension exactly 3, with basis the isotypic moments {m2_triv, m2_std, m2_shape}: multiplicity-freeness plus Schur's lemma gives the count, Frobenius-Schur indicator +1 forces symmetry, and trace-orthogonality of the isotypic projectors gives independence.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/PROOF_CL_F1.md"
+   ],
+   "internal_terms": [
+    "CL-F1 quadratic basis"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/PROOF_CL_F1.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/BRIEF_v1_DRAFT.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/CLAIM_LEDGER.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0072",
+   "claim_key": "4fccb494de11",
+   "subject": "symmetric-group-carriers",
+   "claim": "Loss-shape theorem: the part of the coupling carrier discarded by any per-role magnitude summary is exactly the Specht module S^{(n-2,2)} of dimension n(n-3)/2 -- absent at n=3, an exceptional doublet factoring through S_4/V_4 at n=4, faithful for n >= 5 -- with faithfulness margin exactly 0 at n=4 (kernel V_4) and 2(n-3) with trivial kernel for n >= 5.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py"
+   ],
+   "internal_terms": [
+    "loss shape",
+    "faithfulness margin"
+   ],
+   "nomenclature_ids": [
+    "N-045"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+    "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0073",
+   "claim_key": "a3f0473e28dd",
+   "subject": "symmetric-group-carriers",
+   "claim": "Modular collision: in the mod-2 Grothendieck group of S_n, [S^{(n-2,1,1)}] = [S^{(n-2,2)}] + [triv] for n = 4..7 (computed via James decomposition-number machinery), so the characteristic-2 coincidence of the symmetric and alternating shape modules is generic, with the n=4 V_4 phenomenon its special case rather than its cause.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "internal_terms": [
+    "modular collision",
+    "decomposition numbers"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0074",
+   "claim_key": "880e85f773f5",
+   "subject": "symmetric-group-carriers",
+   "claim": "Order-r depth theorem: for all r >= 2 and n >= 2r, the order-r pure-coupling channel kappa_{r;r,0} (the r x r coupling minor of the graph Hessian) realizes the two-row Specht module S^{(n-r,r)}, proved via a Kostka-dominance target screen, an explicit chart-forget map, a deletion-map kernel identification, and closed-form pairing witnesses (star-potential for r != 4, rank-one/linear-form at r = 4 and at the n = 2r threshold), completing the order axis with no remaining gaps.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "internal_terms": [
+    "depth theorem",
+    "order-r realization"
+   ],
+   "nomenclature_ids": [
+    "N-033"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/pre-canon/LEADS.md",
+    "cella:archive/pre-canon/LEVER_AUDIT.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+    "cella:research/reports/REVIEW_Exact_Role_Channel_Geometry.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0075",
+   "claim_key": "fa25fc3adf21",
+   "subject": "symmetric-group-carriers",
+   "claim": "The graded counts of S_n-invariants on the pair module stabilize: a_d(n) (the dimension of degree-d invariants) equals the number of d-edge multigraph classes with support at most n and is constant for n >= 2d, with a_1=1, a_2=3, a_3=8 (exact Molien-series computations at n=6,7 confirm the stable values); consequently degree-2 invariants are insufficient to separate orbits on sigma-fibers and the invariant ladder must climb to degree 3.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/CLAIM_LEDGER.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WALL_VERDICT.md"
+   ],
+   "internal_terms": [
+    "a_d(n) stabilization",
+    "Molien series"
+   ],
+   "nomenclature_ids": [
+    "N-001"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/CLAIM_LEDGER.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/WALL_VERDICT.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0076",
+   "claim_key": "c2fd8a523642",
+   "subject": "symmetric-group-carriers",
+   "claim": "The image of the coupling carrier lies entirely in the symmetric half of std tensor std (annihilated by the antisymmetrizer, preserved by the symmetrizer), proved by two independent routes: character orthogonality of Im(L) against Wedge^2(std) and explicit projector annihilation of the q(x)q embedding, for n = 3..8.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stageA_sym_wedge_split.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py"
+   ],
+   "internal_terms": [
+    "symmetric half"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stageA_sym_wedge_split.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/mutation_check.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/harness.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0077",
+   "claim_key": "4d8d848b9f1b",
+   "subject": "symmetric-group-carriers",
+   "claim": "The local role-permutation S3 (acting on the three output charts of an n=3 relation) and the global within-block S3 (Galois/monodromy group of the directive cubic) are distinct, non-identified group actions: they act on incommensurable index sets with no canonical bijection, commute (joint action S3 x S3 rather than a diagonal), degenerate on coprime loci, and their invariants (A_c and the directive discriminant) are functionally independent with Jacobian rank 2; the shared 2-dimensional irrep is a representation-theoretic coincidence.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "internal_terms": [
+    "same-S3 question",
+    "role S3 vs monodromy S3"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-022"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0078",
+   "claim_key": "39e6275a3cec",
+   "subject": "symmetric-group-carriers",
+   "claim": "The n=4 exceptional structure is unified: the shape doublet S^{(2,2)} factors through the quotient S_4/V_4 ~ S_3 acting on the three 2+2 vertex partitions, and this V_4 coincides simultaneously with the second derived subgroup of S_4, the kernel of the S^{(n-2,2)} action at n=4, and the resolvent-cubic quotient kernel (Galois group of the resolvent cubic of x^4 - x - 1).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"
+   ],
+   "internal_terms": [
+    "V_4 accident",
+    "(2,2) shape doublet",
+    "resolvent S3"
+   ],
+   "nomenclature_ids": [
+    "N-098"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/stage0_regression.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0079",
+   "claim_key": "889fa49fb7e0",
+   "subject": "symmetric-group-carriers",
+   "claim": "Triangle decomposition and shadow law: the general-n coupling quadratic form has the exact closed form Delta_c^{(n)}(h) = q sum_e h_e^2 - |H_c g|^2 and decomposes in normalized coordinates as Q_nu = sum_{|S|=3} T_S (2I-J)_S over vertex triangles; its commutant (orbit-average) shadow equals s(g) [(n-2) I - A_1] with A_1 the Johnson scheme J(n,2) adjacency operator and s(g) = e_3(g^2)/(C(n,3) e_n(g^2)), proved for all n >= 3, while the stronger fixed-g isotypic span membership is refuted for n >= 4; the residual is exactly the fluctuation of the triangle weights about their mean.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_battery.py"
+   ],
+   "internal_terms": [
+    "triangle decomposition",
+    "shadow law",
+    "Johnson operator"
+   ],
+   "nomenclature_ids": [
+    "N-106"
+   ],
+   "connections": [
+    "B-021"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/shadow_law_verify.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/STAGE_BPRIME_REPORT.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_BPRIME.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_battery.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/bprime_verdicts.json",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/STAGE_B_REPORT.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/stageB_battery.py",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/prediction_verdicts.json",
+    "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+    "cella:archive/pre-canon/LEADS.md"
+   ],
+   "notes": null
+  }
+ ],
+ "further": [
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "Exact mod-p rank/nullspace and Smith-normal-form invariant-factor routines support integral-lattice analysis of the carrier matrices.",
+   "claim_key": "be6b3bcdc808",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/dbp_carrier.py"
+   ]
+  },
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "Irreducible S_n characters are computed exactly by an independently implemented Murnaghan-Nakayama beta-set recursion, self-tested for orthonormality and known values, and used as a referee against the character-table route.",
+   "claim_key": "a91a670dea0d",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"
+   ]
+  },
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "Sym^2(std_n) = triv + std + S^{(n-2,2)} and Wedge^2(std_n) = S^{(n-2,1,1)} verified by exact character decomposition for n = 3..8, with the exceptional isomorphism Wedge^2(std_4) = std tensor sign at n=4.",
+   "claim_key": "cec0c18f8e2d",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/dbp_involution_evals/rep_utils.py"
+   ]
+  },
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "The derived series of S_3 and S_4 terminate while S_5 stalls at the perfect A_5, computed directly on the groups' own commutators; the carrier-shape transition (absent / quotient / faithful) is a strictly finer invariant than solvability, detecting also the n=3-to-4 transition where solvability is blind.",
+   "claim_key": "fc75da52a85a",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+    "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md"
+   ],
+   "notes": "status provisional — see VF-005"
+  },
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "The pair-resolved carrier is rank-6 faithful at n=4 while any per-chart scalar summary carrier has rank 4 and is faithful nowhere (the faithfulness clinch preceding the general loss-shape law).",
+   "claim_key": "5aa66d26d4cd",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md"
+   ]
+  },
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "The quadratic isotypic moment m2_shape generically separates conjugation pairs with nonzero shape delta (120/120 with zero ties), and conjugation orbits are open in sigma-fibers at n=5 (local fiber completeness of degree <= 3 invariants, partial by scope); whether a pair tied on all three quadratic moments exists remains open, with an unexplained 352+352 split law and square-lead law in the associated resultant-degree data.",
+   "claim_key": "113d292a22fa",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/shape_witness/CLAIM_LEDGER.md"
+   ]
+  },
+  {
+   "subject": "symmetric-group-carriers",
+   "claim": "The v1 fixed-degree-2 ansatz for the general-n coupling object was definitionally impossible for n >= 4 (the determinant object has degree n-1 in the coupling entries) and was superseded by the e_2-based definition before any battery ran.",
+   "claim_key": "22082a756d28",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_DRAFT.md"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-021",
+   "context": "Whether the fixed-g coupling form lies exactly in the 3-dimensional isotypic span (a clean quadratic-layer bridge) or only its orbit average does.",
+   "taken": "The shadow (orbit-averaged) reading, proved exactly via the triangle decomposition and Johnson-scheme shadow law.",
+   "untaken": "The fixed-g exact span-membership claim, refuted at every n >= 4 fixture for both weight normalizations.",
+   "still_live": "no",
+   "would_yield": "Settled by the shadow law; the residual is fully characterized as weight fluctuation.",
+   "subjects": [
+    "symmetric-group-carriers"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md"
+   ]
+  },
+  {
+   "id": "B-022",
+   "context": "Whether the local role-permutation S3 and the global directive-cubic/monodromy S3 are canonically the same group.",
+   "taken": "Proved distinct: no canonical bijection of index sets, commuting joint action, functionally independent invariants.",
+   "untaken": "The working hypothesis that abstract isomorphism implied canonical identification.",
+   "still_live": "no",
+   "would_yield": "Settled in the negative.",
+   "subjects": [
+    "symmetric-group-carriers",
+    "monodromy-branched-covers"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "kind": "theorem",
+   "name": "Carrier theorem (role-pair module)",
+   "statement": "Im(L) ≅ M^(n−2,2)\n     = C[role-pairs]\n     = triv ⊕ std(n−1,1) ⊕ S^(n−2,2)",
+   "tag_from_source": "proven for all `n`, with load-bearing steps computer-verified for `n = 4..9`",
+   "reuse_shelf": true,
+   "loc": "§2 'The carrier theorem is done, not a direction', lines 99-107",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "ce88099e2583",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0047"
+  },
+  {
+   "kind": "theorem",
+   "name": "Pure-coupling depth theorem",
+   "statement": "For all r >= 2 and n >= 2r,\nκ_{r;r,0} realizes S^(n−r,r).",
+   "tag_from_source": "proven, complete, and with no gaps",
+   "reuse_shelf": true,
+   "loc": "§3 'The pure-coupling depth theorem is done', lines 126-131",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "c76fbff6bb73",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0537"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Exact n=4 two-state carrier witness",
+   "statement": "the standing exact witness at `n = 4`, where two different Hessians have identical magnitude vector `(C) = (6, 33, 33, 54)` but different carrier data, with isotypic norms recorded",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§4 'The two-state scalar-loss demonstration is no longer a theorem target', line 148",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "064fb3dda923",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0190"
+  },
+  {
+   "kind": "notation",
+   "name": "Mixed bidegree grid mapped edges",
+   "statement": "pure-coupling column: depth theorem, all r, n >= 2r\nr = 2 row: triangle / shadow law\nnormalization boundary: parity law",
+   "tag_from_source": "mapped",
+   "reuse_shelf": false,
+   "loc": "'Highest-value live directions' §3, lines 400-404",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "3d8555fc1553",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0418"
+  },
+  {
+   "kind": "theorem",
+   "name": "I.1 Central theorem — the carrier is the role-pair module",
+   "statement": "For all `n ≥ 3`, the realizable coupling carrier is\n```\nIm(L) ≅ M^(n−2,2) = ℂ[C(n,2) role-pairs] = triv ⊕ std(n−1,1) ⊕ S^(n−2,2)\n```\nProof: `ker L =` the defining-function gauge `G = {v⊗g + g⊗v}`, so `Im(L) ≅ Sym²(ℝⁿ)/G ≅ Sym²(std)`, character `C(fix,2)+#2cycles` = role-pair character. `[proven, all n]` (load-bearing steps computer-verified n=4..9). Source: CALC-14 · **[EVAL]** stage0.",
+   "tag_from_source": "[proven, all n] (load-bearing steps computer-verified n=4..9)",
+   "reuse_shelf": true,
+   "loc": "Part I, §I.1",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "4d1df358fb70",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0307"
+  },
+  {
+   "kind": "proposition",
+   "name": "I.2 The loss (what any magnitude summary discards) = the shape S^(n−2,2)",
+   "statement": "Per-role coupling magnitude `(C)` spans the marginal `triv ⊕ std`; the discarded part is exactly `S^(n−2,2)`, `dim = n(n−3)/2`:\n- n=3: `(n−2,2)` invalid → **no shape**; `A_c` is the whole story.\n- n=4: the exceptional **quotient** doublet `(2,2)`, factoring through `S₄/V₄ ≅ S₃` (the V₄ accident).\n- n≥5: **faithful**, faithfulness margin `= 2(n−3)` (linear growth), singular dip to 0 at n=4.\n`[proven for S^(n−2,2); loss identity computer-verified n=4..8]`. CALC-08/11/12/13 · **[EVAL]** stage0.",
+   "tag_from_source": "[proven for S^(n−2,2); loss identity computer-verified n=4..8]",
+   "reuse_shelf": true,
+   "loc": "Part I, §I.2",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "3ae7a5bbef43",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0308"
+  },
+  {
+   "kind": "proposition",
+   "name": "I.5 The resolvent S₃ is a role-QUOTIENT, not independent (the \"same-S₃\" answer)",
+   "statement": "The `(2,2)` shape doublet is the standard rep of the resolvent `S₃ = S₄/V₄`, `V₄` its kernel — **role-determined, NOT an independent third S₃**. The self-glue monodromy's within-block S₃ acts on root-sheets of the stage-2 trinomial, which carry no canonical bijection to the 3 roles ⟹ **the role S₃ and the monodromy S₃ are distinct**; verdict `no_canonical_comparison_map`. `[computer-verified / proven]`. CALC-10 · **[EVAL]** `stageE_monodromy_alt_probe.py` (this is the authoritative closure; see Part VII re CALC-36).",
+   "tag_from_source": "[computer-verified / proven]",
+   "reuse_shelf": false,
+   "loc": "Part I, §I.5",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "13dcf499218b",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0311"
+  },
+  {
+   "kind": "proposition",
+   "name": "I.7b char-2 carrier dimension and phantom restoration",
+   "statement": "Carrier is `C(n,2)`-dim in **every** characteristic; at char 2 the gauge rank drops n→n−1, restored by the phantom `g gᵀ`. `[computer-verified n=3..7; mechanism proven]`. CALC-16 · **[EVAL]** stageD.",
+   "tag_from_source": "[computer-verified n=3..7; mechanism proven]",
+   "reuse_shelf": false,
+   "loc": "Part I, §I.7",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "ab87772968ac",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0314"
+  },
+  {
+   "kind": "definition",
+   "name": "Part II unifying object — std⊗std with swap τ",
+   "statement": "The prime 2 governs **three distinct layers** (the thesis \"every fault line is one fact\" is FALSE; the correct statement is this stratification). Unifying object: `std⊗std` with swap `τ`; carrier = `+1` (symmetric) eigenspace, `∧² = −1`; prime 2 = where the split fails. CALC-22 · **[EVAL]** stageA/B/C/D.",
+   "tag_from_source": "(framing statement, no explicit tag)",
+   "reuse_shelf": true,
+   "loc": "Part II, intro",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "da26405db0a7",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0479"
+  },
+  {
+   "kind": "proposition",
+   "name": "Part II(a) Phantom ℤ/2 — lives in the gauge/kernel, washed out of the image",
+   "statement": "`Im(L)` is torsion-free/saturated; the `ℤ/2 = sat(gauge)/gauge`, generator `[g gᵀ]`, uniform in n. Visible in Campaign H's quotient model over F₂, absent from the numerator image. `[computer-verified n=4..8]`. CALC-19 (corrects CALC-18 Finding 2).",
+   "tag_from_source": "[computer-verified n=4..8]",
+   "reuse_shelf": false,
+   "loc": "Part II(a)",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "42a929fe4ed7",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0480"
+  },
+  {
+   "kind": "proposition",
+   "name": "Part II(b) The alternating companion ∧²(std) = S^(n−2,1,1) IS realized at degree 2",
+   "statement": "**(b) The alternating companion `∧²(std) = S^(n−2,1,1)` IS realized at degree 2**, locally, in the per-(chart,pair) channel curvature `κ_c` — full projection (rank = dim S^(n−2,1,1), n=4,5,6). The global/monodromy route is NOT required. `[computer-verified n=4,5,6]`. CALC-21.",
+   "tag_from_source": "[computer-verified n=4,5,6]",
+   "reuse_shelf": false,
+   "loc": "Part II(b)",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "225556c5f137",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0481"
+  },
+  {
+   "kind": "formula",
+   "name": "Part II(c) Magnitude and orientation collide mod 2, generically",
+   "statement": "(c) Magnitude and orientation collide mod 2, generically:\n```\n[S^(n−2,1,1)]  =  [S^(n−2,2)]  +  [D^(n)]      (orientation = shape + one trivial), n=4..7\n```\nV₄ is the n=4 special case, NOT the mechanism (collision is all-n). `[computer-verified n=4..7; all-n conjectured]`. CALC-22.",
+   "tag_from_source": "[computer-verified n=4..7; all-n conjectured]",
+   "reuse_shelf": true,
+   "loc": "Part II(c)",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "eda7ef904862",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0482"
+  },
+  {
+   "kind": "theorem",
+   "name": "Part IV — THE (r,n)-PLANE DEPTH THEOREM",
+   "statement": "**THEOREM.** For all `r ≥ 2` and all `n ≥ 2r`, the order-r pure-coupling channel `κ_{r;r,0}` (the r×r coupling minor) realizes the depth-r Specht module `S^(n−r,r)`. `[proven — complete, no gaps]`",
+   "tag_from_source": "[proven — complete, no gaps]",
+   "reuse_shelf": true,
+   "loc": "Part IV",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "42578fdf4c1c",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0492"
+  },
+  {
+   "kind": "proposition",
+   "name": "Part IV — Target screen (Kostka dominance)",
+   "statement": "**Target screen** `[proven]`: `S^(n−r,r) ⊆ M_flags^(r)` for all r, all n≥2r (Kostka dominance) — never blind by target. CALC-31.",
+   "tag_from_source": "[proven]",
+   "reuse_shelf": false,
+   "loc": "Part IV, sub-result 1",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "5b043eac58b5",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0491"
+  },
+  {
+   "kind": "proposition",
+   "name": "Part IV — Realizability at r=3",
+   "statement": "**Realizability** `[computer-verified, certified]`: r=3 fully realized n=6,7; pure-self control BLIND ⟹ coupling required. CALC-32.",
+   "tag_from_source": "[computer-verified, certified]",
+   "reuse_shelf": false,
+   "loc": "Part IV, sub-result 2",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "00ccca7ed5e7",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0490"
+  },
+  {
+   "kind": "proposition",
+   "name": "Part IV — All-r engine (minor collapse identity)",
+   "statement": "**All-r engine** `[proven]`: minor collapses `D_{k,T}|_{x_k=0} = (1−r)∏_{i∈T}x_i²`; top-Specht nonvanishing by monomial independence. CALC-33.",
+   "tag_from_source": "[proven]",
+   "reuse_shelf": true,
+   "loc": "Part IV, sub-result 3",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "3296f1528100",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0487"
+  },
+  {
+   "kind": "formula",
+   "name": "Part IV — Lift (interior n≥2r+1) closed-form pairing",
+   "statement": "**Lift (interior n≥2r+1)** `[proven]`: closed-form pairing `⟨Φ(D),w'⟩ = (−1)^r 2^{r−2}(r−1)(r−4)∏(c_{q_a}−c_{p_a})` for r≠4; explicit rank-one witness for r=4. CALC-34.",
+   "tag_from_source": "[proven]",
+   "reuse_shelf": true,
+   "loc": "Part IV, sub-result 4",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "79057a232f03",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0488"
+  },
+  {
+   "kind": "proposition",
+   "name": "Part IV — Threshold n=2r (star-at-marked-vertex closed form)",
+   "statement": "**Threshold n=2r** `[proven]`: star-at-marked-vertex closed form; cofactor `C_r` is a nonzero linear form for all r≥3 (no degenerate order). CALC-35.",
+   "tag_from_source": "[proven]",
+   "reuse_shelf": false,
+   "loc": "Part IV, sub-result 5",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "91ab98225b75",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0493"
+  },
+  {
+   "kind": "prediction",
+   "name": "Part IV — open beyond the theorem",
+   "statement": "Open beyond the theorem: mixed bidegrees `κ_{r;p,q}` (minimal p for depth r); other depth-r irreps (`S^(n−r,1^r)`, three-row); full-density surjectivity onto `M_flags^(r)`. (See Part VI.)",
+   "tag_from_source": "[open]",
+   "reuse_shelf": false,
+   "loc": "Part IV, closing",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "6556624bb13d",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0489"
+  },
+  {
+   "kind": "prediction",
+   "name": "Part VI — order-axis open items beyond the depth theorem",
+   "statement": "Order-axis, beyond the depth theorem: mixed bidegrees `κ_{r;p,q}` — minimal coupling degree `p` to reach depth r (CALC-26: p≥1 at depth 2; general threshold open); other depth-r irreps (alternating `S^(n−r,1^r)`, three-row `S^(n−r−1,r,1)`); full-density surjectivity of the order-r density onto `M_flags^(r)` (seen at r=3,n=6). `[open]`",
+   "tag_from_source": "[open]",
+   "reuse_shelf": false,
+   "loc": "Part VI, bullet 3",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "445e989d6c17",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0498"
+  },
+  {
+   "kind": "prediction",
+   "name": "Part VI — Modular (Part II) all-n conjecture",
+   "statement": "Modular (Part II) all-n: prove `[S^(n−2,1,1)] = [S^(n−2,2)] + [D^(n)]` for all n; identify the extra trivial `D^(n)` (= phantom?). `[open]`",
+   "tag_from_source": "[open]",
+   "reuse_shelf": false,
+   "loc": "Part VI, bullet 4",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "2a2321283882",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0497"
+  },
+  {
+   "kind": "prediction",
+   "name": "Part VI — char-2 / modular rep theory open questions",
+   "statement": "char-2 / modular rep theory: all-n RoleChSpec faithfulness in char 2 (CL-H10 analog); other primes; does `S^(n−2,2)` stay irreducible mod p. `[open]`",
+   "tag_from_source": "[open]",
+   "reuse_shelf": false,
+   "loc": "Part VI, bullet 5",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "bd61a7aaedb9",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0495"
+  },
+  {
+   "kind": "corollary",
+   "name": "Part VII — CALC-36 same-S₃ re-derivation superseded",
+   "statement": "CALC-36 (same-S₃, my re-derivation) — SUPERSEDED. The role S₃ ≠ monodromy S₃ result is CALC-10 / `stageE_monodromy_alt_probe.py` (Part I.5). CALC-36 re-derived it by a weaker Jacobian-rank check and adds nothing. Never lived in v7; do not bank. (See `_audit/CALC_LOG_DRIFT_LEDGER_2026-07-01.md` DRIFT-1.)",
+   "tag_from_source": "SUPERSEDED",
+   "reuse_shelf": false,
+   "loc": "Part VII, item 1",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "dda29624fd39",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0506"
+  },
+  {
+   "kind": "corollary",
+   "name": "Part VII — \"Order axis is shallow / stays in std\" refuted",
+   "statement": "\"Order axis is shallow / stays in std\" (CALC-15) — REFUTED by CALC-18/21: `∧²` is realized at degree 2; the depth tower is real (Part IV). CALC-15 measured only the per-chart std-norm (blind by construction).",
+   "tag_from_source": "REFUTED",
+   "reuse_shelf": false,
+   "loc": "Part VII, item 2",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "daab8a033952",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0503"
+  },
+  {
+   "kind": "corollary",
+   "name": "Part VII — \"Integral carrier has ℤ/2 torsion\" corrected",
+   "statement": "\"Integral carrier has ℤ/2 torsion\" (CALC-18 Finding 2) — CORRECTED by CALC-19: `Im(L)` is torsion-free; the phantom is gauge non-saturation (Part II.a).",
+   "tag_from_source": "CORRECTED",
+   "reuse_shelf": false,
+   "loc": "Part VII, item 3",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "7576f11d7a52",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0502"
+  },
+  {
+   "kind": "worked-result",
+   "name": "LEAD-1 normalization boundary / parity law (third mapped grid edge)",
+   "statement": "three edges of the grid are now mapped — the pure-coupling column (depth theorem...), the r = 2 row at general n (triangle/shadow law...), and the normalization boundary (parity law).",
+   "tag_from_source": "mapped",
+   "reuse_shelf": true,
+   "loc": "LEAD-1, lines 24-28",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "b97dd3883993",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0397"
+  },
+  {
+   "kind": "prediction",
+   "name": "LEAD-1 C1 — Pascal-type coefficient recurrence",
+   "statement": "(C1) Pascal-type coefficient recurrence across (p,q)",
+   "tag_from_source": "staked conjecture candidate",
+   "reuse_shelf": false,
+   "loc": "LEAD-1, lines 33-36",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "f8f41373cb80",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1092"
+  },
+  {
+   "kind": "prediction",
+   "name": "LEAD-1 C3 — Specht-depth threshold",
+   "statement": "(C3) Specht-depth threshold — which mixed bidegrees see which representation depth",
+   "tag_from_source": "staked conjecture candidate",
+   "reuse_shelf": false,
+   "loc": "LEAD-1, lines 36-37",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "93b0804d7a7d",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1811"
+  },
+  {
+   "kind": "prediction",
+   "name": "LEAD-1 C4 — forced vanishing",
+   "statement": "(C4) forced vanishing for low p below a depth threshold",
+   "tag_from_source": "staked conjecture candidate",
+   "reuse_shelf": false,
+   "loc": "LEAD-1, line 37-38",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "4ebd37a3cccc",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1093"
+  },
+  {
+   "kind": "construction",
+   "name": "Triangle decomposition of the general-n coupling channel",
+   "statement": "the triangle decomposition expresses the general-n coupling channel as a T_S-weighted sum over vertex-triangles — the combinatorial machinery this lead needs already exists and is certified adjacent (I.3b lineage; RC-1's edge-vector form).",
+   "tag_from_source": "certified adjacent",
+   "reuse_shelf": true,
+   "loc": "LEAD-3, lines 80-82",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "4f01f1f2f9e1",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0663"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Dimension threshold + shape moment",
+   "statement": "Dimension threshold + shape moment | PROVEN + certified witness | 1 | **yes — about competitors' whole method class** | yes | SWEEP OWED at claim boundary | L1, L3, audit | The own-category theorem. Feeds the deficit loop.",
+   "tag_from_source": "PROVEN + certified witness",
+   "reuse_shelf": false,
+   "loc": "Tier 1 table, line 25",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "b5db563fdc8e",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0953"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Fault semantics (numerator tower) + triangle localization",
+   "statement": "Fault semantics (numerator tower) + triangle localization | PROVEN (blindness, scale, support) / DEMONSTRATED (sensitivity, generic) | 0–1 | yes (exact self-fault blindness) | yes (scale outright) | ADJACENT (structured residuals — sweep owed) | L1, L3 | Replaces the refuted ratio law; localization is the new output class.",
+   "tag_from_source": "PROVEN (blindness, scale, support) / DEMONSTRATED (sensitivity, generic)",
+   "reuse_shelf": false,
+   "loc": "Tier 1 table, line 26",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "9ddc8ad57aa0",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1019"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Char-2 / phantom-gauge boundary",
+   "statement": "Char-2 / phantom-gauge boundary | PROVEN | Low direct; sharpens the carrier's field-of-definition story | Documentation-grade",
+   "tag_from_source": "PROVEN",
+   "reuse_shelf": false,
+   "loc": "Tier 3 table, line 48",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "2f3010d5531d",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0070"
+  },
+  {
+   "kind": "definition",
+   "name": "Coupling form Δ_c^(n)(h)",
+   "statement": "q = g·g, P = I − ggᵀ/q, M = H_c (symmetric, zero diagonal), pair module coordinates h = (h_e)_{e={i,j}} with M_ij = h_e. The coupling form (PREREG_v2 DF-B2, certified successor of Strong-Spec §4 Δ_c):\n```\nΔ_c^(n)(h) := −q · e_2(P M P) ,   e_2(A) = (tr(A)² − tr(A²))/2\n```",
+   "tag_from_source": "certified successor of Strong-Spec §4 Δ_c",
+   "reuse_shelf": true,
+   "loc": "Setup",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "b8664c4b0559",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0115"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Keystone numeric check for Lemma 1",
+   "statement": "(Keystone check: q=14, h=(1,0,0), Mg=(1,3,0): 14·1 − 10 = 4 = Δ_c. ✓)",
+   "tag_from_source": "✓ (verified)",
+   "reuse_shelf": false,
+   "loc": "Lemma 1, closing parenthetical",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "753fe7aec5dc",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1083"
+  },
+  {
+   "kind": "lemma",
+   "name": "Lemma 2 (Gram form / entry table)",
+   "statement": "Let u_e := g_j·δ_i + g_i·δ_j ∈ ℚⁿ for e = {i,j}. Then Mg = Σ_e h_e·u_e, so\n```\nΔ_c^(n)(h) = q·|h|² − |Σ_e h_e u_e|²  ,   Q_raw = q·I − Gram(u_e)\nQ_raw[e][e] = q − (g_i²+g_j²) = Σ_{k∉e} g_k²\nQ_raw[e][f] = −⟨u_e,u_f⟩ = −g_j·g_k   if e={i,j}, f={i,k} share vertex i\nQ_raw[e][f] = 0                        if e ∩ f = ∅\n```\nProof. (Mg)_i = Σ_{j≠i} h_{ij} g_j is linear in h with coefficient vectors u_e; the Gram entries are immediate. Disjoint pairs: u_e ⊥ u_f. ∎",
+   "tag_from_source": "proof given (not separately status-tagged)",
+   "reuse_shelf": true,
+   "loc": "Lemma 2",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "d5d554c73cd6",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1097"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Sanity check n=3 for Lemma 3",
+   "statement": "(Sanity n=3: one S, T_S = empty product = 1, Q_ν = 2I−J = I.3a. ✓)",
+   "tag_from_source": "✓ (verified)",
+   "reuse_shelf": false,
+   "loc": "Lemma 3, closing parenthetical",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "de5ddb4c331d",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1210"
+  },
+  {
+   "kind": "notation",
+   "name": "Triangle weight T_S",
+   "statement": "T_S := 1/∏_{m∉S} g_m² for each 3-subset S ⊆ [n]",
+   "tag_from_source": "n/a (definition)",
+   "reuse_shelf": true,
+   "loc": "Lemma 3, introductory clause",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "f8e6e11c2f6a",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1265"
+  },
+  {
+   "kind": "theorem",
+   "name": "THEOREM (shadow law + scalar, all n ≥ 3)",
+   "statement": "```\nshadow(Q_ν) = s(g)·[(n−2)·I − A₁] ,  s(g) = (Σ_{|S|=3} T_S)/C(n,3)\n            = e_3(g²)/(C(n,3)·e_n(g²))\n```\nProof. Linearity of shadow over Lemma 3, then Lemma 4; and Σ_S T_S = Σ_S ∏_{m∈S} g_m²/e_n(g²) = e_3(g²)/e_n(g²). ∎",
+   "tag_from_source": "PROVEN (derivation below) + CERTIFIED (machine verification)",
+   "reuse_shelf": true,
+   "loc": "THEOREM (shadow law + scalar, all n ≥ 3)",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "c3fba16bbb65",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1248"
+  },
+  {
+   "kind": "formula",
+   "name": "Spectrum of (n−2)I − A₁",
+   "statement": "Spectrum of (n−2)I − A₁ on (triv, std, shape) = (−(n−2), 2, n) — the direction certified at Stage B′; at n=3, s ≡ 1 and (n−2)I−A₁ = 2I−J: I.3a is the n=3 member. The Stage-B′ certificates are instances of this theorem.",
+   "tag_from_source": "certified at Stage B′",
+   "reuse_shelf": true,
+   "loc": "THEOREM (shadow law + scalar), remark following proof",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "77f66df3f1c4",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0763"
+  },
+  {
+   "kind": "corollary",
+   "name": "Corollary 2 (tt-block vanishing)",
+   "statement": "tt-block vanishing (measured 15/15 at B′): shadow removal zeroes all three orbit means, hence 1ᵀR1 = 0 and diag-mean 0 ⟹ P_triv R P_triv = 0 identically. PROVEN.",
+   "tag_from_source": "measured 15/15 at B′; PROVEN",
+   "reuse_shelf": true,
+   "loc": "Corollaries, item 2",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "09cec8f4a4f7",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0928"
+  },
+  {
+   "kind": "corollary",
+   "name": "Corollary 3 (n=4 block sparsity)",
+   "statement": "n=4 block sparsity (measured): at n=4 the weights T_S are indexed by 3-subsets ↔ their complement vertices, a 4-dim permutation module (triv⊕std); fluctuations live in std of the label space — a selection rule consistent with the measured vanishing of shape-shape and triv↔shape blocks at n=4. [STRUCTURAL — stated as mechanism, exact selection-rule lemma not written out; at n≥5 the 3-subset module gains shape and all non-tt blocks activate, as measured.]",
+   "tag_from_source": "measured; STRUCTURAL — stated as mechanism, exact selection-rule lemma not written out",
+   "reuse_shelf": false,
+   "loc": "Corollaries, item 3",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "cf3d0b923228",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0931"
+  },
+  {
+   "kind": "corollary",
+   "name": "Corollary 4 (CL-F5 in revised, stronger form)",
+   "statement": "CL-F5 in revised, stronger form: the general-n bridge identity is `Δ_c^(n)(ν) = Σ_S T_S·Δ_c^(3)[S](ν|_S)` — the coupling channel is a g-weighted sum of keystone triangle channels; its isotypic (invariant) content is exactly s(g)·[(n−2)I − A₁]. The originally staked fixed-g three-moment expansion is false (Stage B, K-B1) BECAUSE the fluctuation term is generically nonzero — now proven, not just measured.",
+   "tag_from_source": "now proven, not just measured",
+   "reuse_shelf": true,
+   "loc": "Corollaries, item 4",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "acbce8315951",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0106"
+  },
+  {
+   "kind": "construction",
+   "name": "Machine verification protocol (shadow_law_verify.py)",
+   "statement": "`shadow_law_verify.py`: (V1) SYMBOLIC n=4: Q_ν == Σ_S T_S(2I−J)_S with symbolic g (sympy, exact); (V2) exact-Fraction identity check at all 15 banked fixtures (n=4,5,6; Stage-B + B′ g's); (V3) shadow + scalar recomputed from the decomposition and matched against the B′ certified values; (V4) Lemma-1 closed form vs direct e_2 evaluation, symbolic n=4. Records ×2 byte-stable beside this file.",
+   "tag_from_source": "CERTIFIED ×2",
+   "reuse_shelf": false,
+   "loc": "Machine verification section",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "claim_key": "8099134ad22d",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1108"
+  },
+  {
+   "kind": "proposition",
+   "name": "n=4 ordered-pair carrier S4-representation decomposition",
+   "statement": "ordered-pairs permutation character χ = (12, 2, 0, 0, 0) over classes (e, (12), (12)(34), (123), (1234)).\n12-dim module = trivial ⊕ 2·standard ⊕ (standard⊗sign) ⊕ (2,2) — multiplicities (1, 0, 2, 1, 1) for (triv, sign, std, std⊗sgn, 2dim). Dim check = 12.\nanisotropy (non-trivial) dimension = 11.\nn=3 comparison: 3-component module = triv ⊕ std(2-dim of S₃), exactly one nontrivial irrep → A_c is the lone anisotropy invariant. The collapse to a single invariant is special to n=3.",
+   "tag_from_source": "[proven] (representation theory; character orthogonality, hand- and code-verified).",
+   "reuse_shelf": false,
+   "loc": "CALC-03",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "0b06455c6217",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0440"
+  },
+  {
+   "kind": "worked-result",
+   "name": "n=4 concrete carrier components and isotypic populations",
+   "statement": "12 carrier components (exact-ℚ), indexed (output, excluded):\n(0,1) -8836/12006225   (0,2) -361/592900     (0,3) -6241/12006225\n(1,0) -529/893025      (1,2) -361/893025     (1,3) -5041/14288400\n(2,0) -27889/67076100  (2,1) -5776/16769025  (2,3) -4489/16769025\n(3,0) -6241/19448100   (3,1) -5329/19448100  (3,2) -529/2160900\nIsotypic norms ‖P_V v‖²: trivial, standard, std⊗sgn, twodim all nonzero; sign zero. Parseval: isotypic norms sum to ‖v‖² ✓.",
+   "tag_from_source": "[computer-verified, one surface].",
+   "reuse_shelf": false,
+   "loc": "CALC-04",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "7fe7bf912174",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0435"
+  },
+  {
+   "kind": "definition",
+   "name": "(2,2) irrep factors through S4/V4 quotient",
+   "statement": "The (2,2) irrep factors through S₄/V₄ ≅ S₃: the lost shape coordinate is governed by the S₃ quotient of S₄.",
+   "tag_from_source": "[computer-verified]",
+   "reuse_shelf": true,
+   "loc": "CALC-08",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "353ee3e1ba23",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0867"
+  },
+  {
+   "kind": "corollary",
+   "name": "Realizable numerators occupy only triv⊕std⊕(2,2); std⊗sgn is a quadratic shadow",
+   "statement": "the abstract 12-component module has room for 2·std ⊕ std⊗sgn ⊕ 2dim, but the realizable numerators occupy only triv ⊕ std ⊕ (2,2). So the genuinely independent new content beyond the magnitudes is the single (2,2) doublet; the std⊗sgn seen in CALC-04 is a quadratic shadow of the (2,2)+magnitude data, not an independent invariant.",
+   "tag_from_source": "(refinement of earlier claim, CALC-03/04)",
+   "reuse_shelf": false,
+   "loc": "CALC-09",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "3324b1192b37",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1188"
+  },
+  {
+   "kind": "construction",
+   "name": "V4 as kernel of S4 action on the three 2+2 partitions",
+   "statement": "V₄ = {e, (01)(23), (02)(13), (03)(12)} is exactly ker(S₄ → Sym(3 partitions)), quotient order 6 = |S₃|, surjective onto Sym(3 partitions).",
+   "tag_from_source": "[computer-verified]",
+   "reuse_shelf": true,
+   "loc": "CALC-10",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "4415b089d48f",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1275"
+  },
+  {
+   "kind": "formula",
+   "name": "Permutation character on the three 2+2 partitions",
+   "statement": "Permutation rep on the three 2+2 partitions: character (3,1,3,0,1) = triv ⊕ (2,2). So the (2,2) shape doublet is the standard rep of the resolvent S₃ on the partitions, V₄ its kernel.",
+   "tag_from_source": "[computer-verified]",
+   "reuse_shelf": true,
+   "loc": "CALC-10",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "018ddf884331",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1156"
+  },
+  {
+   "kind": "worked-result",
+   "name": "n=5 carrier decomposition and faithful loss",
+   "statement": "rank L = 10 (injective), all Q_k = 5. rank J_A = 10 → (A) faithful at n=5. rank J_C = 5 → loss = 5-dim.\nIm(L) (realizable numerators, 10-dim) = triv(5) ⊕ std(4,1) ⊕ (3,2). dim check 10.\n(C) resolves triv ⊕ std(4,1) (the 5 per-chart magnitudes).\nLOSS = (3,2), a single 5-dimensional FAITHFUL irrep — all 5 dims faithful, 0 quotient. Prediction (≥4 of 5 faithful) CONFIRMED, in fact all 5.",
+   "tag_from_source": "[computer-verified] (n=5 carrier + derived series, exact)",
+   "reuse_shelf": false,
+   "loc": "CALC-11",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "2a5664d02f73",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0441"
+  },
+  {
+   "kind": "formula",
+   "name": "Structural law: loss = S^(n-2,2) and dimension formula",
+   "statement": "n=3: (n−2,2) = (1,2) is not a valid partition → no shape; (C)=(A), no loss, A_c is the faithful whole story.\nn=4: (2,2), the exceptional quotient irrep (factors through S₄/V₄) → shape = quotient doublet (CALC-08/10).\nn≥5: faithful → shape = faithful irrep ((3,2) at n=5).\nLoss dim = dim S^{(n−2,2)} = n(n−3)/2 [confirmed n=4→2, n=5→5], and 1 + (n−1) + n(n−3)/2 = n(n−1)/2 = dim(2nd jet) for all n.",
+   "tag_from_source": "[computer-verified at n=3,4,5; the all-n law is conjecture]",
+   "reuse_shelf": true,
+   "loc": "CALC-11",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "3037162ceaf2",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1232"
+  },
+  {
+   "kind": "proposition",
+   "name": "Least-faithful element for the loss stabilizes to a transposition for n>=7",
+   "statement": "The least-faithful element settles to a single transposition for n≥7 (χ_shape = (n−3)(n−4)/2, giving margin 2(n−3)).",
+   "tag_from_source": "[proven] rep-theory fact about S^(n−2,2)",
+   "reuse_shelf": false,
+   "loc": "CALC-13",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "830b82bc433f",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0400"
+  },
+  {
+   "kind": "formula",
+   "name": "Loss character formula χ_shape(g)",
+   "statement": "the loss S^(n−2,2) has character χ_shape(g) = C(fix,2) + #2cycles − fix (= χ_pair − χ_triv − χ_std), an exact rep-theory identity.",
+   "tag_from_source": "exact rep-theory identity",
+   "reuse_shelf": true,
+   "loc": "CALC-13",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "e9725c409e11",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1106"
+  },
+  {
+   "kind": "worked-result",
+   "name": "n=6 Specht law confirmation via Murnaghan-Nakayama",
+   "statement": "The S₆ character table is built from scratch via Murnaghan–Nakayama and verified (dims {1,1,5,5,9,9,10,10,5,5,16}, sign character, all 11 norms = 1) before use — no transcribed table.\nrank L = 15 (injective), all Q_k = 6. rank J_A = 15 → (A) faithful. rank J_C = 6 → loss = 9 = n(n−3)/2.\nIm(L) = triv(6) ⊕ std(5,1) ⊕ (4,2). dim 15.\nLOSS = S^(4,2), single irrep, dim 9, FAITHFUL — exactly predicted. Second faithful data point after (3,2) at n=5.\nS₆ derived series [720, 360] stalls at A₆ → non-solvable (wall persists).",
+   "tag_from_source": "[computer-verified n=3,4,5,6] (MN table independently verified) / [conjecture] (all-n)",
+   "reuse_shelf": false,
+   "loc": "CALC-12",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "e74248e1b564",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1813"
+  },
+  {
+   "kind": "proposition",
+   "name": "Role-pair permutation module identification (clean form of the law)",
+   "statement": "Across n=4,5,6, Im(L) = triv ⊕ std(n−1,1) ⊕ S^(n−2,2), which is exactly the decomposition of the permutation module of S_n on the C(n,2) role-pairs, M^(n−2,2) = ℂ[role-pairs]. So the realizable coupling carrier is the role-pair permutation module (dim C(n,2)); the n−2 chart-views of each pair are redundant (n·C(n−1,2) carrier components collapse to C(n,2) realizable).",
+   "tag_from_source": "[computer-verified n=3,4,5,6] / [conjecture] (all-n)",
+   "reuse_shelf": false,
+   "loc": "CALC-12",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "e175164ff8be",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0585"
+  },
+  {
+   "kind": "lemma",
+   "name": "ker L is the defining-function gauge freedom",
+   "statement": "ker L = G = {v⊗g + g⊗v} = the defining-function rescaling freedom F → φF (which shifts H by ∇φ⊗g + g⊗∇φ). Proven by explicit construction v_a = H_{a0} − ½H_{00}. So rank L = dim Sym²(ℝ^n) − n = C(n,2). (verified n=4..7: rank L = C(n,2), ker dim = n, gauge generators independent and span ker)",
+   "tag_from_source": "[proven] (general proof; load-bearing steps computer-verified n=4..9)",
+   "reuse_shelf": false,
+   "loc": "CALC-14, Step 1",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "c47fccfee089",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1080"
+  },
+  {
+   "kind": "lemma",
+   "name": "Im(L) is the quotient Sym²(std)",
+   "statement": "Im(L) ≅ Sym²(ℝ^n)/G ≅ Sym²(std), since Sym²(ℝ^n) = triv ⊕ std ⊕ Sym²(std) and G is exactly the g-involving part Sym²(triv) ⊕ (triv⊗std).",
+   "tag_from_source": "[proven]",
+   "reuse_shelf": false,
+   "loc": "CALC-14, Step 2",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "cf9b94fe31d4",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1055"
+  },
+  {
+   "kind": "formula",
+   "name": "Character identity for Sym²(std) equals the role-pair character",
+   "statement": "χ_{Sym²std}(g) = ½(χ_std(g)² + χ_std(g²)) = C(fix,2) + #2cycles = role-pair character. (verified n=4..9) So Sym²(std) ≅ M^(n−2,2).",
+   "tag_from_source": "[proven]; verified n=4..9",
+   "reuse_shelf": true,
+   "loc": "CALC-14, Step 3",
+   "source": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "claim_key": "92aa2b890f1d",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0071"
+  },
+  {
+   "kind": "proposition",
+   "name": "n=4 carrier (A): S4 representation of the 12 components (CALC-03)",
+   "statement": "ordered-pairs permutation character chi = (12, 2, 0, 0, 0) over classes (e, (12), (12)(34), (123), (1234)). 12-dim module = trivial + 2*standard + (standard tensor sign) + (2,2) -- multiplicities (1, 0, 2, 1, 1) for (triv, sign, std, std tensor sgn, 2dim). Dim check = 12. anisotropy (non-trivial) dimension = 11. n=3 comparison: 3-component module = triv + std(2-dim of S3), exactly one nontrivial irrep -> A_c is the lone anisotropy invariant.",
+   "tag_from_source": "proven",
+   "reuse_shelf": true,
+   "loc": "CALC-03, lines 70-79",
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "66256b948e43",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0433"
+  },
+  {
+   "kind": "worked-result",
+   "name": "n=4 carrier on a concrete surface; isotypic populations (CALC-04)",
+   "statement": "F = sum y_i^2 + sum_{i<j} y_i y_j - 65 at (1,2,3,4); gradient (11,12,13,14). 12 carrier components (exact-Q): (0,1) -8836/12006225, (0,2) -361/592900, (0,3) -6241/12006225, (1,0) -529/893025, (1,2) -361/893025, (1,3) -5041/14288400, (2,0) -27889/67076100, (2,1) -5776/16769025, (2,3) -4489/16769025, (3,0) -6241/19448100, (3,1) -5329/19448100, (3,2) -529/2160900. Isotypic norms: trivial, standard, std tensor sgn, twodim all nonzero; sign zero. Parseval: isotypic norms sum to ||v||^2.",
+   "tag_from_source": "computer-verified, one surface",
+   "reuse_shelf": true,
+   "loc": "CALC-04, lines 83-97",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "2b53f50c2c67",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0434"
+  },
+  {
+   "kind": "proposition",
+   "name": "n=4 faithfulness: carrier (A) vs (C) — THE CLINCH (CALC-06)",
+   "statement": "dim(second jet) = 6. carrier (A): R^6 -> R^12, rank 6 -> FAITHFUL. carrier (C): R^6 -> R^4, rank 4 -> NOT FAITHFUL. Codomain dim 4 < 6 => rank <= 4 everywhere => (C) is faithful nowhere (not merely on a degeneracy locus). ker(J_C) is 2-dimensional; both kernel directions are visible to (A). Carrier (A) is forced by the completeness criterion.",
+   "tag_from_source": "computer-verified / proven",
+   "reuse_shelf": true,
+   "loc": "CALC-06, lines 117-123",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "06e4b5fd810b",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0437"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Finite two-jet witness attempt (CALC-07)",
+   "statement": "Along the single kernel line tried, the only common return root of (C)(s) - C0 is s=0. The section-7.3 criterion is the local-diffeomorphism / Jacobian test, so the infinitesimal kernel (CALC-06) already establishes the failure rigorously. A genuine finite pair requires solving the 2-dim fiber (C)(H) = (C)(H0) (4 eqns, 6 unknowns) rather than a straight kernel line -- deferred.",
+   "tag_from_source": "noted",
+   "reuse_shelf": false,
+   "loc": "CALC-07, lines 129-132",
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "f6f1e2a266d3",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1760"
+  },
+  {
+   "kind": "proposition",
+   "name": "Locating the loss: size vs shape, Im(L) decomposition (CALC-08)",
+   "statement": "(C)_k = -(1/q^2) sum_pairs Lambda^2 -- per-chart sum of squares of the coupling numerators -> (C) keeps each chart's coupling magnitude, discards within-chart shape. linear map L: Hessian(R^6) -> numerators(R^12) has rank 6 (injective). Im(L) (realizable coupling numerators, 6-dim) = trivial + standard + (2,2) -- confirmed S4-invariant subrep, dim check 6. THE LOSS sits entirely in the 2-dimensional (2,2) irrep -- lost dimension = 2, exactly dim ker(J_C). The (2,2) irrep factors through S4/V4 isomorphic to S3.",
+   "tag_from_source": "computer-verified",
+   "reuse_shelf": true,
+   "loc": "CALC-08, lines 139-145",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "724f1b355ffd",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0407"
+  },
+  {
+   "kind": "construction",
+   "name": "Minimal faithful carrier = 4 magnitudes + (2,2) shape doublet (CALC-09)",
+   "statement": "augmented Jacobian rank 6 -> FAITHFUL. So the minimal faithful carrier = 4 magnitudes + 2 shape (the (2,2) doublet) = 6 = dim(second jet); the full 12 components of (A) are redundant. The genuinely independent new content beyond the magnitudes is the single (2,2) doublet; the std tensor sgn seen in CALC-04 is a quadratic shadow of the (2,2)+magnitude data, not an independent invariant.",
+   "tag_from_source": "computer-verified",
+   "reuse_shelf": true,
+   "loc": "CALC-09, lines 155-157",
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "b1696e05424e",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0416"
+  },
+  {
+   "kind": "proposition",
+   "name": "Resolvent S3 is the role group's resolvent quotient S4/V4, not independent (CALC-10)",
+   "statement": "V4 = {e,(01)(23),(02)(13),(03)(12)} is exactly ker(S4 -> Sym(3 partitions)); quotient order 6 = |S3|, surjective. Permutation rep on the three 2+2 partitions: character (3,1,3,0,1) = triv + (2,2). So the (2,2) shape doublet is the standard rep of the resolvent S3 on the partitions, V4 its kernel. Galois/monodromy bridge: x^4-x-1 (Gal S4) -> resolvent cubic y^3+4y-1, irreducible, discriminant -283 (non-square) -> Gal = S3 = S4/V4. Verdict: the resolvent S3 is a new group (S4/V4, absent at n=3) but NOT an independent S3.",
+   "tag_from_source": "computer-verified / proven",
+   "reuse_shelf": true,
+   "loc": "CALC-10, lines 167-174",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "eac2a61569c4",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0570"
+  },
+  {
+   "kind": "proposition",
+   "name": "n=5 decisive test: loss goes faithful; solvability wall measured (CALC-11)",
+   "statement": "rank L = 10 (injective), rank J_A = 10 -> (A) faithful at n=5. rank J_C = 5 -> loss = 5-dim. Im(L) (realizable numerators, 10-dim) = triv(5) + std(4,1) + (3,2). LOSS = (3,2), a single 5-dimensional FAITHFUL irrep -- all 5 dims faithful, 0 quotient. Structural law: the loss/shape is the Specht module S^(n-2,2) ... Loss dim = dim S^(n-2,2) = n(n-3)/2 [confirmed n=4->2, n=5->5] and 1+(n-1)+n(n-3)/2 = n(n-1)/2 = dim(2nd jet) for all n. Derived series: S3: [6,3,1] solvable; S4: [24,12,4,1] solvable; S5: [120,60] STALLS at A5 (perfect) -> non-solvable. S4'' = order 4 = V4 = the n=4 shape-quotient kernel.",
+   "tag_from_source": "computer-verified (n=5 + derived series) / conjecture (all-n Specht law)",
+   "reuse_shelf": true,
+   "loc": "CALC-11, lines 181-199",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "4e271f1fc7e2",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1116"
+  },
+  {
+   "kind": "theorem",
+   "name": "n=6 Specht law confirmed; clean form: Im(L) is the role-pair permutation module (CALC-12)",
+   "statement": "rank L = 15 (injective); rank J_A = 15 -> (A) faithful; rank J_C = 6 -> loss = 9 = n(n-3)/2. Im(L) = triv(6) + std(5,1) + (4,2), dim 15. LOSS = S^(4,2), single irrep, dim 9, FAITHFUL. Across n=4,5,6, Im(L) = triv + std(n-1,1) + S^(n-2,2), which is exactly the decomposition of the permutation module of S_n on the C(n,2) role-pairs, M^(n-2,2) = C[role-pairs]. So the realizable coupling carrier is the role-pair permutation module (dim C(n,2)). Loss dim = dim S^(n-2,2) = n(n-3)/2.",
+   "tag_from_source": "computer-verified n=3,4,5,6 (MN table independently verified) / conjecture (all-n)",
+   "reuse_shelf": true,
+   "loc": "CALC-12, lines 206-214",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "6dac756fc0a1",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0442"
+  },
+  {
+   "kind": "proposition",
+   "name": "Faithfulness-margin pattern: margin = 2(n-3) (CALC-13)",
+   "statement": "Pair-module law confirmed at n=7,8: rank L = C(n,2) and chi_Im(L)(g) = chi_pair(g) = C(fix,2)+#2cycles on every conjugacy class, for n=5,6,7,8. margin := dim - max_{g!=e} chi_shape(g). n=4: kernel = V4 (order 4), not faithful, margin 0. n>=5: kernel trivial, faithful, margin = 2(n-3) exactly -- 4,6,8,10,12,... growing linearly. The least-faithful element settles to a single transposition for n>=7 (chi_shape=(n-3)(n-4)/2, giving margin 2(n-3)). The dip at n=4 is the V4 accident: at n=4 the double-transpositions form a normal subgroup and act trivially on S^(2,2).",
+   "tag_from_source": "margin=2(n-3) and kernel=V4-only-at-n=4 are proven; loss=S^(n-2,2) is computer-verified n=4..8; all-n conjecture",
+   "reuse_shelf": true,
+   "loc": "CALC-13, lines 222-232",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "9b0725989baa",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1017"
+  },
+  {
+   "kind": "theorem",
+   "name": "PROOF: Im(L) is isomorphic to the role-pair permutation module for all n (CALC-14)",
+   "statement": "Theorem. For all n >= 3, Im(L) ~= M^(n-2,2) = C[role-pairs] = triv + std + S^(n-2,2) as S_n-reps. Proof (3 steps). Numerator Lambda_{k,{j,l}}(H) = -(H_{jl} - H_{jk} - H_{kl} + H_{kk}) on ambient H in Sym^2(R^n); S_n-equivariant. Step 1 [gauge]: ker L = G = {v tensor g + g tensor v} = the defining-function rescaling freedom; rank L = dim Sym^2(R^n) - n = C(n,2). Step 2 [quotient]: Im(L) ~= Sym^2(R^n)/G ~= Sym^2(std). Step 3 [character]: chi_{Sym^2std}(g) = 1/2(chi_std(g)^2 + chi_std(g^2)) = C(fix,2) + #2cycles = role-pair character. So Sym^2(std) ~= M^(n-2,2). Therefore Im(L) ~= M^(n-2,2). Corollary (loss): (C) spans the marginal triv+std; the loss = S^(n-2,2) for all n: absent at n=3, quotient (2,2) at n=4, faithful n>=5 with margin 2(n-3).",
+   "tag_from_source": "proven (general proof; load-bearing steps computer-verified n=4..9)",
+   "reuse_shelf": true,
+   "loc": "CALC-14, lines 240-253",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "eaed990468a2",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0527"
+  },
+  {
+   "kind": "proposition",
+   "name": "Characteristic-2 boundary generalises to all n (CALC-16)",
+   "statement": "char != 2: gauge rank = n -> carrier Sym^2(R^n)/G = C(n,2)-dim. char 2: gauge rank drops n -> n-1, kernel = <g>. The phantom g g^T = G_g(g/2) has diagonal g_i^2, absent from the (purely off-diagonal) char-2 gauge image -> independent, restores exactly 1 dimension. Net: the carrier is C(n,2)-dimensional in EVERY characteristic, for all n.",
+   "tag_from_source": "gauge/carrier dimension computer-verified n=3..7, mechanism proven; all-n RoleChSpec faithfulness in char 2 open",
+   "reuse_shelf": true,
+   "loc": "CALC-16, lines 280-288",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "803e0f8905b7",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0072"
+  },
+  {
+   "kind": "corollary",
+   "name": "Standing conclusion 3: per-chart-magnitude summary loses a 2-dim (2,2) shape doublet",
+   "statement": "Any per-chart-magnitude summary (incl. section 6's kappa_{2;2,0} and the top-order Gauss-Kronecker reading) loses exactly a 2-dim (2,2) shape doublet, governed by S3 = S4/V4.",
+   "tag_from_source": "computer-verified",
+   "reuse_shelf": true,
+   "loc": "Standing conclusions, line 314",
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "cad65381adf7",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1225"
+  },
+  {
+   "kind": "corollary",
+   "name": "Standing conclusion 5: shape-governing S3 is the resolvent quotient, not independent",
+   "statement": "The S3 governing the shape doublet is the role group's resolvent quotient S4/V4 (= resolvent-cubic monodromy), not an independent third S3; the monodromy-S3 of the cubic self-glue was independent (S3 x S3) because it acts on root-sheets, not roles.",
+   "tag_from_source": "computer-verified/proven",
+   "reuse_shelf": true,
+   "loc": "Standing conclusions, line 316",
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "a2df35d9762a",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0854"
+  },
+  {
+   "kind": "corollary",
+   "name": "Standing conclusion 6: realizable coupling carrier is the role-pair permutation module, all n",
+   "statement": "The realizable coupling carrier is the role-pair permutation module Im(L) ~= M^{(n-2,2)} = C[C(n,2) pairs] = triv + std(n-1,1) + S^{(n-2,2)}, proved for all n (CALC-14). (C) keeps the marginal (triv+std); the loss is the shape S^{(n-2,2)}: absent at n=3, exceptional quotient (2,2) at n=4 (V4 accident), faithful for n>=5 with margin 2(n-3). Loss dim = n(n-3)/2.",
+   "tag_from_source": "proven for all n; load-bearing steps computer-verified n=4..9",
+   "reuse_shelf": true,
+   "loc": "Standing conclusions, line 317",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "e6214fd92d4a",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0623"
+  },
+  {
+   "kind": "corollary",
+   "name": "Standing conclusion 8: faithfulness of the loss is graded, margin = 2(n-3)",
+   "statement": "Faithfulness of the loss is graded, not binary: margin (distance of nearest non-identity element from acting trivially) = 2(n-3) for n>=5 -- linear growth, each rung strictly more faithful -- with a singular dip to 0 at n=4 (the V4 collapse, below the line). Pair-module law confirmed n=4..8.",
+   "tag_from_source": "proven for S^(n-2,2); loss identity computer-verified n=4..8",
+   "reuse_shelf": true,
+   "loc": "Standing conclusions, line 319",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "30fc1620b0f9",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1226"
+  },
+  {
+   "kind": "prediction",
+   "name": "Frontier item F8 — characteristic/field-of-definition axis, char-2 mapped, other primes open",
+   "statement": "All CALC results are over Q (char 0). CALC-16 generalised the gauge/carrier-dimension skeleton to all n (carrier C(n,2)-dim in every characteristic). Unmapped: the all-n RoleChSpec faithfulness in char 2 (CL-H10 analog); other primes (char 3, p) and the modular representation theory of the carrier -- does S^(n-2,2) stay irreducible mod p, and do new phantoms appear at primes dividing structure constants?",
+   "tag_from_source": "char-2 gauge/carrier dimension mapped all n; RoleChSpec char-2 faithfulness all-n + modular rep theory open",
+   "reuse_shelf": false,
+   "loc": "Frontier map F8, line 352",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "61711dec3ea5",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0244"
+  },
+  {
+   "kind": "proposition",
+   "name": "Finding 1 (CALC-18): alternating companion absent from the linear carrier",
+   "statement": "wedge^2(std) has character 1/2(chi_std^2 - chi_std . sq) and decomposes as the single irreducible S^(n-2,1,1) (norm^2=1, dim C(n-1,2)). Inner product <chi_{Im(L)}, chi_{S^(n-2,1,1)}> = 0 for n=4..7 -> the linear coupling carrier Im(L) = Sym^2(std) = triv + std + S^(n-2,2) contains no alternating content.",
+   "tag_from_source": "computer-verified, n=4..7",
+   "reuse_shelf": true,
+   "loc": "CALC-18 Finding 1, lines 360-361",
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "d8c8384fa7a1",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0228"
+  },
+  {
+   "kind": "proposition",
+   "name": "Finding 2 (CALC-18, later corrected in CALC-19): integral carrier torsion claim",
+   "statement": "Smith normal form over Z of the gauge inclusion M_G: Z^n -> Sym^2(Z^n) gives invariant factors [1,...,1,2] -- exactly one factor of 2 -- for every n=4,5,6,7. Hence Sym^2(Z^n)/Im(G_g) ~= Z^{C(n,2)} + Z/2, generator the phantom [g g^T]. The torsion is the same Z/2 at n=4 as at n>=5 -- no spike at n=4 -> evidence the phantom and the n=4 V4 quotient are distinct 2-phenomena.",
+   "tag_from_source": "computer-verified, n=4..7 (superseded/corrected by CALC-19: this describes the quotient model, not Im(L))",
+   "reuse_shelf": true,
+   "loc": "CALC-18 Finding 2, lines 363-364",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "ad32e2425bfb",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1476"
+  },
+  {
+   "kind": "proposition",
+   "name": "Finding 3 (CALC-18): correction to CALC-15 — wedge^2(std) reachable at degree 2",
+   "statement": "Plethysm screen <chi_{Sym^r(Sym^2std)}, chi_{S^(n-2,1,1)}> = 1 at r=2, and 8 (n=5) / 10 (n=6) at r=3. The alternating companion appears in the degree-2 invariants of the coupling and grows thereafter. CALC-15 concluded 'climbing r surfaces no new representation content' -- that verdict measured only the per-chart std-norm, a single scalar that by construction sees only triv+std. The full degree-2 content (Sym^2(Sym^2std)) is rich and already carries S^(n-2,1,1).",
+   "tag_from_source": "computer-verified, n=5,6",
+   "reuse_shelf": true,
+   "loc": "CALC-18 Finding 3, lines 366-367",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "52365a7ebc36",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0229"
+  },
+  {
+   "kind": "theorem",
+   "name": "CORRECTION: phantom Z/2 is gauge non-saturation, not torsion of Im(L) (CALC-19)",
+   "statement": "Quotient model Sym^2(Z^n)/gauge_Z: torsion Z/2 (gate). Generator [g g^T]; the torsion is exactly the non-saturation sat(gauge)/gauge ~= Z/2 (2*g g^T = G_g(g) in gauge but g g^T not in gauge). Image model Im(L_Z) subset flags: torsion-free, saturated (SNF all 1). ker(L_Z) is saturated and L annihilates g g^T, so ker(L_Z) = sat(gauge) properly contains gauge. Im(L) ~= Sym^2/sat(gauge) = Z^{C(n,2)}, free. L washes the phantom out. What CALC-18 Finding 2 got wrong: it stated the integral carrier is Z^{C(n,2)} + Z/2 -- true of the quotient model, false of the realised carrier Im(L).",
+   "tag_from_source": "T1 complete (gate + extension + V4 reconciliation, Codex + independent reverify agree)",
+   "reuse_shelf": true,
+   "loc": "CALC-19, lines 375-381",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "2d2d445fe1fd",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0933"
+  },
+  {
+   "kind": "proposition",
+   "name": "Cross-check audit: second independent campaign reproduces CALC-19 (CALC-20)",
+   "statement": "102 graded claims, byte-stable x2, reproduce Stage 0 (banked role-pair theorem, loss=S^(n-2,2), margin 2(n-3)/V4 at n=4), Stage A (wedge^2(std) mult 0 in Im(L), = CALC-18 Finding 1), Stage B (O-parity is degree-parity, not tensor-swap), Stage C (L_flag cokernel torsion-free; = CALC-19's two-presentation resolution, reached independently), Stage D (char-2 phantom generalises, consistent with CALC-19). The campaign's Stage E tested the global/monodromy route to wedge^2 and found it non-canonical (no role-canonical bijection at n=3). Neither campaign tested whether the geometry realises S^(n-2,1,1) in the second-order coupling invariants (T2) -- that remains the decisive open test.",
+   "tag_from_source": "102 records all COMPUTER_VERIFIED, two runs content-byte-stable; no contradictions",
+   "reuse_shelf": true,
+   "loc": "CALC-20, lines 393-406",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "0678f6e54309",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0128"
+  },
+  {
+   "kind": "theorem",
+   "name": "T2 realizability RESOLVED (positive): wedge^2=S^(n-2,1,1) realized locally at degree 2 (CALC-21)",
+   "statement": "The full gauge-normal quadratic algebra on O carries wedge^2(std) (central projector on degree-2 O-monomials: n=4 rank 3 / target 3, n=5 rank 6 / target 6). Structural reduction: kappa_c = const * (Hadamard square of L(O)); both Sym^2(Im L) and M_flags carry S^(n-2,1,1) with multiplicity 1, so by Schur this is a single scalar c per n; c!=0 <=> realized. Verdict -- REALIZED: the S^(n-2,1,1)-projection of the density's quadratic image has rank 3,6,10 = full dim S^(n-2,1,1) for n=4,5,6. In fact the density's quadratic image is all of M_flags (rank 12,30,60), maximally nondegenerate.",
+   "tag_from_source": "computer-verified n=4,5,6",
+   "reuse_shelf": true,
+   "loc": "CALC-21, lines 412-424",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "ec609247b1b9",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1236"
+  },
+  {
+   "kind": "proposition",
+   "name": "T3 RESOLVED: magnitude and orientation collide mod 2, [S^(n-2,1,1)]=[S^(n-2,2)]+[D^(n)] (CALC-22)",
+   "statement": "n=4: shape S^(2,2)=D^(3,1); orient S^(2,1,1)=D^(4)+D^(3,1). n=5: shape S^(3,2)=D^(5)+D^(3,2); orient S^(3,1,1)=2*D^(5)+D^(3,2). n=6: shape S^(4,2)=D^(6)+D^(5,1)+D^(4,2); orient S^(4,1,1)=2*D^(6)+D^(5,1)+D^(4,2). n=7: shape S^(5,2)=D^(5,2); orient S^(5,1,1)=D^(7)+D^(5,2). Pattern (all 4 cases): [S^(n-2,1,1)] = [S^(n-2,2)] + [D^(n)] in the mod-2 Grothendieck group -- orientation = shape + one trivial. The collision is GENERIC (all n) -> not a V4 phenomenon; V4 is the n=4 SPECIAL CASE of the generic collision.",
+   "tag_from_source": "computer-verified n=4..7; all-n is conjecture, strong evidence, 4 consecutive cases, dimension-verified",
+   "reuse_shelf": true,
+   "loc": "CALC-22, lines 430-440",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "ee61c572a9c4",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1237"
+  },
+  {
+   "kind": "construction",
+   "name": "Prime-2 stratification of the coupling carrier (CALC-22 synthesis)",
+   "statement": "STRATIFICATION CLOSED. The prime-2 thesis resolves into three distinct, individually-pinned layers: (a) phantom Z/2 in the gauge/kernel, washed out of the image, uniform in n [CALC-19/20]; (b) wedge^2 realised at degree 2 in the local channel curvature, full projection [CALC-21]; (c) magnitude & orientation collide mod 2 generically, orient=shape+trivial, V4 the n=4 special case [CALC-22]. Unifying object: std tensor std with swap tau -- carrier = +1 (symmetric) eigenspace, wedge^2 = -1, prime 2 = where the eigenspace split fails.",
+   "tag_from_source": "stratification derived from computer-verified results T1/T2/T3",
+   "reuse_shelf": true,
+   "loc": "CALC-22, lines 442-446",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "d9af8cb338e5",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0520"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Finite two-state witness for the (2,2) shape (CALC-30)",
+   "statement": "Exact witness (gauge-fixed slice): H0 = (H11,H22,H33)=(2,-1,3), (H12,H13,H23)=(1,-2,1); H = (-2,-2,-6),(2,-1,-1). Magnitude carrier identical: (C)(H0) = (C)(H) = (6,33,33,54), all four charts, exact. Shape carrier distinct: A(H0) and A(H) differ in all 12 components; isotypic norms of A(H)-A(H0): triv 147, std 153, (2,2)=24, sgn=std tensor sgn=0; Parseval 324=324. Why the kernel shortcut had to fail (CALC-07): on the (2,2) tangent plane ker(J_C) through H0, the magnitude restricts to Q0 = 5a^2-4ab+2b^2, positive-definite (disc=-24): the only equal-magnitude point on the linear shape plane is H0 itself.",
+   "tag_from_source": "computer-verified (exact-Q: the witness, (C)-equality, (A)-difference, isotypic Parseval, CALC-06/08 rank gate) / proven (positive-definite Q0 => no on-tangent witness)",
+   "reuse_shelf": true,
+   "loc": "CALC-30, lines 813-825",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "ed6c16125b68",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0231"
+  },
+  {
+   "kind": "theorem",
+   "name": "Order-r density target always contains depth-r shape S^(n-r,r) (CALC-31)",
+   "statement": "Object: M_flags^(r) = Ind_{S_1 x S_r x S_{n-1-r}}^{S_n}(triv) = M^lambda, lambda = sort_desc(1, r, n-1-r). GENERAL THEOREM: S^(n-r,r) subset M_flags^(r) for every order r>=1 and every n>=2r. Proof via Kostka K_{mu,lambda}>0 iff mu dominates lambda (dominance), verified for mu=(n-r,r) in all cases n>=2r+1 and n=2r. FINDING: the target screen can NEVER cap F1-deep by target-blindness for the depth-r two-row shape, at any order; therefore the only thing that can cap F1-deep is realizability, not the target.",
+   "tag_from_source": "proven (the all-r/all-n dominance theorem) / computer-verified (CALC-21 gate reproduction, r=3 multiplicities n=6..10)",
+   "reuse_shelf": true,
+   "loc": "CALC-31, lines 837-865",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "03fc653646f9",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1815"
+  },
+  {
+   "kind": "theorem",
+   "name": "F1-deep realizability at r=3 RESOLVED positive: order-3 minor fully realizes S^(n-3,3) (CALC-32)",
+   "statement": "Object: D_{k,jlm}(O) = Lambda_{k,{j,l}} * Lambda_{k,{j,m}} * Lambda_{k,{l,m}} (= 1/2 x 3x3 coupling minor). RESULT -- FULLY REALIZED: n=6 (threshold, mult 1): rank P_{(3,3)}*D = 5 = dim S^(3,3), raw realized span = 60 = all of M_flags^(3) (maximally nondegenerate). n=7 (mult 2): rank P_{(4,3)}*D = 28 = 2*dim S^(4,3) = full isotypic. CONTROL: pure-self channel is BLIND -- rank P_{(3,3)}*D_self = 0 (vanishes on 150 generic samples, cubic space dim 56 << 150 => identically zero, certified). Coupling is required; the depth-3 shape is unreachable from pure self-data.",
+   "tag_from_source": "computer-verified, certified (full realization n=6,7; pure-self blindness; projector gates vs CALC-31) / conjecture (all-n realization)",
+   "reuse_shelf": true,
+   "loc": "CALC-32, lines 877-902",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "8ba74692835b",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0219"
+  },
+  {
+   "kind": "theorem",
+   "name": "All-r mechanism (engine) for kappa_{r;r,0} realizing S^(n-r,r); full realization r=3..6 (CALC-33)",
+   "statement": "Clean reduction: Lambda_{k,{j,l}} = O_jk + O_kl - O_jl. THE ENGINE (proven all r): specializing O_ij=x_i*x_j and setting x_k=0, N = diag(x^2) - x_T x_T^T, giving D_{k,T}|_{x_k=0} = (1-r)*prod_{i in T} x_i^2. Nonvanishing proven via linear independence of monomials => the fixed-chart order-r coupling minor realizes the top Specht S^(n-1-r,r) of S_{n-1}, all r. Why the engine is NOT sufficient: S^(n-1-r,r) of S_{n-1} appears in the branching of THREE S_n-irreps (S^(n-r,r), S^(n-1-r,r+1), S^(n-1-r,r,1)) -- ambiguous. FULL realization proven r=3,4,5,6 via chart-forget map Phi and down-map d whose kernel is exactly the top Specht S^(n-r,r); rigorous over Q via GF(p) rank tests (r=3:n=7 21->22; r=4:n=9 84->85; r=5:n=11 330->331; r=6:n=13 1287->1288, all YES).",
+   "tag_from_source": "proven (engine collapse + nonvanishing; branching obstruction) / computer-verified rigorous over Q (full realization r=3,4,5,6) / conjecture (all-r full realization)",
+   "reuse_shelf": true,
+   "loc": "CALC-33, lines 918-945",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "6e8dbbd2a2be",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0880"
+  },
+  {
+   "kind": "theorem",
+   "name": "All-r LIFT closed: kappa_{r;r,0} realizes S^(n-r,r) for all r>=2, n>=2r+1 (CALC-34)",
+   "statement": "Chart-forget Phi: M_flags^(r) -> C[r-subsets], Phi(D)(T)=sum_{k notin T} D_{k,T}. Deletion map partial: C[r-subsets]->C[(r-1)-subsets] has ker(partial)=S^(n-r,r). Closed form (star-O witness): <Phi(D),w'> = (-1)^r 2^{r-2} (r-1)(r-4) prod_{a=1}^r (c_{q_a}-c_{p_a}) [proven; verified exactly r=2..7]. THEOREM: for all r>=2 and n>=2r+1, kappa_{r;r,0} realizes S^(n-r,r). r!=4: closed form nonzero for generic c. r=4 (the lone star-degenerate order, (r-4)=0): explicit rank-one witness O_ij=x_i*x_j gives nonzero pairing (e.g. -2464416 at a specific integer x), still realized.",
+   "tag_from_source": "proven (reduction; w' in ker partial; det-hollow closed form; pairing closed form; realization r>=2, r!=4) / computer-verified exact (r=4 explicit witness; all closed-form checks r=2..7) / open (threshold n=2r per r)",
+   "reuse_shelf": true,
+   "loc": "CALC-34, lines 957-985",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "dddcd513be69",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0879"
+  },
+  {
+   "kind": "theorem",
+   "name": "Threshold n=2r closed: complete (r,n)-plane theorem, kappa_{r;r,0} realizes S^(n-r,r) for all r>=2, n>=2r (CALC-35)",
+   "statement": "Threshold closed-form witness: <Phi(D),w'> = (-1)^r 2^{r-2} [prod_{a>=1}(c_{q_a}-c_{p_a})] * C_r, C_r=(r-1)(r-4)c_{q_0} - sum_{a>=1}(c_{q_a}+c_{p_a}). For r>=3, C_r is a LINEAR FORM with coefficient -1 on every c_{q_a},c_{p_a} (a=1..r-1) => never identically zero => realized. r=2 direct. THEOREM (complete (r,n)-plane): for all r>=2 and all n>=2r, the order-r pure-coupling channel kappa_{r;r,0} realizes the depth-r Specht module S^(n-r,r). Proof: n>=2r+1 (CALC-34); n=2r (this entry).",
+   "tag_from_source": "proven (complete (r,n)-plane theorem; threshold closed form; C_r nonzero linear form r>=3; r=2 direct) / computer-verified rigorous over Q (threshold generic-O cases r=3..6; closed-form direct-vs-formula r=3..7)",
+   "reuse_shelf": true,
+   "loc": "CALC-35, lines 1009-1029",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "0f272fb0c91b",
+   "subject": "symmetric-group-carriers",
+   "id": "U-1260"
+  },
+  {
+   "kind": "proposition",
+   "name": "'Same S3?' resolved NO: local role-S3 and global within-block-S3 are distinct (CALC-36)",
+   "statement": "LOCAL role S3: (kappa_c^P,kappa_c^D,kappa_c^S)=(-4/49,-1/441,-4/441); A_c(cubic)=2258/194481; permutes ROLES {D,S,P}. GLOBAL within-block S3: directive cubic D^3+D-2=0 @ (S,P)=(1,1); roots {1,(-1+-i*sqrt7)/2}; disc=-112 (non-square) => Galois S3; permutes directive-ROOTS. Result 1 (structural obstruction, proven): a role transposition maps to a DIFFERENT surface, so role S3 permutes role-charts while within-block S3 permutes directive-roots of one chart -- no canonical bijection. Result 2 (computational certification): Jacobian det of (A_c, disc) wrt (D,S) is NONZERO at every generic point tested, e.g. (D,S)=(1,1): Jdet=-238720/194481 != 0 -- rank 2 => A_c is functionally independent of disc_directive. Verdict: role S3 and within-block S3 are distinct; the shared standard-2 is a coincidence of dimension.",
+   "tag_from_source": "framing correction proven (self_glue_monodromy sections 5/8/10); structural obstruction proven; functional-independence certified (exact-Q Jacobian rank 2); A_c gate computer-verified",
+   "reuse_shelf": true,
+   "loc": "CALC-36, lines 1045-1061",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "b53bf1fb6586",
+   "subject": "symmetric-group-carriers",
+   "id": "U-0002"
+  }
+ ]
+}

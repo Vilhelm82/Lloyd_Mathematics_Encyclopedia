@@ -1,0 +1,972 @@
+{
+ "subject": "floating-point-arithmetic-structure",
+ "title": "Arithmetic structure of floating-point rounding",
+ "scope": "Lattice invariants of IEEE-754 cancellation and rounding (BACL, no-binade-drop, integer-lattice residuals, subnormal round trips), asymptotic transfer-exponent laws and precision-scaling separation, and the group-theoretic structure of rounding as a degree-2 cover (free-orbit walls and non-equivariant selection).",
+ "entries": [
+  {
+   "id": "E-0154",
+   "claim_key": "9b96cb7e8b36",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Binade-aligned cancellation lattice (BACL): for positive floats a, b with ulp(a) >= ulp(b), the exact real difference a - b is an integer multiple of ulp(b), in normal and subnormal range across float16/32/64 -- a generalization of the Sterbenz exact-subtraction regime to an integer-lattice structure on all cancellations.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "internal_terms": [
+    "BACL invariant"
+   ],
+   "nomenclature_ids": [
+    "N-006"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0155",
+   "claim_key": "7d00458054a0",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Nested-window model discrimination: a model-comparison diagnostic (constant slope vs algebraic vs logarithmic vs essential subleading structure, by information criteria over nested windows) recovers known algebraic exponents exactly and classifies iterated logarithms as non-algebraic, but requires at least 3 nested windows to avoid false-stable readings; for log^2(1/f) and sqrt(f) log(1/f) the instantaneous local scaling exponent provably decays as O(1/log(1/f)), making them model-selection-indistinguishable from an algebraic branch within binary64's dynamic range -- a proved, bounded blind spot of the diagnostic.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "internal_terms": [
+    "nested-window diagnostic",
+    "finite-window blind spot"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0156",
+   "claim_key": "e7b2c6d3a802",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "No equivariant selection on a free-orbit wall (P4): at a rounding tie the local reflection deck action fixes the input and base point but acts freely on the two neighboring representable values, so no equivariant selection rule is definable from the degree-2 rounding cover and its Z/2 deck action alone; any total round-to-nearest rule must import exactly one extra datum (the parity of the last kept bit, i.e. round-half-to-even).",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:docs/files/LOG_ENTRY_DRAFT_PRED006_precision_flow_tuple.md"
+   ],
+   "internal_terms": [
+    "P4 non-derivability",
+    "free-orbit wall"
+   ],
+   "nomenclature_ids": [
+    "N-049"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:docs/files/LOG_ENTRY_DRAFT_PRED006_precision_flow_tuple.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0157",
+   "claim_key": "b878df5baf7b",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "No-binade-drop: for f in [2^k, 2^{k+1}) in float64 normal range with R = round(sqrt(f)), round(R*R) >= 2^k -- correctly rounded square root followed by rounded squaring never drops below the binade floor; conditional on it, the reassociated cancellation routing c2 = round(V_2 + (x_term - 1)) lands on an integer multiple of ulp(f) with |j| <= 1, and for subnormal f the round trip round(round(sqrt(f))^2) returns f exactly (proved by a half-ULP bound argument).",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "internal_terms": [
+    "Conjecture C",
+    "c2 integer-lattice theorem",
+    "subnormal square-root identity"
+   ],
+   "nomenclature_ids": [
+    "N-078"
+   ],
+   "connections": [
+    "B-047",
+    "B-046"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0158",
+   "claim_key": "4e2f4b095548",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Precision-scaling separation: if measurements at precision p and path k satisfy R_{p,k}(f) = (a + u_p b_k) f^{alpha-1} L(f)(1+o(1)), the geometric amplitude a (path-invariant) and conditioning amplitude b_k (path-dependent) are identifiable by a linear fit in the unit roundoff u_p across two or more precisions -- exponent and total amplitude alone cannot separate them (non-identifiability lemma); the model fits at R^2 = 1.0 across four fixtures, and the prediction that b_k vanishes inside the Sterbenz-exact region is refuted (measured ratio 1.80), the Sterbenz residual sitting at each tier's own rounding floor.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "internal_terms": [
+    "precision-scaling separation",
+    "b_k conditioning amplitude"
+   ],
+   "nomenclature_ids": [
+    "N-088"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0159",
+   "claim_key": "caaf09e421ee",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Robust branch transfer law: if a principal observable has controlled branch expansion g(f) = g0 + c f^alpha L(f)(1 + r(f)) with L slowly varying and r a controlled remainder, and delta f/f -> 0, then the finite-difference transfer ratio Delta g/delta f is asymptotic to c f^{alpha-1} L(f)(alpha + o(1)), so its limiting log-log slope is alpha - 1; subleading algebraic terms shift finite-window measured slopes by an explicit computable bias without changing the limit.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ],
+   "internal_terms": [
+    "robust branch transfer law",
+    "controlled branch expansion",
+    "finite-window bias"
+   ],
+   "nomenclature_ids": [
+    "N-100"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+    "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0160",
+   "claim_key": "181eb016476a",
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Wall dichotomy (candidate theorem): deck-fixed base divisors of a degree-2 cover split into fixed-point walls (the two branch values coincide, e.g. extremality S_+ = S_-, needing no selection convention) and free-orbit walls (the fiber stays a free orbit, e.g. a rounding tie), with the obstruction to extending a selection rule supported exactly on free-orbit walls; the refinement (precision-doubling) morphism preserves cover, deck action, chamber and walls but does not commute with round-to-nearest on wall-adjacent sets (the classical double-rounding anomaly, read structurally).",
+   "significance": "substantive",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [
+    "cella:docs/files/LOG_ENTRY_DRAFT_PRED006_precision_flow_tuple.md"
+   ],
+   "internal_terms": [
+    "wall dichotomy",
+    "selection-transport obstruction"
+   ],
+   "nomenclature_ids": [
+    "N-120"
+   ],
+   "connections": [
+    "B-033"
+   ],
+   "sources": [
+    "cella:docs/files/LOG_ENTRY_DRAFT_PRED006_precision_flow_tuple.md"
+   ],
+   "notes": null
+  }
+ ],
+ "further": [
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Across four fixtures, four algebraically equivalent zero routings exhibit stable cross-fixture classification structure (exact silence; half-integer lattice; integer lattice; 100% sign agreement; a Sterbenz-boundary density bias) -- an empirical classification, not a theorem.",
+   "claim_key": "96e1b09f4124",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "For radical degrees n >= 3 the zero-residual integer-lattice property holds grid-independently but the residual spread is route- and grid-dependent (a non-correctly-rounded cube root widens it), so only the qualitative route ordering is asserted.",
+   "claim_key": "07696b6cf9b0",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "For subnormal inputs the cube-root round-trip residual is an exact integer concentrated on {-4..+1} with route-dependent excursions, tightening to {-1,0,1} under a correctly rounded cube root.",
+   "claim_key": "d638f0f25a30",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Inverting an exact-subtraction node is backward-only with preimage relative uncertainty scaling by 2^{W(k)}, W(k) = min(53, -floor(alpha k + log2|c|)); two competing proposed forms are shown incorrect for k < 0.",
+   "claim_key": "bd0d5ce42cdc",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "On a six-candidate Pareto audit the lattice-aligned reassociation c2 is the sole frontier member, dominating the exact-subtraction-preferred c1 on lattice class; the stronger prediction that c1 is uniformly half/quarter-integer across fixtures is refuted.",
+   "claim_key": "8483e7a88a37",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "One-sided parity clustering: on the V_n < 1 side late-reassociation residuals take only values {-1/2, 0, +1/2} ulp with heavy half-ulp mass while the other side takes {-1, 0, +1} with none, and the Late/Early route optimum crosses over exactly at the Sterbenz boundary in all four fixtures -- a lattice-burden phenomenon distinct from the precision-scaling boundary.",
+   "claim_key": "18b052623461",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "Sterbenz's lemma (exact subtraction for a/2 <= b <= 2a) is restated and used as the anchor of the exact-subtraction regime, and the Sterbenz boundary is identified as one derivable component of the path-conditioning amplitude, predicting a fixture-shifted directional density bias.",
+   "claim_key": "8adac1e0597f",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "The coincidence of the second logarithmic derivative G2 of an operand height function with the discrete second jet S2 of log2|base operand| is a chain-rule identity, not an independently discovered cross-fixture invariant; and Euclidean curvature is not recoverable from the S2 channel alone, only from the full jet (S0,S1,S2).",
+   "claim_key": "eb5eb3a3f132",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ]
+  },
+  {
+   "subject": "floating-point-arithmetic-structure",
+   "claim": "The measured local log-log blow-up exponent near simple zeros of zeta, J0 and Ai converges to 1.000, consistent with order-1 vanishing at a simple zero.",
+   "claim_key": "8c1b40050745",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-033",
+   "context": "Whether the local chart-orbit/metric-selection theory and the global cover/monodromy theory are readouts of one categorical object (orbit-quotient-selection principle), testable by a third independent realization.",
+   "taken": "A strict non-identification proved at every would-be junction; the rounding/precision-flow realization succeeds only in a corrected two-cover form (state cover plus selection map), not the founding one-cover tuple.",
+   "untaken": "A full categorical equivalence, requiring native morphisms, closure, and a faithful third realization not yet supplied.",
+   "still_live": "yes",
+   "would_yield": "A genuine unification theorem (or a definitive obstruction): the wall dichotomy and selection-transport obstruction are already candidate axioms for the general theory.",
+   "subjects": [
+    "monodromy-branched-covers",
+    "floating-point-arithmetic-structure",
+    "constraint-curvature-channels"
+   ],
+   "sources": [
+    "cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+    "cella:docs/files/LOG_ENTRY_DRAFT_PRED006_precision_flow_tuple.md",
+    "cella:archive/Reference_Material/Theorems and Papers Library/files/self_glue_monodromy.pdf"
+   ]
+  },
+  {
+   "id": "B-046",
+   "context": "How to state the integer-lattice residual bound for radical degrees n >= 3.",
+   "taken": "Only the qualitative route ordering asserted (route- and grid-dependent spread).",
+   "untaken": "A fixed numeric rank bound, abandoned as a grid artifact.",
+   "still_live": "yes",
+   "would_yield": "A substrate-derived (implementation-independent) residual bound for correctly rounded higher-degree roots.",
+   "subjects": [
+    "floating-point-arithmetic-structure"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  },
+  {
+   "id": "B-047",
+   "context": "Which algebraically equivalent cancellation routing is canonical: exact-subtraction-preferred c1 or lattice-aligned c2.",
+   "taken": "c2 adopted as Pareto-dominant under a burden policy minimizing non-integer lattice grain.",
+   "untaken": "c1 retained under an alternative policy that reads the lattice grain as boundary information worth preserving; both are honest substrate readings.",
+   "still_live": "yes",
+   "would_yield": "A principled selection criterion for reassociation policies -- or a proof that the choice is genuinely policy-relative.",
+   "subjects": [
+    "floating-point-arithmetic-structure"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "kind": "notation",
+   "name": "Status vocabulary",
+   "statement": "A recurring status vocabulary is used throughout, displayed in grey brackets after each empirical claim: \\status{proven} (derived and reproduced with zero counterexamples on the stated scope), \\status{verified, eval-layer} (reproduced by running code, but a measurement/observation rather than a substrate derivation), \\status{partial} (core holds, a sub-claim open), \\status{open}, and \\status{refuted}.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§1 Setup and notation",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "390fafeb1dce",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0788"
+  },
+  {
+   "kind": "definition",
+   "name": "Controlled branch expansion (def:controlled-branch)",
+   "statement": "A branch observable has controlled exponent $\\alpha$ if\n\\begin{equation}\\label{eq:controlled-branch}\n    g(f)=g_0+c f^{\\alpha}L(f)(1+r(f)),\n    \\qquad c\\ne0,\\quad \\alpha\\ne0,\n\\end{equation}\nwhere $L(f)>0$ is $C^2$ on $(0,\\varepsilon)$ and slowly varying in logarithmic scale, $DL/L\\to0$ and $D(DL/L)\\to0$ as $f\\to0^+$, and the remainder is controlled by $r\\to0,\\ Dr\\to0,\\ D^2r\\to0$. The pure algebraic case is $L\\equiv1$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§1 Setup and notation, Definition (def:controlled-branch)",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "8788b9a48500",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0770"
+  },
+  {
+   "kind": "theorem",
+   "name": "Robust branch transfer law (thm:robust-transfer, Theorem 1)",
+   "statement": "Assume $g$ has the controlled branch expansion \\eqref{eq:controlled-branch}. Let $\\eta(f):=\\delta f/f$ and assume $\\eta(f)\\to0$ as $f\\to0^+$. Then\n\\begin{equation}\\label{eq:finite-difference-transfer}\n    \\frac{\\Delta_{\\delta f}g(f)}{\\delta f}\n    =c f^{\\alpha-1}L(f)\\left(\\alpha+\\frac{DL}{L}+o(1)+O(\\eta(f))\\right),\n\\end{equation}\nand, since $\\alpha\\ne0$, $T_{\\delta f}(f)\\sim|\\alpha c| f^{\\alpha-1}L(f)$ as $f\\to0^+$, with limiting log--log transfer slope $\\lim_{f\\to0^+}D\\log T_{\\delta f}(f)=\\alpha-1$.",
+   "tag_from_source": "proven (chain rule); verified eval-layer",
+   "reuse_shelf": true,
+   "loc": "§2 The transfer law (Theorem 1), thm:robust-transfer",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "d020cc0487f8",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0786"
+  },
+  {
+   "kind": "corollary",
+   "name": "Pure algebraic branch (cor:pure-algebraic)",
+   "statement": "If $g(f)=g_0+c f^\\alpha+O_2(f^{\\alpha+\\rho})$ with $c\\ne0,\\alpha\\ne0,\\rho>0$ (where $h=O_2(f^\\mu)$ means $h^{(k)}=O(f^{\\mu-k})$, $k=0,1,2$) and $\\delta f/f\\to0$, then $D\\log T_{\\delta f}(f)=\\alpha-1+O(f^\\rho)+O(\\delta f/f)+o(1)$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§2, Corollary cor:pure-algebraic",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "a64f431477c8",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0785"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Synthetic validation of transfer law on V4 primitives",
+   "statement": "On the synthetic family $g(f)=c f^\\alpha$, calling the V4 primitives reproduces the predicted slope $\\alpha-1$ to $\\sim10^{-11}$. The four headline digit strings below were reproduced bit-for-bit by running the current primitives on the canonical grid $f\\in\\{10^{-6},\\dots,10^{-1}\\}$, $\\delta f/f=10^{-6}$ (revalidation cluster~B). [Table: $\\alpha=0.5$ predicted $-0.5$ measured $-0.500000000021128$, $R^2=1.0$; $\\alpha=1.5$ predicted $+0.5$ measured $+0.499999999988428$; $\\alpha=2.0$ predicted $+1.0$ measured $+1.000000000001573$; $\\alpha=3.0$ predicted $+2.0$ measured $+1.999999999992809$.]",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§2.1 Direct measurement in the V4 typed substrate",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "657343fd298b",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0798"
+  },
+  {
+   "kind": "construction",
+   "name": "directional_alpha_probe primitive",
+   "statement": "The \\texttt{directional\\_alpha\\_probe} primitive (Task~018) composes the slope fit with a typed-stratum classifier, recovering $\\alpha$ to $\\sim10^{-10}$ on clean cases and refusing cleanly when transfer evidence is cancellation-dominated.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§2.1 Direct measurement in the V4 typed substrate",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "ca1ed5033541",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0774"
+  },
+  {
+   "kind": "prediction",
+   "name": "Cross-fixture slope-space lead: E converges toward alpha=1",
+   "statement": "The C-extractor $E:=\\log_2|\\text{base\\_operand}|$ has a local log--log slope at the branch that converges across fixtures toward $\\alpha=1$. \\status{verified, eval-layer; open lead.} ... This is the single cross-fixture-invariant candidate in the current toolset and is therefore carried as an \\emph{open lead}: a measurement-robustness result across two fixtures, not yet an assertion that $\\alpha=1$ is a substrate invariant.",
+   "tag_from_source": "verified, eval-layer; open lead",
+   "reuse_shelf": false,
+   "loc": "§2.2 A cross-fixture slope-space lead (open Gate-2 candidate)",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "94e12ac35987",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0773"
+  },
+  {
+   "kind": "theorem",
+   "name": "BACL invariant (thm:bacl, Substrate Theorem)",
+   "statement": "For positive floats $a,b$ with $\\mathrm{ulp}(a)\\ge\\mathrm{ulp}(b)$, the exact real difference satisfies $a-b=j\\cdot\\mathrm{ulp}(b)$ for some integer $j$.",
+   "tag_from_source": "proven",
+   "reuse_shelf": true,
+   "loc": "§4 The foundational substrate, Substrate Theorem thm:bacl",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "07c45b241d41",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0766"
+  },
+  {
+   "kind": "theorem",
+   "name": "Conjecture C, no-binade-drop (thm:conjecture-c, Substrate Theorem)",
+   "statement": "For $f\\in[2^k,2^{k+1})$ in the float64 normal range and $R=\\mathrm{round}(\\sqrt f)$, $\\mathrm{round}(R\\cdot R)\\ge 2^k$.",
+   "tag_from_source": "proven",
+   "reuse_shelf": true,
+   "loc": "§4, Substrate Theorem thm:conjecture-c",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "096c664c19bf",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0768"
+  },
+  {
+   "kind": "theorem",
+   "name": "c2 integer-lattice, n=2 (thm:c2, Substrate Theorem)",
+   "statement": "In the float64 normal range, the reassociated routing $c_2=\\mathrm{round}(V_2+(x_{\\mathrm{term}}-1))$ lands on an integer multiple of $\\mathrm{ulp}(f)$, with $|j|\\le1$ for $n{=}2$.",
+   "tag_from_source": "proven (conditional on Conjecture C)",
+   "reuse_shelf": true,
+   "loc": "§4, Substrate Theorem thm:c2",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "86e88daa3d54",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0767"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Higher radical degrees are grid-conditioned, not bounded",
+   "statement": "The integer-lattice property itself (zero non-integer residuals) is grid-independent and holds for $n\\ge3$. The \\emph{rank} (the spread of $|j|$) is route- and grid-dependent: on a fixed grid, \\texttt{numpy.cbrt}\\,+\\,float64 cubing produces a markedly wider $|j|$ spread than \\texttt{pow}$(\\cdot,1/3)$ (a robust qualitative route signature), but the specific maximum is an artifact of the grid --- on the audit's hybrid grid $\\max|j|=7$ for \\texttt{numpy.cbrt} vs.\\ $2$ for \\texttt{pow}, whereas a plain dense \\texttt{linspace} gives $8$ and a denser grid $11$. The paper therefore states the \\emph{route ordering} (\\texttt{numpy.cbrt} rank $\\gg$ \\texttt{pow} rank) as the finding, and does \\textbf{not} treat any particular $\\max|j|$ as a bound.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§4, paragraph on higher radical degrees",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "ead64bdd7f41",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0779"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Consequence: the lattice grain is derived, not merely observed",
+   "statement": "Substrate Theorems~\\ref{thm:bacl}--\\ref{thm:c2} together with the Sterbenz exact-subtraction condition (\\S\\ref{sec:sterbenz}) derive why the four-form residuals populate the lattices reported in \\S\\ref{sec:crossfixture}: the half-integer grain of $F_2$ and the integer grain of $F_4$ are consequences of binade-aligned cancellation plus the $c_2$ routing, with explicit scope gates. Earlier drafts listed this as a forward task; it is now closed for $n{=}2$.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§4, paragraph 'Consequence: the lattice grain is derived'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "c2396aeff21e",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0769"
+  },
+  {
+   "kind": "definition",
+   "name": "Four-form classification (F1, F2, F3, F4)",
+   "statement": "Each fixture is evaluated through four algebraically-equivalent routings of the identity $R^n-f=0$ ($R=\\sqrt[n]{f}$); all four are algebraically zero, so non-zero values are arithmetic-path residuals:\n\\[\nF_1:=R^2-f_{\\mathrm{direct}},\\quad\nF_2:=R^2-1+x_{\\mathrm{term}},\\quad\nF_3:=R-\\sqrt{f_{\\mathrm{direct}}},\\quad\nF_4:=R-\\sqrt{f_{\\mathrm{alt}}}.\n\\]",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§5 Cross-fixture four-form classification invariants",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "f6ba45eb7f60",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0778"
+  },
+  {
+   "kind": "observation",
+   "name": "Cross-fixture classification invariants (obs:cross-fixture)",
+   "statement": "Across the four fixtures, the following classification-level features are jointly observed at float64 on the reference grid: (1) $F_3$ silence: $F_3=0$ at every cell, every precision. (2) $F_2$ non-integer (half-integer) lattice in every fixture; the nonzero $F_2$ residuals lie on a half-integer lattice in all four fixtures, and the '0.5 vs 0.25' figure from earlier drafts is a measurement-convention artifact, not a substrate distinction. (3) $F_4$ integer lattice character (residual $0$) at float64 (float32 $F_4$ is silent on this grid). (4) $F_1\\parallel F_2$ polarity coupling: where both fire on a cell, their signs agree with $100\\%$ frequency across the perturbation grids. (5) Sterbenz boundary directional density bias: the predicted boundary shift produces a directional density bias in $F_2$ firings in every fixture.",
+   "tag_from_source": "verified, eval-layer (mixed per item)",
+   "reuse_shelf": false,
+   "loc": "§5, Observation obs:cross-fixture",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "5fd57f42c0fe",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0771"
+  },
+  {
+   "kind": "worked-result",
+   "name": "F1/F2 common-mode structure",
+   "statement": "$F_1$ and $F_2$ are computed from the bit-identical $R^2$ operand (confirmed in fixture source and by \\texttt{.hex()} equality, all four fixtures). Hence $F_1-F_2=(1-x_{\\mathrm{term}})-f_{\\mathrm{direct}}$, in which $R^2$ cancels: exactly in real arithmetic (so the difference is $R$-independent), and in float64 \\emph{to within one unit in the last place} (exact at $\\sim40$--$45\\%$ of cells, sub-ULP $\\le1.11\\times10^{-16}$ elsewhere). $F_4$ uses a distinct operand $f_{\\mathrm{alt}}\\ne f_{\\mathrm{direct}}$, so its round-off is form-specific.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§5, paragraph 'F1/F2 common-mode structure'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "66e587bc5b2c",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0777"
+  },
+  {
+   "kind": "lemma",
+   "name": "Sterbenz, restated (lem:sterbenz)",
+   "statement": "For IEEE~754 floats $a,b$ of the same precision with $a/2\\le b\\le 2a$, the difference $a-b$ is computed exactly.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§6 The Sterbenz boundary and sub-lattice alignment, Lemma lem:sterbenz",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "188d18f16c90",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0790"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Sterbenz-exact boundary and directional density bias data",
+   "statement": "The $F_2$ chain begins with $R^n-1$, which is Sterbenz-exact when $R^n\\ge1/2$: Schwarzschild $r\\ge4$; SR $\\beta\\le1/\\sqrt2$; pure algebraic $x\\le1/2$; cube-root $x\\le1/2$. The directional density of $F_2$ firings is biased toward the Sterbenz-exact half-space; reproduced per-side counts: Schwarzschild boundary $r=4.0$: below $6/0.054$, above $22/0.880$, bias above (Sterbenz side); SR boundary $\\beta=1/\\sqrt2$: below $86/0.896$, above $9/0.220$, bias below; Pure algebraic boundary $x=0.5$: below $55/0.797$, above $9/0.132$, bias below; Cube-root boundary $x=0.5$: below $65/0.942$, above $33/0.485$, bias below.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§6, boundary arithmetic and density table",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "a555fe2cdb38",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0791"
+  },
+  {
+   "kind": "observation",
+   "name": "Sterbenz boundary as a b_k component (obs:sterbenz)",
+   "statement": "The Sterbenz exact-subtraction condition is a derivable, operand-dependent, path-specific mechanism contributing to the arithmetic-path conditioning amplitude $b_k$ of Theorem~\\ref{thm:precision-separation}; it predicts a fixture-shifted directional density bias, confirmed in every fixture. It is one identifiable component of $b_k$, not the whole.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§6, Observation obs:sterbenz",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "f81bb333ba09",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0789"
+  },
+  {
+   "kind": "observation",
+   "name": "Sub-lattice alignment (obs:sublattice)",
+   "statement": "$c_2$ is the sole Pareto-frontier member; $c_1$ is strictly dominated by $c_2$ on \\texttt{lattice\\_class} (integer vs.\\ non-integer) and \\texttt{max\\_integer\\_residual} ($0$ vs.\\ $0.25$), while tying on $b_k$ (overlapping confidence intervals) and operation-chain depth (both $2$). The cancellation control $c_3$ stays off-frontier.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§6.1 Sub-lattice alignment, Observation obs:sublattice",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "66485a4fc9ee",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0795"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Cross-fixture extension of sub-lattice dominance, with corrected prediction",
+   "statement": "$c_2$ dominates $c_1$ on lattice class in all four fixtures (byte-stable artifact). The campaign's \\emph{stronger} pre-registered prediction --- that $c_1$ be specifically half/quarter-integer in all four --- is \\textbf{false}: $c_1$ is quarter-integer only in Schwarzschild and is ``irregular'' in SR, pure algebraic, and cube-root. Only the weaker statement (``$c_2$ dominates $c_1$ on lattice class in all four'') is carried.",
+   "tag_from_source": "verified, eval-layer; one sub-prediction refuted",
+   "reuse_shelf": false,
+   "loc": "§6.1, paragraph 'Cross-fixture extension, with a corrected prediction'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "a31d3c898c4c",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0772"
+  },
+  {
+   "kind": "lemma",
+   "name": "Exponent-only non-identifiability (lem:nonident)",
+   "statement": "If $R(f)=C f^{\\alpha-1}L(f)(1+o(1))$, then from the exponent and total amplitude $C$ alone one cannot uniquely split $R$ into geometric and arithmetic-conditioning components of the same exponent: any $C=A+B$ fits.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§7 Precision-scaling separation (Theorem 2), Lemma lem:nonident",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "6eb70885a451",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0776"
+  },
+  {
+   "kind": "theorem",
+   "name": "Precision-scaling separation test (thm:precision-separation, Theorem 2)",
+   "statement": "Suppose measurements at precision $p$ and path $k$ have $R_{p,k}(f)=(a+u_p b_k)f^{\\alpha-1}L(f)(1+o(1))+o(u_p f^{\\alpha-1}L(f))$, with $a$ the path-invariant geometric amplitude and $b_k$ the path-dependent conditioning amplitude. Then the measured branch amplitude $C_{p,k}:=\\lim_{f\\to0^+}R_{p,k}(f)/(f^{\\alpha-1}L(f))$ satisfies $C_{p,k}=a+u_p b_k$, and with $\\ge2$ distinct precisions $a,b_k$ are identifiable per path by a linear fit in $u_p$.",
+   "tag_from_source": "verified, eval-layer (R^2=1.0)",
+   "reuse_shelf": true,
+   "loc": "§7, Theorem thm:precision-separation",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "655d7781fca7",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0784"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Validated core of precision-scaling separation",
+   "statement": "Task~017c executed the multi-precision battery (\\texttt{float32}, \\texttt{float64}, \\texttt{float128} where applicable, Decimal oracle) on all four fixtures. The linear-in-$u_p$ model fits the regular-region $C_{p,k}$ at $R^2=1.0$ across all four fixtures and load-bearing paths; an independent OLS reproduces $R^2=1.0$ to eight decimals on the twelve load-bearing $F_1/F_2/F_4$ rows. ($F_3$'s $R^2=1.0$ is a degenerate calibration-zero sentinel and carries no evidence.)",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§7, paragraph 'Validated core'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "b4f7346c0c6d",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0801"
+  },
+  {
+   "kind": "prediction",
+   "name": "Sub-claim: cbrt F1 intercept",
+   "statement": "\\textbf{cbrt $F_1$ intercept} \\status{partial}: its $95\\%$ CI is $[5.1\\times10^{-21},\\,5.8\\times10^{-17}]$ --- excludes zero, but entirely below the oracle precision floor ($u_p\\approx1.1\\times10^{-16}$); the geometric component is identifiable only as bounded-above.",
+   "tag_from_source": "partial",
+   "reuse_shelf": false,
+   "loc": "§7, sub-claim 1",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "131617fef683",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0792"
+  },
+  {
+   "kind": "prediction",
+   "name": "Sub-claim: F1/F2/F4 slope distinguishability",
+   "statement": "\\textbf{$F_1/F_2/F_4$ slope distinguishability} \\status{open/refuted}: with only $3$--$6$ distinct $u_p$ values the $b_k$ confidence intervals overlap (their lower bounds run down to $\\sim0$) in all four fixtures; the slopes do \\emph{not} statistically separate. Point slopes differ (e.g.\\ Schwarzschild $F_1{=}0.173$, $F_2{=}0.231$, $F_4{=}1.088$) but this is not significant at the available precision count.",
+   "tag_from_source": "open/refuted",
+   "reuse_shelf": false,
+   "loc": "§7, sub-claim 2",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "50318744d9ed",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0793"
+  },
+  {
+   "kind": "prediction",
+   "name": "Sub-claim: Sterbenz-region b_k vanishing",
+   "statement": "\\textbf{Sterbenz-region $b_k$} \\status{refuted, reframed}: the over-strong prediction that $b_k$ vanishes inside the Sterbenz-exact half-space is not supported in any fixture. The verified observation is the opposite --- the $F_2$ Sterbenz-region $b_k$ CI upper bound is \\emph{larger} than the regular-region bound in every fixture: [table] Schwarzschild $0.231\\to0.665$; SR $0.383\\to0.738$; pure algebraic $0.364\\to0.738$; cube-root $0.437\\to0.990$.",
+   "tag_from_source": "refuted, reframed",
+   "reuse_shelf": false,
+   "loc": "§7, sub-claim 3 and table",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "9bb385c62456",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0794"
+  },
+  {
+   "kind": "formula",
+   "name": "Exact-rational re-measurement of Sterbenz-region b_k",
+   "statement": "Re-running the $F_2$ Sterbenz-region probe with residuals carried as exact rationals (\\texttt{Fraction}) escapes that floor: $97\\%$ of Sterbenz cells then yield $\\ge2$ distinct nonzero residuals, and the fit gives\n\\[\nb_k^{\\text{Sterbenz}}=0.720\\ (R^2{=}1.0),\\qquad b_k^{\\text{regular}}=0.400\\ (R^2{=}1.0),\\qquad \\text{ratio }1.80.\n\\]\nThis \\textbf{refutes} the vanishing prediction by exact measurement. \\emph{However}, at every tier the F2 Sterbenz residual sits at that tier's own rounding floor ($\\text{residual}/u_p\\in\\{0,\\pm1\\}$, $\\sim59\\%$ exactly zero, parity-random sign), so $\\text{RMS}\\propto u_p$ by construction and $b_k$ here measures the \\textbf{unit-roundoff floor coefficient}, not an emergent substrate boundary.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": true,
+   "loc": "§7, paragraph 'Exact-rational re-measurement of the Sterbenz-region b_k'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "6c16bd444af4",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0775"
+  },
+  {
+   "kind": "proposition",
+   "name": "Two-term finite-window bias (prop:bias)",
+   "statement": "If $g(f)=g_0+c f^\\alpha(1+a f^\\rho+O_2(f^{\\rho+\\epsilon}))$ with $\\alpha\\ne0,\\rho>0,\\epsilon>0$, then for $\\delta f/f=o(f^\\rho)$,\n$D\\log|g'(f)|=\\alpha-1+\\frac{a\\rho(\\alpha+\\rho)}{\\alpha}f^\\rho+O(f^{2\\rho})+O(f^{\\rho+\\epsilon})$.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§8 Finite-window bias and non-algebraic discrimination, Proposition prop:bias",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "628fbb35434f",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0799"
+  },
+  {
+   "kind": "construction",
+   "name": "Nested-window diagnostic",
+   "statement": "Replace a fixed stability threshold with model comparison on local slopes $s_j$ over nested windows: compare a constant-slope model against $M_A$ (algebraic subleading powers), $M_L$ (logarithmic/slow variation), and $M_E$ (essential/super-power drift) by AIC/BIC. Classify as a pure algebraic branch only when $M_A$ or the constant model wins and $s_\\infty$ is stable under window deletion.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§8.1 Automatic threshold and the nested-window diagnostic",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "15b09caf3c4a",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0781"
+  },
+  {
+   "kind": "worked-result",
+   "name": "V4 eval-layer retest of nested-window diagnostic",
+   "statement": "It correctly rejects iterated-logarithm Fixture~E as non-algebraic ($M_E$ wins; $\\Delta\\mathrm{AIC}=1749$) and recovers Fixture~C's $s_\\infty=1.25$ exactly. The drift gate is \\textbf{window-count fragile}: Fixture~E reads STABLE at $n_{\\text{windows}}=2$ and UNSTABLE for $n_{\\text{windows}}\\ge3$ (drift ratio $\\{2{:}1.05,\\,3{:}2.45,\\,4{:}3.08\\}$). Pin $n_{\\text{windows}}\\ge3$. The headline ``$0/9$ false-accepts'' holds only for the C/D/E fixture set; an adversarial probe finds $2/9$. The claim that off-grid algebraic exponents are \\emph{mis-rejected} is \\textbf{refuted}: they are still classified algebraic; only $s_\\infty$ recovery accuracy degrades.",
+   "tag_from_source": "partial (mixed per item: verified eval-layer / partial / refuted)",
+   "reuse_shelf": false,
+   "loc": "§8.1, paragraph 'V4 eval-layer retest'",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "fd9e8bdd0506",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0800"
+  },
+  {
+   "kind": "worked-result",
+   "name": "A bounded blind spot of the AIC/BIC harness",
+   "statement": "For $f(x)=\\log^2(1/f)$ and $f(x)=\\sqrt f\\,\\log(1/f)$ the instantaneous local exponent decays as $O(1/t)$, $t=\\log(1/f)$ (independently reproduced: local slopes $-2/t$ and $1/2-1/t$). Within binary64's finite dynamic range these are model-selection-indistinguishable from an algebraic branch plus a slow power-law correction $M_A$; the AIC/BIC harness false-accepts both (one is gate-marginal, drift $1.99$ vs.\\ gate $2.0$). This is an eval-layer limitation of \\emph{this} harness, recorded as a known blind spot --- not a ``proven topological degeneracy.''",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§8.1, paragraph 'A bounded blind spot'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "3ccc3ed56603",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0765"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Subnormal square-root identity",
+   "statement": "For subnormal inputs $f<2^{-1022}$, the canonical round-trip $V_2=\\mathrm{round}(\\mathrm{round}(\\sqrt f)^2)$ equals $f$ exactly ($j=0$): the intermediate root $R<2^{-511}$ is in the normal range with absolute rounding error $\\le2^{-565}$, the continuous squaring error $2r\\delta<2^{-1075}$ is below the subnormal round-to-nearest threshold $\\tfrac12\\cdot2^{-1074}$, and truncation annihilates it. This was verified on $95.4$ million subnormals (block-exhaustive at both seams plus dense sampling), $0$ counterexamples; it is \\emph{not} a full enumeration of all $\\sim4.5\\times10^{15}$ subnormals, so the universal statement rests on the (sound) analytic half-ULP argument, not on exhaustion.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§9 Subnormal regime, paragraph 'Subnormal square-root identity'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "5f26689a9887",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0797"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Subnormal cube-root combinatorics",
+   "statement": "The cube-root round-trip residual $(V_3-f)/2^{-1074}$ is an exact integer, mapping predominantly to $\\{-4,\\dots,+1\\}$ ($\\approx99\\%$ in an independent $5$M-sample run) with localised excursions over the exact set $\\{-7,\\dots,+3\\}$. \\texttt{numpy.cbrt} is \\emph{not} correctly rounded ($27/64$ diverge from an \\texttt{mpmath} oracle on the original grid); the residual nevertheless lands on the integer lattice, and under a correctly-rounded cube root the spread tightens to $\\{-1,0,1\\}$.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§9, paragraph 'Subnormal cube-root combinatorics'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "c3f0c96f4e7b",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0796"
+  },
+  {
+   "kind": "formula",
+   "name": "Information-loss function W(k)",
+   "statement": "$W(k)=\\min\\!\\left(53,\\ -\\left\\lfloor \\alpha k+\\log_2|c|\\right\\rfloor\\right),$\nthe graded floor form. (Two competing forms that appeared in working notes --- $\\min(53,53+\\alpha k+C)$ and $\\min(53,53-k)$ --- are incorrect: the first has the wrong sign on $k$, the second is flat-pinned at $53$.) Derivation: $V_n-1\\approx c f^\\alpha\\approx2^{\\alpha k+\\log_2|c|}$, whose binary exponent is $\\lfloor\\alpha k+\\log_2|c|\\rfloor$; the number of cancelled leading bits relative to the $\\sim1$ scale is its negation, capped at $53$.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": true,
+   "loc": "§10 The information-loss function",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "87be9e2b8f64",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0780"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Parity trap",
+   "statement": "On the $V_n<1$ side of the constraint, the late-reassociation residual takes only $\\{-\\tfrac12,0,+\\tfrac12\\}\\,\\mathrm{ulp}(1)$ with a large fraction exactly at $\\pm\\tfrac12\\,\\mathrm{ulp}(1)$ ($5075/10000$ in one run), whereas the $V_n>1$ side takes $\\{-1,0,+1\\}\\,\\mathrm{ulp}(1)$ with none at half-ulp --- a strictly one-sided half-ulp clustering driven by parity, reproduced across all four fixtures.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§11 Parity and route-optimality observations, paragraph 'Parity trap'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "05f3b259013f",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0783"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Route-optimality inversion",
+   "statement": "The Late-vs-Early reassociation optimum crosses over at the Sterbenz boundary --- Late reassociation wins on lattice burden inside the Sterbenz region, Early outside --- in all four fixtures, stable across grid density (hence a fixed lattice property, not resampling noise). This is a binary64-only lattice-burden phenomenon (cf.\\ Observation~\\ref{obs:sublattice}), \\textbf{not} a precision-scaling boundary; earlier conflation of the two is corrected here.",
+   "tag_from_source": "verified, eval-layer",
+   "reuse_shelf": false,
+   "loc": "§11, paragraph 'Route-optimality inversion'",
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "2e97265866d4",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0787"
+  },
+  {
+   "kind": "prediction",
+   "name": "Open challenges (six forward tasks)",
+   "statement": "(1) Precision-scaling slope separation: the regular-region $R^2=1.0$ core is validated; $F_1/F_2/F_4$ slope distinguishability and the cbrt $F_1$ geometric intercept remain open. (2) Cross-fixture $\\alpha\\to1$ slope (Gate-2 candidate): an open lead, its disciplined, pre-registered extension across more fixtures is the most direct route to a cross-fixture-invariant object. (3) Operation-level derivation of Observation~\\ref{obs:cross-fixture}: deriving the full five-feature classification from per-operation rounding propagation is forward. (4) Multi-fixture refinery audits: whether the full Pareto structure generalises is open. (5) Substrate-promoted nested-window harness: the eval-layer diagnostic is not yet a typed substrate primitive. (6) Subnormal $C_n$ and correctly-rounded higher roots: $C_{\\text{subnormal}}$ and $C_n$ ($n\\ge3$) are frozen open; a correctly-rounded cube root would sharpen \\S\\ref{sec:substrate} and \\S\\ref{sec:subnormal}.",
+   "tag_from_source": "open",
+   "reuse_shelf": false,
+   "loc": "§12 Open challenges",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "claim_key": "7dd4fda8972b",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0782"
+  },
+  {
+   "kind": "prediction",
+   "name": "PRED-006",
+   "statement": "The precision-flow rounding structure defines a faithful CAND-001 tuple: `pi` = degree-2 dyadic/rounding cover; `C` = binade/representable chamber; `s_phys` = rounding rule (round-to-nearest as branch selection); `W ⊇` {ULP/binade walls, dyadic-death locus}; `Omega` = Refinement-Law flow; covariant = signed residual (sign flips under local reflection, magnitude descends). Structural thread: `ord_v(u)` parity governs horizon-cover ramification, `ord_2(b_0)` governs precision-flow periodicity — same valuation-parity instrument",
+   "tag_from_source": "OPEN — [v0.3] ACTIVE HEAD of the queue",
+   "reuse_shelf": false,
+   "loc": "§8 Prediction register",
+   "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "claim_key": "2487518f53ca",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0848"
+  },
+  {
+   "kind": "definition",
+   "name": "Binade-Aligned Cancellation Lattice (BACL) Invariant",
+   "statement": "For normal floating-point numbers $a, b \\in \\mathbb{F}^+$ where $\\text{ulp}(a) \\ge \\text{ulp}(b)$, the exact real difference satisfies $a - b = j \\cdot \\text{ulp}(b)$ for some integer $j \\in \\mathbb{Z}$. Subtraction within a structured binade hierarchy naturally collapses into an integer-lattice grain.",
+   "tag_from_source": "verified substrate fact",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "908bb2b84938",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0890"
+  },
+  {
+   "kind": "conjecture",
+   "name": "The No-Binade-Drop Property (Conjecture C)",
+   "statement": "A correctly-rounded square root operation applied to a normal float $f$ preserves the binade floor under canonical squaring. (Proven exhaustively for all 1,022 normal-range odd binade boundaries).",
+   "tag_from_source": "verified substrate fact; Proven exhaustively for all 1,022 normal-range odd binade boundaries",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "060f7133cf05",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1773"
+  },
+  {
+   "kind": "proposition",
+   "name": "Observation 3 (Formerly Theorem 3): Cross-Fixture Lattice Alignments",
+   "statement": "The lattice grain patterns observed across algebraic fixtures (e.g., the 0.5 grain in transformed-operand fixtures and the 0.25 grain in identity-operand fixtures) are not independent universal mathematical laws. Rather, they are empirical artifacts stemming directly from **The $c_2$ Integer-Lattice Property**. Because exact subtraction (via BACL) absorbs localized operation rounding within the normal range, the residual projections naturally align to these specific grid spacings depending on the chosen route. Therefore, the cross-fixture consistency is a symptom of the underlying lattice invariants, not a distinct theorem of universality.",
+   "tag_from_source": "Formerly Theorem 3, now Observation (downgraded from 'universal' theorem status)",
+   "reuse_shelf": false,
+   "loc": "Section 2",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "63ab6a743b11",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1134"
+  },
+  {
+   "kind": "theorem",
+   "name": "The $c_2$ Integer-Lattice Property",
+   "statement": "The $c_2$ integer-lattice theorem states that the reassociated form $c_2 = \\text{round}(V_n + (x_{\\text{term}} - 1))$ lands exactly on an integer multiple of $\\text{ulp}(f)$. The scope is mathematically explicit: it holds for the normal range ($f \\ge 2^{-1021}$). For $n=2$, the bound is tight ($|j| \\le 1$). For $n=3$, the observed rank expands, demonstrating that universality is structural while rank is route-dependent.",
+   "tag_from_source": "theorem (scope explicit; n=2 bound tight)",
+   "reuse_shelf": true,
+   "loc": "Section 2.1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "59cccc2a0d3a",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1246"
+  },
+  {
+   "kind": "formula",
+   "name": "First-order scaling law for $c_2$ lattice rank vs. root degree",
+   "statement": "The first-order scaling law predicts that $|j|_{\\text{max}} \\approx O(n \\cdot \\epsilon_{\\text{root}})$.",
+   "tag_from_source": "predicts",
+   "reuse_shelf": true,
+   "loc": "Section 2.2",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "6825330eeee7",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1762"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Empirical Reality Check ($n=4$)",
+   "statement": "Sandbox multi-precision traces for quartic fixtures reveal a perfectly clean integer lattice (0.25 residual grain, strictly bounded), demonstrating no immediate rank expansion or shattering at $n=4$. This cleanliness is a structural artifact of operation composition: the V4 substrate evaluates quartic roots via composed square roots (`sqrt(sqrt(f))`). Because IEEE 754 guarantees exact rounding for the native `sqrt` operation, the cascading truncation error is tightly minimized, artificially preserving the BACL invariant deeper into the chain.",
+   "tag_from_source": "Empirical Reality Check",
+   "reuse_shelf": false,
+   "loc": "Section 2.2",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "6973d1f3f4e8",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0970"
+  },
+  {
+   "kind": "prediction",
+   "name": "The Shattering Limit",
+   "statement": "For native, non-composed higher-order root implementations, or as $n$ continues to grow, the cumulative intermediate truncation errors are expected to eventually violate the Conjecture C binade preservation constraint. At this boundary, the lattice rank is projected to undergo a discrete topological shattering into unstructured noise.",
+   "tag_from_source": "expected / projected",
+   "reuse_shelf": false,
+   "loc": "Section 2.2",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "a85475f12520",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1775"
+  },
+  {
+   "kind": "corollary",
+   "name": "Corollary 1: Top-Down Lattice Pre-Alignment",
+   "statement": "In finite-precision algebraic chains, delaying catastrophic cancellation preserves the BACL invariant. If a chain contains an exact Sterbenz subtraction that drops the operand into a lower binade, performing it *early* (e.g., $V_n - 1$) misaligns the preserved absolute error from subsequent operations, fracturing the residual lattice. Conversely, reassociating the chain to absorb local rounding in the highest active binade (e.g., $x - 1$) structurally pre-aligns the operands. The final cancellation is therefore governed by BACL, resulting in a strict integer-lattice footprint.",
+   "tag_from_source": "Corollary",
+   "reuse_shelf": true,
+   "loc": "Section 2.3",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "d86a0b570b1d",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0927"
+  },
+  {
+   "kind": "prediction",
+   "name": "Addendum: The Sterbenz Phase Transition (Hypothesis)",
+   "statement": "Current empirical data suggests the optimal pre-alignment route may undergo a phase transition at the Sterbenz boundary. Inside the Sterbenz region ($V_n \\approx 1$), early cancellation appears to trap absolute error, implying \"late\" reassociation is required to pre-align the global integer lattice. Outside this region, the error mechanics invert, favoring \"early\" classic subtraction. While this strongly supports the V4 engine's dynamic, runtime typed status calculus for routing, this transition remains a working hypothesis pending a definitive cross-boundary F2 campaign.",
+   "tag_from_source": "Hypothesis; working hypothesis pending a definitive cross-boundary F2 campaign",
+   "reuse_shelf": false,
+   "loc": "Section 2.3, Addendum",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "6d89c96d2b78",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0873"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 2: The F1 Instrument Artifact and Open Precision-Scaling Boundaries",
+   "statement": "The previously asserted collapse of the precision-scaling diagnostic ($R^2$ departure) on the F1 path is not a substrate boundary, but an instrument artifact. Sandbox multi-precision tracing confirms that the verification oracle (`decimal_50` and `float128`) simply reached its intrinsic noise floor. However, this does not establish that the precision-scaling manifold is mathematically continuous across the full normal range. For the SR, Schwarzschild, and Pure Algebraic fixtures, the forward F1 residual scales exactly to zero at these analytical limits—meaning the diagnostic fit degenerates because there is no signal to measure. Furthermore, the critical F2 path—where the open $b_k \\neq 0$ Sterbenz-region sub-claim lives—has not yet been fully measured. The exact mathematical boundaries of the separation manifold inside the Sterbenz region therefore remain strictly open.",
+   "tag_from_source": "Theorem 2; confirmed (instrument artifact); remains strictly open (Sterbenz-region boundary)",
+   "reuse_shelf": false,
+   "loc": "Section 3",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "27a26522909f",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1249"
+  },
+  {
+   "kind": "definition",
+   "name": "The Information Loss Function (Backward Navigation)",
+   "statement": "Independent of the forward evaluation boundaries, the backward navigation graph across the exact subtraction node carries an irreducible width. At input binade index $k$, any attempt to invert the Sterbenz node forces an interval-bounded preimage whose relative uncertainty ($\\Delta f / f$) scales exactly by $2^{W(k)}$, where $W(k) = \\min(53, -\\lfloor \\alpha k + \\log_2|c| \\rfloor)$. This establishes a formal information-theoretic boundary on trace invertibility without asserting uninterrupted continuous geometry for the forward precision-scaling evaluation.",
+   "tag_from_source": "establishes a formal information-theoretic boundary",
+   "reuse_shelf": true,
+   "loc": "Section 3.1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "8699f2bb714c",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1558"
+  },
+  {
+   "kind": "proposition",
+   "name": "Observation 4: Topological Decoupling at the Subnormal Boundary",
+   "statement": "The scaling invariance supporting the precision-scaling manifold is strictly bound to the normal range ($f \\ge 2^{-1022}$). When operands cross into the subnormal regime, the mathematical topology changes. Sandbox traces confirm that while the proportional binade scaling collapses (and the log-log separation diagnostic becomes mathematically invalid), the residual structure maps directly onto the uniform subnormal grid ($2^{-1074}$).",
+   "tag_from_source": "Observation; confirmed",
+   "reuse_shelf": false,
+   "loc": "Section 4.1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "09111d32205d",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-0457"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 4.1.1: The Subnormal Square-Root Identity",
+   "statement": "While proportional scaling collapses, the structural preservation of the input operand for $n=2$ becomes absolute. It is mathematically guaranteed that for all subnormal inputs $f < 2^{-1022}$, the canonical square-root round-trip yields $V_2 \\equiv f$ exactly. Because the intermediate root $R < 2^{-511}$ evaluates in the normal range, its maximum absolute rounding error is bounded by $2^{-565}$. The continuous error upon squaring ($2r\\delta < 2^{-1075}$) is strictly smaller than the subnormal round-to-nearest-even threshold ($0.5 \\cdot 2^{-1074}$). Consequently, the subnormal truncation perfectly annihilates the continuous error, resulting in a strict zero-residual identity ($j=0$) everywhere below the normal boundary.",
+   "tag_from_source": "mathematically guaranteed",
+   "reuse_shelf": true,
+   "loc": "Section 4.1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "9d14ad9044c5",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1776"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Derived Combinatorial Property of the Subnormal Cube Root",
+   "statement": "In stark contrast to the $n=2$ identity, the subnormal cube-root round-trip ($n=3$) produces a strictly asymmetric residual lattice, mapping predominantly (~98.7%) to the integer set $\\{-4, \\dots, +1\\} \\cdot 2^{-1074}$, with localized excursions spanning $\\{-7, \\dots, +3\\}$ depending on the exact `numpy.cbrt` implementation evaluated. This is a mathematically bounded consequence of the convex error amplification of the inverse derivative ($3R^2$) interacting with the uniform subnormal grid.",
+   "tag_from_source": "mathematically bounded consequence",
+   "reuse_shelf": false,
+   "loc": "Section 4.1",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "92c573eae6da",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1755"
+  },
+  {
+   "kind": "construction",
+   "name": "Nested-Window Bias Model",
+   "statement": "To separate pure fractional exponents from slow non-algebraic divergence, V5 implements a nested-window diagnostic modeling the finite-window bias $s(f) = s_\\infty + B f^\\rho$. This multi-model harness successfully isolates the true algebraic invariant ($s_\\infty$) and explicitly rejects iterated-logarithm drift via a strict stability gate. However, this gate is **window-count fragile**: adversarial probing reveals it requires a minimum depth of $n_{\\text{windows}} \\ge 3$ to successfully reject certain essential structures (e.g., Fixture E), below which it produces false STABLE readings.",
+   "tag_from_source": "successfully isolates; window-count fragile (adversarial probing)",
+   "reuse_shelf": true,
+   "loc": "Section 4.2",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "c078c1af09ff",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1122"
+  },
+  {
+   "kind": "theorem",
+   "name": "Explicit Diagnostic Limitations (The Degeneracy Proof)",
+   "statement": "Beyond window-count fragility, adversarial stress-testing reveals that the diagnostic threshold is mathematically porous to specific hybrid structures, specifically $f(x) = \\log^2(x)$ and $f(x) = \\sqrt{x} \\log(x)$. Asymptotic Taylor analysis proves that the instantaneous local scaling exponent of these functions decays as $O(1/t)$ where $t = \\log(1/f)$. This constitutes a **proven topological degeneracy**: inside the finite dynamic range of binary64, this decay is information-theoretically indistinguishable from an algebraic branch plus a slow power-law correction ($M_A$).",
+   "tag_from_source": "proves; proven topological degeneracy",
+   "reuse_shelf": false,
+   "loc": "Section 4.2",
+   "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "claim_key": "cec55b895d18",
+   "subject": "floating-point-arithmetic-structure",
+   "id": "U-1004"
+  }
+ ]
+}

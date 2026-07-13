@@ -1,0 +1,629 @@
+{
+ "subject": "exact-certified-computation",
+ "title": "Exact computation as mathematics: certificates and error algebra",
+ "scope": "Mathematical content of the exact-computation methodology: regular-sequence and emptiness certificates, corrected Positivstellensatz and Noetherian termination measures, the Sylvester inertia classifier, the two-species (measurement/representation) account with its exact cross-term and holonomy laws, and exact residue accounting identities.",
+ "entries": [
+  {
+   "id": "E-0141",
+   "claim_key": "10813db0f47d",
+   "subject": "exact-certified-computation",
+   "claim": "A generator sequence in which each element is monic in a fresh variable not occurring in earlier elements is a regular sequence over any coefficient ring (a monic polynomial in a fresh variable is a non-zero-divisor with no domain hypothesis), giving structural regular-sequence certificates for complete-intersection degree counts.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md"
+   ],
+   "internal_terms": [
+    "fresh-variable monic sequence"
+   ],
+   "nomenclature_ids": [
+    "N-050"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0142",
+   "claim_key": "ec209dda3cd8",
+   "subject": "exact-certified-computation",
+   "claim": "Base-point defect law: the carrier discrepancy under a defective base g' = g + e has the exact closed form O_{g',ij}(H) - O_{g,ij}(H) = (w_ij/2)[H_jj/(g_j g'_j) - H_ii/(g_i g'_i)] with w_ij = g_i e_j - g_j e_i (depending only on diag H); the carrier depends only on the ray of g, so a base defect splits into an invisible radial part and a visible wedge part, and a gauge step executed at a defective base is genuine state damage not representable as pure representation motion (attribution theorem).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py"
+   ],
+   "internal_terms": [
+    "base-defect cross-term F1",
+    "radial/wedge decomposition",
+    "attribution theorem"
+   ],
+   "nomenclature_ids": [
+    "N-007"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/G02_two_species_account/stage_b/STAGE_B_CLOSE.md",
+    "cella:research/campaigns/G02_two_species_account/stage_b/battery_stage_b.py",
+    "cella:research/campaigns/G02_two_species_account/stage_b/PREREG.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0143",
+   "claim_key": "f92000469f22",
+   "subject": "exact-certified-computation",
+   "claim": "Defect-species asymmetry and quotient laws: a defective gauge-parameter direction stays representation-species (G_g(a+d) = G_g(a) + G_g(d) in the gauge image, leaving reconstruction untouched) while a defective base point generates measurement-species contamination; at fixed regular base the state quotient is additive on representatives, with base drift crossed exactly by the F1 correction; relative-error chains compose additively exactly when residues are evaluated at the current input, and a multiplicative perturbation mu = 1 + a^T x of the function lands additively at the jet level, Hess(mu F)|_0 = H + g a^T + a g^T -- so no multiplicative escape from additive accounting occurs on the covered class.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"
+   ],
+   "internal_terms": [
+    "asymmetry law",
+    "no multiplicative escape",
+    "fixed-base additivity"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/G02_two_species_account/stage_c/STAGE_C_CLOSE.md",
+    "cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py",
+    "cella:research/campaigns/G02_two_species_account/stage_c/PREREG.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0144",
+   "claim_key": "93f52dc8010f",
+   "subject": "exact-certified-computation",
+   "claim": "Dyadic death: under repeated exact-rational refinement of a floating-point-derived orbit, the observed denominator collapse coincides exactly with the classical rule that an integer sequence collapses once its 2-adic valuation reaches the window size -- the exact-rational orbit inherits the 2-adic valuation threshold law of the corresponding integer sequence.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "internal_terms": [
+    "dyadic death"
+   ],
+   "nomenclature_ids": [
+    "N-036"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0145",
+   "claim_key": "4aa9d63ae3ae",
+   "subject": "exact-certified-computation",
+   "claim": "Exact-parameter account theorem (T-A): for exact regular g, every interleaving of measurement-defect translations (E in Sym_n) and representation translations (through the gauge generator G_g) produces the same canonical account H_final = H_0 + rho_M + G_g(rho_R) independent of ordering; the corrected carrier O(H_final - rho_M) = O(H_0) exactly, invariants of the corrected state are free of rho_R, the pedigree and geometric splittings are exactly interconvertible via alpha(D) = rho_R + a*(rho_M), and the exact-parameter class has zero holonomy -- proved symbolically at n=3,4,5 and over all 720 interleavings of a six-step exact chain.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"
+   ],
+   "internal_terms": [
+    "two-species account",
+    "exact-parameter theorem T-A"
+   ],
+   "nomenclature_ids": [
+    "N-116"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/G02_two_species_account/stage_a/STAGE_A_CLOSE.md",
+    "cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py",
+    "cella:research/campaigns/G02_two_species_account/stage_a/PREREG.md",
+    "cella:research/campaigns/G02_two_species_account/BRIEF.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0146",
+   "claim_key": "00480570ac2e",
+   "subject": "exact-certified-computation",
+   "claim": "Floor doctrine: coefficient-level invariants (traces, elementary symmetric functions, determinants, characteristic-polynomial coefficients) are polynomial in the input and exactly replay-certifiable, and are exhausted before any spectrum-level access (real root isolation, ordering, selection), which is used only when the claim concerns roots as such -- an invariant-theoretic hierarchy separating symmetric-function data from spectral data.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"
+   ],
+   "internal_terms": [
+    "floor doctrine"
+   ],
+   "nomenclature_ids": [
+    "N-048"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0147",
+   "claim_key": "e026a469c285",
+   "subject": "exact-certified-computation",
+   "claim": "In exact rational arithmetic sampled on a lattice, the observed defect in equality of mixed second partial derivatives (the finite-sampling failure of Clairaut/Schwarz symmetry) equals exactly a signed difference of two residue sums, an exact algebraic accounting of the discretization defect with zero unexplained residual.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "internal_terms": [
+    "Clairaut defect account"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0148",
+   "claim_key": "dfee19b3bab0",
+   "subject": "exact-certified-computation",
+   "claim": "On the projective line P^1(Q), an additive residue-representative construction is well-defined only on a single affine chart (a free Q-module) and becomes representative-dependent at points requiring a chart change, while the corresponding Moebius (PGL_2) action maps equal points to equal points -- bounding the domain of validity of additive residue accounts.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "internal_terms": [
+    "additive residue boundary on P^1(Q)"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-043"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0149",
+   "claim_key": "ef4c0b383559",
+   "subject": "exact-certified-computation",
+   "claim": "Owned holonomy: for two evaluation routes to the same true quantity with floating-point subtractions tracked exactly by the TwoSum error-free transform, the value discrepancy equals exactly, in Q, the difference of the routes' residue accounts (v_A - v_B = rho_B - rho_A); it vanishes identically on the all-exact class, fails provably if one residue is dropped, and in mixed float/exact chains the representation ledger is order-invariant while the value gap equals the measurement-ledger gap exactly -- with a certified fixture class showing zero holonomy with nonzero ledgers (zero holonomy does not imply a trivial ledger).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/recert_holonomy.py",
+    "cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"
+   ],
+   "internal_terms": [
+    "owned holonomy",
+    "TwoSum",
+    "residue ledger"
+   ],
+   "nomenclature_ids": [
+    "N-083"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/G02_two_species_account/stage_0/RC3_HOLONOMY_NOTE.md",
+    "cella:research/verification/recert_holonomy.py",
+    "cella:research/campaigns/G02_two_species_account/stage_c/STAGE_C_CLOSE.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0150",
+   "claim_key": "02b586be9ae7",
+   "subject": "exact-certified-computation",
+   "claim": "Real emptiness of a semialgebraic set {f_i = 0, g_j >= 0} is certified in general by a Krivine-Stengle preordering identity -1 = sum h_i f_i + sum_alpha sigma_alpha prod_j g_j^{alpha_j} with arbitrary polynomial multipliers on the equalities and sums of squares only on the inequality products; the all-multipliers-SOS (quadratic-module) form is valid only under a certified Archimedean hypothesis -- correcting an earlier formula that wrongly required every multiplier to be a sum of squares.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ],
+   "internal_terms": [
+    "REAL_EMPTY_PREORDERING"
+   ],
+   "nomenclature_ids": [
+    "N-092"
+   ],
+   "connections": [
+    "B-041"
+   ],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0151",
+   "claim_key": "a0534350be4e",
+   "subject": "exact-certified-computation",
+   "claim": "Restricted composition lemma: for the two fixed straight-line evaluation programs of the period kernels, signed local arithmetic defects and the nonlinear cross terms of reciprocal and square-root operations compose to an exact reading-plus-account decomposition of each evaluation DAG, up to one named rigorously bounded terminal remainder, with conservative exact domain-positivity witnesses (e.g. P_plus >= 1/8) discharging every intermediate-domain obligation.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:engine/src/cella/native_periods/account.py",
+    "cella:engine/src/cella/native_periods/quadrature.py"
+   ],
+   "internal_terms": [
+    "restricted composition lemma",
+    "accounted arithmetic"
+   ],
+   "nomenclature_ids": [
+    "N-099"
+   ],
+   "connections": [
+    "B-045"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0152",
+   "claim_key": "58a5db6d677f",
+   "subject": "exact-certified-computation",
+   "claim": "Symmetric-form inertia over Q is computed exactly by congruence reduction with 1x1 and 2x2 (hyperbolic) pivots and Sylvester's law of inertia, with no floating eigendecomposition; degenerate quadratic parts still yield a certified (rank, signature, nullity), and further classification along null directions is a separately typed outcome beyond the quadratic jet.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"
+   ],
+   "internal_terms": [
+    "exact rational inertia classifier"
+   ],
+   "nomenclature_ids": [
+    "N-042"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0153",
+   "claim_key": "e4c2a4449c08",
+   "subject": "exact-certified-computation",
+   "claim": "Termination of a stratification descent (STOP/DESCEND/SPLIT case tree over an ideal's zero locus) is proved by Noetherian induction on V(sqrt(I)) under strict closed inclusion, with non-membership witnesses certifying strict decrease on both DESCEND and SPLIT edges; dimension cannot serve as the primary measure -- an explicit counterexample (two lines through a point split into two lines, both dimension 1) shows a zero-divisor SPLIT need not lower dimension -- and the zero-divisor certificate gh in sqrt(I), g,h not in sqrt(I) proves V(I) = V(I+<g>) union V(I+<h>) with both children proper, without computing minimal primes.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"
+   ],
+   "internal_terms": [
+    "termination measure",
+    "zero-divisor SPLIT",
+    "V(sqrt(I)) order"
+   ],
+   "nomenclature_ids": [
+    "N-079"
+   ],
+   "connections": [
+    "B-042"
+   ],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"
+   ],
+   "notes": null
+  }
+ ],
+ "further": [
+  {
+   "subject": "exact-certified-computation",
+   "claim": "A coefficient object polynomial of known degree k in a parameter is exactly reconstructed by evaluation at k+1 integer nodes and an exact Vandermonde solve, certified by replaying the defining identity.",
+   "claim_key": "cdcb7e74d7be",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "A decidable structural factorability predicate over an operation-DAG was proposed as the audit's most novel computational item, its evidence base was later invalidated, and an equivalent characterization line (type-only predicate plus additive-closure analysis) was set aside in favour of object-level multi-channel invariants; the predicate remains an open re-derivation target.",
+   "claim_key": "a3edcc6cf6e1",
+   "status_evidence": "open",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/pre-canon/LEVER_AUDIT.md",
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "A finite quotient/truncation negative-membership certificate (N2) requires the certified subspace to contain the entire image of the ideal under the quotient map, not merely sampled elements.",
+   "claim_key": "8e3fb9b02eb4",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "A ring automorphism with generator-wise containment sigma(f_i) in I forces sigma(I) = I by Noetherian ascending-chain stabilization; outside the Noetherian setting the inverse containment must be checked explicitly.",
+   "claim_key": "71fed527785b",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "A route-selection kernel natively reproduces, as exact re-checks, previously established anchor values: parity-matrix ranks 10 and 15, the keystone channel-triple anchor -1/5625, the parity-fixed coefficient -14 at m=2, a Sturm root count of 0, a Newton-corner value -84 with balanced support 2, and the Lorentzian signature (2,1) of 2I-J.",
+   "claim_key": "ba2098cb524c",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:engine/tests/gate_pathfinder_typed_core.py",
+    "cella:engine/tests/gate_pathfinder_providers_geometry.py",
+    "cella:engine/tests/gate_pathfinder_providers_kummer.py"
+   ],
+   "sources": [
+    "cella:docs/pathfinder/BUILD_REPORT_2026-07-12.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "A separating ring-map non-membership witness (N1) may target the base field only when a rational point exists; otherwise a certified algebraic extension or structured quotient is required -- treating rational-point existence as a theorem is a recurring trap.",
+   "claim_key": "7dd22e9d8b3a",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "An earlier termination argument for the stratification descent (holonomy-readout classification without a strict-decrease proof for SPLIT, then dimension as primary measure) was refuted in two rounds before the closed-set measure was proved.",
+   "claim_key": "a2f7b7cafc0f",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "Certificate warrant axes compose per-axis by explicit tables rather than an unqualified lattice meet, with the proof DAG retained, comparison-only absorbing, and any pinned-unverified dependency forcing the relative-certificate state.",
+   "claim_key": "d403c0303873",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "Certified integration uses composite Simpson quadrature on dyadic panels with the classical fourth-derivative remainder bound and bisection under budget, mesh agreement serving only as a diagnostic.",
+   "claim_key": "3098b31d1d93",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:engine/src/cella/native_periods/quadrature.py"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "Channel displacements under gauge composition are non-additive (witness dC(a1+a2) != dC(a1) + dC(a2) in exact rationals), which is why the residue ledger must carry the gauge parameter explicitly.",
+   "claim_key": "d33434ce43b8",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/G02_two_species_account/stage_a/battery_stage_a.py"
+   ],
+   "sources": [
+    "cella:research/campaigns/G02_two_species_account/BRIEF.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "Eight mathematical gaps are explicitly open across the corpus: projective front-face coefficient classification, codimension >= 3 Newton corner laws, promotion of generic augmented wreath closure to a rotated function-field closure, iterated intermediate wreaths for non-coprime coupled trinomials, nonemptiness of higher-codimension collision strata, native certified elliptic third-kind evaluation, general-(n,r) loss-shape carrier decomposition for n >= 5, and wild (residue characteristic 2) inertia.",
+   "claim_key": "cef59a286a70",
+   "status_evidence": "open",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/pathfinder/GAP_LEDGER.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "The G0.2 two-species-account conjecture is demonstrated on its covered class (order-2 symmetric-tensor slot, translation actions, rational data, fixed or F1-corrected drifting base) with every dependency re-proven and byte-stable double runs throughout.",
+   "claim_key": "41ede4e370a0",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py"
+   ],
+   "sources": [
+    "cella:research/campaigns/G02_two_species_account/stage_c/STAGE_C_CLOSE.md"
+   ]
+  },
+  {
+   "subject": "exact-certified-computation",
+   "claim": "The proposed identification of the Kummer parity matrix as a holonomy matrix of one gauge-fibre operator unifying the cover, gauge and chart arms was withdrawn: resemblance without an exhibited intertwiner does not license identification, and each arm's content is scoped to its own domain.",
+   "claim_key": "835de8979107",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-041",
+   "context": "The correct general real-emptiness certificate.",
+   "taken": "The Krivine-Stengle preordering form (arbitrary multipliers on equalities), quadratic-module form admitted only under certified Archimedeanity.",
+   "untaken": "The all-multipliers-SOS formula -- withdrawn as wrong, not merely loose.",
+   "still_live": "no",
+   "would_yield": "Settled.",
+   "subjects": [
+    "exact-certified-computation"
+   ],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ]
+  },
+  {
+   "id": "B-042",
+   "context": "The correct well-founded measure for the stratification descent.",
+   "taken": "V(sqrt(I)) under strict closed inclusion (Noetherian), strict on both DESCEND and SPLIT, with dimension demoted to a heuristic.",
+   "untaken": "Dimension as primary measure (refuted by the two-lines counterexample) and before that a holonomy-readout assertion without a SPLIT decrease proof.",
+   "still_live": "no",
+   "would_yield": "Settled.",
+   "subjects": [
+    "exact-certified-computation"
+   ],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md"
+   ]
+  },
+  {
+   "id": "B-043",
+   "context": "Whether membership in a computational factoring class is decidable in advance from the operation-DAG or only discoverable empirically.",
+   "taken": "The predicate was proposed as decidable and rated the most novel computational item; its evidence base was invalidated and the line set aside in favour of object-level invariants.",
+   "untaken": "A biconditional proof (or refutation) of decidability with an independent referee check.",
+   "still_live": "yes",
+   "would_yield": "A decidability theorem for structural factorability of expression DAGs -- an open re-derivation target with a clean statement.",
+   "subjects": [
+    "exact-certified-computation"
+   ],
+   "sources": [
+    "cella:archive/pre-canon/LEVER_AUDIT.md",
+    "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md"
+   ]
+  },
+  {
+   "id": "B-044",
+   "context": "Whether the Kummer/cover, defining-function gauge, and chart/role arms are three readouts of one gauge-fibre holonomy operator.",
+   "taken": "The identification withdrawn: each arm scoped to its own domain, the correspondence demoted to a non-certifying comparison interface (no intertwiner exhibited).",
+   "untaken": "The cross-domain identification asserted in the earlier revision.",
+   "still_live": "no",
+   "would_yield": "Settled by the identification-law discipline; would only reopen with an explicit intertwiner.",
+   "subjects": [
+    "exact-certified-computation"
+   ],
+   "sources": [
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+    "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md"
+   ]
+  },
+  {
+   "id": "B-045",
+   "context": "Whether to prove a general analytic-atom composition theorem for arbitrary computation graphs or a restricted lemma for the two fixed kernels.",
+   "taken": "The restricted composition lemma for the two straight-line programs, with refusal on failure.",
+   "untaken": "The general composition theorem over arbitrary expression graphs, deferred.",
+   "still_live": "yes",
+   "would_yield": "A general certified-arithmetic composition calculus -- would turn the per-kernel account into a reusable theorem for any straight-line program.",
+   "subjects": [
+    "exact-certified-computation"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "kind": "proposition",
+   "name": "Holonomy is not literally A_c",
+   "statement": "the earlier conjecture `holonomy = A_c` cannot hold literally because `A_c` is continuous while monodromy is discrete; the honest bridge would relate `A_c`’s residue near a boundary to monodromy cycle type",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "§12 'Global monodromy / cycle-type reserve', line 661 (footnote GTD-n3-open)",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "61da83f4ecd6",
+   "subject": "exact-certified-computation",
+   "id": "U-0829"
+  },
+  {
+   "kind": "proposition",
+   "name": "Good-specialization certificate route",
+   "statement": "A carefully chosen good rational specialization can provide an independent route. If a specialized closure group reaches the full permitted upper bound, then—after recording good-specialization hypotheses—it forces generic maximality. This is useful as a certificate, but it does not replace the generic divisor/Kummer explanation.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Sec. 3.3, 'Alternative certificate route'",
+   "source": "cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md",
+   "claim_key": "f6ddf4b0c75b",
+   "subject": "exact-certified-computation",
+   "id": "U-0759"
+  },
+  {
+   "kind": "definition",
+   "name": "Scoring axes",
+   "statement": "**Proof** — status of the load-bearing statement: PROVEN / CERTIFIED (exact, finite) / EMPIRICAL / OPEN. **Transfer** — distance from theorem to running sensor: 0 (is the sensor) → 3 (research programme away). **Blindness stmt** — does the lever ship a provable can't-see set? (Required for the credibility story.) **Invariance** — does it ship a provable can't-move-it group? **Prior-art** — proximity of adjacent literature: CLEAR / ADJACENT (named) / SWEEP OWED. **Reuse** — how many engine layers consume it.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "## Scoring axes, lines 6-17",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "9060e24829b6",
+   "subject": "exact-certified-computation",
+   "id": "U-1212"
+  },
+  {
+   "kind": "formula",
+   "name": "ROI formula",
+   "statement": "ROI = novelty potential + proof accessibility + structural depth + reuse − ambiguity.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "## Scoring axes, line 18",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "31fa38252eab",
+   "subject": "exact-certified-computation",
+   "id": "U-1205"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Two-species residue account (M + R)",
+   "statement": "Two-species residue account (M + R) | transport PROVEN; single-account composition = DESIGN CONJECTURE | 0 | n/a (is the substrate) | yes by construction | ADJACENT (EFT/validated numerics — arithmetic KNOWN, account discipline candidate-new) | L0 (everything) | Gate G0.2 certifies or refutes. Highest structural stake in Layer 0.",
+   "tag_from_source": "transport PROVEN; single-account composition = DESIGN CONJECTURE",
+   "reuse_shelf": false,
+   "loc": "Tier 1 table, line 27",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "22a79b31923f",
+   "subject": "exact-certified-computation",
+   "id": "U-1266"
+  },
+  {
+   "kind": "definition",
+   "name": "Standing selection rule (high-lever criterion)",
+   "statement": "The tell for a high lever is **derived impossibility + constructive completion** in one object. Score candidates against that pattern first; levers with only elegance and no blindness statement are presumption, not product. Re-rank at every proof-status change; an OPEN → PROVEN move in Tier 2 usually outranks polishing anything in Tier 1.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "## Standing selection rule, lines 52-55",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "c63a2f2b2037",
+   "subject": "exact-certified-computation",
+   "id": "U-1228"
+  },
+  {
+   "kind": "formula",
+   "name": "T·S sheet certificate",
+   "statement": "T+S+ = −T−S− = √Δ/2M, verified True/True",
+   "tag_from_source": "verified",
+   "reuse_shelf": true,
+   "loc": "Entry 3 (2026-07-10)",
+   "source": "cella:docs/files/RESEARCH_LOG.md",
+   "claim_key": "10e34f7fdceb",
+   "subject": "exact-certified-computation",
+   "id": "U-0764"
+  }
+ ]
+}

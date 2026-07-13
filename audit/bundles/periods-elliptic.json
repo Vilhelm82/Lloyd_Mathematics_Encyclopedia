@@ -1,0 +1,2698 @@
+{
+ "subject": "periods-elliptic",
+ "title": "Elliptic integrals, periods and isogenies",
+ "scope": "Native derivation of the Legendre relation from the Picard-Fuchs system; the primary/dual third-kind curvature periods, their residues, isogeny structure (E_128 / E_lambda), the Landen-Trace decomposition, CM/non-CM landscape of the j-invariant, and certified native evaluation of the period constants.",
+ "entries": [
+  {
+   "id": "E-0001",
+   "claim_key": "287803677161",
+   "subject": "periods-elliptic",
+   "claim": "Certified dyadic enclosures of at least 150 bits were produced for both the primary and dual-CPV period constants at requested precisions of 192, 256 and 384 bits, byte-identical across independent clean runs, using only native exact arithmetic (no external elliptic-function or arbitrary-precision oracle in the production dependency closure); an external 384-bit Arb/FLINT referee ball is fully contained in the native brackets.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:engine/src/cella/native_periods/api.py",
+    "cella:engine/src/cella/native_periods/terminal.py",
+    "cella:engine/src/cella/native_periods/quadrature.py"
+   ],
+   "internal_terms": [
+    "certified dyadic bracket",
+    "certificate replay digest"
+   ],
+   "nomenclature_ids": [
+    "N-015"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_EVALUATOR_RELEASE_REPORT_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_EVALUATOR_RELEASE_REPORT_v1.0.json"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0002",
+   "claim_key": "9f14679aeb97",
+   "subject": "periods-elliptic",
+   "claim": "Explicit degree-two (Velu-type) isogenies phi_eps: C_eps -> E_128 are given by rational closed formulas (translation by the 2-torsion point followed by an explicit substitution), with j(C_eps)=10976 and j(E_128)=128, verified exactly over Q(sqrt(2)) with rational arithmetic only.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"
+   ],
+   "internal_terms": [
+    "degree-two isogeny phi_eps"
+   ],
+   "nomenclature_ids": [
+    "N-032"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0003",
+   "claim_key": "bef8d0aef78e",
+   "subject": "periods-elliptic",
+   "claim": "For the Legendre family y^2=(1-x^2)(1-m x^2), integration-by-parts elimination over Q(m) on the lattice of incomplete integrals J(a,e,d)=INT_0^1 x^a (1-x^2)^{e/2}(1-m x^2)^{d/2} dx produces the closed rank-2 first-order linear system dK/dm=(E-(1-m)K)/(2m(1-m)), dE/dm=(E-K)/(2m) (the Picard-Fuchs connection), with no classical identity assumed as input.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/derivations/legendre_native.py"
+   ],
+   "internal_terms": [
+    "E atom",
+    "the (K,E) connection",
+    "period module"
+   ],
+   "nomenclature_ids": [
+    "N-110"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/pre-canon/E_ATOM_DERIVATION.md",
+    "cella:research/derivations/legendre_native.py",
+    "cella:research/derivations/README.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0004",
+   "claim_key": "0f7f1bb99656",
+   "subject": "periods-elliptic",
+   "claim": "For the asymmetric quadratic form M=[[A,h,0],[h,b,0],[0,0,G]], the total-curvature period curve is y^2=(1-C^2)(alpha C^2 + beta C + gamma) with alpha, beta, gamma explicit rational functions of (A,h,b,G); the decoupled role's self-scale G enters the period curve nontrivially and is the unique parameter that can drive the j-invariant past the lemniscatic ceiling j=1728, refuting the hypothesis that a decoupled role is arithmetically inert.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "internal_terms": [
+    "spectator role"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-003"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0005",
+   "claim_key": "22da3aedce33",
+   "subject": "periods-elliptic",
+   "claim": "For the dual path, the simple pole at z0=2*sqrt(2) with residue 4 is removed exactly by subtracting the polar kernel p(z)=16*sqrt(2)/(z^2-8), whose elementary logarithmic primitive has Cauchy principal value exactly 0 over [0,infinity); after the rationalizing identity A^2 - 2 P_minus = -t^2 D the remaining integrand g_minus(t) is an ordinary smooth function on [0,1] with no former-pole denominator (exact zero-CPV polar subtraction).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"
+   ],
+   "internal_terms": [
+    "exact zero-CPV polar subtraction",
+    "g_minus kernel"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-002"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0006",
+   "claim_key": "49fb78b50b51",
+   "subject": "periods-elliptic",
+   "claim": "Landen-Trace decomposition: for a meromorphic differential omega on a genus-1 double cover with deck involution T and degree-two isogeny phi to a quotient curve E, if the invariant part descends to a differential Theta on E and the anti-invariant part is exact logarithmic, then omega = (1/2) phi^*(Theta) + (1/2) R dlog f; on the DBP channels this holds exactly with Theta = 8(X-3)/(X+7) dX/Y on E_128 and f_eps = (y - l_eps u)/(y + l_eps u), so the two channels share one descended third-kind differential and the anti-invariant differential has principal pole-residue divisor.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py",
+    "cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"
+   ],
+   "internal_terms": [
+    "Landen-Trace theorem",
+    "trace differential Theta",
+    "anti-translation differential"
+   ],
+   "nomenclature_ids": [
+    "N-070"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_landen.txt",
+    "cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0007",
+   "claim_key": "238ba9bd3268",
+   "subject": "periods-elliptic",
+   "claim": "On E_128 with Theta = 8(X-3)/(X+7) dX/Y, the primary trace integral reduces via X=1+z^2 then z=t/(1-t) to the pole-free proper integral INT_0^1 g_plus(t) dt with g_plus(t)=16(t^2-2w^2)/((t^2+8w^2) sqrt(t^4+2t^2w^2+2w^4)), w=1-t, valid because the radicand is a strictly positive sum of squares on [0,1].",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"
+   ],
+   "internal_terms": [
+    "g_plus kernel",
+    "primary compactification"
+   ],
+   "nomenclature_ids": [
+    "N-051"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/CODEX_HANDOFF_BUILD_DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_CONTRACTS_v1.0.json",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_native_relative_period_route.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0008",
+   "claim_key": "8fa87ba0eef4",
+   "subject": "periods-elliptic",
+   "claim": "The Galois automorphism sqrt(2) -> -sqrt(2) exactly swaps the primary and dual parameters (m -> 1-m, n -> 1-n); since lambda -> 1-lambda is an isomorphism of the Legendre curve, the primary and dual constants live on one curve and Galois conjugation acts on it as a swap of the two periods.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py"
+   ],
+   "internal_terms": [
+    "period swap",
+    "Galois companion constant"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-001"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0009",
+   "claim_key": "71a7b4e88286",
+   "subject": "periods-elliptic",
+   "claim": "The Legendre curve E_lambda with lambda=(2-sqrt(2))/4 (so lambda(1-lambda)=1/8, j=10976) is 2-isogenous to the minimal curve E_128: Y^2=X^3-X^2+X-1 (j=128, minimal discriminant -256), certified by exact vanishing of the classical modular polynomial Phi_2(128,10976)=0; the isogeny persists across the whole shear family, Phi_2(j_reg(s), j_lambda(s)) being identically zero in s, with the modulus pinned as the cross-ratio of the branch points.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageA_s2.py",
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"
+   ],
+   "internal_terms": [
+    "E_128",
+    "E_lambda",
+    "2-isogeny",
+    "register curve j_reg(s)"
+   ],
+   "nomenclature_ids": [
+    "N-039",
+    "N-087"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageA_s2.py",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:docs/files/LANDEN_TYPE_THEOREM_SOURCE.md",
+    "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0010",
+   "claim_key": "ae3d7621a0d5",
+   "subject": "periods-elliptic",
+   "claim": "The correct principal-value certification of the complete elliptic integral of the third kind for characteristic n>1 is the regular-interchange identity PV Pi(n;m) = K(m) - Pi(m/n;m) with m/n < 1; direct out-of-domain evaluation on the singular path loses about 25 internal digits near the pole and produced a value wrong from the 40th digit onward before correction.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/scripts/stage3_report_corrected.json",
+    "cella:archive/Reference_Material/scripts/stage_3_certification_script_corrected.py"
+   ],
+   "internal_terms": [
+    "regular-interchange CPV formula",
+    "singular-path ellippi precision loss"
+   ],
+   "nomenclature_ids": [
+    "N-096"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/scripts/stage3_report_corrected.json",
+    "cella:archive/Reference_Material/scripts/stage_3_certification_script_corrected.py",
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0011",
+   "claim_key": "7ad8041ccdda",
+   "subject": "periods-elliptic",
+   "claim": "The j-invariant of the coupling family Q_s = x^2 + s*xy + z^2 is the closed monotone rational function j(s) = (1728 s^6 - 1728 s^4 + 576 s^2 - 64)/(s^6 + 2 s^4 + s^2), increasing from -infinity to 1728 on (0,infinity); the equianharmonic CM point (Gamma(1/3), j=0) occurs at s=1/sqrt(3), the non-CM keystone j=128 at s=1, the lemniscatic limit (Gamma(1/4), j=1728) as s -> infinity, and the entire class-number-1 CM ladder occupies only the weak-coupling band s < 1/sqrt(3), each rung pinned by an explicit rational-coefficient cubic in s^2.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "internal_terms": [
+    "j(s) landscape",
+    "CM ladder"
+   ],
+   "nomenclature_ids": [
+    "N-066"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+    "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0012",
+   "claim_key": "9572b4494274",
+   "subject": "periods-elliptic",
+   "claim": "The pair (I_primary, I_dual) does not generate the holomorphic period lattice of the underlying elliptic curve: a 100-digit PSLQ integer-relation search over Q(2^{1/4}) finds no relation placing either constant in the span of the two real periods, and both constants carry nonzero residues (third-kind data) while lattice generators come from a holomorphic differential.",
+   "significance": "substantive",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py",
+    "cella:research/reports/arithmetic_track/stage3_report_v2.json"
+   ],
+   "internal_terms": [
+    "period lattice completion claim"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0013",
+   "claim_key": "ba4aae398f24",
+   "subject": "periods-elliptic",
+   "claim": "The pole point P=(-7,20i) of the descended trace differential on E_128(Q(i)) is non-torsion, proved by good reduction: the reduced point has order 4 mod 13 and order 6 mod 29, and no common finite order is compatible with both; hence the pole divisor [P]-[-P] is a non-torsion class.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem.py"
+   ],
+   "internal_terms": [
+    "non-torsion pole point",
+    "good reduction argument"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0014",
+   "claim_key": "d405ee48f1b7",
+   "subject": "periods-elliptic",
+   "claim": "The primary and dual total-curvature constants are complete elliptic integrals of the third kind (third-kind curvature periods): I = -2^{7/4}[(3 +- 2sqrt(2)) Pi(n or n'; k^2 or k'^2) - (2 +- 2sqrt(2)) K(k^2 or k'^2)]; the dual constant's Cauchy principal value is certified to 220 digits by two independent routes, with the regular closed form I_dual = -2^{7/4}[K(k'^2) - (3-2sqrt(2)) Pi(2sqrt(2)-2; k'^2)] avoiding any principal-value convention.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py",
+    "cella:research/reports/arithmetic_track/stage3_report_v2.json"
+   ],
+   "internal_terms": [
+    "I_primary",
+    "I_dual_CPV",
+    "DBP curvature constant"
+   ],
+   "nomenclature_ids": [
+    "N-027"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md",
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py",
+    "cella:research/reports/arithmetic_track/stage3_report_v2.json",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:archive/Reference_Material/scripts/dual_constant_comp.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0015",
+   "claim_key": "1f840be83ac4",
+   "subject": "periods-elliptic",
+   "claim": "The primary anti-period equals exactly -4*pi and the dual Cauchy-principal-value anti-period equals exactly 0 with one-sided values +-4*pi*i, computed by tracking the continuous argument (winding) of the logarithmic function f_eps along the path; this yields the completed period formulas I_primary = (1/2) INT_{Gamma+} Theta - 2*pi and I_dual,CPV = -(i/2) PV INT_{Gamma-} Theta.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"
+   ],
+   "internal_terms": [
+    "anti-period",
+    "completed period formulas"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0016",
+   "claim_key": "1df072a56d96",
+   "subject": "periods-elliptic",
+   "claim": "The scalar j-invariant is the S_4-symmetric modular invariant of the curve's four branch points and is therefore blind to the V_4 subgroup structure, while the self-glue directive-cubic monodromy independently reaches the same Gamma(1/3) wall at its own degeneration locus: curvature and monodromy are two disjoint registers of one underlying arithmetic structure, with CM/Gamma walls coinciding with coupling-degeneration loci in both.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "internal_terms": [
+    "curvature vs monodromy registers"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0017",
+   "claim_key": "abe856b9e903",
+   "subject": "periods-elliptic",
+   "claim": "The space of m-independent bilinear invariants of the 4-dimensional module spanned by K K~, K E~, E K~, E E~ (K~(m)=K(1-m), E~(m)=E(1-m) with the transported connection) is exactly 1-dimensional over Q, spanned by B = E K~ + E~ K - K K~, and dB/dm = 0 is an exact Q(m) identity.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/derivations/legendre_native.py"
+   ],
+   "internal_terms": [
+    "bilinear pinning invariant",
+    "the pinning form"
+   ],
+   "nomenclature_ids": [
+    "N-008"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/pre-canon/E_ATOM_DERIVATION.md",
+    "cella:research/derivations/legendre_native.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0018",
+   "claim_key": "d3f6be385692",
+   "subject": "periods-elliptic",
+   "claim": "The total-curvature constant of the keystone constraint surface is a genuine non-CM elliptic period: it lives on the curve y^2 = w(1-w)(1+w^2) with j-invariant exactly 128 (rational but absent from the finite list of class-number-1 CM j-values, minimal Weierstrass model Y^2=X^3-X^2+X-1 with Delta_min=-2^8), so it admits no Chowla-Selberg evaluation in Gamma-values; its closed form in K and Pi is cross-validated to 60+ digits by three independent routes via a proven period relation J1+J2=2J3 from an explicit curve involution.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py"
+   ],
+   "internal_terms": [
+    "non-CM elliptic period",
+    "j=128",
+    "total curvature period"
+   ],
+   "nomenclature_ids": [
+    "N-080"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+    "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+    "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v2 .md",
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v3.md",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0019",
+   "claim_key": "09407d91c0ef",
+   "subject": "periods-elliptic",
+   "claim": "The unique constant bilinear invariant is pinned to the period of the degenerate m=0 fiber: B = pi/2, i.e. E(m)K(1-m)+E(1-m)K(m)-K(m)K(1-m) = pi/2 (Legendre's relation), certified by exact series matching to order 11 together with a majorant-bound limit argument at m -> 0.",
+   "significance": "substantive",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:research/derivations/legendre_native.py"
+   ],
+   "internal_terms": [
+    "W0",
+    "the Legendre constant"
+   ],
+   "nomenclature_ids": [
+    "N-119"
+   ],
+   "connections": [
+    "B-004"
+   ],
+   "sources": [
+    "cella:archive/pre-canon/E_ATOM_DERIVATION.md",
+    "cella:research/derivations/legendre_native.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0020",
+   "claim_key": "4d5b2f420072",
+   "subject": "periods-elliptic",
+   "claim": "The weighted residue of the dual third-kind differential at its pole equals exactly 4 (proved via the minimal-polynomial identity minpoly(P*Res_bare) = x-4, with the algebraic cancellation (3-2sqrt(2))(3+2sqrt(2))=1), so the two one-sided analytic continuations differ from the Cauchy principal value by +-4*pi*i and from each other by 8*pi*i; residues at the four curve points over the two pole abscissae cancel pairwise.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"
+   ],
+   "internal_terms": [
+    "DBP-weighted residue",
+    "branch jump"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md",
+    "cella:docs/files/LANDEN_TYPE_THEOREM_SOURCE.md",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json",
+    "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"
+   ],
+   "notes": null
+  }
+ ],
+ "further": [
+  {
+   "subject": "periods-elliptic",
+   "claim": "A formal Landen-type proposition (I_primary(lambda) = sigma(I_dual(1-lambda)) as formal K/Pi expressions under sqrt(2) -> -sqrt(2)) was proposed as provable from the closed forms, isogeny and residue alone; the direct scalar identity between the real values does not follow and was superseded by the weaker proved trace decomposition.",
+   "claim_key": "86d7fda6d0f6",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/files/LANDEN_TYPE_THEOREM_SOURCE.md",
+    "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "Comparing the two relative homology paths Gamma_+ and Gamma_- of the non-torsion trace differential (which would give a scalar relation between I_primary and I_dual,CPV) is posed as a separate, unresolved relative-homology problem.",
+   "claim_key": "05266afe63bc",
+   "status_evidence": "open",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "Exact-field verifier arithmetic: the trace-theorem gates run entirely in Q(sqrt(2)) and Q(t,i) with t^4 = 2 (8-dimensional Q-basis), with no floating point anywhere in a certified gate.",
+   "claim_key": "9cf1c643d1d1",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/verify_dbp_landen_trace_theorem_v1_1.py"
+   ],
+   "sources": [
+    "cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "For the third-kind differential p dx/((1-n x^2) y) on a Legendre-even quartic, the residue at the pole x0 = 1/sqrt(n) has squared magnitude p^2 n/(4(n-1)(n-m)), an exact algebraic value with a documented sheet-antisymmetry convention.",
+   "claim_key": "e9ddd7d653f0",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The Legendre-even quartic has exact j-invariant j = 256(1-m+m^2)^3/(m^2(1-m)^2) and branch points +-1, +-1/sqrt(m), encoded as an exact structural record.",
+   "claim_key": "019955421252",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The bilinear pinning invariant of the elliptic period module and a separately claimed Kerr-Newman charge-polynomial norm-pinning result are asserted by analogy to be two instances of one universal pinning pattern; no unified statement or proof exists.",
+   "claim_key": "6a1c78709bde",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/pre-canon/E_ATOM_DERIVATION.md"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The evaluator's open-mathematics inventory: a general analytic-atom composition theorem, native certified K/E/Pi evaluation at arbitrary parameters, general algebraic-number-field support beyond Q(sqrt(2),i), Hermite-style reduction of general rational differentials, and compilation of the raw bordered-Hessian surface integral into a curve/differential/cycle record all remain open.",
+   "claim_key": "4e6958bac6c4",
+   "status_evidence": "open",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/periods.py"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The frozen recurrence schedule refused targets whose certified Cauchy remainder was too wide; raising the recurrence order deterministically from the proof budget (panels and kernels fixed) restored certification, with every analytic disk and Cauchy tail re-proved at runtime.",
+   "claim_key": "6ca86422eadc",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_EVALUATOR_RELEASE_REPORT_v1.0.md"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The j(s) register values (j(1)=128, j(1/sqrt(3))=0, j(2)=21296/25, j(infinity)=1728) are self-consistent as a rational function but are recorded as retrodiction targets carrying no evidentiary weight until independently derived.",
+   "claim_key": "42b2f9aa610d",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [
+    "cella:research/verification/arith_i_open_pins.py"
+   ],
+   "sources": [
+    "cella:research/verification/arith_i_open_pins.py"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The residues of the third-kind differential at its four curve points cancel pairwise and sum to zero, as required on a compact Riemann surface.",
+   "claim_key": "67b361061d87",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "The true periods omega_1 = 2^{7/4} K(k_primary^2) and Im(omega_2) = -2^{3/4} K(k_dual^2) of the rhombic period lattice agree with independent Carlson R_F computations to over 230 digits, with Re(omega_2) = omega_1/2 confirming the lattice geometry.",
+   "claim_key": "d2c78ce140b9",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/stage3_certification_v2.py"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json",
+    "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py"
+   ]
+  },
+  {
+   "subject": "periods-elliptic",
+   "claim": "Whether the dual Galois-conjugate constant equals curvature over a physical or classically-forbidden integration cycle of the original surface is explicitly unsupported: no change of variables from the surface to a shadow-domain cycle has been produced.",
+   "claim_key": "5b42e6b9447d",
+   "status_evidence": "open",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-001",
+   "context": "How the Galois conjugation on the dual total-curvature constant acts geometrically.",
+   "taken": "The conjugation acts inside the Legendre normalization as a period swap on the same elliptic curve, via the 2-isogeny to the minimal model.",
+   "untaken": "The conjugation swaps to the polar-dual conic's link arc length -- refuted numerically with no branch reconciliation.",
+   "still_live": "no",
+   "would_yield": "Settled: period swap is the mechanism.",
+   "subjects": [
+    "periods-elliptic"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md",
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md"
+   ]
+  },
+  {
+   "id": "B-002",
+   "context": "How to evaluate a Cauchy principal value through a simple pole of a third-kind differential with certification.",
+   "taken": "Remove the pole analytically before execution (exact zero-CPV polar subtraction), leaving a smooth kernel; equivalently use the regular-interchange identity.",
+   "untaken": "Runtime numerical CPV crossing of the pole (rejected: uncontrolled precision loss near the pole).",
+   "still_live": "no",
+   "would_yield": "Settled; the analytic-subtraction route is certified.",
+   "subjects": [
+    "periods-elliptic"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/CODEX_HANDOFF_BUILD_DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR.md",
+    "cella:archive/Reference_Material/scripts/stage3_report_corrected.json"
+   ]
+  },
+  {
+   "id": "B-003",
+   "context": "Whether a decoupled role's self-energy term is arithmetically inert for the total-curvature period diagnostic.",
+   "taken": "The general asymmetric elliptic-section analysis, proving the decoupled role's self-scale is a live, uniquely ceiling-breaking parameter.",
+   "untaken": "The equal-scale-only mixing-angle diagnostic, which incorrectly implied inertness.",
+   "still_live": "no",
+   "would_yield": "Settled in the negative (not inert).",
+   "subjects": [
+    "periods-elliptic"
+   ],
+   "sources": [
+    "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md"
+   ]
+  },
+  {
+   "id": "B-004",
+   "context": "Whether the Legendre relation can be closed purely natively from the period module's own structure, or requires a hybrid finite-series/majorant certification for the constant pin.",
+   "taken": "Exact rational-function algebra for the connection and bilinear invariant, then order-11 exact series matching plus an analytic majorant argument for the pi/2 pin; two analytic obligations (elementary boundary vanishing; a log-growth majorant for K(1-m)) stated but not written up natively.",
+   "untaken": "A fully symbolic native write-up discharging both analytic obligations without series truncation or any oracle cross-check.",
+   "still_live": "yes",
+   "would_yield": "A machine-verified (not merely demonstrated) native proof of Legendre's relation, upgrading the pinning entry's status.",
+   "subjects": [
+    "periods-elliptic"
+   ],
+   "sources": [
+    "cella:archive/pre-canon/E_ATOM_DERIVATION.md",
+    "cella:research/derivations/legendre_native.py"
+   ]
+  },
+  {
+   "id": "B-005",
+   "context": "Whether the dual (Galois-conjugate) constant has a geometric meaning as curvature over a genuine (possibly classically-forbidden) integration cycle of the original surface.",
+   "taken": "Certify only the algebraic statement: the dual constant is the complementary-Legendre principal-value third-kind period on the isogenous model.",
+   "untaken": "Deriving the meromorphic differential and cycle directly from the original curvature integral and exhibiting a change of variables to a shadow-domain cycle.",
+   "still_live": "unsure",
+   "would_yield": "A geometric (surface-level) interpretation of the dual constant; requires the surface-to-curve reduction map that is currently missing.",
+   "subjects": [
+    "periods-elliptic",
+    "curvature-integrals-quadrics"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md"
+   ]
+  },
+  {
+   "id": "B-006",
+   "context": "Whether the elliptic-module bilinear pinning theorem and the Kerr-Newman charge-polynomial norm-pinning result are two instances of one general universal-product theorem.",
+   "taken": "The correspondence is asserted by analogy only; no unified statement or proof exists.",
+   "untaken": "Formulating and proving a single general pinning theorem covering both instances.",
+   "still_live": "unsure",
+   "would_yield": "A genuinely general invariant-theoretic pinning law spanning period modules and charge polynomials, if the analogy is real.",
+   "subjects": [
+    "periods-elliptic"
+   ],
+   "sources": [
+    "cella:archive/pre-canon/E_ATOM_DERIVATION.md"
+   ]
+  },
+  {
+   "id": "B-007",
+   "context": "Whether the primary and dual period constants satisfy a direct scalar algebraic relation.",
+   "taken": "A weaker fully proved degree-two trace identity collapsing kernel-paired periods to one third-kind period on the quotient curve, with completed formulas per channel; the constants are related only through different relative homology paths of one non-torsion differential.",
+   "untaken": "Proving a closed-form scalar relation between I_primary and I_dual,CPV by comparing the relative homology classes of Gamma_+ and Gamma_-, or a full Riemann-bilinear/quasi-period treatment of the third-kind pair.",
+   "still_live": "yes",
+   "would_yield": "Either an exact scalar identity linking the two constants (a genuinely new period relation) or a proof that none exists; would close the last structural question about the dual pair.",
+   "subjects": [
+    "periods-elliptic"
+   ],
+   "sources": [
+    "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md",
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+    "cella:research/reports/arithmetic_track/DUAL_CONSTANT_CLOSEOFF.md"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "kind": "definition",
+   "name": "E_128 (minimal DBP curve)",
+   "statement": "E_128:\ny^2 = w*(1 - w)*(1 + w^2)\n\nEquivalently, in minimal Weierstrass form:\n\nY^2 = X^3 - X^2 + X - 1",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "78bf6076a9e8",
+   "subject": "periods-elliptic",
+   "id": "U-0165"
+  },
+  {
+   "kind": "formula",
+   "name": "j(E_128) = 128",
+   "statement": "j(E_128) = 128",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "13a37141e9cc",
+   "subject": "periods-elliptic",
+   "id": "U-1066"
+  },
+  {
+   "kind": "formula",
+   "name": "Delta(E_128)",
+   "statement": "Delta(E_128) = -256 = -2^8",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "28ac34faae13",
+   "subject": "periods-elliptic",
+   "id": "U-0947"
+  },
+  {
+   "kind": "definition",
+   "name": "lambda",
+   "statement": "lambda = (2 - sqrt(2)) / 4",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "9d7fc37e33d1",
+   "subject": "periods-elliptic",
+   "id": "U-1087"
+  },
+  {
+   "kind": "definition",
+   "name": "lambda_dual",
+   "statement": "lambda_dual = (2 + sqrt(2)) / 4",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "341d9c8c5d28",
+   "subject": "periods-elliptic",
+   "id": "U-1089"
+  },
+  {
+   "kind": "formula",
+   "name": "lambda_dual = 1 - lambda",
+   "statement": "lambda_dual = 1 - lambda",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "628a4a071374",
+   "subject": "periods-elliptic",
+   "id": "U-1090"
+  },
+  {
+   "kind": "formula",
+   "name": "lambda*(1-lambda) = 1/8",
+   "statement": "lambda*(1 - lambda) = 1/8",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 1 / Section 10 Certified / G6",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "7d5bfcd5f665",
+   "subject": "periods-elliptic",
+   "id": "U-1088"
+  },
+  {
+   "kind": "definition",
+   "name": "E_lambda (Legendre curve)",
+   "statement": "E_lambda:\ny^2 = (1 - x^2)*(1 - lambda*x^2)\n\nor equivalently:\n\nY^2 = X*(1 - X)*(1 - lambda*X)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "620df976c0d5",
+   "subject": "periods-elliptic",
+   "id": "U-0728"
+  },
+  {
+   "kind": "formula",
+   "name": "j(E_lambda) = 10976",
+   "statement": "j(E_lambda) = 10976",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 1 / Section 10 Certified / G7",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "78fed2ecc8ea",
+   "subject": "periods-elliptic",
+   "id": "U-1067"
+  },
+  {
+   "kind": "formula",
+   "name": "Phi_2(128, 10976) = 0",
+   "statement": "Phi_2(128, 10976) = 0",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 1 / Section 10 Certified / G8",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "fda8c807ab9b",
+   "subject": "periods-elliptic",
+   "id": "U-1159"
+  },
+  {
+   "kind": "proposition",
+   "name": "E_lambda is 2-isogenous to E_128",
+   "statement": "E_lambda is 2-isogenous to E_128.",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 1 / Section 10 Certified",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "a9e957c480eb",
+   "subject": "periods-elliptic",
+   "id": "U-0817"
+  },
+  {
+   "kind": "notation",
+   "name": "Load-bearing correction: E_128 vs E_lambda",
+   "statement": "All period-lattice claims must specify which curve they refer to:\n\n- E_128: the minimal DBP j = 128 curve.\n- E_lambda: the Legendre j = 10976 curve on which K/Pi are naturally written.\n\nThe two are 2-isogenous, not identical.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 1, Load-bearing correction",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "48554c5c484c",
+   "subject": "periods-elliptic",
+   "id": "U-0732"
+  },
+  {
+   "kind": "proposition",
+   "name": "Third-kind vs first-kind periods (correct statement)",
+   "statement": "The primary and dual DBP constants are third-kind curvature periods on the\nLegendre 2-isogenous model E_lambda.\n\nThey are not the fundamental holomorphic period lattice generators.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Section 2",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "f9db5939db90",
+   "subject": "periods-elliptic",
+   "id": "U-0856"
+  },
+  {
+   "kind": "proposition",
+   "name": "Refuted period-lattice-completion claim",
+   "statement": "The primary and dual constants complete the period lattice.\n\nThat claim is refuted as stated, because it confuses third-kind curvature periods with first-kind period-lattice generators.",
+   "tag_from_source": "REFUTED",
+   "reuse_shelf": false,
+   "loc": "Section 2 / Section 10 Refuted",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "11db8cf6b01a",
+   "subject": "periods-elliptic",
+   "id": "U-0745"
+  },
+  {
+   "kind": "definition",
+   "name": "I_primary (total Gaussian-curvature integral)",
+   "statement": "I_primary = double_integral_S K_G dA",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 3",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "2a3a65b2a902",
+   "subject": "periods-elliptic",
+   "id": "U-0315"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Certified numerical value of I_primary",
+   "statement": "I_primary =\n-5.01049070266041876905002116052677764805699485672160...",
+   "tag_from_source": "CERTIFIED / STANDING RESULT",
+   "reuse_shelf": true,
+   "loc": "Section 3",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "17cdbed6be3f",
+   "subject": "periods-elliptic",
+   "id": "U-0913"
+  },
+  {
+   "kind": "formula",
+   "name": "Closed form for I_primary",
+   "statement": "I_primary =\n-2^(7/4) * [\n    (3 + 2*sqrt(2))*Pi(n ; k^2)\n    - (2 + 2*sqrt(2))*K(k^2)\n]",
+   "tag_from_source": "CERTIFIED / STANDING RESULT",
+   "reuse_shelf": true,
+   "loc": "Section 3",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "8a1c87b18fa9",
+   "subject": "periods-elliptic",
+   "id": "U-0716"
+  },
+  {
+   "kind": "definition",
+   "name": "k^2 (primary parameter)",
+   "statement": "k^2 = (2 - sqrt(2)) / 4",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 3",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "df34ab5b498d",
+   "subject": "periods-elliptic",
+   "id": "U-1077"
+  },
+  {
+   "kind": "definition",
+   "name": "n (primary parameter)",
+   "statement": "n = (4 - 3*sqrt(2)) / 8",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 3",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "8ed398a0a57c",
+   "subject": "periods-elliptic",
+   "id": "U-1113"
+  },
+  {
+   "kind": "construction",
+   "name": "Galois automorphism sqrt(2) -> -sqrt(2)",
+   "statement": "Apply the Galois automorphism:\n\nsqrt(2) -> -sqrt(2)\n\nThis sends:\n\nk^2 -> k_dual^2\n\nn -> n_dual",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "2b7fc7a01e5e",
+   "subject": "periods-elliptic",
+   "id": "U-0825"
+  },
+  {
+   "kind": "definition",
+   "name": "k_dual^2",
+   "statement": "k_dual^2 = (2 + sqrt(2)) / 4",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "d0e3845559d4",
+   "subject": "periods-elliptic",
+   "id": "U-1078"
+  },
+  {
+   "kind": "definition",
+   "name": "n_dual",
+   "statement": "n_dual = (4 + 3*sqrt(2)) / 8",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "7fa9c4117f73",
+   "subject": "periods-elliptic",
+   "id": "U-1117"
+  },
+  {
+   "kind": "formula",
+   "name": "k_dual^2 = 1 - k^2",
+   "statement": "k_dual^2 = 1 - k^2",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "ae14249d8967",
+   "subject": "periods-elliptic",
+   "id": "U-1079"
+  },
+  {
+   "kind": "formula",
+   "name": "n_dual = 1 - n",
+   "statement": "n_dual = 1 - n",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "ee39a87705bc",
+   "subject": "periods-elliptic",
+   "id": "U-1118"
+  },
+  {
+   "kind": "formula",
+   "name": "n_dual > 1",
+   "statement": "n_dual > 1",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "f14bdeb485b8",
+   "subject": "periods-elliptic",
+   "id": "U-1119"
+  },
+  {
+   "kind": "formula",
+   "name": "Dual formal expression I_dual",
+   "statement": "I_dual =\n-2^(7/4) * [\n    (3 - 2*sqrt(2))*Pi(n_dual ; k_dual^2)\n    - (2 - 2*sqrt(2))*K(k_dual^2)\n]",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "7f4c2bb15e15",
+   "subject": "periods-elliptic",
+   "id": "U-0726"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Certified CPV value I_dual_CPV",
+   "statement": "I_dual_CPV =\n-3.988001085974558097719762257539087379694121855552360291...",
+   "tag_from_source": "CERTIFIED by regular evaluation routes",
+   "reuse_shelf": true,
+   "loc": "Section 4 / Section 8",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "42eb0dd406b5",
+   "subject": "periods-elliptic",
+   "id": "U-0912"
+  },
+  {
+   "kind": "notation",
+   "name": "Deprecated stale-tail value (do not use)",
+   "statement": "Do **not** use the older stale tail:\n\nI_dual_CPV_old =\n-3.98800108597455809771976225753908737969413141367660",
+   "tag_from_source": "NOT ADMISSIBLE FOR CERTIFICATION",
+   "reuse_shelf": false,
+   "loc": "Section 4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "dc9f6775fd6c",
+   "subject": "periods-elliptic",
+   "id": "U-0949"
+  },
+  {
+   "kind": "definition",
+   "name": "Residue-theorem setup: s, n, m, P, x0",
+   "statement": "s = sqrt(2)\n\nn = n_dual = (4 + 3*s)/8\n\nm = k_dual^2 = (2 + s)/4\n\nP = -2^(7/4) * (3 - 2*s)\n\nx0 = 1 / sqrt(n)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "af6e26b761ce",
+   "subject": "periods-elliptic",
+   "id": "U-1203"
+  },
+  {
+   "kind": "definition",
+   "name": "omega_bare (bare third-kind differential)",
+   "statement": "omega_bare =\ndx / ((1 - n*x^2)*y)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "746b6eceaf39",
+   "subject": "periods-elliptic",
+   "id": "U-1141"
+  },
+  {
+   "kind": "definition",
+   "name": "omega_DBP (DBP-weighted differential)",
+   "statement": "omega_DBP =\nP * omega_bare",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "c3afe7dbcbb4",
+   "subject": "periods-elliptic",
+   "id": "U-0459"
+  },
+  {
+   "kind": "definition",
+   "name": "Res_bare",
+   "statement": "Res_bare =\nRes_{x=x0}(omega_bare)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "c9007cfcb988",
+   "subject": "periods-elliptic",
+   "id": "U-1201"
+  },
+  {
+   "kind": "theorem",
+   "name": "Exact value of Res_bare",
+   "statement": "Res_bare =\n-2^(1/4) * (3 + 2*sqrt(2))",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5 / G1",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "7b521812b3e1",
+   "subject": "periods-elliptic",
+   "id": "U-0996"
+  },
+  {
+   "kind": "definition",
+   "name": "Res_DBP (DBP-weighted residue)",
+   "statement": "Res_DBP =\nP * Res_bare",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "670586da331d",
+   "subject": "periods-elliptic",
+   "id": "U-0568"
+  },
+  {
+   "kind": "theorem",
+   "name": "Exact value of Res_DBP",
+   "statement": "Res_DBP = 4",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 5 / Section 10 Certified / G2",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "7e06da6275f9",
+   "subject": "periods-elliptic",
+   "id": "U-0194"
+  },
+  {
+   "kind": "lemma",
+   "name": "Algebraic cancellation identity",
+   "statement": "(3 - 2*sqrt(2))*(3 + 2*sqrt(2)) = 1",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "69b1d71f8f48",
+   "subject": "periods-elliptic",
+   "id": "U-0876"
+  },
+  {
+   "kind": "corollary",
+   "name": "P * Res_bare = 4 (derivation)",
+   "statement": "P * Res_bare\n=\n[-2^(7/4)*(3 - 2*sqrt(2))]\n*\n[-2^(1/4)*(3 + 2*sqrt(2))]\n\nP * Res_bare = 2^2\n\nP * Res_bare = 4",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 5",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "1af9e3023aec",
+   "subject": "periods-elliptic",
+   "id": "U-1149"
+  },
+  {
+   "kind": "proposition",
+   "name": "Upper analytic continuation",
+   "statement": "upper continuation =\nI_dual_CPV + 4*pi*i",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 6",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "79166d1dcdbc",
+   "subject": "periods-elliptic",
+   "id": "U-1274"
+  },
+  {
+   "kind": "proposition",
+   "name": "Lower analytic continuation",
+   "statement": "lower continuation =\nI_dual_CPV - 4*pi*i",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 6",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "c46e8a34ccd9",
+   "subject": "periods-elliptic",
+   "id": "U-1107"
+  },
+  {
+   "kind": "corollary",
+   "name": "Jump between one-sided continuations",
+   "statement": "upper - lower =\n8*pi*i",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 6 / Section 10 Certified / G3",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "6965551cd006",
+   "subject": "periods-elliptic",
+   "id": "U-1071"
+  },
+  {
+   "kind": "formula",
+   "name": "One-sided offset from CPV",
+   "statement": "one-sided offset from CPV =\n± i*pi*Res_DBP\n\none-sided offset from CPV =\n± 4*pi*i",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 6 / Section 10 Certified",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "c28e752b3820",
+   "subject": "periods-elliptic",
+   "id": "U-0460"
+  },
+  {
+   "kind": "formula",
+   "name": "Two-sided jump",
+   "statement": "two-sided jump =\n2*pi*i*Res_DBP\n\ntwo-sided jump =\n8*pi*i",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 6",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "111d203848d4",
+   "subject": "periods-elliptic",
+   "id": "U-0667"
+  },
+  {
+   "kind": "theorem",
+   "name": "Residue theorem explains the imaginary artifact",
+   "statement": "The imaginary artifact is not numerical drift.\n\nIt is the residue theorem applied to a third-kind pole whose\nDBP-weighted residue is exactly 4.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Section 6",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "e77136350c3a",
+   "subject": "periods-elliptic",
+   "id": "U-0569"
+  },
+  {
+   "kind": "construction",
+   "name": "Pole locations on affine x-line",
+   "statement": "x = +1/sqrt(n)\n\nx = -1/sqrt(n)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 7",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "b6415a134aa9",
+   "subject": "periods-elliptic",
+   "id": "U-1161"
+  },
+  {
+   "kind": "construction",
+   "name": "Four simple poles on the curve",
+   "statement": "Thus there are four simple poles on the curve:\n\n(+x0, +y0)\n(+x0, -y0)\n(-x0, +y0)\n(-x0, -y0)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 7",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "a3f04004cedc",
+   "subject": "periods-elliptic",
+   "id": "U-1025"
+  },
+  {
+   "kind": "proposition",
+   "name": "Residue list by sheet convention",
+   "statement": "The residues cancel pairwise. Depending on sheet convention, the residue list is one of:\n\n+4, -4, +4, -4\n\nor:\n\n+4, -4, -4, +4",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Section 7",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "4893a725d6ce",
+   "subject": "periods-elliptic",
+   "id": "U-1202"
+  },
+  {
+   "kind": "proposition",
+   "name": "Sum of residues vanishes / pairwise opposite residues",
+   "statement": "sum of all residues = 0\n\nand:\n\neach pole pair over the same x-value has opposite residues.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Section 7",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "550b8b1c94cf",
+   "subject": "periods-elliptic",
+   "id": "U-1235"
+  },
+  {
+   "kind": "construction",
+   "name": "Route A (regularized third-kind evaluation)",
+   "statement": "Route A:\ninterchange / regularized third-kind form using\nPi(2*sqrt(2) - 2 ; k_dual^2)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 8",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "9f49d451b664",
+   "subject": "periods-elliptic",
+   "id": "U-1541"
+  },
+  {
+   "kind": "construction",
+   "name": "Route B (contour/indentation evaluation)",
+   "statement": "Route B:\nexplicit contour or indentation computation",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 8",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "f21e0c4aaf40",
+   "subject": "periods-elliptic",
+   "id": "U-1542"
+  },
+  {
+   "kind": "formula",
+   "name": "Certification gate: two-route agreement",
+   "statement": "abs(CPV_route_A - CPV_route_B) < 1e-130",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 8 / G4",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "676cf06af5f9",
+   "subject": "periods-elliptic",
+   "id": "U-0910"
+  },
+  {
+   "kind": "definition",
+   "name": "omega_1 (period control)",
+   "statement": "omega_1 =\n2^(7/4) * K(k^2)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 9 / G9",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "8093237baf14",
+   "subject": "periods-elliptic",
+   "id": "U-0734"
+  },
+  {
+   "kind": "definition",
+   "name": "Im(omega_2) (period control)",
+   "statement": "Im(omega_2) =\n-2^(3/4) * K(k_dual^2)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 9 / G9",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "c883f0be8b60",
+   "subject": "periods-elliptic",
+   "id": "U-0729"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Primary constant matches j=128 standing result",
+   "statement": "[CERTIFIED]\nPrimary DBP total-curvature constant matches the j = 128 standing result.",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": false,
+   "loc": "Section 10, Certified",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "8509a8c6f0cf",
+   "subject": "periods-elliptic",
+   "id": "U-0519"
+  },
+  {
+   "kind": "proposition",
+   "name": "Galois conjugation sends lambda to 1-lambda",
+   "statement": "[CERTIFIED]\nGalois conjugation sqrt(2)->-sqrt(2) sends lambda -> 1-lambda.",
+   "tag_from_source": "CERTIFIED",
+   "reuse_shelf": true,
+   "loc": "Section 10, Certified",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "efb45811f954",
+   "subject": "periods-elliptic",
+   "id": "U-0826"
+  },
+  {
+   "kind": "prediction",
+   "name": "No low-height PSLQ relation among period controls",
+   "statement": "[SUPPORTED / NOT PROVEN BY PSLQ]\nNo low-height PSLQ relation places the primary or dual constants in the\nspan of the first-kind / second-kind period controls.\n\nA negative PSLQ result is evidence, not proof.",
+   "tag_from_source": "SUPPORTED / NOT PROVEN BY PSLQ",
+   "reuse_shelf": false,
+   "loc": "Section 10, Supported but Not Proven by PSLQ Alone",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "632f56823236",
+   "subject": "periods-elliptic",
+   "id": "U-0733"
+  },
+  {
+   "kind": "proposition",
+   "name": "Unsupported claim: dual constant as physical forbidden-region curvature",
+   "statement": "[UNSUPPORTED / DO NOT CLAIM]\nThe dual constant has not been shown to equal curvature over a physical\nor classically forbidden DBP integration cycle.\n\nCertified meaning currently available:\n\nThe dual constant is the Galois-conjugate / complementary-Legendre\nprincipal-value third-kind period on the 2-isogenous Legendre model.\n\nNo physical change-of-variables from the DBP surface to a shadow-domain cycle has been proven.",
+   "tag_from_source": "UNSUPPORTED / DO NOT CLAIM",
+   "reuse_shelf": false,
+   "loc": "Section 10, Unsupported / Do Not Claim",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "7b7424cc5049",
+   "subject": "periods-elliptic",
+   "id": "U-0671"
+  },
+  {
+   "kind": "construction",
+   "name": "Exact Certification Gates G1-G9",
+   "statement": "G1. Bare residue exactness:\nRes_bare == -2^(1/4)*(3 + 2*sqrt(2))\n\nG2. Weighted residue exactness:\nP * Res_bare == 4\n\nG3. Branch jump:\none-sided continuation - CPV == ±4*pi*i\nupper - lower == 8*pi*i\n\nG4. Two-route CPV certification:\nCPV_contour == CPV_interchange\nto at least 1e-130\n\nG5. Certified decimal pin:\nI_dual_CPV matches the stored certified pin ending\n...9694121855552360291\n\nG6. Legendre invariant:\nlambda*(1 - lambda) == 1/8\n\nG7. Legendre j:\nj(lambda) == 10976\n\nG8. Isogeny:\nPhi_2(128, 10976) == 0\n\nG9. Period controls:\nomega_1 == 2^(7/4)*K(k^2)\nIm(omega_2) == -2^(3/4)*K(k_dual^2)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 11",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "706b52e5b11e",
+   "subject": "periods-elliptic",
+   "id": "U-0992"
+  },
+  {
+   "kind": "theorem",
+   "name": "Correct Theorem Spine",
+   "statement": "The primary DBP total-curvature constant is a third-kind curvature period\nassociated with the minimal non-CM DBP curve E_128.\n\nIts complete elliptic-integral expression is naturally written on the\nLegendre curve E_lambda with j = 10976.\n\nThe curves E_lambda and E_128 are 2-isogenous.\n\nThe Galois conjugation sqrt(2)->-sqrt(2) sends lambda -> 1-lambda,\nwhich swaps the complementary Legendre period presentation.\n\nThe dual Galois-conjugate DBP constant is a Cauchy-principal-value\nthird-kind period on E_lambda.\n\nIts imaginary branch ambiguity is exactly controlled by a DBP-weighted\nresidue equal to 4.\n\nTherefore each one-sided continuation differs from the CPV value by\n±4*pi*i, and the two one-sided continuations differ by 8*pi*i.\n\nThe primary and dual constants are not the ordinary first-kind period\nlattice generators.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Section 12",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "claim_key": "d4b4f2d7f5a5",
+   "subject": "periods-elliptic",
+   "id": "U-0723"
+  },
+  {
+   "kind": "formula",
+   "name": "safe algebraic statement on the third-kind differential residue",
+   "statement": "The safe algebraic statement is narrower: for the explicitly defined third-kind differential on the specified curve, the weighted residue is four and the two oriented indentations differ from the principal value by $\\pm4\\pi i$, hence from one another by $8\\pi i$. Its interpretation in the original DBP realization requires the missing differential and cycle derivation.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Sec.11.2 Corrected curvature constants, Remark",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "claim_key": "275e560d3600",
+   "subject": "periods-elliptic",
+   "id": "U-1708"
+  },
+  {
+   "kind": "formula",
+   "name": "Master decomposition of omega_epsilon (0.1)",
+   "statement": "\\omega_\\epsilon = \\frac12\\phi_\\epsilon^* \\left(\\iota_\\epsilon^{-1}\\Theta\\right) + \\frac12R_\\epsilon\\,d\\log f_\\epsilon.",
+   "tag_from_source": "corrected result",
+   "reuse_shelf": true,
+   "loc": "Sec 0, eq (0.1)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "e294b5b5aa17",
+   "subject": "periods-elliptic",
+   "id": "U-1111"
+  },
+  {
+   "kind": "definition",
+   "name": "DBP parameters m_epsilon, n_epsilon, A_epsilon, B_epsilon",
+   "statement": "m_\\epsilon=\\frac{2-\\epsilon s}{4}, \\qquad n_\\epsilon=\\frac{4-3\\epsilon s}{8}, \\tag{1.1} ... A_\\epsilon=3+2\\epsilon s, \\qquad B_\\epsilon=2+2\\epsilon s. \\tag{1.2}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eqs (1.1)-(1.2)",
+   "compressed": true,
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "01429765eb27",
+   "subject": "periods-elliptic",
+   "id": "U-0147"
+  },
+  {
+   "kind": "formula",
+   "name": "Exact parameter relations",
+   "statement": "m_++m_-=1, \\qquad m_+m_-=\\frac18, \\qquad n_++n_-=1, \\tag{1.3}",
+   "tag_from_source": "exact",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.3)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "052a9f3bdc92",
+   "subject": "periods-elliptic",
+   "id": "U-0995"
+  },
+  {
+   "kind": "formula",
+   "name": "n_epsilon in terms of m_epsilon and sign statement",
+   "statement": "n_\\epsilon = -\\frac{m_\\epsilon^2}{1-2m_\\epsilon}. \\tag{1.4} In particular, n_+<0, \\qquad n_->1.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.4)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "475e58080d9d",
+   "subject": "periods-elliptic",
+   "id": "U-1120"
+  },
+  {
+   "kind": "definition",
+   "name": "Complete elliptic integrals K(m) and Pi(n;m)",
+   "statement": "K(m)= \\int_0^1 \\frac{dr}{\\sqrt{(1-r^2)(1-mr^2)}}, \\qquad \\Pi(n;m)= \\int_0^1 \\frac{dr} {(1-nr^2)\\sqrt{(1-r^2)(1-mr^2)}}. \\tag{1.5}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.5)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "cb35b6682595",
+   "subject": "periods-elliptic",
+   "id": "U-0719"
+  },
+  {
+   "kind": "definition",
+   "name": "DBP complete-integral values I_epsilon",
+   "statement": "I_\\epsilon = -t^7 \\left[ A_\\epsilon\\Pi(n_\\epsilon;m_\\epsilon) -B_\\epsilon K(m_\\epsilon) \\right], \\tag{1.6} with I_- interpreted as a Cauchy principal value on the real path.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "c6d600c6a53d",
+   "subject": "periods-elliptic",
+   "id": "U-0724"
+  },
+  {
+   "kind": "definition",
+   "name": "Genus-1 curve C_epsilon",
+   "statement": "C_\\epsilon: \\qquad y^2=x(x-1)(x-m_\\epsilon). \\tag{1.7}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.7)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "363a7efddf2f",
+   "subject": "periods-elliptic",
+   "id": "U-1043"
+  },
+  {
+   "kind": "formula",
+   "name": "Parametrization of C_epsilon by r",
+   "statement": "x=m_\\epsilon r^2, \\qquad y=m_\\epsilon r \\sqrt{(1-r^2)(1-m_\\epsilon r^2)}, \\tag{1.8}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.8)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "61754297262c",
+   "subject": "periods-elliptic",
+   "id": "U-1151"
+  },
+  {
+   "kind": "definition",
+   "name": "Function F_epsilon(x)",
+   "statement": "F_\\epsilon(x) = A_\\epsilon \\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon x} -B_\\epsilon, \\tag{1.9}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.9)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "6762b3d34ae9",
+   "subject": "periods-elliptic",
+   "id": "U-1030"
+  },
+  {
+   "kind": "formula",
+   "name": "Path integral of omega_epsilon equals I_epsilon",
+   "statement": "If \\gamma_\\epsilon is the upper real path x:0\\to m_\\epsilon, then \\int_{\\gamma_\\epsilon}\\omega_\\epsilon=I_\\epsilon. \\tag{1.11}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 1, eq (1.11)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "8ffd5771b146",
+   "subject": "periods-elliptic",
+   "id": "U-1154"
+  },
+  {
+   "kind": "definition",
+   "name": "Weierstrass-model coordinates u, a_epsilon, b",
+   "statement": "u=x-m_\\epsilon, \\qquad a_\\epsilon=2m_\\epsilon-1=-\\frac{\\epsilon s}{2}, \\qquad b=m_\\epsilon(m_\\epsilon-1)=-\\frac18. \\tag{2.1}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.1)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "4d2f5530d835",
+   "subject": "periods-elliptic",
+   "id": "U-1284"
+  },
+  {
+   "kind": "formula",
+   "name": "Weierstrass form of C_epsilon",
+   "statement": "C_\\epsilon: \\qquad y^2=u^3+a_\\epsilon u^2+bu. \\tag{2.2}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.2)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "09c6c25ca6b8",
+   "subject": "periods-elliptic",
+   "id": "U-1283"
+  },
+  {
+   "kind": "construction",
+   "name": "Order-two point T_epsilon and translation formula",
+   "statement": "The point T_\\epsilon=(0,0) has order two, and translation by it is T_\\epsilon(u,y) = \\left( \\frac bu, -\\frac{b}{u^2}y \\right). \\tag{2.3}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.3)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "e0b8673c10d1",
+   "subject": "periods-elliptic",
+   "id": "U-1145"
+  },
+  {
+   "kind": "definition",
+   "name": "Isogenous coordinates z, v",
+   "statement": "z=u+a_\\epsilon+\\frac bu, \\qquad v=y\\left(1-\\frac b{u^2}\\right). \\tag{2.4}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.4)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "219f7f8326dc",
+   "subject": "periods-elliptic",
+   "id": "U-0831"
+  },
+  {
+   "kind": "formula",
+   "name": "Transformed curve equation for v,z",
+   "statement": "v^2=z^3+\\epsilon s z^2+z. \\tag{2.5}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.5)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "afab84d201a0",
+   "subject": "periods-elliptic",
+   "id": "U-1263"
+  },
+  {
+   "kind": "definition",
+   "name": "Sign choice iota_epsilon",
+   "statement": "\\iota_\\epsilon^2=\\epsilon, \\qquad \\iota_+=1, \\qquad \\iota_-=i. \\tag{2.6}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "c5c67e9c0c27",
+   "subject": "periods-elliptic",
+   "id": "U-1219"
+  },
+  {
+   "kind": "formula",
+   "name": "Map to E_128 coordinates and target curve",
+   "statement": "X=1+\\epsilon sz, \\qquad Y=\\iota_\\epsilon t^3v \\tag{2.7} maps the quotient to E_{128}: \\qquad Y^2=X^3-X^2+X-1. \\tag{2.8}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eqs (2.7)-(2.8)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "eb243c58e7b5",
+   "subject": "periods-elliptic",
+   "id": "U-1109"
+  },
+  {
+   "kind": "construction",
+   "name": "Explicit composite degree-two isogeny phi_epsilon",
+   "statement": "\\phi_\\epsilon(u,y) = \\left( 1+\\epsilon s \\left(u+a_\\epsilon+\\frac bu\\right), \\ \\iota_\\epsilon t^3y \\left(1-\\frac b{u^2}\\right) \\right). \\tag{2.9}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.9)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "8574d7e6d4b0",
+   "subject": "periods-elliptic",
+   "id": "U-0818"
+  },
+  {
+   "kind": "formula",
+   "name": "j-invariants and modular polynomial vanishing",
+   "statement": "j(C_\\epsilon)=10976, \\qquad j(E_{128})=128, \\qquad \\Phi_2(128,10976)=0. \\tag{2.10}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 2, eq (2.10)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "653ec6a761f1",
+   "subject": "periods-elliptic",
+   "id": "U-1069"
+  },
+  {
+   "kind": "definition",
+   "name": "Trace differential Theta on E_128",
+   "statement": "\\Theta = 8\\frac{X-3}{X+7}\\frac{dX}{Y}. \\tag{3.1}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 3, eq (3.1)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "9ababac6b282",
+   "subject": "periods-elliptic",
+   "id": "U-1261"
+  },
+  {
+   "kind": "corollary",
+   "name": "Explicit specialized trace pushforwards",
+   "statement": "(\\phi_+)_*\\omega_+=\\Theta, \\qquad (\\phi_-)_*\\omega_-=-i\\Theta. \\tag{3.4}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 3, eq (3.4)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "3f5a4cd7405c",
+   "subject": "periods-elliptic",
+   "id": "U-1005"
+  },
+  {
+   "kind": "formula",
+   "name": "Differential relation dX/Y under the isogeny",
+   "statement": "\\frac{dX}{Y} = \\frac{\\iota_\\epsilon}{t}\\frac{du}{y}. \\tag{3.5}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 3, proof, eq (3.5)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "33ff51deb7fa",
+   "subject": "periods-elliptic",
+   "id": "U-0813"
+  },
+  {
+   "kind": "definition",
+   "name": "Constant d_epsilon and F_epsilon in u-coordinate",
+   "statement": "d_\\epsilon=m_\\epsilon(1-n_\\epsilon) = \\frac{1+\\epsilon s}{16}. In the u-coordinate, F_\\epsilon(u) = A_\\epsilon \\frac{m_\\epsilon}{d_\\epsilon-n_\\epsilon u} -B_\\epsilon. \\tag{3.6}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 3, proof, eq (3.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "49ef0c4a8d75",
+   "subject": "periods-elliptic",
+   "id": "U-0924"
+  },
+  {
+   "kind": "lemma",
+   "name": "Exact rational trace identity",
+   "statement": "F_\\epsilon(u)+F_\\epsilon(b/u) = -4+\\frac{40}{X+7} = -4\\frac{X-3}{X+7}. \\tag{3.7}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 3, proof, eq (3.7)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "961655f70ffc",
+   "subject": "periods-elliptic",
+   "id": "U-0755"
+  },
+  {
+   "kind": "formula",
+   "name": "Exact anti-invariant rational coefficient",
+   "statement": "F_\\epsilon(u)-F_\\epsilon(b/u) = A_\\epsilon m_\\epsilon n_\\epsilon \\frac{u-b/u} {(d_\\epsilon-n_\\epsilon u) (d_\\epsilon-n_\\epsilon b/u)}. \\tag{4.2}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 4, eq (4.2)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "f249fbbbeee0",
+   "subject": "periods-elliptic",
+   "id": "U-0991"
+  },
+  {
+   "kind": "corollary",
+   "name": "Anti-invariance and vanishing trace of alpha_epsilon",
+   "statement": "T_\\epsilon^*\\alpha_\\epsilon=-\\alpha_\\epsilon \\tag{4.3} and (\\phi_\\epsilon)_*\\alpha_\\epsilon=0. \\tag{4.4} Thus \\alpha_\\epsilon does not descend as an ordinary meromorphic differential on the quotient.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 4, eqs (4.3)-(4.4)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "4062f0a006bc",
+   "subject": "periods-elliptic",
+   "id": "U-0883"
+  },
+  {
+   "kind": "definition",
+   "name": "Complementary-interval quantities bar m_epsilon, c_epsilon and identity",
+   "statement": "\\bar m_\\epsilon=1-m_\\epsilon, \\qquad c_\\epsilon=\\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon}. \\tag{4.5} For the DBP parameters, \\frac{d_\\epsilon}{m_\\epsilon-n_\\epsilon} = \\bar m_\\epsilon. \\tag{4.6}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 4.1, eqs (4.5)-(4.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "e71bb5018157",
+   "subject": "periods-elliptic",
+   "id": "U-0090"
+  },
+  {
+   "kind": "formula",
+   "name": "F_epsilon(b/u) under the complementary substitution",
+   "statement": "Under u=m_\\epsilon(r^2-1), F_\\epsilon(b/u) = A_\\epsilon c_\\epsilon \\frac{1-r^2}{1-\\bar m_\\epsilon r^2} -B_\\epsilon. \\tag{4.7}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 4.1, eq (4.7)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "b6c8f1acef2d",
+   "subject": "periods-elliptic",
+   "id": "U-1012"
+  },
+  {
+   "kind": "proposition",
+   "name": "Complete-interval K/Pi reduction of the anti-period",
+   "statement": "I_\\epsilon-I_\\epsilon^T = -t^7A_\\epsilon \\Bigg[ \\Pi(n_\\epsilon;m_\\epsilon) -\\frac{c_\\epsilon}{\\bar m_\\epsilon}K(m_\\epsilon) + \\frac{c_\\epsilon m_\\epsilon}{\\bar m_\\epsilon} \\Pi(\\bar m_\\epsilon;m_\\epsilon) \\Bigg]. \\tag{4.8} There is no incomplete amplitude. Equation (4.8) is already a complete-period reduction.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 4.1, eq (4.8)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "14c323cea774",
+   "subject": "periods-elliptic",
+   "id": "U-0720"
+  },
+  {
+   "kind": "definition",
+   "name": "Auxiliary roots u0, u1 and value z0",
+   "statement": "u_{0,\\epsilon}=\\frac{d_\\epsilon}{n_\\epsilon}, \\qquad u_{1,\\epsilon}=\\frac b{u_{0,\\epsilon}}. \\tag{5.1} z_{0,\\epsilon} = u_{0,\\epsilon}+a_\\epsilon+\\frac b{u_{0,\\epsilon}} = -4\\epsilon s. \\tag{5.2}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, eqs (5.1)-(5.2)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "2819051f6a31",
+   "subject": "periods-elliptic",
+   "id": "U-1753"
+  },
+  {
+   "kind": "definition",
+   "name": "Constants ell_epsilon and R_epsilon with channel values",
+   "statement": "\\ell_\\epsilon = -\\frac{2it}{\\iota_\\epsilon}, \\qquad R_\\epsilon = \\frac{4i}{\\iota_\\epsilon}. \\tag{5.3} Thus \\ell_+=-2it, \\qquad R_+=4i, \\tag{5.4} \\ell_-=-2t, \\qquad R_-=4. \\tag{5.5}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, eqs (5.3)-(5.5)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "4b9d7956ce46",
+   "subject": "periods-elliptic",
+   "id": "U-0097"
+  },
+  {
+   "kind": "formula",
+   "name": "Exact identities for ell_epsilon and R_epsilon",
+   "statement": "\\ell_\\epsilon^2=z_{0,\\epsilon}, \\qquad R_\\epsilon\\ell_\\epsilon = \\frac{t^7A_\\epsilon m_\\epsilon}{2d_\\epsilon} \\tag{5.6} are exact.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, eq (5.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "c768228eaea7",
+   "subject": "periods-elliptic",
+   "id": "U-0993"
+  },
+  {
+   "kind": "definition",
+   "name": "Rational function f_epsilon",
+   "statement": "f_\\epsilon = \\frac{y-\\ell_\\epsilon u} {y+\\ell_\\epsilon u}. \\tag{5.7}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, eq (5.7)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "b8d96103e106",
+   "subject": "periods-elliptic",
+   "id": "U-1186"
+  },
+  {
+   "kind": "formula",
+   "name": "Alternate closed form of the anti-invariant coefficient",
+   "statement": "F_\\epsilon(u)-F_\\epsilon(b/u) = -\\frac{A_\\epsilon m_\\epsilon}{d_\\epsilon} \\frac{u^2-b} {(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})}. \\tag{5.9}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, proof, eq (5.9)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "b59cbbd4ef64",
+   "subject": "periods-elliptic",
+   "id": "U-0881"
+  },
+  {
+   "kind": "lemma",
+   "name": "Algebraic identity uG'-2G for the curve",
+   "statement": "uG_\\epsilon'(u)-2G_\\epsilon(u) = u(u^2-b). \\tag{5.10}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, proof, eq (5.10)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "5953757f77b0",
+   "subject": "periods-elliptic",
+   "id": "U-0877"
+  },
+  {
+   "kind": "lemma",
+   "name": "Factorization of G_epsilon minus ell_epsilon^2 u^2",
+   "statement": "G_\\epsilon(u)-\\ell_\\epsilon^2u^2 = u(u-u_{0,\\epsilon})(u-u_{1,\\epsilon}). \\tag{5.11}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, proof, eq (5.11)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "0c880c6340bd",
+   "subject": "periods-elliptic",
+   "id": "U-1013"
+  },
+  {
+   "kind": "formula",
+   "name": "Explicit d log f_epsilon differential",
+   "statement": "d\\log f_\\epsilon = \\ell_\\epsilon \\frac{u^2-b} {y(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})} \\,du. \\tag{5.12}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, proof, eq (5.12)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "a0a38a326f86",
+   "subject": "periods-elliptic",
+   "id": "U-1003"
+  },
+  {
+   "kind": "corollary",
+   "name": "Principal anti pole divisor",
+   "statement": "Corollary 5.2 -- Principal anti pole divisor. The pole-residue divisor of \\alpha_\\epsilon is the divisor of f_\\epsilon. Hence it is principal. This is why non-torsion of the descended pole P=(-7,20i) does not obstruct reduction of the anti differential: the trace and anti sectors are different. Indeed, the trace of \\alpha_\\epsilon is zero.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 5, Corollary 5.2",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "eae2e41847f4",
+   "subject": "periods-elliptic",
+   "id": "U-1519"
+  },
+  {
+   "kind": "formula",
+   "name": "Endpoint values of f_epsilon on the upper path",
+   "statement": "f_\\epsilon(-m_\\epsilon,0)=-1, \\qquad \\lim_{u\\to0^-}f_\\epsilon(u,y)=1. \\tag{6.1}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 6, eq (6.1)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "b5daca00fd9f",
+   "subject": "periods-elliptic",
+   "id": "U-0971"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Standing numerical pin for I_primary^T",
+   "statement": "With the standing numerical pin, I_{\\rm primary}^T \\approx 7.55587991169875418480055237259123388873168274077882. \\tag{6.4}",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Sec 6, eq (6.4)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "2489abd52b3a",
+   "subject": "periods-elliptic",
+   "id": "U-1227"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 6.2 -- Dual anti-period",
+   "statement": "In the dual channel, f_- = \\frac{y+2tu}{y-2tu}. The real path crosses the simple zero corresponding to the third-kind pole. The real principal value is the endpoint difference of \\log|f_-|: \\log|1|-\\log|-1|=0. Hence \\operatorname{CPV} \\left( I_{\\rm dual}-I_{\\rm dual}^T \\right) = 0. \\tag{6.5} Equivalently, I_{\\rm dual}^{T,\\rm CPV} = I_{\\rm dual,CPV}. \\tag{6.6}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 6, Theorem 6.2, eqs (6.5)-(6.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "60a01e24dde3",
+   "subject": "periods-elliptic",
+   "id": "U-0747"
+  },
+  {
+   "kind": "formula",
+   "name": "Two one-sided logarithmic continuations of the dual anti-period",
+   "statement": "I_{\\rm dual}-I_{\\rm dual}^T \\in \\{-4\\pi i,+4\\pi i\\}. \\tag{6.7} Their difference has magnitude 8\\pi i.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 6, eq (6.7)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "51b0383e44bc",
+   "subject": "periods-elliptic",
+   "id": "U-0752"
+  },
+  {
+   "kind": "definition",
+   "name": "Trace-image paths Gamma_epsilon and their directions",
+   "statement": "\\Gamma_\\epsilon=\\phi_\\epsilon(\\gamma_\\epsilon). Then \\Gamma_+: \\quad X=1\\longrightarrow+\\infty, \\Gamma_-: \\quad X=1\\longrightarrow-\\infty. \\tag{7.1}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 7, eq (7.1)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "39210e6c555e",
+   "subject": "periods-elliptic",
+   "id": "U-1262"
+  },
+  {
+   "kind": "formula",
+   "name": "Trace theorem restated as a path-integral identity",
+   "statement": "I_\\epsilon+I_\\epsilon^T = \\iota_\\epsilon^{-1} \\int_{\\Gamma_\\epsilon}\\Theta, \\tag{7.2} with CPV in the dual channel.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 7, eq (7.2)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "723a35982fd8",
+   "subject": "periods-elliptic",
+   "id": "U-0662"
+  },
+  {
+   "kind": "corollary",
+   "name": "Completed primary channel period formula",
+   "statement": "\\int_{\\Gamma_+}\\Theta = 2I_{\\rm primary}+4\\pi. \\tag{7.3} Equivalently, I_{\\rm primary} = \\frac12\\int_{\\Gamma_+}\\Theta-2\\pi. \\tag{7.4}",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 7, eqs (7.3)-(7.4)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "52d3ee937569",
+   "subject": "periods-elliptic",
+   "id": "U-0722"
+  },
+  {
+   "kind": "corollary",
+   "name": "Completed dual CPV channel period formula",
+   "statement": "-i\\, \\operatorname{CPV} \\int_{\\Gamma_-}\\Theta = 2I_{\\rm dual,CPV}. \\tag{7.5} Equivalently, I_{\\rm dual,CPV} = -\\frac i2 \\operatorname{CPV} \\int_{\\Gamma_-}\\Theta. \\tag{7.6} Equations (7.4) and (7.6) are the completed DBP Landen--Trace reductions.",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "Sec 7, eqs (7.5)-(7.6)",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "6b4d6afddca5",
+   "subject": "periods-elliptic",
+   "id": "U-0721"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Reduction orders of the trace pole and non-torsion argument",
+   "statement": "Exact good reductions give: \\operatorname{ord}_{\\mathbb F_{13}}(\\bar P)=4, \\qquad \\operatorname{ord}_{\\mathbb F_{29}}(\\bar P)=6. If P had finite order N, good reduction would force both N=4\\cdot13^a \\qquad\\text{and}\\qquad N=6\\cdot29^b, which is impossible. Therefore the pole divisor of \\Theta is non-torsion.",
+   "tag_from_source": "exact",
+   "reuse_shelf": true,
+   "loc": "Sec 8",
+   "source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "claim_key": "95890892145b",
+   "subject": "periods-elliptic",
+   "id": "U-1189"
+  },
+  {
+   "kind": "definition",
+   "name": "Target of the native evaluator",
+   "statement": "Build a certified native integral executor whose floating readings carry exact roundoff accounts, whose mathematical truncation error has an explicit proof, and whose first value bracket is formed only at the terminal cut.",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "Sec 1, boxed statement",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "653b6a569fd1",
+   "subject": "periods-elliptic",
+   "id": "U-1238"
+  },
+  {
+   "kind": "proposition",
+   "name": "Complementary DBP parameters and involution",
+   "statement": "Complementary DBP parameters and involution | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 1",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "d362a4ca3c17",
+   "subject": "periods-elliptic",
+   "id": "U-0718"
+  },
+  {
+   "kind": "proposition",
+   "name": "Degree-two isogenies to E_128",
+   "statement": "Degree-two isogenies to (E_{128}) | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 2",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "fe320cdeb2d3",
+   "subject": "periods-elliptic",
+   "id": "U-0812"
+  },
+  {
+   "kind": "proposition",
+   "name": "Common trace differential Θ",
+   "statement": "Common trace differential (Θ) | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 3",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "51bc0ee8a5f4",
+   "subject": "periods-elliptic",
+   "id": "U-0717"
+  },
+  {
+   "kind": "proposition",
+   "name": "Anti differential is exact logarithmic",
+   "statement": "Anti differential is exact logarithmic | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 4",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "2d51b4a4de9a",
+   "subject": "periods-elliptic",
+   "id": "U-0713"
+  },
+  {
+   "kind": "proposition",
+   "name": "Primary anti-period -4π",
+   "statement": "Primary anti-period (-4\\pi) | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 5",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "542a03019263",
+   "subject": "periods-elliptic",
+   "id": "U-0742"
+  },
+  {
+   "kind": "proposition",
+   "name": "Dual CPV anti-period 0, one-sided ±4πi",
+   "statement": "Dual CPV anti-period (0), one-sided (±4\\pi i) | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 6",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "affa51e84896",
+   "subject": "periods-elliptic",
+   "id": "U-0725"
+  },
+  {
+   "kind": "proposition",
+   "name": "Source pole and residue for -iΘ",
+   "statement": "Source pole ((-7,20i)), residue (4) for (-i\\Theta) | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 7",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "0f6f32843b1d",
+   "subject": "periods-elliptic",
+   "id": "U-0746"
+  },
+  {
+   "kind": "proposition",
+   "name": "Pole point is non-torsion",
+   "statement": "Pole point is non-torsion | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 8",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "b7f74d19ab01",
+   "subject": "periods-elliptic",
+   "id": "U-0741"
+  },
+  {
+   "kind": "proposition",
+   "name": "Primary trace path 1 to +infinity",
+   "statement": "Primary trace path (1\\to+∞) | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 9",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "05857241f1b2",
+   "subject": "periods-elliptic",
+   "id": "U-0744"
+  },
+  {
+   "kind": "proposition",
+   "name": "Dual trace path 1 to -infinity and sheet",
+   "statement": "Dual trace path (1\\to-∞) and sheet | Closed | Landen--Trace v1.1",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 10",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "cb747bc6e8c0",
+   "subject": "periods-elliptic",
+   "id": "U-0727"
+  },
+  {
+   "kind": "proposition",
+   "name": "Primary compactification to smooth g_+",
+   "statement": "Primary compactification to smooth (g_+) | Closed | Native route theorem v1.0",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 11",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "75bd5b0c2f19",
+   "subject": "periods-elliptic",
+   "id": "U-1173"
+  },
+  {
+   "kind": "proposition",
+   "name": "Dual exact zero-CPV polar subtraction",
+   "statement": "Dual exact zero-CPV polar subtraction | Closed | Native route theorem v1.0",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 12",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "d466671ae022",
+   "subject": "periods-elliptic",
+   "id": "U-0958"
+  },
+  {
+   "kind": "proposition",
+   "name": "Dual cancellation to smooth g_-",
+   "statement": "Dual cancellation to smooth (g_-) | Closed | Native route theorem v1.0",
+   "tag_from_source": "Closed",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 13",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "eb3830cad08a",
+   "subject": "periods-elliptic",
+   "id": "U-0957"
+  },
+  {
+   "kind": "proposition",
+   "name": "Positive radicands and safe denominators",
+   "statement": "Positive radicands and safe denominators | Closed conservatively | Build spec §7",
+   "tag_from_source": "Closed conservatively",
+   "reuse_shelf": true,
+   "loc": "Sec 2, table row 14",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "5b16279f22db",
+   "subject": "periods-elliptic",
+   "id": "U-1163"
+  },
+  {
+   "kind": "construction",
+   "name": "periods.py: formal Legendre quartic records",
+   "statement": "formal Legendre quartic records",
+   "tag_from_source": "reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, periods.py bullet list, item 1",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "830bf1ebbe14",
+   "subject": "periods-elliptic",
+   "id": "U-0740"
+  },
+  {
+   "kind": "construction",
+   "name": "periods.py: exact rational third-kind residue ledgers",
+   "statement": "exact rational third-kind residue ledgers",
+   "tag_from_source": "reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, periods.py bullet list, item 2",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "6d9a494f3814",
+   "subject": "periods-elliptic",
+   "id": "U-0737"
+  },
+  {
+   "kind": "construction",
+   "name": "periods.py: branch-jump records",
+   "statement": "branch-jump records",
+   "tag_from_source": "reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, periods.py bullet list, item 3",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "a664108fd94c",
+   "subject": "periods-elliptic",
+   "id": "U-0735"
+  },
+  {
+   "kind": "construction",
+   "name": "periods.py: exact K/Π normal forms",
+   "statement": "exact (K/Π) normal forms",
+   "tag_from_source": "reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, periods.py bullet list, item 4",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "df2ea2248d33",
+   "subject": "periods-elliptic",
+   "id": "U-0736"
+  },
+  {
+   "kind": "construction",
+   "name": "periods.py: exact route comparison",
+   "statement": "exact route comparison",
+   "tag_from_source": "reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, periods.py bullet list, item 5",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "d9901c6ec511",
+   "subject": "periods-elliptic",
+   "id": "U-0738"
+  },
+  {
+   "kind": "construction",
+   "name": "periods.py: explicit gap reporting",
+   "statement": "explicit gap reporting",
+   "tag_from_source": "reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, periods.py bullet list, item 6",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "1fceccea4443",
+   "subject": "periods-elliptic",
+   "id": "U-0739"
+  },
+  {
+   "kind": "construction",
+   "name": "verify_dbp_landen_trace_theorem.py",
+   "statement": "Reusable exact field/rational-function kernel and the v1.0 trace/isogeny gates.",
+   "tag_from_source": "Reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, subsection verify_dbp_landen_trace_theorem.py",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "9d045288c07a",
+   "subject": "periods-elliptic",
+   "id": "U-0862"
+  },
+  {
+   "kind": "construction",
+   "name": "verify_dbp_landen_trace_theorem_v1_1.py",
+   "statement": "Reusable exact anti-channel extension and endpoint normalization gates.",
+   "tag_from_source": "Reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, subsection verify_dbp_landen_trace_theorem_v1_1.py",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "1f6e02916ddd",
+   "subject": "periods-elliptic",
+   "id": "U-0753"
+  },
+  {
+   "kind": "construction",
+   "name": "legendre_native.py and E_ATOM_DERIVATION.md",
+   "statement": "Reusable as a derivation/prototype for the (K,E) connection and bilinear pinning. They are not required by the direct (Θ) execution route and must not be imported by the production evaluator.",
+   "tag_from_source": "Reusable",
+   "reuse_shelf": true,
+   "loc": "Sec 3, subsection legendre_native.py and E_ATOM_DERIVATION.md",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "2acd8e44d7f0",
+   "subject": "periods-elliptic",
+   "id": "U-0731"
+  },
+  {
+   "kind": "prediction",
+   "name": "Scalar primary--dual relation (open front)",
+   "statement": "Scalar primary--dual relation | not implied by the trace theorem",
+   "tag_from_source": "open, not implied by the trace theorem",
+   "reuse_shelf": false,
+   "loc": "Sec 5, table row 4",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "7d0dc701e851",
+   "subject": "periods-elliptic",
+   "id": "U-1211"
+  },
+  {
+   "kind": "prediction",
+   "name": "Arbitrary rational differential reduction (open front)",
+   "statement": "Arbitrary rational differential reduction | v1 differential is fixed and already reduced",
+   "tag_from_source": "open, v1 differential is fixed and already reduced",
+   "reuse_shelf": false,
+   "loc": "Sec 5, table row 5",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "6271adffa12f",
+   "subject": "periods-elliptic",
+   "id": "U-0885"
+  },
+  {
+   "kind": "prediction",
+   "name": "General algebraic number fields (open front)",
+   "statement": "General algebraic number fields | v1 needs only (\\mathbb Q(\\sqrt2)) plus (i) in source records",
+   "tag_from_source": "open, v1 needs only Q(sqrt2) plus i in source records",
+   "reuse_shelf": false,
+   "loc": "Sec 5, table row 6",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "6e484ffd3ba6",
+   "subject": "periods-elliptic",
+   "id": "U-1035"
+  },
+  {
+   "kind": "prediction",
+   "name": "Pathfinder integration (open front)",
+   "statement": "Pathfinder integration | planning can consume this evaluator later",
+   "tag_from_source": "open, planning can consume this evaluator later",
+   "reuse_shelf": false,
+   "loc": "Sec 5, table row 7",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "fb987c741a9d",
+   "subject": "periods-elliptic",
+   "id": "U-1155"
+  },
+  {
+   "kind": "prediction",
+   "name": "General Arb successor claim (open front)",
+   "statement": "General Arb successor claim | requires breadth, not just the two DBP targets",
+   "tag_from_source": "open, requires breadth, not just the two DBP targets",
+   "reuse_shelf": false,
+   "loc": "Sec 5, table row 8",
+   "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "claim_key": "912e6cceb2fe",
+   "subject": "periods-elliptic",
+   "id": "U-0274"
+  },
+  {
+   "kind": "prediction",
+   "name": "Arithmetic track j=128 non-CM result summary",
+   "statement": "j = 128 exactly\nnon-CM elliptic period\nthree independent numerical routes to 60 digits\nclosed form in elliptic integrals\nj(s) monotone coupling landscape",
+   "tag_from_source": "`j = 128` is rational, non-CM, not a class-number-1 CM value, and not reducible to the usual clean `π`, `Γ(1/3)`, or `Γ(1/4)` forms",
+   "reuse_shelf": false,
+   "loc": "§7 'The arithmetic track is more mature than the old brief implied', lines 188-196",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "16357ab7ef9e",
+   "subject": "periods-elliptic",
+   "id": "U-0714"
+  },
+  {
+   "kind": "worked-result",
+   "name": "j=128 aliasing triple resolved by branch configuration",
+   "statement": "j = 128 aliasing triple resolved by branch configuration",
+   "tag_from_source": "",
+   "reuse_shelf": false,
+   "loc": "'Highest-value live directions' §6, line 511",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "b902fcdb79bb",
+   "subject": "periods-elliptic",
+   "id": "U-1070"
+  },
+  {
+   "kind": "worked-result",
+   "name": "V.1 Total curvature is a genuine non-CM elliptic period (j=128)",
+   "statement": "Total curvature is a genuine non-CM elliptic period (j=128)\n```\n∫∫_S K_G dA = −5.010490702660418769050021160526777648057…  (three independent routes, 60 digits)\n   on  y² = w(1−w)(1+w²), branch pts {0,1,±i}, cross-ratio −i, j = 128 (exact)\nCLOSED FORM = −2^{7/4}[(3+2√2)·Π((4−3√2)/8; (2−√2)/4) − (2+2√2)·K((2−√2)/4)]\nglobal curvature field:  K_G = −12/|∇F|⁴  (bordered-Hess det ≡ 12 on the surface)\n```",
+   "tag_from_source": "(constant certified to 60 digits; see V.1 continuation for computer-verified tag)",
+   "reuse_shelf": true,
+   "loc": "Part V, §V.1",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "33bf70e4e9fa",
+   "subject": "periods-elliptic",
+   "id": "U-0672"
+  },
+  {
+   "kind": "proposition",
+   "name": "V.1 — j=128 is non-CM, hence no Chowla–Selberg evaluation",
+   "statement": "j=128 is rational and not among the 13 class-number-1 CM values ⟹ **provably non-CM** ⟹ no Chowla–Selberg Γ-evaluation; provably not π·algebraic, not Γ(1/3), not Γ(1/4). The `DS` shear is exactly what breaks the algebraic·π cleanliness. `[computer-verified to 60–61 digits; reduction proven link-by-link]`. CALC-23 · **[CONTAINER]** (constant also in **[EVAL]** `constant_hunt/dbp_total_curvature.py`).",
+   "tag_from_source": "[computer-verified to 60–61 digits; reduction proven link-by-link]",
+   "reuse_shelf": false,
+   "loc": "Part V, §V.1 continuation",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "439b7614b005",
+   "subject": "periods-elliptic",
+   "id": "U-0673"
+  },
+  {
+   "kind": "formula",
+   "name": "V.2 The arithmetic landscape as a closed-form function of coupling",
+   "statement": "The arithmetic landscape is a closed-form function of coupling\n```\ncurvature register:  j(s) = (1728s⁶−1728s⁴+576s²−64)/(s⁶+2s⁴+s²) ,  s = shear\nmonodromy register:  j(S) = 6912 S³/(4S³+243) ,  S = substrate\nboth:  Γ(1/3) at one coupling-degeneration limit → non-CM generic → Γ(1/4) at the other\n```",
+   "tag_from_source": "(registers stated; sub-bullets carry individual tags)",
+   "reuse_shelf": true,
+   "loc": "Part V, §V.2",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "688c8eb2eb2a",
+   "subject": "periods-elliptic",
+   "id": "U-0674"
+  },
+  {
+   "kind": "proposition",
+   "name": "V.2 — j(s) monotonicity and CM/non-CM landmarks",
+   "statement": "`j(s)` monotone on (0,∞): `dj/ds = 128(3s²−1)²(9s²+1)/[s³(s²+1)³] ≥ 0` ⟹ unique s per j<1728. Γ(1/3)@`s=1/√3`, keystone non-CM `j=128`@`s=1`, Γ(1/4)@`s→∞`. `[proven]`",
+   "tag_from_source": "[proven]",
+   "reuse_shelf": true,
+   "loc": "Part V, §V.2 bullet 1",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "879fd9ba9b21",
+   "subject": "periods-elliptic",
+   "id": "U-0676"
+  },
+  {
+   "kind": "proposition",
+   "name": "V.2 — true carrier invariant σ = tan(2θ)",
+   "statement": "The true carrier invariant is `σ = 2h/(λ−b) = tan(2θ)` (mixing angle of the coupled block), NOT coupling magnitude. Full carrier is a conformal invariant of the whole asymptotic cone (2-parameter): the spectator P-self `G` enters and is the sole knob breaking the Γ(1/4) ceiling. `[proven / computer-verified]`. CALC-24 E.3–E.4.",
+   "tag_from_source": "[proven / computer-verified]",
+   "reuse_shelf": true,
+   "loc": "Part V, §V.2 bullet 2",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "8923e8e98940",
+   "subject": "periods-elliptic",
+   "id": "U-0677"
+  },
+  {
+   "kind": "worked-result",
+   "name": "V.2 — CM ladder (class-number-1) and h=2 band walls",
+   "statement": "CM ladder (class-number-1, all in the weak band s<1/√3): `d = −7,−11,−19,−27,−43,−67,−163`; **only d=−7 has a closed form** (`s = 1/(3√7)`), every other rung is irreducible degree-3 in `u=s²`. h=2 band walls enumerated (7, nearest d=−32). `[proven + computer-verified]`. CALC-24 E, E.2 · **[CONTAINER]** (`ladder.py`, `h2_walls.py`).",
+   "tag_from_source": "[proven + computer-verified]",
+   "reuse_shelf": false,
+   "loc": "Part V, §V.2 bullet 3",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "d57c2371dc38",
+   "subject": "periods-elliptic",
+   "id": "U-0675"
+  },
+  {
+   "kind": "prediction",
+   "name": "Part VI — p=2 reduction↔representation bridge",
+   "statement": "keystone period curve has bad reduction only at 2; the invariant theory walls (V₄ collision, ℤ/2 phantom, Campaign-H char≠2) also live at 2. Non-numerological version: does bad-reduction support of the s-family period curves stay inside the characteristic walls for ALL s (CALC-24 landscape, j(s) exact)? **Kill:** support scatters with the primes of j(s) — the prior. **Survive:** first sighting of a reduction-type ↔ representation-collision correspondence. Test = s-family minimal-discriminant sweep; parked (transcendence arm; flip_cartography holds priority).",
+   "tag_from_source": "[OBSERVED — one data point, PROPOSED frontier]",
+   "reuse_shelf": false,
+   "loc": "Part VI, bullet 2",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "claim_key": "4ca397038fff",
+   "subject": "periods-elliptic",
+   "id": "U-0500"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Certified 220-digit CPV pin and origin-PDF error",
+   "statement": "certified 220-digit CPV pin (two-route to 1e−136; originating PDF's tail wrong from digit 40)",
+   "tag_from_source": "CLOSED OFF",
+   "reuse_shelf": false,
+   "loc": "Paper track, lines 292-294",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "f49bdcf18f48",
+   "subject": "periods-elliptic",
+   "id": "U-0911"
+  },
+  {
+   "kind": "theorem",
+   "name": "Stage-1 residue theorem (P·Res=4)",
+   "statement": "Stage-1 residue theorem PROVEN (P·Res = 4; offsets ±4πi/8πi; minpoly machine proof)",
+   "tag_from_source": "PROVEN",
+   "reuse_shelf": true,
+   "loc": "Paper track, lines 294-295",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "31fadcaee80b",
+   "subject": "periods-elliptic",
+   "id": "U-1224"
+  },
+  {
+   "kind": "formula",
+   "name": "Period identities and isogeny (j=10976 / j=128)",
+   "statement": "period identities ω₁ = 2^(7/4)K(k²) / Im ω₂ = −2^(3/4)K(k′²), λ(1−λ) = 1/8 ⟹ j = 10976 Legendre curve, 2-isogenous to j = 128 (Φ₂ = 0), duality = period swap",
+   "tag_from_source": "period identities",
+   "reuse_shelf": true,
+   "loc": "Paper track, lines 295-297",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "4c2f8468f1b9",
+   "subject": "periods-elliptic",
+   "id": "U-0843"
+  },
+  {
+   "kind": "corollary",
+   "name": "Lattice completion refuted as stated",
+   "statement": "\"lattice completion\" REFUTED as stated, third-kind module version OPEN (Stage 2: bilinears through the isogeny).",
+   "tag_from_source": "REFUTED as stated",
+   "reuse_shelf": false,
+   "loc": "Paper track, lines 297-299",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "03647c6550b8",
+   "subject": "periods-elliptic",
+   "id": "U-0835"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Norm-law / swap-correspondence line",
+   "statement": "Norm-law / swap-correspondence line | STRUCTURAL, proof target open | Low for the engine; high as arithmetic | Pure-math track — do not let its momentum set engine priorities",
+   "tag_from_source": "STRUCTURAL, proof target open",
+   "reuse_shelf": false,
+   "loc": "Tier 3 table, line 46",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "591f479fe380",
+   "subject": "periods-elliptic",
+   "id": "U-1123"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Transcendence landscape (period integrals, CM ladder, aliasing triple)",
+   "statement": "Transcendence landscape (period integrals, CM ladder, aliasing triple) | PROVEN / computer-verified | Near zero | Paper track; credibility by publication, not by product",
+   "tag_from_source": "PROVEN / computer-verified",
+   "reuse_shelf": false,
+   "loc": "Tier 3 table, line 47",
+   "source": "cella:archive/pre-canon/LEVER_AUDIT.md",
+   "claim_key": "c4ab81e4e3cf",
+   "subject": "periods-elliptic",
+   "id": "U-0750"
+  },
+  {
+   "kind": "formula",
+   "name": "Primary dual constant (physical total curvature)",
+   "statement": "**Primary** (physical total curvature):\n\\[\nI_{\\rm primary}\n=\n-2^{7/4}\n\\Bigl[\n(3+2\\sqrt{2})\\,\\Pi(n;k^2)\n-\n(2+2\\sqrt{2})\\,K(k^2)\n\\Bigr],\n\\]\nwith \\(k^2=(2-\\sqrt{2})/4\\), \\(n=(4-3\\sqrt{2})/8\\).\nNumerical pin \\(\\approx -5.01049070266041876905\\ldots\\)",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "§9 Dual constants (global context only), Primary",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+   "claim_key": "c208c51c8fe5",
+   "subject": "periods-elliptic",
+   "id": "U-0743"
+  },
+  {
+   "kind": "formula",
+   "name": "Dual (Galois conjugate, CPV) constant",
+   "statement": "**Dual** (Galois conjugate, CPV):\nobtained by \\(\\sqrt{2}\\mapsto-\\sqrt{2}\\);\n\\(I_{\\rm dual,CPV}\\approx -3.98800108597455809772\\ldots\\)\nResidue of the DBP-weighted third-kind differential = exactly 4;\none-sided jumps \\(\\pm 4\\pi i\\).\n\nStatus of dual as physical ambient light: **unsupported** until a cycle is exhibited.",
+   "tag_from_source": "unsupported until a cycle is exhibited",
+   "reuse_shelf": true,
+   "loc": "§9 Dual constants (global context only), Dual",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+   "claim_key": "f92fb5becf7b",
+   "subject": "periods-elliptic",
+   "id": "U-0815"
+  },
+  {
+   "kind": "theorem",
+   "name": "Total Gaussian curvature is a genuine non-CM elliptic period, j=128 (CALC-23)",
+   "statement": "Total curvature of the DBP constraint surface D^2+DS+P^2=3: the bordered-Hessian determinant evaluates to 4(D^2+DS+P^2), hence identically 12 on the surface, giving K_G = -12/|grad F|^4 everywhere. Value: integral integral_S K_G dA = -5.010490702660418769050021160526777648057... = (-1.594888725...)*pi, confirmed to 60 digits by three mutually independent routes. Reduction chain: total curvature = signed area of the Gauss image = -2 * total geodesic curvature of the asymptotic-cone Gauss curve, collapsing to -4 * integral_0^1 w dw / sqrt(w(1-w)(1+w^2)). Elliptic structure: lives on y^2 = w(1-w)(1+w^2), branch points {0,1,i,-i}, cross-ratio -i, j-invariant = 128 (exact), NOT among the 13 class-number-1 CM j-values, definitively non-CM. Closed form: integral integral_S K_G dA = -2^{7/4} * [ (3+2sqrt2)*Pi((4-3sqrt2)/8; (2-sqrt2)/4) - (2+2sqrt2)*K((2-sqrt2)/4) ].",
+   "tag_from_source": "computer-verified to 61 digits; derivation proven link-by-link",
+   "reuse_shelf": true,
+   "loc": "CALC-23, lines 461-487",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "b34ddaac5e09",
+   "subject": "periods-elliptic",
+   "id": "U-0749"
+  },
+  {
+   "kind": "formula",
+   "name": "j-invariant as a function of coupling shear s (CALC-24 Part A)",
+   "statement": "j(s) = (1728 s^6 - 1728 s^4 + 576 s^2 - 64) / (s^6 + 2 s^4 + s^2). The landscape (j monotone increasing on (0,infinity), from -infinity to 1728: dj/ds = 128(3s^2-1)^2(9s^2+1)/[s^3(s^2+1)^3] >= 0. s->0: degenerate, isotropic limit, rational*pi. s=1/sqrt3: j=0, equianharmonic, CM Z[omega] -> Gamma(1/3). s=1: j=128, non-CM (keystone). s->infinity: j=1728, lemniscatic, CM Z[i] -> Gamma(1/4).",
+   "tag_from_source": "proven from branch points; computer-verified",
+   "reuse_shelf": true,
+   "loc": "CALC-24 Part A, lines 504-517",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "84d64d5bbc73",
+   "subject": "periods-elliptic",
+   "id": "U-0351"
+  },
+  {
+   "kind": "formula",
+   "name": "Self-glue monodromy cubic j-invariant j(S) (CALC-24 Part C)",
+   "statement": "The self-glue cubic fixture F = D^3+DS+P^2-3 is itself an elliptic fibration: y^2 = x^3 + S x + 3 (x=D, y=P). Hence j(S) = 6912 S^3 / (4 S^3 + 243). S=0: j=0, equianharmonic, CM Z[omega] -> Gamma(1/3), real period = Gamma(1/3)^3 * (3/2)^{1/3} / pi. S=1: j=6912/247, non-CM. S->infinity: j=1728, lemniscatic -> Gamma(1/4). S=0 is the framework's own omega-substrate degeneration.",
+   "tag_from_source": "proven from the y^2=x^3+ax+b j-formula; computer-verified: (period*pi/Gamma(1/3)^3)^3 = 3/2 exact",
+   "reuse_shelf": true,
+   "loc": "CALC-24 Part C, lines 532-541",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "6ff286bafabd",
+   "subject": "periods-elliptic",
+   "id": "U-0853"
+  },
+  {
+   "kind": "prediction",
+   "name": "Unification: two registers (curvature, monodromy) share one arithmetic skeleton (CALC-24 Part D)",
+   "statement": "Two independent machineries -- geometric curvature (magnitude / S4-symmetric register) and Galois monodromy (shape / S4-div-V4 register) -- map to identical arithmetic: Gamma(1/3) at one coupling-degeneration limit, Gamma(1/4) at the other, non-CM generic between. The CM/Gamma walls coincide with coupling-degeneration loci, and the two registers independently agree on those loci. The arithmetic class of a DBP surface is a closed-form function of coupling, in both registers.",
+   "tag_from_source": "cross-validated across two disjoint lenses (curvature s-family and monodromy S-family)",
+   "reuse_shelf": false,
+   "loc": "CALC-24 Part D, lines 550-552",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "7b4815d24470",
+   "subject": "periods-elliptic",
+   "id": "U-0861"
+  },
+  {
+   "kind": "construction",
+   "name": "Exact CM ladder for class number 1 (CALC-24 Part E)",
+   "statement": "Each class-number-1 CM j-value J pins a coupling strength via the rung equation (1728-J)u^3 - (1728+2J)u^2 + (576-J)u - 64 = 0 in u=s^2, taking the unique real root in (0,1/3). Full h=1 ladder ordered by increasing s: d=-163 (s~1.56e-8) ... d=-7 (s=1/(3*sqrt7), the only exact closed-form rung, u=1/63) ... d=-3 (s=1/sqrt3, Gamma(1/3) floor, triple contact). The operational band s in (1/sqrt3, infinity) (containing the keystone s=1) has no class-number-1 CM walls.",
+   "tag_from_source": "proven: rung equation + monotone uniqueness; computer-verified: roots to 50 digits",
+   "reuse_shelf": true,
+   "loc": "CALC-24 Part E, lines 555-577",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "3d84fdc9e2d3",
+   "subject": "periods-elliptic",
+   "id": "U-0185"
+  },
+  {
+   "kind": "construction",
+   "name": "Complete h=2 CM walls in the operational band (CALC-24 Part E.2)",
+   "statement": "Complete h=2 band list, nearest-keystone first: d=-32 (s=1.1479222), d=-403 (s=0.8423555), d=-91 (s=1.3228862), d=-15 (s=1.6613241), d=-187 (s=1.9899749), d=-35 (s=2.6311057), d=-99 (s=4.5032540). Count stable across |D|<=2000,4000,8000 => complete. Bracket: d=-403 (s~0.842) < keystone (s=1) < d=-32 (s~1.148): the keystone sits in an open h=2-clean gap.",
+   "tag_from_source": "proven: rung cubic + monotone uniqueness, H_{-32} exact; computer-verified: kleinj at reduced CM forms to 50-60 digits, completeness scan |D|<=8000",
+   "reuse_shelf": true,
+   "loc": "CALC-24 Part E.2, lines 581-599",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "944723098ea5",
+   "subject": "periods-elliptic",
+   "id": "U-0920"
+  },
+  {
+   "kind": "formula",
+   "name": "Carrier invariant is tan(2*theta), not coupling magnitude (CALC-24 Part E.3)",
+   "statement": "sigma = 2h/(lambda-b) = tan(2*theta), with j(M) = j_formula(sigma) [proven, symbolic]. sigma = off-diagonal over diagonal-difference of the coupled block = tangent of its principal-axis rotation angle. A pre-registered alternative sigma^2=4(h^2-lambda*b)/lambda^2 was tested and falsified. A fault perturbing only the S self-term b lands exactly on CM walls: b=1-sqrt3 -> j=0 (Gamma(1/3) floor); b=1-3*sqrt7 -> j=-3375 (d=-7). Blind spot: (h=1/2,b=0), (h=1,b=-1), (h=1/4,b=1/2) are three distinct forms, all sigma=1, all j=128.",
+   "tag_from_source": "proven (symbolic identity) / computer-verified (fault-injection wall-landings, aliasing triple)",
+   "reuse_shelf": true,
+   "loc": "CALC-24 Part E.3, lines 605-617",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "e0df711448a2",
+   "subject": "periods-elliptic",
+   "id": "U-0046"
+  },
+  {
+   "kind": "theorem",
+   "name": "a≠c elliptic-section pass: spectator P-self enters the period curve (CALC-24 Part E.4)",
+   "statement": "For M=[[A,h,0],[h,b,0],[0,0,G]], the asymptotic-cone Gauss-Bonnet integrand collapses analytically to period curve y^2 = (1-C^2)(alpha*C^2+beta*C+gamma), branch points {+1,-1, roots of alpha*C^2+beta*C+gamma}, alpha = A + h^2/A - G, beta = -2h*sqrt(h^2/A-b)/sqrt(A), gamma = h^2/A - b + G. The G=A slice collapses to j_formula(2h/(A-b)) exactly -- the tan(2theta) law is the G=A cross-section. Spectator P-self G enters alpha and gamma: sweeping G alone at fixed keystone coupled block hits G=1/2 -> j=1728 (Gamma(1/4)), G=1 -> j=128 (keystone), G=3/2 -> j=8000 (d=-8 CM), G=2 -> j=61714.3. Spectator self-scale is the unique knob breaking the Gamma(1/4) ceiling: the coupled-block-only family is capped at j<=1728; only the spectator self-scale, by driving all four branch points real, breaks past it.",
+   "tag_from_source": "proven (curve derivation, ceiling-break at alpha=0) / computer-verified (gates, G-sweep, exact CM hits)",
+   "reuse_shelf": true,
+   "loc": "CALC-24 Part E.4, lines 625-643",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "claim_key": "1c924ee619d5",
+   "subject": "periods-elliptic",
+   "id": "U-0715"
+  }
+ ]
+}

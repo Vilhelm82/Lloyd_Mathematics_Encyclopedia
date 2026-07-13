@@ -1,0 +1,623 @@
+{
+ "subject": "curvature-integrals-quadrics",
+ "title": "Total-curvature integrals of quadric families",
+ "scope": "Cohn-Vossen-type reductions of total Gauss curvature over noncompact quadrics to elliptic integrals; higher pure-coupling channel constants on compact ellipsoids (the r=3 constant -2*pi^2/sqrt(5)), exactness verdicts, Gauss-Bonnet primitives and the species change from surface periods to Gauss-Kronecker volume integrals.",
+ "entries": [
+  {
+   "id": "E-0021",
+   "claim_key": "b7d60a7a4cc6",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "For the order-r pure-coupling channel density built from the projected off-diagonal Hessian, the rank bound rank(P Hc P) <= n-1 forces e_3(P Hc P) to vanish identically on any n=3 quadric, so the r=3 exactness question is vacuous below ambient dimension 4; on a sample n=4 quadric the density is a nonzero rational function of position.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_s1.py"
+   ],
+   "internal_terms": [
+    "rank obstruction"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION1.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_s1.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0022",
+   "claim_key": "e8ae893e1c72",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "For the quadric family F_s = D^2 + s*D*S + P^2 - 3, the total Gauss curvature integral equals -2 L(s) where L(s) = 2 g(s)[Pi(n(s);k^2(s)) - (1-C(s)) K(k^2(s))], with k^2(s)=A(s)=1/2 - 1/(2 sqrt(1+s^2)), n(s)=(A-C)/(1-C), C(s)=(sqrt(1+s^2)-1)/(sqrt(1+s^2)+1) and g(s)=2 sqrt((1-A)/(C(1-C))), derived by an explicit Moebius/Legendre reduction; the keystone s=1 reproduces n=(4-3sqrt(2))/8 and the Booth weights (3+2sqrt(2)), (2+2sqrt(2)) as outputs.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageA_family.py",
+    "cella:research/reports/arithmetic_track/arith_i_stageA.py"
+   ],
+   "internal_terms": [
+    "family-tier closed form L(s)",
+    "Booth weights",
+    "shear family F_s"
+   ],
+   "nomenclature_ids": [
+    "N-046"
+   ],
+   "connections": [
+    "B-008"
+   ],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageA_family.py",
+    "cella:research/reports/arithmetic_track/arith_i_stageA.py",
+    "cella:research/verification/arith_i_open_pins.py",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/BRIEF.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0023",
+   "claim_key": "b3ecc49d56e6",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "For the quadric family F_s, the bordered-Hessian determinant satisfies det B = 4 s^2 (D^2 + s D S + P^2), hence is identically 12 s^2 on the surface, giving Gauss curvature K_G = -12 s^2/q^2 (keystone value K_G = -3/49 of the constraint-jet form at (1,1,1)); and the keystone total-curvature constant matches a direct high-precision arc-length computation to 38+ digits.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/arith_i_open_pins.py"
+   ],
+   "internal_terms": [
+    "keystone",
+    "bordered Hessian"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/verification/arith_i_open_pins.py",
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0024",
+   "claim_key": "46185776fab0",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "On the canonical n=4 compact ellipsoid F = sum(y_i^2) + sum_{i<j} y_i y_j - c, the standard order-3 pure-coupling channel constant is INT_S kappa_{3;3,0} dA = -2 pi^2/sqrt(5) exactly, for all c, proved via the compression lemma e_3(P A P) = nu^T adj(A) nu, the Gauss map as a degree-1 diffeomorphism to S^3, the adjugate identities adj(H)=5I-J and adj(Hc)=3I-J, and the spherical integral INT dtheta/(1+4cos^2 theta) = pi/sqrt(5); this supersedes the auxiliary-normalized value -2 pi^2/5.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"
+   ],
+   "internal_terms": [
+    "standard channel constant",
+    "compression-determinant lemma"
+   ],
+   "nomenclature_ids": [
+    "N-018"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CORRECTION_2026-07-06_channel_normalization.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py",
+    "cella:archive/pre-canon/LEADS.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0025",
+   "claim_key": "d9c918d5834c",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "On the complete, genus-zero, two-cone-ended quadric surface with Euler characteristic zero, the total Gaussian curvature equals -2 times the arc length of the spherical link of the asymptotic cone (a Cohn-Vossen-type end reduction), corroborated by two independent computational routes agreeing to 16-17 significant digits across shear values, with the link speed-squared collapsing exactly to the rational form (C + nu sin^2 t)/(1 + nu sin^2 t).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageA.py"
+   ],
+   "internal_terms": [
+    "asymptotic-cone link",
+    "speed^2 collapse"
+   ],
+   "nomenclature_ids": [
+    "N-113"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md",
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md",
+    "cella:archive/pre-canon/LEADS.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0026",
+   "claim_key": "859b9680cc8c",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "On the n=3 keystone quadric the Gauss-Bonnet primitive of the Gaussian curvature is exhibited explicitly as the Gauss-map pullback of the sphere's area-form primitive, with d(eta) = K_G dA exact away from the poles; and the grid-normalized order-2 channel density admits an explicit exact algebraic primitive eta_c, while no low-degree primitive exists for the sigma-normalization within the tested ansatz class.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_s1.py",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"
+   ],
+   "internal_terms": [
+    "Gauss-Bonnet 1-form",
+    "grid channel primitive eta_c"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-011"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION1.md",
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION2.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0027",
+   "claim_key": "cad54289fe7f",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "On the n=3 keystone quadric the order-2 pure-coupling channel density equals the Gaussian curvature weighted by a squared coordinate, kc = e_2(P Hc P)/q = -4P^2/q^2 = (P^2/3) K_G, so its exactness is not inherited automatically from Gauss-Bonnet exactness of K_G.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_s2.py"
+   ],
+   "internal_terms": [
+    "channel density kc"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION2.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0028",
+   "claim_key": "a99bf0331880",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "The bordered-minor identity det([[Hc,g],[g^T,0]]) = -q * e_3(P Hc P) fixes the standard normalization of the order-r channel density as q^{r/2} (the grid-normalized bordered density equals e_3(P Hc P)/q^{3/2}), and the auxiliary q^{(r+2)/2}-normalized compression density differs from it by exactly a factor 1/q.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"
+   ],
+   "internal_terms": [
+    "bordered-minor identity"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CORRECTION_2026-07-06_channel_normalization.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0029",
+   "claim_key": "f200909379f1",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "The order-3 pure-coupling channel density is not exact on the compact n=4 ellipsoid (its integral -2 pi^2/sqrt(5) is nonzero), and its value is an algebraic-irrational multiple of pi^2 carrying the odd-parity factor sqrt(n+1) rather than an elliptic period, resolving the higher-exactness question in the negative for the standard normalization; neither branch of the original exactness dichotomy survives once n>=4 compactness is recognized.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_proof.py"
+   ],
+   "internal_terms": [
+    "higher Cohn-Vossen question",
+    "channel density exactness"
+   ],
+   "nomenclature_ids": [],
+   "connections": [
+    "B-009"
+   ],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0030",
+   "claim_key": "735d7fcca6bf",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "The total-curvature elliptic-period phenomenon is bonded to the three-role two-surface geometry: for n>=4 roles the analogous constraint surface is an (n-1)-manifold and the relevant total-curvature invariant changes species to a Gauss-Kronecker / Chern-Gauss-Bonnet-type volume integral rather than a Riemann-surface period; the Gauss-Kronecker control integral on the canonical n=4 ellipsoid equals 2 pi^2 = vol(S^3), matching the degree-1 Gauss map.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py"
+   ],
+   "internal_terms": [
+    "species change",
+    "Gauss-Kronecker control"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md"
+   ],
+   "notes": null
+  }
+ ],
+ "further": [
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "A staked numeric conjecture: INT kappa_{r;r,0} dA / INT K_GK dA = -1/(n+1) for general n (matches -1/5 at n=4 to 7 digits), together with the staked general-n formula INT kappa dA = -INT_{S^{n-1}} ((n-1)-sigma^2)/((n+1)-sigma^2) dOmega carrying a sqrt(n+1) odd-parity factor; n=5 unconfirmed.",
+   "claim_key": "089148a1098d",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "An auxiliary 1/q-weighted density integrates to -2 pi^2/5 at c=1 (scaling as 1/c), a rational multiple of vol(S^3); it is a nonstandard object distinct from the standard channel density, though the qualitative non-exactness verdict holds for both.",
+   "claim_key": "fd4fc310eb0e",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/arith_i_stageB_verdict.py"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "Exact-rational point sampling of the channel density (instant pointwise evaluation despite symbolic blow-up) supports a linear-algebra strategy for testing exactness of the associated top form.",
+   "claim_key": "c5a9d1a7c1f3",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "For the asymptotic-link period family, total curvature equals -2 times the asymptotic-link arc length as an empirical 19-digit identity prior to its closed-form proof, with the modulus identity a_max^2 = k^2 exact.",
+   "claim_key": "aa489b379caa",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/pre-canon/LEADS.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "The Hessian block entering the pure-coupling channel densities is specifically the off-diagonal block, so the channel exactness question is distinct from the automatically-topological Gauss-Kronecker question.",
+   "claim_key": "8e59e26e4b82",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION2.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "The extremal squared eigen-coordinate of the asymptotic-cone link equals the Legendre modulus squared exactly: a_max^2 = (2-sqrt(2))/4 = k^2.",
+   "claim_key": "04773a0501cf",
+   "status_evidence": "proved",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "The polar-dual conic of the asymptotic-cone link does not reproduce the total-curvature reduction (its arc-length constant disagrees numerically with the certified dual constant and no branch shift reconciles them), ruling out polar duality as the geometric mechanism of the Galois conjugation.",
+   "claim_key": "762b36411f78",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "Two naive family-wide generalizations of the keystone Booth closed form are refuted by direct computation: substituting r = sqrt(1+s^2) into the keystone weights fails off s=1 (becomes non-real), and a low-degree polynomial-weighted K/E ansatz fails on a held-out shear value.",
+   "claim_key": "a5318b6159b9",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [
+    "cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/arith_i_stageA_s2.py",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md"
+   ]
+  },
+  {
+   "subject": "curvature-integrals-quadrics",
+   "claim": "Under the auxiliary grid normalization q^{(r+2)/2}, the surface integral of every order-r channel density converges for all bidegrees and all r >= 1 on the noncompact quadric.",
+   "claim_key": "893bfb9694b7",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-005",
+   "context": "Whether the dual (Galois-conjugate) constant has a geometric meaning as curvature over a genuine (possibly classically-forbidden) integration cycle of the original surface.",
+   "taken": "Certify only the algebraic statement: the dual constant is the complementary-Legendre principal-value third-kind period on the isogenous model.",
+   "untaken": "Deriving the meromorphic differential and cycle directly from the original curvature integral and exhibiting a change of variables to a shadow-domain cycle.",
+   "still_live": "unsure",
+   "would_yield": "A geometric (surface-level) interpretation of the dual constant; requires the surface-to-curve reduction map that is currently missing.",
+   "subjects": [
+    "periods-elliptic",
+    "curvature-integrals-quadrics"
+   ],
+   "sources": [
+    "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md"
+   ]
+  },
+  {
+   "id": "B-008",
+   "context": "How the keystone Booth closed form extends across the shear family.",
+   "taken": "A first-principles Moebius/Legendre reduction giving the family closed form L(s).",
+   "untaken": "Naive substitution of r = sqrt(1+s^2) into the keystone weights, and a polynomial-weighted K/E fit -- both refuted.",
+   "still_live": "no",
+   "would_yield": "Settled by the family-tier closed form.",
+   "subjects": [
+    "curvature-integrals-quadrics"
+   ],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
+    "cella:research/reports/arithmetic_track/arith_i_stageA_s2.py"
+   ]
+  },
+  {
+   "id": "B-009",
+   "context": "The closed form of the top-order pure-coupling channel constant for general ambient dimension n.",
+   "taken": "The standard-normalized spherical-integral formula with predicted sqrt(n+1) odd-parity factor, staked after correcting the auxiliary normalization; n=4 proved.",
+   "untaken": "Confirming n=5 and proving the general-n formula (the earlier auxiliary-normalized rational-value formulas are void).",
+   "still_live": "yes",
+   "would_yield": "A general-n theorem for the channel constants -- the natural completion of the r=3 result, and the arithmetic character (algebraic-irrational times pi^2) in all dimensions.",
+   "subjects": [
+    "curvature-integrals-quadrics"
+   ],
+   "sources": [
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
+    "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md"
+   ]
+  },
+  {
+   "id": "B-010",
+   "context": "Which n >= 4 quadric family carries the higher-channel exactness test, the original construction's n-general form being unrecorded.",
+   "taken": "The canonical n=4 ellipsoid sum(y_i^2) + sum_{i<j} y_i y_j - c, on which the question was settled.",
+   "untaken": "Reconstructing an n-general form of the original family with verified Specht realization.",
+   "still_live": "no",
+   "would_yield": "Settled by the canonical choice.",
+   "subjects": [
+    "curvature-integrals-quadrics"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION1.md"
+   ]
+  },
+  {
+   "id": "B-011",
+   "context": "Which normalization of the order-2 coupling channel density admits an algebraic Gauss-Bonnet-type primitive.",
+   "taken": "The grid normalization, for which an explicit exact primitive was constructed.",
+   "untaken": "The sigma normalization, for which no low-degree primitive was found (a search result, not a nonexistence proof).",
+   "still_live": "unsure",
+   "would_yield": "Either an exactness proof or a genuine obstruction for the sigma-normalized density; would sharpen which channel densities are end-data.",
+   "subjects": [
+    "curvature-integrals-quadrics"
+   ],
+   "sources": [
+    "cella:research/reports/arithmetic_track/ARITH_I_STAGE_B_SESSION2.md"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "kind": "formula",
+   "name": "Total DBP curvature non-CM elliptic period value",
+   "statement": "∫∫ K_G dA = -5.010490702660418...",
+   "tag_from_source": "",
+   "reuse_shelf": true,
+   "loc": "'Highest-value live directions' §6 'Arithmetic track write-up', line 505",
+   "source": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "claim_key": "98e5fd8e8c9d",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0748"
+  },
+  {
+   "kind": "theorem",
+   "name": "Stage A closed-form family for higher Cohn-Vossen",
+   "statement": "`∫∫_S K_G dA=−2L(s)`, `L=2g[Π(n;A)−(1−C)K(A)]`, `k²=A(s)=½−1/(2√(1+s²))`, `n(s)=(A−C)/(1−C)`, `g=2√((1−A)/(C(1−C)))`, Booth weights `W_Π=4g,W_K=4g(1−C)`.",
+   "tag_from_source": "Stage A delivered — family-tier closed form, every constant an OUTPUT of s",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 223-225",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "70e82565e889",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0618"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Keystone reproduced symbolically",
+   "statement": "Keystone reproduced symbolically (`n(1)=(4−3√2)/8`, weights 2^(7/4)(3+2√2),(2+2√2) — the certified Booth values, DERIVED).",
+   "tag_from_source": "DERIVED",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 226-227",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "839030b1e4ec",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1084"
+  },
+  {
+   "kind": "corollary",
+   "name": "K-2 closed family-wide (Φ₂ identity)",
+   "statement": "Curve modulus proven `k²=A(s)`; **K-2 CLOSED family-wide** `Φ₂(j_reg(s),j_λ(s))≡0`.",
+   "tag_from_source": "K-2 CLOSED",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 227-229",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "b9bd5242b33f",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1075"
+  },
+  {
+   "kind": "corollary",
+   "name": "Naive n=(4−3r)/8 refutation stands",
+   "statement": "The earlier naive `n=(4−3r)/8` refutation stands (true n merely coincides at s=1).",
+   "tag_from_source": "Kills K-1/K-4 clean",
+   "reuse_shelf": false,
+   "loc": "LEAD-8, lines 228-229",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "6270d1b2ff8e",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1121"
+  },
+  {
+   "kind": "formula",
+   "name": "r=2 explicit primitive η (Stage B session 1)",
+   "statement": "r=2 explicit primitive exhibited & verified exact (`η=−N₃(N₁dN₂−N₂dN₁)/(N₁²+N₂²)`, Gauss-map pullback, `dη=K_G dA`; the owed Gauss–Bonnet 1-form + r=3 ansatz template)",
+   "tag_from_source": "5/5 ×2",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 233-235",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "351c6086ab4e",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0548"
+  },
+  {
+   "kind": "lemma",
+   "name": "r=3 requires n≥4 (rank obstruction at n=3)",
+   "statement": "**PROVEN r=3 needs n≥4** (`e_3(P Hc P)≡0` at n=3 by rank); r=3 density confirmed a real object at n=4.",
+   "tag_from_source": "PROVEN",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 235-236",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "00bc104ea664",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1184"
+  },
+  {
+   "kind": "formula",
+   "name": "r=2 channel exactness resolved (Stage B session 2)",
+   "statement": "r=2 channel exactness RESOLVED — `kc=(P²/3)K_G=−4P²/q²`; machinery validated (K_G control primitive recovered); **normalization load-bearing** — σ-channel not exact, **grid channel EXACT** with explicit primitive (reproduces A5's \"r=2 = end data\" premise); `H°=Hc` offdiag confirmed (r=3 is the genuine channel question).",
+   "tag_from_source": "RESOLVED, 4/4 ×2",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 242-246",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "a16aca258ab3",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0849"
+  },
+  {
+   "kind": "lemma",
+   "name": "Compact-ellipsoid criterion for the canonical n=4 surface",
+   "statement": "The canonical n=4 surface `F=Σy_i²+Σy_iy_j−c` is a COMPACT ELLIPSOID (`M=(I+J)/2` pos. def.), so exact ⟺ ∫=0.",
+   "tag_from_source": "STAGE B CLOSED, 6/6 ×2",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 249-251",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "e65e8d00a7e2",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0918"
+  },
+  {
+   "kind": "formula",
+   "name": "Gauss-map proof formulas for the r=3 verdict",
+   "statement": "Proof: Gauss map ⟹ `∫κ=∫_{S³}φ`, `φ=−(3−σ²)/(5−σ²)` (no cancellation), `∫_{S³}dΩ/(5−σ²)=π²(1−1/√5)`.",
+   "tag_from_source": "Proof",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 256-257",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "be4b61035101",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1034"
+  },
+  {
+   "kind": "corollary",
+   "name": "Transcendence-type characterization of the r=3 constant",
+   "statement": "The value is **π²·(1/√5)**, an algebraic-irrational (odd-r parity `√5=√(n+1)`), NOT an elliptic period.",
+   "tag_from_source": "stated result",
+   "reuse_shelf": false,
+   "loc": "LEAD-8, lines 255-256",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "88c82d40c49c",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0751"
+  },
+  {
+   "kind": "prediction",
+   "name": "General-n (r=n−1) prediction √(n+1)",
+   "statement": "general-n (r=n−1) redo (aux formulas VOID; expect `√(n+1)`); r=3-fixed-n>4; prior-art sweep.",
+   "tag_from_source": "Open follow-ups (paper-track)",
+   "reuse_shelf": false,
+   "loc": "LEAD-8, lines 260-262",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "1f01863dae27",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1038"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Empirical arc-length identity for total curvature",
+   "statement": "total curvature = −2 × asymptotic-link arc length [EMPIRICAL, 19 digits; modulus identity a²_max = k² exact]",
+   "tag_from_source": "EMPIRICAL, 19 digits",
+   "reuse_shelf": false,
+   "loc": "LEAD-8, lines 265-267",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "fba2fd40bb38",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1467"
+  },
+  {
+   "kind": "formula",
+   "name": "K_G = −12/q² derived formula",
+   "statement": "K_G = −12/q² derived in-session",
+   "tag_from_source": "derived in-session",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, line 266",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "dd590d565558",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-0354"
+  },
+  {
+   "kind": "corollary",
+   "name": "Polar-dual candidate refuted",
+   "statement": "polar-dual candidate REFUTED by discriminating test",
+   "tag_from_source": "REFUTED",
+   "reuse_shelf": false,
+   "loc": "LEAD-8, lines 266-267",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "f3fb2f2694d9",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1160"
+  },
+  {
+   "kind": "corollary",
+   "name": "Grid normalization convergence result",
+   "statement": "the grid normalization makes ∫∫ κ_{r;p,q} dA converge for EVERY slot on the quadric (the global grid constants exist).",
+   "tag_from_source": "stated result",
+   "reuse_shelf": true,
+   "loc": "LEAD-8, lines 267-269",
+   "source": "cella:archive/pre-canon/LEADS.md",
+   "claim_key": "5d629ae8f823",
+   "subject": "curvature-integrals-quadrics",
+   "id": "U-1046"
+  }
+ ]
+}
