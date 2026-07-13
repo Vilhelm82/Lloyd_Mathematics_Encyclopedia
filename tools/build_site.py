@@ -94,17 +94,33 @@ def _restore_math_spans(text: str, spans: list[str]) -> str:
 
 _ID_RE = re.compile(r"\b((?:E|B|N|G|VF)-\d+)\b")
 
+# Already-formed <code>...</code> and <a ...>...</a> spans that _linkify_ids
+# runs over (because it's called after _inline_markdown) must be skipped, or
+# an id inside inline code or already inside a link gets wrapped a second
+# time — nested anchors / anchors inside code.
+_PROTECTED_SPAN_RE = re.compile(r"<code>.*?</code>|<a\b[^>]*>.*?</a>", re.DOTALL)
+
 
 def _linkify_ids(escaped_text: str) -> str:
     """Turn bare entry/branch/etc ids into anchor links.
 
     Must run on text that has ALREADY been HTML-escaped (so we don't
-    re-escape or double-process markup), and must not touch text inside
-    already-formed tags/attributes — since escaped_text has no raw '<' or
-    '>' from user content at this point, only ids sit in plain runs, this
-    is safe as a global replace over the escaped chunk.
+    re-escape or double-process markup). Ids that already sit inside a
+    <code>...</code> span or an <a ...>...</a> span (text or href) are left
+    alone so we don't produce nested anchors or anchors inside code.
     """
-    return _ID_RE.sub(lambda m: f'<a href="#{m.group(1)}">{m.group(1)}</a>', escaped_text)
+
+    def _linkify_plain(segment: str) -> str:
+        return _ID_RE.sub(lambda m: f'<a href="#{m.group(1)}">{m.group(1)}</a>', segment)
+
+    out: list[str] = []
+    last = 0
+    for m in _PROTECTED_SPAN_RE.finditer(escaped_text):
+        out.append(_linkify_plain(escaped_text[last:m.start()]))
+        out.append(m.group(0))
+        last = m.end()
+    out.append(_linkify_plain(escaped_text[last:]))
+    return "".join(out)
 
 
 # ---------------------------------------------------------------------------
@@ -115,6 +131,12 @@ _STATUS_LINE_RE = re.compile(
     r"^\*\*Status\.\*\*\s*(" + "|".join(re.escape(s) for s in STATUS_VALUES) + r")\s*$",
     re.MULTILINE,
 )
+
+# Spec §3 entries lay out fields ("**Standard name.** ...", "**Corpus
+# alias.** ...", "**Precise statement.** ...", etc.) as consecutive lines
+# with no blank line between them. Each such line must become its own
+# block instead of being merged into one paragraph by the gather loop.
+_FIELD_LABEL_RE = re.compile(r"^\*\*[^*]+\*\*")
 
 
 def _badge_span(status: str) -> str:
@@ -144,20 +166,37 @@ def _slugify(text: str) -> str:
     return re.sub(r"[\s_]+", "-", text)
 
 
+def _escape_attr_quotes(url: str) -> str:
+    """Escape quote characters in an already-HTML-escaped string so it is
+    safe to splice into a double-quoted HTML attribute value. The input has
+    already been through html.escape(quote=False) as part of the whole-text
+    escaping pass, so &, <, > are already entities; only " and ' (which
+    quote=False leaves alone) can break out of the attribute here."""
+    return url.replace('"', "&quot;").replace("'", "&#x27;")
+
+
+def _link_sub(m: re.Match) -> str:
+    text, url = m.group(1), m.group(2)
+    return f'<a href="{_escape_attr_quotes(url)}">{text}</a>'
+
+
 def _inline_markdown(escaped: str) -> str:
     """Apply inline markdown formatting to already-HTML-escaped text."""
     # inline code: `code`
     escaped = re.sub(r"`([^`]+?)`", r"<code>\1</code>", escaped)
-    # links: [text](url)
-    escaped = re.sub(
-        r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', escaped
-    )
+    # links: [text](url) — the URL is escaped for attribute context so that
+    # a literal " in the URL cannot close the href attribute early.
+    escaped = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", _link_sub, escaped)
     # bold: **text** or __text__
     escaped = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", escaped)
     escaped = re.sub(r"__(.+?)__", r"<strong>\1</strong>", escaped)
-    # italic: *text* or _text_ (single, not part of already-consumed bold)
+    # italic: *text* or _text_ (single, not part of already-consumed bold).
+    # For underscores, apply CommonMark's intraword rule: an opening `_`
+    # must not be preceded by a word character and a closing `_` must not
+    # be followed by a word character, so snake_case identifiers like
+    # `legendre_native.py` or `E_ATOM_DERIVATION.md` are left untouched.
     escaped = re.sub(r"(?<!\*)\*(?!\*)(.+?)(?<!\*)\*(?!\*)", r"<em>\1</em>", escaped)
-    escaped = re.sub(r"(?<!_)_(?!_)(.+?)(?<!_)_(?!_)", r"<em>\1</em>", escaped)
+    escaped = re.sub(r"(?<!\w)_(?!_)(.+?)(?<!_)_(?!\w)", r"<em>\1</em>", escaped)
     return escaped
 
 
@@ -283,6 +322,7 @@ def markdown_to_html(md_text: str, id_prefix: str = "") -> str:
             and not _OL_ITEM_RE.match(lines[i])
             and not _STATUS_LINE_RE.match(lines[i])
             and not (_TABLE_ROW_RE.match(lines[i]) and i + 1 < n and _TABLE_SEP_RE.match(lines[i + 1]))
+            and not _FIELD_LABEL_RE.match(lines[i])
         ):
             para_lines.append(lines[i])
             i += 1
