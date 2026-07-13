@@ -1,6 +1,6 @@
 # Inventory — Monodromy of branched covers and Galois obstructions
 
-_131 consolidated items (65 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/monodromy-branched-covers.md)._
+_132 consolidated items (65 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/monodromy-branched-covers.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/monodromy-branched-covers.md)
 
@@ -830,6 +830,15 @@ Source: `cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex
 Ω_L≡0
 
 Source: `cella:docs/files/RESEARCH_LOG.md`
+
+
+## Named-Constructions
+
+### U-1835 · generic algebraic setup for the axial cover · 🔧 shelf
+$F_0=\Q(N_1,\ldots,N_k)$, $L=F_0(m)$, $w_i^2=m^2+N_i^2$, the $N_i$ algebraically independent.
+$E=L(w_1,\ldots,w_k)$, $s=\sum_iw_i$, $F=F_0(M)$, $U=m^2$. — *(definitional setup, no status tag)*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
 
 
 ## Conjectures

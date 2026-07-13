@@ -1,0 +1,10 @@
+{
+ "namespace": "cella",
+ "files": [
+  "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+  "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+  "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md",
+  "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md",
+  "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+ ]
+}

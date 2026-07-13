@@ -1,0 +1,1082 @@
+{
+  "file": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+  "units": [
+    {
+      "kind": "theorem",
+      "name": "Corrected result (0.1) — master trace/anti-translation decomposition",
+      "statement": "\\[\n\\boxed{\n\\omega_\\epsilon\n=\n\\frac12\\phi_\\epsilon^*\n\\left(\\iota_\\epsilon^{-1}\\Theta\\right)\n+\n\\frac12R_\\epsilon\\,d\\log f_\\epsilon.\n}\n\\tag{0.1}\n\\]\nThe trace term is a non-torsion third-kind period on \\(E_{128}\\). The anti-translation term is logarithmic and elementary.",
+      "tag_from_source": "corrected result",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "omega_epsilon",
+        "phi_epsilon",
+        "iota_epsilon",
+        "Theta",
+        "R_epsilon",
+        "f_epsilon",
+        "E_128"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "28-40"
+    },
+    {
+      "kind": "non-result",
+      "name": "Scope disclaimer on I_primary vs I_dual,CPV relation",
+      "statement": "This theorem does **not** assert a scalar algebraic relation directly between the two different path values \\(I_{\\rm primary}\\) and \\(I_{\\rm dual,CPV}\\). Such a relation would additionally require a theorem comparing the two relative trace paths \\(\\Gamma_+\\) and \\(\\Gamma_-\\).",
+      "tag_from_source": "does not assert",
+      "reuse_shelf": false,
+      "internal_terms": [
+        "I_primary",
+        "I_dual,CPV",
+        "Gamma_+",
+        "Gamma_-"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "42"
+    },
+    {
+      "kind": "definition",
+      "name": "Parameters t, s, epsilon",
+      "statement": "\\[\nt=2^{1/4}>0,\n\\qquad\ns=t^2=\\sqrt2,\n\\qquad\n\\epsilon\\in\\{+1,-1\\}.\n\\]\nThe primary channel is \\(\\epsilon=+1\\); the dual channel is \\(\\epsilon=-1\\).",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "t",
+        "s",
+        "epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "48-58"
+    },
+    {
+      "kind": "definition",
+      "name": "DBP moduli m_epsilon, n_epsilon (1.1)",
+      "statement": "\\[\nm_\\epsilon=\\frac{2-\\epsilon s}{4},\n\\qquad\nn_\\epsilon=\\frac{4-3\\epsilon s}{8},\n\\tag{1.1}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "m_epsilon",
+        "n_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "60-65"
+    },
+    {
+      "kind": "definition",
+      "name": "Coefficients A_epsilon, B_epsilon (1.2)",
+      "statement": "\\[\nA_\\epsilon=3+2\\epsilon s,\n\\qquad\nB_\\epsilon=2+2\\epsilon s.\n\\tag{1.2}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "A_epsilon",
+        "B_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "67-72"
+    },
+    {
+      "kind": "proposition",
+      "name": "Exact parameter relations (1.3)-(1.4)",
+      "statement": "The exact parameter relations are\n\\[\nm_++m_-=1,\n\\qquad\nm_+m_-=\\frac18,\n\\qquad\nn_++n_-=1,\n\\tag{1.3}\n\\]\n\\[\nn_\\epsilon\n=\n-\\frac{m_\\epsilon^2}{1-2m_\\epsilon}.\n\\tag{1.4}\n\\]\nIn particular,\n\\[\nn_+<0,\n\\qquad\nn_->1.\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "m_epsilon",
+        "n_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "74-98"
+    },
+    {
+      "kind": "notation",
+      "name": "Complete elliptic integrals K(m), Pi(n;m) (1.5)",
+      "statement": "\\[\nK(m)=\n\\int_0^1\n\\frac{dr}{\\sqrt{(1-r^2)(1-mr^2)}},\n\\]\n\\[\n\\Pi(n;m)=\n\\int_0^1\n\\frac{dr}\n{(1-nr^2)\\sqrt{(1-r^2)(1-mr^2)}}.\n\\tag{1.5}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "K(m)",
+        "Pi(n;m)"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "100-114"
+    },
+    {
+      "kind": "definition",
+      "name": "DBP values I_epsilon (1.6)",
+      "statement": "\\[\nI_\\epsilon\n=\n-t^7\n\\left[\nA_\\epsilon\\Pi(n_\\epsilon;m_\\epsilon)\n-B_\\epsilon K(m_\\epsilon)\n\\right],\n\\tag{1.6}\n\\]\nwith \\(I_-\\) interpreted as a Cauchy principal value on the real path.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "I_epsilon",
+        "t",
+        "A_epsilon",
+        "B_epsilon",
+        "Pi",
+        "K"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "116-129"
+    },
+    {
+      "kind": "definition",
+      "name": "DBP elliptic curve family C_epsilon (1.7)",
+      "statement": "\\[\nC_\\epsilon:\n\\qquad\ny^2=x(x-1)(x-m_\\epsilon).\n\\tag{1.7}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "C_epsilon",
+        "m_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "131-138"
+    },
+    {
+      "kind": "definition",
+      "name": "Parametrization x,y and F_epsilon(x) (1.8)-(1.9)",
+      "statement": "Under\n\\[\nx=m_\\epsilon r^2,\n\\qquad\ny=m_\\epsilon r\n\\sqrt{(1-r^2)(1-m_\\epsilon r^2)},\n\\tag{1.8}\n\\]\ndefine\n\\[\nF_\\epsilon(x)\n=\nA_\\epsilon\n\\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon x}\n-B_\\epsilon,\n\\tag{1.9}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "F_epsilon",
+        "x",
+        "y",
+        "r"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "140-159"
+    },
+    {
+      "kind": "definition",
+      "name": "Differential omega_epsilon (1.10)",
+      "statement": "\\[\n\\boxed{\n\\omega_\\epsilon\n=\n-\\frac{t^7}{2}\nF_\\epsilon(x)\\frac{dx}{y}.\n}\n\\tag{1.10}\n\\]\nIf \\(\\gamma_\\epsilon\\) is the upper real path \\(x:0\\to m_\\epsilon\\), then\n\\[\n\\int_{\\gamma_\\epsilon}\\omega_\\epsilon=I_\\epsilon.\n\\tag{1.11}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "omega_epsilon",
+        "F_epsilon",
+        "gamma_epsilon",
+        "I_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "161-176"
+    },
+    {
+      "kind": "definition",
+      "name": "Weierstrass shift u, a_epsilon, b (2.1)",
+      "statement": "\\[\nu=x-m_\\epsilon,\n\\qquad\na_\\epsilon=2m_\\epsilon-1=-\\frac{\\epsilon s}{2},\n\\qquad\nb=m_\\epsilon(m_\\epsilon-1)=-\\frac18.\n\\tag{2.1}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "u",
+        "a_epsilon",
+        "b"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "184-191"
+    },
+    {
+      "kind": "proposition",
+      "name": "Weierstrass form of C_epsilon (2.2)",
+      "statement": "\\[\nC_\\epsilon:\n\\qquad\ny^2=u^3+a_\\epsilon u^2+bu.\n\\tag{2.2}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "C_epsilon",
+        "u"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "193-200"
+    },
+    {
+      "kind": "proposition",
+      "name": "Order-two point T_epsilon and translation law (2.3)",
+      "statement": "The point\n\\[\nT_\\epsilon=(0,0)\n\\]\nhas order two, and translation by it is\n\\[\nT_\\epsilon(u,y)\n=\n\\left(\n\\frac bu,\n-\\frac{b}{u^2}y\n\\right).\n\\tag{2.3}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "T_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "202-218"
+    },
+    {
+      "kind": "definition",
+      "name": "Quotient coordinates z, v (2.4)",
+      "statement": "\\[\nz=u+a_\\epsilon+\\frac bu,\n\\qquad\nv=y\\left(1-\\frac b{u^2}\\right).\n\\tag{2.4}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "z",
+        "v"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "220-227"
+    },
+    {
+      "kind": "proposition",
+      "name": "Quotient curve equation (2.5)",
+      "statement": "Direct expansion gives\n\\[\nv^2=z^3+\\epsilon s z^2+z.\n\\tag{2.5}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "z",
+        "v",
+        "epsilon",
+        "s"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "229-234"
+    },
+    {
+      "kind": "notation",
+      "name": "Choice of iota_epsilon (2.6)",
+      "statement": "\\[\n\\iota_\\epsilon^2=\\epsilon,\n\\qquad\n\\iota_+=1,\n\\qquad\n\\iota_-=i.\n\\tag{2.6}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "iota_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "236-245"
+    },
+    {
+      "kind": "definition",
+      "name": "Map to (X,Y) coordinates (2.7)-(2.8)",
+      "statement": "\\[\nX=1+\\epsilon sz,\n\\qquad\nY=\\iota_\\epsilon t^3v\n\\tag{2.7}\n\\]\nmaps the quotient to\n\\[\nE_{128}:\n\\qquad\nY^2=X^3-X^2+X-1.\n\\tag{2.8}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "X",
+        "Y",
+        "E_128"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "247-263"
+    },
+    {
+      "kind": "theorem",
+      "name": "Composite degree-two isogeny phi_epsilon (2.9)",
+      "statement": "The composite degree-two isogeny is\n\\[\n\\boxed{\n\\phi_\\epsilon(u,y)\n=\n\\left(\n1+\\epsilon s\n\\left(u+a_\\epsilon+\\frac bu\\right),\n\\\n\\iota_\\epsilon t^3y\n\\left(1-\\frac b{u^2}\\right)\n\\right).\n}\n\\tag{2.9}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "phi_epsilon",
+        "C_epsilon",
+        "E_128"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "265-280"
+    },
+    {
+      "kind": "proposition",
+      "name": "j-invariants and modular polynomial vanishing (2.10)",
+      "statement": "It satisfies\n\\[\nj(C_\\epsilon)=10976,\n\\qquad\nj(E_{128})=128,\n\\qquad\n\\Phi_2(128,10976)=0.\n\\tag{2.10}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "j(C_epsilon)",
+        "j(E_128)",
+        "Phi_2"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "282-291"
+    },
+    {
+      "kind": "definition",
+      "name": "Trace differential Theta on E_128 (3.1)",
+      "statement": "On \\(E_{128}\\), define\n\\[\n\\boxed{\n\\Theta\n=\n8\\frac{X-3}{X+7}\\frac{dX}{Y}.\n}\n\\tag{3.1}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "Theta",
+        "E_128",
+        "X",
+        "Y"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "297-306"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 3.1 — Common trace differential (3.2)-(3.4)",
+      "statement": "### Theorem 3.1 — Common trace differential\n\\[\n\\boxed{\n\\omega_\\epsilon+T_\\epsilon^*\\omega_\\epsilon\n=\n\\phi_\\epsilon^*\n\\left(\\iota_\\epsilon^{-1}\\Theta\\right).\n}\n\\tag{3.2}\n\\]\nEquivalently,\n\\[\n(\\phi_\\epsilon)_*\\omega_\\epsilon\n=\n\\iota_\\epsilon^{-1}\\Theta.\n\\tag{3.3}\n\\]\nThus\n\\[\n(\\phi_+)_*\\omega_+=\\Theta,\n\\qquad\n(\\phi_-)_*\\omega_-=-i\\Theta.\n\\tag{3.4}\n\\]",
+      "tag_from_source": "Theorem 3.1",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "omega_epsilon",
+        "T_epsilon",
+        "phi_epsilon",
+        "Theta",
+        "iota_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "308-336"
+    },
+    {
+      "kind": "lemma",
+      "name": "Exact rational trace identity (3.7), used in proof of Theorem 3.1",
+      "statement": "From (2.4),\n\\[\n\\frac{dz}{v}=\\frac{du}{y}.\n\\]\nFrom (2.7),\n\\[\n\\frac{dX}{Y}\n=\n\\frac{\\iota_\\epsilon}{t}\\frac{du}{y}.\n\\tag{3.5}\n\\]\nPut\n\\[\nd_\\epsilon=m_\\epsilon(1-n_\\epsilon)\n=\n\\frac{1+\\epsilon s}{16}.\n\\]\nIn the \\(u\\)-coordinate,\n\\[\nF_\\epsilon(u)\n=\nA_\\epsilon\n\\frac{m_\\epsilon}{d_\\epsilon-n_\\epsilon u}\n-B_\\epsilon.\n\\tag{3.6}\n\\]\nThe exact rational trace identity is\n\\[\n\\boxed{\nF_\\epsilon(u)+F_\\epsilon(b/u)\n=\n-4+\\frac{40}{X+7}\n=\n-4\\frac{X-3}{X+7}.\n}\n\\tag{3.7}\n\\]\nTranslation preserves \\(du/y\\). Substitution of (3.7) into (1.10), followed by (3.5) and \\(t^8=4\\), yields (3.2). \\(\\square\\)",
+      "tag_from_source": "proof of Theorem 3.1",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "F_epsilon",
+        "d_epsilon",
+        "X"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "338-387"
+    },
+    {
+      "kind": "definition",
+      "name": "Anti-translation differential alpha_epsilon (4.1)",
+      "statement": "\\[\n\\boxed{\n\\alpha_\\epsilon\n=\n\\omega_\\epsilon-T_\\epsilon^*\\omega_\\epsilon.\n}\n\\tag{4.1}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "alpha_epsilon",
+        "omega_epsilon",
+        "T_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "396-402"
+    },
+    {
+      "kind": "proposition",
+      "name": "Exact anti-invariant coefficient (4.2)",
+      "statement": "The exact coefficient is\n\\[\n\\boxed{\nF_\\epsilon(u)-F_\\epsilon(b/u)\n=\nA_\\epsilon m_\\epsilon n_\\epsilon\n\\frac{u-b/u}\n{(d_\\epsilon-n_\\epsilon u)\n(d_\\epsilon-n_\\epsilon b/u)}.\n}\n\\tag{4.2}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "F_epsilon",
+        "A_epsilon",
+        "m_epsilon",
+        "n_epsilon",
+        "d_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "404-416"
+    },
+    {
+      "kind": "proposition",
+      "name": "Anti-invariance and vanishing pushforward (4.3)-(4.4)",
+      "statement": "Consequently,\n\\[\nT_\\epsilon^*\\alpha_\\epsilon=-\\alpha_\\epsilon\n\\tag{4.3}\n\\]\nand\n\\[\n(\\phi_\\epsilon)_*\\alpha_\\epsilon=0.\n\\tag{4.4}\n\\]\nThus \\(\\alpha_\\epsilon\\) does not descend as an ordinary meromorphic differential on the quotient.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "alpha_epsilon",
+        "T_epsilon",
+        "phi_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "418-432"
+    },
+    {
+      "kind": "definition",
+      "name": "Complete-interval reduction quantities (4.5)-(4.7)",
+      "statement": "### 4.1 Complete-interval reduction\nLet\n\\[\n\\bar m_\\epsilon=1-m_\\epsilon,\n\\qquad\nc_\\epsilon=\\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon}.\n\\tag{4.5}\n\\]\nFor the DBP parameters,\n\\[\n\\frac{d_\\epsilon}{m_\\epsilon-n_\\epsilon}\n=\n\\bar m_\\epsilon.\n\\tag{4.6}\n\\]\nUnder \\(u=m_\\epsilon(r^2-1)\\),\n\\[\nF_\\epsilon(b/u)\n=\nA_\\epsilon c_\\epsilon\n\\frac{1-r^2}{1-\\bar m_\\epsilon r^2}\n-B_\\epsilon.\n\\tag{4.7}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "barm_epsilon",
+        "c_epsilon",
+        "d_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "434-463"
+    },
+    {
+      "kind": "theorem",
+      "name": "Complete-period reduction of the anti-period (4.8)",
+      "statement": "Therefore the anti-period remains on the complete interval \\(r\\in[0,1]\\):\n\\[\n\\boxed{\n\\begin{aligned}\nI_\\epsilon-I_\\epsilon^T\n=\n-t^7A_\\epsilon\n\\Bigg[\n&\\Pi(n_\\epsilon;m_\\epsilon)\n-\\frac{c_\\epsilon}{\\bar m_\\epsilon}K(m_\\epsilon)\\\\\n&+\n\\frac{c_\\epsilon m_\\epsilon}{\\bar m_\\epsilon}\n\\Pi(\\bar m_\\epsilon;m_\\epsilon)\n\\Bigg].\n\\end{aligned}\n}\n\\tag{4.8}\n\\]\nThere is no incomplete amplitude. Equation (4.8) is already a complete-period reduction.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "I_epsilon",
+        "I_epsilon^T",
+        "Pi",
+        "K",
+        "c_epsilon",
+        "barm_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "465-485"
+    },
+    {
+      "kind": "definition",
+      "name": "Roots u0, u1 and z0 (5.1)-(5.2)",
+      "statement": "Put\n\\[\nu_{0,\\epsilon}=\\frac{d_\\epsilon}{n_\\epsilon},\n\\qquad\nu_{1,\\epsilon}=\\frac b{u_{0,\\epsilon}}.\n\\tag{5.1}\n\\]\nThen\n\\[\nz_{0,\\epsilon}\n=\nu_{0,\\epsilon}+a_\\epsilon+\\frac b{u_{0,\\epsilon}}\n=\n-4\\epsilon s.\n\\tag{5.2}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "u_0,epsilon",
+        "u_1,epsilon",
+        "z_0,epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "493-509"
+    },
+    {
+      "kind": "definition",
+      "name": "Logarithmic-closure constants ell_epsilon, R_epsilon (5.3)-(5.5)",
+      "statement": "Define\n\\[\n\\ell_\\epsilon\n=\n-\\frac{2it}{\\iota_\\epsilon},\n\\qquad\nR_\\epsilon\n=\n\\frac{4i}{\\iota_\\epsilon}.\n\\tag{5.3}\n\\]\nThus\n\\[\n\\ell_+=-2it,\n\\qquad\nR_+=4i,\n\\tag{5.4}\n\\]\n\\[\n\\ell_-=-2t,\n\\qquad\nR_-=4.\n\\tag{5.5}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "ell_epsilon",
+        "R_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "511-538"
+    },
+    {
+      "kind": "proposition",
+      "name": "Exact normalization identities (5.6)",
+      "statement": "The identities\n\\[\n\\ell_\\epsilon^2=z_{0,\\epsilon},\n\\qquad\nR_\\epsilon\\ell_\\epsilon\n=\n\\frac{t^7A_\\epsilon m_\\epsilon}{2d_\\epsilon}\n\\tag{5.6}\n\\]\nare exact.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "ell_epsilon",
+        "z_0,epsilon",
+        "R_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "540-551"
+    },
+    {
+      "kind": "definition",
+      "name": "Rational function f_epsilon (5.7)",
+      "statement": "Define the rational function\n\\[\n\\boxed{\nf_\\epsilon\n=\n\\frac{y-\\ell_\\epsilon u}\n{y+\\ell_\\epsilon u}.\n}\n\\tag{5.7}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "f_epsilon",
+        "ell_epsilon",
+        "u",
+        "y"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "553-563"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 5.1 — Exact logarithmic anti differential (5.8)",
+      "statement": "### Theorem 5.1 — Exact logarithmic anti differential\n\\[\n\\boxed{\n\\alpha_\\epsilon\n=\nR_\\epsilon\\,d\\log f_\\epsilon.\n}\n\\tag{5.8}\n\\]",
+      "tag_from_source": "Theorem 5.1",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "alpha_epsilon",
+        "R_epsilon",
+        "f_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "565-574"
+    },
+    {
+      "kind": "lemma",
+      "name": "Proof identities for Theorem 5.1 (5.9)-(5.12)",
+      "statement": "#### Proof\nLet\n\\[\nG_\\epsilon(u)\n=\nu^3+a_\\epsilon u^2+bu\n=\ny^2.\n\\]\nFrom (4.2),\n\\[\nF_\\epsilon(u)-F_\\epsilon(b/u)\n=\n-\\frac{A_\\epsilon m_\\epsilon}{d_\\epsilon}\n\\frac{u^2-b}\n{(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})}.\n\\tag{5.9}\n\\]\nThe curve equation gives\n\\[\nuG_\\epsilon'(u)-2G_\\epsilon(u)\n=\nu(u^2-b).\n\\tag{5.10}\n\\]\nBecause \\(\\ell_\\epsilon^2=z_{0,\\epsilon}\\),\n\\[\nG_\\epsilon(u)-\\ell_\\epsilon^2u^2\n=\nu(u-u_{0,\\epsilon})(u-u_{1,\\epsilon}).\n\\tag{5.11}\n\\]\nDifferentiating (5.7), then using (5.10) and (5.11), gives\n\\[\nd\\log f_\\epsilon\n=\n\\ell_\\epsilon\n\\frac{u^2-b}\n{y(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})}\n\\,du.\n\\tag{5.12}\n\\]\nEquations (1.10), (5.9), (5.12), and the normalization in (5.6) prove (5.8). \\(\\square\\)",
+      "tag_from_source": "proof of Theorem 5.1",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "G_epsilon",
+        "F_epsilon",
+        "ell_epsilon",
+        "f_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "576-629"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 5.2 — Principal anti pole divisor",
+      "statement": "### Corollary 5.2 — Principal anti pole divisor\nThe pole-residue divisor of \\(\\alpha_\\epsilon\\) is the divisor of \\(f_\\epsilon\\). Hence it is principal.\nThis is why non-torsion of the descended pole \\(P=(-7,20i)\\) does not obstruct reduction of the anti differential: the trace and anti sectors are different. Indeed, the trace of \\(\\alpha_\\epsilon\\) is zero.",
+      "tag_from_source": "Corollary 5.2",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "alpha_epsilon",
+        "f_epsilon",
+        "P"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "631-635"
+    },
+    {
+      "kind": "proposition",
+      "name": "Endpoint values of f_epsilon (6.1)",
+      "statement": "Along the upper complete-integral path,\n\\[\nf_\\epsilon(-m_\\epsilon,0)=-1,\n\\qquad\n\\lim_{u\\to0^-}f_\\epsilon(u,y)=1.\n\\tag{6.1}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "f_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "641-648"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 6.1 — Primary anti-period (6.2)-(6.4)",
+      "statement": "### Theorem 6.1 — Primary anti-period\nIn the primary channel,\n\\[\nf_+\n=\n\\frac{y+2itu}{y-2itu}.\n\\]\nFor \\(-m_+<u<0\\) on the upper oval, \\(f_+\\) lies on the unit circle and its continuous argument increases from \\(-\\pi\\) to \\(0\\). Therefore\n\\[\n\\Delta_{\\gamma_+}\\log f_+=i\\pi.\n\\]\nUsing \\(R_+=4i\\),\n\\[\n\\boxed{\nI_{\\rm primary}-I_{\\rm primary}^T\n=\n-4\\pi.\n}\n\\tag{6.2}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm primary}^T\n=\nI_{\\rm primary}+4\\pi.\n}\n\\tag{6.3}\n\\]\nWith the standing numerical pin,\n\\[\nI_{\\rm primary}^T\n\\approx\n7.55587991169875418480055237259123388873168274077882.\n\\tag{6.4}\n\\]",
+      "tag_from_source": "Theorem 6.1",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "I_primary",
+        "I_primary^T",
+        "f_+",
+        "gamma_+"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "650-695"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 6.2 — Dual anti-period (6.5)-(6.7)",
+      "statement": "### Theorem 6.2 — Dual anti-period\nIn the dual channel,\n\\[\nf_-\n=\n\\frac{y+2tu}{y-2tu}.\n\\]\nThe real path crosses the simple zero corresponding to the third-kind pole. The real principal value is the endpoint difference of \\(\\log|f_-|\\):\n\\[\n\\log|1|-\\log|-1|=0.\n\\]\nHence\n\\[\n\\boxed{\n\\operatorname{CPV}\n\\left(\nI_{\\rm dual}-I_{\\rm dual}^T\n\\right)\n=\n0.\n}\n\\tag{6.5}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm dual}^{T,\\rm CPV}\n=\nI_{\\rm dual,CPV}.\n}\n\\tag{6.6}\n\\]\nThe two one-sided logarithmic continuations have\n\\[\n\\boxed{\nI_{\\rm dual}-I_{\\rm dual}^T\n\\in\n\\{-4\\pi i,+4\\pi i\\}.\n}\n\\tag{6.7}\n\\]\nTheir difference has magnitude \\(8\\pi i\\).",
+      "tag_from_source": "Theorem 6.2",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "I_dual",
+        "I_dual^T",
+        "I_dual,CPV",
+        "f_-"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "697-749"
+    },
+    {
+      "kind": "definition",
+      "name": "Pushforward paths Gamma_epsilon and their endpoints (7.1)-(7.2)",
+      "statement": "Let\n\\[\n\\Gamma_\\epsilon=\\phi_\\epsilon(\\gamma_\\epsilon).\n\\]\nThen\n\\[\n\\Gamma_+:\n\\quad\nX=1\\longrightarrow+\\infty,\n\\]\n\\[\n\\Gamma_-:\n\\quad\nX=1\\longrightarrow-\\infty.\n\\tag{7.1}\n\\]\nThe trace theorem gives\n\\[\nI_\\epsilon+I_\\epsilon^T\n=\n\\iota_\\epsilon^{-1}\n\\int_{\\Gamma_\\epsilon}\\Theta,\n\\tag{7.2}\n\\]\nwith CPV in the dual channel. Combining (7.2) with the exact anti-periods yields the final channel formulas.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "Gamma_epsilon",
+        "phi_epsilon",
+        "gamma_epsilon",
+        "Theta"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "755-786"
+    },
+    {
+      "kind": "theorem",
+      "name": "Primary completed period formula (7.3)-(7.4)",
+      "statement": "### Primary\n\\[\n\\boxed{\n\\int_{\\Gamma_+}\\Theta\n=\n2I_{\\rm primary}+4\\pi.\n}\n\\tag{7.3}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm primary}\n=\n\\frac12\\int_{\\Gamma_+}\\Theta-2\\pi.\n}\n\\tag{7.4}\n\\]",
+      "tag_from_source": "Primary",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "I_primary",
+        "Theta",
+        "Gamma_+"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "788-808"
+    },
+    {
+      "kind": "theorem",
+      "name": "Dual CPV completed period formula (7.5)-(7.6)",
+      "statement": "### Dual CPV\n\\[\n\\boxed{\n-i\\,\n\\operatorname{CPV}\n\\int_{\\Gamma_-}\\Theta\n=\n2I_{\\rm dual,CPV}.\n}\n\\tag{7.5}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm dual,CPV}\n=\n-\\frac i2\n\\operatorname{CPV}\n\\int_{\\Gamma_-}\\Theta.\n}\n\\tag{7.6}\n\\]\nEquations (7.4) and (7.6) are the completed DBP Landen–Trace reductions.",
+      "tag_from_source": "Dual CPV",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "I_dual,CPV",
+        "Theta",
+        "Gamma_-"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "810-836"
+    },
+    {
+      "kind": "definition",
+      "name": "Surface family S_s and asymptotic-cone link Gamma_s^+",
+      "statement": "Let\n\\[\nS_s=\\{D^2+sDS+P^2=3\\},\\qquad s\\ne0,\n\\]\nand let \\(\\Gamma_s^+\\) be one component of the spherical link of the\nasymptotic cone \\(D^2+sDS+P^2=0\\).",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "S_s",
+        "Gamma_s^+"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "842-849"
+    },
+    {
+      "kind": "theorem",
+      "name": "Surface-to-link close-off (7A.1)",
+      "statement": "The surface-to-link close-off proves\n\\[\n\\boxed{\n\\int_{S_s}K_G\\,dA=-2L(\\Gamma_s^+).\n}\n\\tag{7A.1}\n\\]\nThe proof is algebraic and family-wide.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "S_s",
+        "K_G",
+        "Gamma_s^+",
+        "L"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "849-858"
+    },
+    {
+      "kind": "construction",
+      "name": "Global primitive eta (7A.2)",
+      "statement": "After orthogonal diagonalization to\n\\(ax^2-by^2+z^2=3\\), it exhibits the global primitive\n\\[\n\\eta=-\\frac{2ab\\,y}{\\sqrt q\\,(a^2x^2+z^2)}(x\\,dz-z\\,dx),\n\\qquad d\\eta=K_G\\,dA,\n\\tag{7A.2}\n\\]\nand evaluates its two oriented end limits exactly. An explicit reciprocal\ntangent substitution identifies each end integral with the length of one\nspherical-link component.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "eta",
+        "K_G"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "858-869"
+    },
+    {
+      "kind": "theorem",
+      "name": "Keystone s=1 exact evaluation to I_primary (7A.3)",
+      "statement": "Combining (7A.1) with the exact Legendre reduction of that link gives, at the\nkeystone \\(s=1\\),\n\\[\n\\boxed{\n\\int_{S_1}K_G\\,dA\n=-2^{7/4}\\left[(3+2\\sqrt2)\\Pi(n_+;m_+)\n-(2+2\\sqrt2)K(m_+)\\right]\n=I_{\\rm primary}.\n}\n\\tag{7A.3}\n\\]\nThus the primary scalar curvature constant is now an input proved from the\noriginal surface, rather than a numerically retrodicted period value. This\ndoes not identify \\(I_{\\rm dual,CPV}\\) with a real region or cycle of the DBP\nsurface.",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "S_1",
+        "K_G",
+        "I_primary",
+        "Pi",
+        "K"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "871-887"
+    },
+    {
+      "kind": "proposition",
+      "name": "Common pole image X=-7 and points P, -P (8.1)-(8.2)",
+      "statement": "Both complementary pole pairs map to\n\\[\nX=-7.\n\\tag{8.1}\n\\]\nOn \\(E_{128}\\),\n\\[\nP=(-7,20i),\n\\qquad\n-P=(-7,-20i).\n\\tag{8.2}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "X",
+        "P",
+        "E_128"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "893-906"
+    },
+    {
+      "kind": "proposition",
+      "name": "Residues of Theta and -i Theta at P (8.3)",
+      "statement": "The residues are\n\\[\n\\operatorname{Res}_{P}(\\Theta)=4i,\n\\qquad\n\\operatorname{Res}_{P}(-i\\Theta)=4.\n\\tag{8.3}\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "Theta",
+        "P"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "909-916"
+    },
+    {
+      "kind": "example",
+      "name": "Reduction orders of P mod 13 and mod 29",
+      "statement": "The point \\(P\\) is non-torsion. Exact good reductions give:\n\\[\n\\operatorname{ord}_{\\mathbb F_{13}}(\\bar P)=4,\n\\qquad\n\\operatorname{ord}_{\\mathbb F_{29}}(\\bar P)=6.\n\\]",
+      "tag_from_source": null,
+      "reuse_shelf": true,
+      "internal_terms": [
+        "P",
+        "F_13",
+        "F_29"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "918-924"
+    },
+    {
+      "kind": "proposition",
+      "name": "Non-torsion of P via incompatible order constraints",
+      "statement": "If \\(P\\) had finite order \\(N\\), good reduction would force both\n\\[\nN=4\\cdot13^a\n\\qquad\\text{and}\\qquad\nN=6\\cdot29^b,\n\\]\nwhich is impossible. Therefore the pole divisor of \\(\\Theta\\) is non-torsion.\nThis non-torsion statement belongs to the **trace sector**. It does not imply non-reducibility of \\(\\alpha_\\epsilon\\), because\n\\[\n(\\phi_\\epsilon)_*\\alpha_\\epsilon=0\n\\]\nand \\(\\alpha_\\epsilon=R_\\epsilon d\\log f_\\epsilon\\).",
+      "tag_from_source": "trace sector",
+      "reuse_shelf": true,
+      "internal_terms": [
+        "P",
+        "Theta",
+        "alpha_epsilon",
+        "phi_epsilon"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "926-942"
+    },
+    {
+      "kind": "non-result",
+      "name": "Exact completion boundary — Closed list (Section 9)",
+      "statement": "### Closed\n1. Complementary DBP parameters and coefficient involution.\n2. Explicit degree-two isogenies \\(C_\\epsilon\\to E_{128}\\).\n3. Common trace differential \\(\\Theta\\).\n4. Exact trace identity.\n5. Explicit anti-invariant rational coefficient.\n6. Complete-interval \\(K/\\Pi\\) reduction of the anti-period.\n7. Exact logarithmic form of the anti differential.\n8. Primary anti-period \\(-4\\pi\\).\n9. Dual CPV anti-period \\(0\\), with one-sided values \\(\\pm4\\pi i\\).\n10. Exact primary and dual trace-path formulas.\n11. Pole transport to \\(X=-7\\), residue \\(4\\), and non-torsion of the trace pole.\n12. Primary scalar surface-to-link-to-period interface, including an explicit\n    global primitive and exact evaluation of both cone ends.",
+      "tag_from_source": "Closed",
+      "reuse_shelf": false,
+      "internal_terms": [
+        "C_epsilon",
+        "E_128",
+        "Theta",
+        "alpha_epsilon",
+        "I_primary",
+        "I_dual,CPV",
+        "X",
+        "P"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "946-963"
+    },
+    {
+      "kind": "non-result",
+      "name": "Not claimed — scope exclusion on I_primary vs I_dual,CPV algebraic relation",
+      "statement": "### Not claimed\nThe theorem does not claim\n\\[\nI_{\\rm primary}\n=\n\\alpha(\\sqrt2)I_{\\rm dual,CPV}\n+\\text{elementary correction}.\n\\]\nEquations (7.4) and (7.6) involve different relative paths of the non-torsion differential \\(\\Theta\\). Comparing those paths is a separate relative-homology problem. Non-torsion alone neither proves nor disproves every possible scalar relation between their special values.\nThe primary scalar identity\n\\(\\int_{S_1}K_GdA=I_{\\rm primary}\\) is now proved by the surface-to-link\nclose-off and the exact link-to-Legendre reduction. What remains separate is a\nchain-level pushforward of the original curvature two-form to\n\\(\\omega_+\\), the interface with the local curvature valuation calculus, and\nany surface-cycle interpretation of \\(I_{\\rm dual,CPV}\\).",
+      "tag_from_source": "Not claimed",
+      "reuse_shelf": false,
+      "internal_terms": [
+        "I_primary",
+        "I_dual,CPV",
+        "Theta",
+        "S_1",
+        "omega_+"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "964-982"
+    },
+    {
+      "kind": "non-result",
+      "name": "Verification checklist (Section 10)",
+      "statement": "Run:\n    python3 verify_dbp_landen_trace_theorem_v1_1.py\nThe verifier first executes every v1.0 isogeny, trace, residue, modular-polynomial, and non-torsion gate. It then checks:\n- \\(n_\\epsilon=-m_\\epsilon^2/(1-2m_\\epsilon)\\);\n- \\(A_\\epsilon m_\\epsilon=1-m_\\epsilon\\);\n- \\(d_\\epsilon/(m_\\epsilon-n_\\epsilon)=1-m_\\epsilon\\);\n- the explicit anti-invariant rational coefficient;\n- its complete-interval pullback;\n- the complete \\(K/\\Pi\\) partial fraction;\n- the logarithmic numerator identity;\n- the logarithmic denominator factorization;\n- the \\(d\\log\\) kernel;\n- \\(\\ell_\\epsilon^2=z_{0,\\epsilon}\\);\n- the exact residue normalization;\n- the two endpoint values.\nAll 75 exact gates pass. No special-function package, floating-point comparison, imported Landen formula, or transcendence assumption is used.",
+      "tag_from_source": "All 75 exact gates pass",
+      "reuse_shelf": false,
+      "internal_terms": [
+        "verify_dbp_landen_trace_theorem_v1_1.py"
+      ],
+      "subject": "periods-elliptic",
+      "loc": "986-1007"
+    },
+    {
+      "kind": "non-result",
+      "name": "Document header/status metadata",
+      "statement": "**Date:** 2026-07-12\n**Supersedes mathematically:** v1.0 wherever v1.0 described the anti-translation period as an unresolved analytic component\n**Preservation policy:** v1.0 and every supplied source remain unchanged\n**Primary surface interface:** \\`DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md\\`\n**Verification:** verify_dbp_landen_trace_theorem_v1_1.py; 75 exact gates, no floating-point arithmetic",
+      "tag_from_source": "Supersedes mathematically",
+      "reuse_shelf": false,
+      "internal_terms": [],
+      "subject": "periods-elliptic",
+      "loc": "5-9"
+    }
+  ],
+  "dispositions": [
+    {
+      "loc": "28-40",
+      "disposition": "unit-1",
+      "kind": "theorem",
+      "name": "Corrected result (0.1) — master trace/anti-translation decomposition"
+    },
+    {
+      "loc": "42",
+      "disposition": "non-result",
+      "kind": "non-result",
+      "name": "Scope disclaimer on I_primary vs I_dual,CPV relation"
+    },
+    {
+      "loc": "48-58",
+      "disposition": "unit-3",
+      "kind": "definition",
+      "name": "Parameters t, s, epsilon"
+    },
+    {
+      "loc": "60-65",
+      "disposition": "unit-4",
+      "kind": "definition",
+      "name": "DBP moduli m_epsilon, n_epsilon (1.1)"
+    },
+    {
+      "loc": "67-72",
+      "disposition": "unit-5",
+      "kind": "definition",
+      "name": "Coefficients A_epsilon, B_epsilon (1.2)"
+    },
+    {
+      "loc": "74-98",
+      "disposition": "unit-6",
+      "kind": "proposition",
+      "name": "Exact parameter relations (1.3)-(1.4)"
+    },
+    {
+      "loc": "100-114",
+      "disposition": "unit-7",
+      "kind": "notation",
+      "name": "Complete elliptic integrals K(m), Pi(n;m) (1.5)"
+    },
+    {
+      "loc": "116-129",
+      "disposition": "unit-8",
+      "kind": "definition",
+      "name": "DBP values I_epsilon (1.6)"
+    },
+    {
+      "loc": "131-138",
+      "disposition": "unit-9",
+      "kind": "definition",
+      "name": "DBP elliptic curve family C_epsilon (1.7)"
+    },
+    {
+      "loc": "140-159",
+      "disposition": "unit-10",
+      "kind": "definition",
+      "name": "Parametrization x,y and F_epsilon(x) (1.8)-(1.9)"
+    },
+    {
+      "loc": "161-176",
+      "disposition": "unit-11",
+      "kind": "definition",
+      "name": "Differential omega_epsilon (1.10)"
+    },
+    {
+      "loc": "184-191",
+      "disposition": "unit-12",
+      "kind": "definition",
+      "name": "Weierstrass shift u, a_epsilon, b (2.1)"
+    },
+    {
+      "loc": "193-200",
+      "disposition": "unit-13",
+      "kind": "proposition",
+      "name": "Weierstrass form of C_epsilon (2.2)"
+    },
+    {
+      "loc": "202-218",
+      "disposition": "unit-14",
+      "kind": "proposition",
+      "name": "Order-two point T_epsilon and translation law (2.3)"
+    },
+    {
+      "loc": "220-227",
+      "disposition": "unit-15",
+      "kind": "definition",
+      "name": "Quotient coordinates z, v (2.4)"
+    },
+    {
+      "loc": "229-234",
+      "disposition": "unit-16",
+      "kind": "proposition",
+      "name": "Quotient curve equation (2.5)"
+    },
+    {
+      "loc": "236-245",
+      "disposition": "unit-17",
+      "kind": "notation",
+      "name": "Choice of iota_epsilon (2.6)"
+    },
+    {
+      "loc": "247-263",
+      "disposition": "unit-18",
+      "kind": "definition",
+      "name": "Map to (X,Y) coordinates (2.7)-(2.8)"
+    },
+    {
+      "loc": "265-280",
+      "disposition": "unit-19",
+      "kind": "theorem",
+      "name": "Composite degree-two isogeny phi_epsilon (2.9)"
+    },
+    {
+      "loc": "282-291",
+      "disposition": "unit-20",
+      "kind": "proposition",
+      "name": "j-invariants and modular polynomial vanishing (2.10)"
+    },
+    {
+      "loc": "297-306",
+      "disposition": "unit-21",
+      "kind": "definition",
+      "name": "Trace differential Theta on E_128 (3.1)"
+    },
+    {
+      "loc": "308-336",
+      "disposition": "unit-22",
+      "kind": "theorem",
+      "name": "Theorem 3.1 — Common trace differential (3.2)-(3.4)"
+    },
+    {
+      "loc": "338-387",
+      "disposition": "unit-23",
+      "kind": "lemma",
+      "name": "Exact rational trace identity (3.7), used in proof of Theorem 3.1"
+    },
+    {
+      "loc": "396-402",
+      "disposition": "unit-24",
+      "kind": "definition",
+      "name": "Anti-translation differential alpha_epsilon (4.1)"
+    },
+    {
+      "loc": "404-416",
+      "disposition": "unit-25",
+      "kind": "proposition",
+      "name": "Exact anti-invariant coefficient (4.2)"
+    },
+    {
+      "loc": "418-432",
+      "disposition": "unit-26",
+      "kind": "proposition",
+      "name": "Anti-invariance and vanishing pushforward (4.3)-(4.4)"
+    },
+    {
+      "loc": "434-463",
+      "disposition": "unit-27",
+      "kind": "definition",
+      "name": "Complete-interval reduction quantities (4.5)-(4.7)"
+    },
+    {
+      "loc": "465-485",
+      "disposition": "unit-28",
+      "kind": "theorem",
+      "name": "Complete-period reduction of the anti-period (4.8)"
+    },
+    {
+      "loc": "493-509",
+      "disposition": "unit-29",
+      "kind": "definition",
+      "name": "Roots u0, u1 and z0 (5.1)-(5.2)"
+    },
+    {
+      "loc": "511-538",
+      "disposition": "unit-30",
+      "kind": "definition",
+      "name": "Logarithmic-closure constants ell_epsilon, R_epsilon (5.3)-(5.5)"
+    },
+    {
+      "loc": "540-551",
+      "disposition": "unit-31",
+      "kind": "proposition",
+      "name": "Exact normalization identities (5.6)"
+    },
+    {
+      "loc": "553-563",
+      "disposition": "unit-32",
+      "kind": "definition",
+      "name": "Rational function f_epsilon (5.7)"
+    },
+    {
+      "loc": "565-574",
+      "disposition": "unit-33",
+      "kind": "theorem",
+      "name": "Theorem 5.1 — Exact logarithmic anti differential (5.8)"
+    },
+    {
+      "loc": "576-629",
+      "disposition": "unit-34",
+      "kind": "lemma",
+      "name": "Proof identities for Theorem 5.1 (5.9)-(5.12)"
+    },
+    {
+      "loc": "631-635",
+      "disposition": "unit-35",
+      "kind": "corollary",
+      "name": "Corollary 5.2 — Principal anti pole divisor"
+    },
+    {
+      "loc": "641-648",
+      "disposition": "unit-36",
+      "kind": "proposition",
+      "name": "Endpoint values of f_epsilon (6.1)"
+    },
+    {
+      "loc": "650-695",
+      "disposition": "unit-37",
+      "kind": "theorem",
+      "name": "Theorem 6.1 — Primary anti-period (6.2)-(6.4)"
+    },
+    {
+      "loc": "697-749",
+      "disposition": "unit-38",
+      "kind": "theorem",
+      "name": "Theorem 6.2 — Dual anti-period (6.5)-(6.7)"
+    },
+    {
+      "loc": "755-786",
+      "disposition": "unit-39",
+      "kind": "definition",
+      "name": "Pushforward paths Gamma_epsilon and their endpoints (7.1)-(7.2)"
+    },
+    {
+      "loc": "788-808",
+      "disposition": "unit-40",
+      "kind": "theorem",
+      "name": "Primary completed period formula (7.3)-(7.4)"
+    },
+    {
+      "loc": "810-836",
+      "disposition": "unit-41",
+      "kind": "theorem",
+      "name": "Dual CPV completed period formula (7.5)-(7.6)"
+    },
+    {
+      "loc": "842-849",
+      "disposition": "unit-42",
+      "kind": "definition",
+      "name": "Surface family S_s and asymptotic-cone link Gamma_s^+"
+    },
+    {
+      "loc": "849-858",
+      "disposition": "unit-43",
+      "kind": "theorem",
+      "name": "Surface-to-link close-off (7A.1)"
+    },
+    {
+      "loc": "858-869",
+      "disposition": "unit-44",
+      "kind": "construction",
+      "name": "Global primitive eta (7A.2)"
+    },
+    {
+      "loc": "871-887",
+      "disposition": "unit-45",
+      "kind": "theorem",
+      "name": "Keystone s=1 exact evaluation to I_primary (7A.3)"
+    },
+    {
+      "loc": "893-906",
+      "disposition": "unit-46",
+      "kind": "proposition",
+      "name": "Common pole image X=-7 and points P, -P (8.1)-(8.2)"
+    },
+    {
+      "loc": "909-916",
+      "disposition": "unit-47",
+      "kind": "proposition",
+      "name": "Residues of Theta and -i Theta at P (8.3)"
+    },
+    {
+      "loc": "918-924",
+      "disposition": "unit-48",
+      "kind": "example",
+      "name": "Reduction orders of P mod 13 and mod 29"
+    },
+    {
+      "loc": "926-942",
+      "disposition": "unit-49",
+      "kind": "proposition",
+      "name": "Non-torsion of P via incompatible order constraints"
+    },
+    {
+      "loc": "946-963",
+      "disposition": "non-result",
+      "kind": "non-result",
+      "name": "Exact completion boundary — Closed list (Section 9)"
+    },
+    {
+      "loc": "964-982",
+      "disposition": "non-result",
+      "kind": "non-result",
+      "name": "Not claimed — scope exclusion on I_primary vs I_dual,CPV algebraic relation"
+    },
+    {
+      "loc": "986-1007",
+      "disposition": "non-result",
+      "kind": "non-result",
+      "name": "Verification checklist (Section 10)"
+    },
+    {
+      "loc": "5-9",
+      "disposition": "non-result",
+      "kind": "non-result",
+      "name": "Document header/status metadata"
+    }
+  ],
+  "counts": {
+    "units": 53
+  }
+}

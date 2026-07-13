@@ -1,6 +1,6 @@
 # Inventory — Exact computation as mathematics: certificates and error algebra
 
-_7 consolidated items (0 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/exact-certified-computation.md)._
+_8 consolidated items (0 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/exact-certified-computation.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/exact-certified-computation.md)
 
@@ -50,3 +50,26 @@ Source: `cella:docs/files/RESEARCH_LOG.md`
 Two-species residue account (M + R) | transport PROVEN; single-account composition = DESIGN CONJECTURE | 0 | n/a (is the substrate) | yes by construction | ADJACENT (EFT/validated numerics — arithmetic KNOWN, account discipline candidate-new) | L0 (everything) | Gate G0.2 certifies or refutes. Highest structural stake in Layer 0. — *transport PROVEN; single-account composition = DESIGN CONJECTURE*
 
 Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
+
+
+## Non-Results
+
+### U-1832 · Verification checklist (Section 10)
+Run:
+    python3 verify_dbp_landen_trace_theorem_v1_1.py
+The verifier first executes every v1.0 isogeny, trace, residue, modular-polynomial, and non-torsion gate. It then checks:
+- \(n_\epsilon=-m_\epsilon^2/(1-2m_\epsilon)\);
+- \(A_\epsilon m_\epsilon=1-m_\epsilon\);
+- \(d_\epsilon/(m_\epsilon-n_\epsilon)=1-m_\epsilon\);
+- the explicit anti-invariant rational coefficient;
+- its complete-interval pullback;
+- the complete \(K/\Pi\) partial fraction;
+- the logarithmic numerator identity;
+- the logarithmic denominator factorization;
+- the \(d\log\) kernel;
+- \(\ell_\epsilon^2=z_{0,\epsilon}\);
+- the exact residue normalization;
+- the two endpoint values.
+All 75 exact gates pass. No special-function package, floating-point comparison, imported Landen formula, or transcendence assumption is used. — *All 75 exact gates pass*
+
+Source: `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`

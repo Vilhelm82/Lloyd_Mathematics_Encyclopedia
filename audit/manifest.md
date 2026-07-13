@@ -1,6 +1,6 @@
 # Manifest — completeness proof
 
-_Every in-scope corpus file and its disposition. 347 files._
+_Every in-scope corpus file and its disposition. 351 files._
 
 | File | Fed | Disposition |
 |---|--:|---|
@@ -128,7 +128,7 @@ _Every in-scope corpus file and its disposition. 347 files._
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constant_Summary.pdf` | 0 | read; no elevated content |
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` | 58 | → 58 items |
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md` | 44 | → 44 items |
-| `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | 36 | → 36 items |
+| `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | 41 | → 41 items |
 | `cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md` | 41 | → 41 items |
 | `cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md` | 52 | → 52 items |
 | `cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md` | 32 | → 32 items |
@@ -162,6 +162,7 @@ _Every in-scope corpus file and its disposition. 347 files._
 | `cella:docs/files/AUDIT_REPORT_R6_R7_GENERIC_DESCENT.md` | 17 | → 17 items |
 | `cella:docs/files/Archive.zip` | 0 | read; no elevated content |
 | `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md` | 0 | read; no elevated content |
+| `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` | 15 | → 15 items |
 | `cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.pdf` | 0 | read; no elevated content |
 | `cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | 0 | read; no elevated content |
 | `cella:docs/files/DEGREE_20_CROWN_CERTIFICATE_REPORT_2026-07-10.md` | 0 | read; no elevated content |
@@ -291,6 +292,9 @@ _Every in-scope corpus file and its disposition. 347 files._
 | `cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md` | 0 | read; no elevated content |
 | `cella:research/campaigns/PFC_local_calculus/BRIEF.md` | 0 | read; no elevated content |
 | `cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md` | 0 | read; no elevated content |
+| `cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md` | 18 | → 18 items |
+| `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md` | 12 | → 12 items |
+| `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md` | 11 | → 11 items |
 | `cella:research/derivations/README.md` | 0 | read; no elevated content |
 | `cella:research/derivations/legendre_native.py` | 0 | read; no elevated content |
 | `cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt` | 18 | → 18 items |

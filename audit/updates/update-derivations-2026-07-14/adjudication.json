@@ -1,0 +1,1005 @@
+{
+ "decisions": [
+  {
+   "new_name": "Corrected result (0.1) — master trace/anti-translation decomposition",
+   "relation": "duplicate",
+   "existing": "U-1111",
+   "subject": "landen-trace/master-decomposition",
+   "scope": "Boxed formula identical to existing U-1111; the extra prose merely restates already-catalogued facts (non-torsion of the pole, logarithmic/elementary form of the anti-translation term, cf. U-1189, U-1519) as framing text. Not a mathematical change relative to this corpus."
+  },
+  {
+   "new_name": "Scope disclaimer on I_primary vs I_dual,CPV relation",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/scope-notes",
+   "scope": "New non-result note clarifying that (7.4)/(7.6) do not by themselves yield a direct scalar relation between I_primary and I_dual,CPV; would require a further theorem comparing relative paths Gamma_+ and Gamma_-. No existing counterpart."
+  },
+  {
+   "new_name": "Parameters t, s, epsilon",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/parameters",
+   "scope": "Base parameter definitions t=2^{1/4}, s=t^2=sqrt2, epsilon in {+1,-1} not separately catalogued; existing U-0147 begins at the derived quantities m_epsilon, n_epsilon, A_epsilon, B_epsilon."
+  },
+  {
+   "new_name": "DBP moduli m_epsilon, n_epsilon (1.1)",
+   "relation": "duplicate",
+   "existing": "U-0147",
+   "subject": "landen-trace/dbp-moduli",
+   "scope": "Half (1.1) of existing combined definition (1.1)-(1.2); math unchanged."
+  },
+  {
+   "new_name": "Coefficients A_epsilon, B_epsilon (1.2)",
+   "relation": "duplicate",
+   "existing": "U-0147",
+   "subject": "landen-trace/dbp-moduli",
+   "scope": "Other half (1.2) of existing combined definition (1.1)-(1.2); math unchanged."
+  },
+  {
+   "new_name": "Exact parameter relations (1.3)-(1.4)",
+   "relation": "duplicate",
+   "existing": "U-0995",
+   "subject": "landen-trace/parameter-relations",
+   "scope": "Concatenation of existing (1.3)=U-0995 and (1.4)+sign statement=U-1120; no new math."
+  },
+  {
+   "new_name": "Complete elliptic integrals K(m), Pi(n;m) (1.5)",
+   "relation": "duplicate",
+   "existing": "U-0719",
+   "subject": "landen-trace/elliptic-integrals",
+   "scope": "Identical notation/definitions."
+  },
+  {
+   "new_name": "DBP values I_epsilon (1.6)",
+   "relation": "duplicate",
+   "existing": "U-0724",
+   "subject": "landen-trace/dbp-values",
+   "scope": "Identical formula including CPV interpretation for I_-."
+  },
+  {
+   "new_name": "DBP elliptic curve family C_epsilon (1.7)",
+   "relation": "duplicate",
+   "existing": "U-1043",
+   "subject": "landen-trace/curve-family",
+   "scope": "Identical curve equation."
+  },
+  {
+   "new_name": "Parametrization x,y and F_epsilon(x) (1.8)-(1.9)",
+   "relation": "duplicate",
+   "existing": "U-1151",
+   "subject": "landen-trace/parametrization",
+   "scope": "Concatenation of existing (1.8)=U-1151 and (1.9)=U-1030; no new math."
+  },
+  {
+   "new_name": "Differential omega_epsilon (1.10)",
+   "relation": "supersedes-existing",
+   "existing": "U-1154",
+   "subject": "landen-trace/differential-omega",
+   "scope": "Adds the explicit boxed defining formula omega_epsilon = -(t^7/2) F_epsilon(x) dx/y (1.10), which was not separately catalogued; existing U-1154 only recorded the derived path-integral fact (1.11) that this new unit also restates."
+  },
+  {
+   "new_name": "Weierstrass shift u, a_epsilon, b (2.1)",
+   "relation": "duplicate",
+   "existing": "U-1284",
+   "subject": "landen-trace/weierstrass-model",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Weierstrass form of C_epsilon (2.2)",
+   "relation": "duplicate",
+   "existing": "U-1283",
+   "subject": "landen-trace/weierstrass-model",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Order-two point T_epsilon and translation law (2.3)",
+   "relation": "duplicate",
+   "existing": "U-1145",
+   "subject": "landen-trace/weierstrass-model",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Quotient coordinates z, v (2.4)",
+   "relation": "duplicate",
+   "existing": "U-0831",
+   "subject": "landen-trace/isogeny",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Quotient curve equation (2.5)",
+   "relation": "duplicate",
+   "existing": "U-1263",
+   "subject": "landen-trace/isogeny",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Choice of iota_epsilon (2.6)",
+   "relation": "duplicate",
+   "existing": "U-1219",
+   "subject": "landen-trace/isogeny",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Map to (X,Y) coordinates (2.7)-(2.8)",
+   "relation": "duplicate",
+   "existing": "U-1109",
+   "subject": "landen-trace/isogeny",
+   "scope": "Identical, including target curve E_128 equation."
+  },
+  {
+   "new_name": "Composite degree-two isogeny phi_epsilon (2.9)",
+   "relation": "duplicate",
+   "existing": "U-0818",
+   "subject": "landen-trace/isogeny",
+   "scope": "Identical formula (kind label differs: theorem vs construction, math unchanged)."
+  },
+  {
+   "new_name": "j-invariants and modular polynomial vanishing (2.10)",
+   "relation": "duplicate",
+   "existing": "U-1069",
+   "subject": "landen-trace/isogeny",
+   "scope": "Identical numeric j-invariants and modular polynomial vanishing statement."
+  },
+  {
+   "new_name": "Trace differential Theta on E_128 (3.1)",
+   "relation": "duplicate",
+   "existing": "U-1261",
+   "subject": "landen-trace/trace-differential",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Theorem 3.1 — Common trace differential (3.2)-(3.4)",
+   "relation": "supersedes-existing",
+   "existing": "U-1005",
+   "subject": "landen-trace/trace-differential",
+   "scope": "Adds the general functorial identities omega_epsilon+T_epsilon^*omega_epsilon=phi_epsilon^*(iota_epsilon^{-1}Theta) (3.2) and (phi_epsilon)_*omega_epsilon=iota_epsilon^{-1}Theta (3.3), of which the previously catalogued specialized pushforwards (3.4)=U-1005 are the epsilon=+1/-1 corollary."
+  },
+  {
+   "new_name": "Exact rational trace identity (3.7), used in proof of Theorem 3.1",
+   "relation": "duplicate",
+   "existing": "U-0755",
+   "subject": "landen-trace/trace-identity",
+   "scope": "Reproduces already-catalogued (3.5)=U-0813, (3.6)=U-0924, and (3.7)=U-0755 together; no new math."
+  },
+  {
+   "new_name": "Anti-translation differential alpha_epsilon (4.1)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/anti-translation-differential",
+   "scope": "Base definition alpha_epsilon = omega_epsilon - T_epsilon^*omega_epsilon (4.1) not separately catalogued; existing entries U-0991 and U-0883 use alpha_epsilon without ever defining it."
+  },
+  {
+   "new_name": "Exact anti-invariant coefficient (4.2)",
+   "relation": "duplicate",
+   "existing": "U-0991",
+   "subject": "landen-trace/anti-translation-differential",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Anti-invariance and vanishing pushforward (4.3)-(4.4)",
+   "relation": "duplicate",
+   "existing": "U-0883",
+   "subject": "landen-trace/anti-translation-differential",
+   "scope": "Identical (naming difference \"pushforward\" vs \"trace\" is terminological only)."
+  },
+  {
+   "new_name": "Complete-interval reduction quantities (4.5)-(4.7)",
+   "relation": "duplicate",
+   "existing": "U-0090",
+   "subject": "landen-trace/complete-interval-reduction",
+   "scope": "Concatenation of existing (4.5)-(4.6)=U-0090 and (4.7)=U-1012; no new math."
+  },
+  {
+   "new_name": "Complete-period reduction of the anti-period (4.8)",
+   "relation": "duplicate",
+   "existing": "U-0720",
+   "subject": "landen-trace/complete-interval-reduction",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Roots u0, u1 and z0 (5.1)-(5.2)",
+   "relation": "duplicate",
+   "existing": "U-1753",
+   "subject": "landen-trace/logarithmic-closure",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Logarithmic-closure constants ell_epsilon, R_epsilon (5.3)-(5.5)",
+   "relation": "duplicate",
+   "existing": "U-0097",
+   "subject": "landen-trace/logarithmic-closure",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Exact normalization identities (5.6)",
+   "relation": "duplicate",
+   "existing": "U-0993",
+   "subject": "landen-trace/logarithmic-closure",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Rational function f_epsilon (5.7)",
+   "relation": "duplicate",
+   "existing": "U-1186",
+   "subject": "landen-trace/logarithmic-closure",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Theorem 5.1 — Exact logarithmic anti differential (5.8)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/logarithmic-anti-differential",
+   "scope": "The boxed theorem alpha_epsilon = R_epsilon d log f_epsilon (5.8) is not separately catalogued; only its proof ingredients (5.9)-(5.12) exist as U-0881/U-0877/U-1013/U-1003."
+  },
+  {
+   "new_name": "Proof identities for Theorem 5.1 (5.9)-(5.12)",
+   "relation": "duplicate",
+   "existing": "U-0881",
+   "subject": "landen-trace/logarithmic-anti-differential",
+   "scope": "Visible content reproduces existing (5.9)=U-0881 and (5.10)=U-0877 verbatim; no new math shown before truncation."
+  },
+  {
+   "new_name": "Corollary 5.2 — Principal anti pole divisor",
+   "relation": "duplicate",
+   "existing": "U-1519",
+   "subject": "landen-trace/logarithmic-anti-differential",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Endpoint values of f_epsilon (6.1)",
+   "relation": "duplicate",
+   "existing": "U-0971",
+   "subject": "landen-trace/anti-period",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Theorem 6.1 — Primary anti-period (6.2)-(6.4)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/primary-anti-period",
+   "scope": "Exact closed-form result I_primary - I_primary^T = -4*pi is not previously catalogued; existing U-1227 only gives a numeric pin for I_primary^T alone, with no exact primary-channel anti-period theorem."
+  },
+  {
+   "new_name": "Theorem 6.2 — Dual anti-period (6.5)-(6.7)",
+   "relation": "duplicate",
+   "existing": "U-0747",
+   "subject": "landen-trace/dual-anti-period",
+   "scope": "Reproduces existing Theorem 6.2 (=U-0747) together with its (6.7) corollary (=U-0752); no new math."
+  },
+  {
+   "new_name": "Pushforward paths Gamma_epsilon and their endpoints (7.1)-(7.2)",
+   "relation": "duplicate",
+   "existing": "U-1262",
+   "subject": "landen-trace/pushforward-paths",
+   "scope": "Concatenation of existing (7.1)=U-1262 and (7.2)=U-0662; no new math."
+  },
+  {
+   "new_name": "Primary completed period formula (7.3)-(7.4)",
+   "relation": "duplicate",
+   "existing": "U-0722",
+   "subject": "landen-trace/completed-period-formula",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Dual CPV completed period formula (7.5)-(7.6)",
+   "relation": "duplicate",
+   "existing": "U-0721",
+   "subject": "landen-trace/completed-period-formula",
+   "scope": "Identical."
+  },
+  {
+   "new_name": "Surface family S_s and asymptotic-cone link Gamma_s^+",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "differential-geometry/surface-cone-links",
+   "scope": "Entirely new Section 7A content; no existing counterpart for the surface family S_s={D^2+sDS+P^2=3} or the asymptotic-cone link Gamma_s^+."
+  },
+  {
+   "new_name": "Surface-to-link close-off (7A.1)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "differential-geometry/gauss-bonnet-surface-link",
+   "scope": "New Gauss-Bonnet-type theorem integral_{S_s} K_G dA = -2*L(Gamma_s^+); no existing counterpart."
+  },
+  {
+   "new_name": "Global primitive eta (7A.2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "differential-geometry/gauss-bonnet-surface-link",
+   "scope": "New explicit global primitive eta with d(eta)=K_G dA and its two oriented end-limit evaluations; no existing counterpart."
+  },
+  {
+   "new_name": "Keystone s=1 exact evaluation to I_primary (7A.3)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "differential-geometry/gauss-bonnet-surface-link",
+   "scope": "New theorem identifying integral_{S_1} K_G dA with I_primary via the DBP formula; verified consistent with existing U-0724 at epsilon=+1 (t^7=2^{7/4}, A_+=3+2*sqrt2, B_+=2+2*sqrt2) but the identification with the surface curvature integral itself is new; no existing counterpart."
+  },
+  {
+   "new_name": "Common pole image X=-7 and points P, -P (8.1)-(8.2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/trace-pole-points",
+   "scope": "Definition of the shared pole image X=-7 and the points P=(-7,20i), -P=(-7,-20i) is not separately catalogued; existing U-1189 uses P without defining it."
+  },
+  {
+   "new_name": "Residues of Theta and -i Theta at P (8.3)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/trace-pole-points",
+   "scope": "Residue values Res_P(Theta)=4i, Res_P(-i*Theta)=4 are not previously catalogued."
+  },
+  {
+   "new_name": "Reduction orders of P mod 13 and mod 29",
+   "relation": "duplicate",
+   "existing": "U-1189",
+   "subject": "landen-trace/non-torsion",
+   "scope": "Reduction-order portion of existing combined worked-result U-1189; math unchanged."
+  },
+  {
+   "new_name": "Non-torsion of P via incompatible order constraints",
+   "relation": "duplicate",
+   "existing": "U-1189",
+   "subject": "landen-trace/non-torsion",
+   "scope": "Non-torsion-argument portion of existing combined worked-result U-1189; math unchanged."
+  },
+  {
+   "new_name": "Exact completion boundary — Closed list (Section 9)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "meta/completion-checklist",
+   "scope": "New meta-summary enumerating closed results 1-7 of the theorem package; not previously catalogued as a standalone unit."
+  },
+  {
+   "new_name": "Not claimed — scope exclusion on I_primary vs I_dual,CPV algebraic relation",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "landen-trace/scope-notes",
+   "scope": "New formal 'Not claimed' note (Section 9); substantively overlaps the new unit 'Scope disclaimer on I_primary vs I_dual,CPV relation' but appears as a separately catalogued remark in the document; no existing counterpart for either."
+  },
+  {
+   "new_name": "Verification checklist (Section 10)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "meta/verification",
+   "scope": "New meta-note describing the v1.1 verifier script and the identities it checks; not previously catalogued."
+  },
+  {
+   "new_name": "Document header/status metadata",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "meta/document-metadata",
+   "scope": "New document header/status block (date, supersession note relative to v1.0, preservation policy, verifier filename); not previously catalogued."
+  },
+  {
+   "new_name": "the spine (local-to-global logical order)",
+   "relation": "duplicate",
+   "existing": "U-1730",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Unchanged spine diagram (carrier -> orbit quotient -> account fibre -> admissible selection -> typed strata -> local normal form) with local/global parallel columns; identical to catalogued unit."
+  },
+  {
+   "new_name": "status discipline vocabulary (Established/Realization/Bridge/Conditional)",
+   "relation": "duplicate",
+   "existing": "U-1724",
+   "subject": "meta/documentation-conventions",
+   "scope": "Unchanged status-label glossary; identical content, cosmetic name wording only."
+  },
+  {
+   "new_name": "active chart-jet carrier",
+   "relation": "duplicate",
+   "existing": "U-1582",
+   "subject": "differential-geometry/jet-bundles",
+   "scope": "Verbatim match: G_act=S_3 orbit definition of O_r(x) and O_r^+(x)."
+  },
+  {
+   "new_name": "global cover data (signed norm, axial lift, sign/deck groups)",
+   "relation": "duplicate",
+   "existing": "U-1647",
+   "subject": "number-theory/galois-covers",
+   "scope": "Verbatim match: w_i(U), s_epsilon(U), N_k(U), q_k(m), H_sign, G_deck definitions."
+  },
+  {
+   "new_name": "non-identification guardrail",
+   "relation": "duplicate",
+   "existing": "U-1674",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Verbatim match of the three non-identification claims."
+  },
+  {
+   "new_name": "active-recharting invariant",
+   "relation": "duplicate",
+   "existing": "U-1584",
+   "subject": "differential-geometry/jet-bundles",
+   "scope": "Verbatim match of the order-r invariance definition."
+  },
+  {
+   "new_name": "Active Recharting Orbit Theorem",
+   "relation": "duplicate",
+   "existing": "U-1583",
+   "subject": "differential-geometry/jet-bundles",
+   "scope": "Verbatim match of the orbit-map factorization theorem."
+  },
+  {
+   "new_name": "rational finite-jet action",
+   "relation": "duplicate",
+   "existing": "U-1696",
+   "subject": "differential-geometry/jet-bundles",
+   "scope": "Verbatim match of the rationality-of-action claim at orders 1,2 and general finite order."
+  },
+  {
+   "new_name": "curvature-channel account (bordered-minor construction)",
+   "relation": "duplicate",
+   "existing": "U-1592",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Same construction (g, H, H_c/H_s split, Ĉ_r(t,v), κ_{r;p,s}) restated with preamble trimmed; no mathematical change."
+  },
+  {
+   "new_name": "bordered-minor channel reduction",
+   "relation": "duplicate",
+   "existing": "U-1593",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Verbatim match of sigma_r(S) reduction and the ker Sigma_r exact sequence."
+  },
+  {
+   "new_name": "gauge transport identities",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Newly extracted named-construction giving the explicit conformal gauge transformation formulas (g~=g, H~=H+ga^T+ag^T, PH~P=PHP) underlying the already-catalogued gauge-channel transport corollary (U-1641); not previously catalogued as its own unit."
+  },
+  {
+   "new_name": "gauge-channel transport",
+   "relation": "duplicate",
+   "existing": "U-1641",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Verbatim match of the corollary that sigma_r and the shape operator are gauge-fixed while C_r shifts within ker Sigma_r."
+  },
+  {
+   "new_name": "Gaussian three-channel theorem (named-in-text, informal)",
+   "relation": "duplicate",
+   "existing": "U-1728",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Same K_G=kc+kint+ks decomposition and graph formulas; identical mathematics."
+  },
+  {
+   "new_name": "two-realization quotient-selection separation",
+   "relation": "duplicate",
+   "existing": "U-1742",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Verbatim match of the local/global separation statement (a)/(b)."
+  },
+  {
+   "new_name": "family-relative Kerr-Newman inverse-channel metric family",
+   "relation": "duplicate",
+   "existing": "U-1653",
+   "subject": "mathematical-physics/kerr-newman-geometry",
+   "scope": "Same g_F(eta) family formula and domain Wp; identical mathematics."
+  },
+  {
+   "new_name": "family-relative Kerr-Newman selection",
+   "relation": "duplicate",
+   "existing": "U-1632",
+   "subject": "mathematical-physics/kerr-newman-geometry",
+   "scope": "Verbatim match of the eta>0/eta<0/eta=0 trichotomy theorem."
+  },
+  {
+   "new_name": "analytic corridor",
+   "relation": "duplicate",
+   "existing": "U-1586",
+   "subject": "mathematical-physics/kerr-newman-geometry",
+   "scope": "Verbatim match of the analyticity/singular-support corollary."
+  },
+  {
+   "new_name": "generic algebraic setup for the axial cover",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "number-theory/galois-covers",
+   "scope": "Newly extracted named-construction fixing the field-theoretic data (F_0, L, algebraically independent N_i, E=L(w_1,...,w_k), s, F, U=m^2) that underlies the generic normalization-reflection chain (U-1644) but was not previously catalogued as its own unit."
+  },
+  {
+   "new_name": "generic normalization-reflection chain",
+   "relation": "duplicate",
+   "existing": "U-1644",
+   "subject": "number-theory/galois-covers",
+   "scope": "Verbatim match of the (i)/(ii)/(iii) multiquadratic-extension theorem."
+  },
+  {
+   "new_name": "sign-conjugate NPS pencil",
+   "relation": "duplicate",
+   "existing": "U-1715",
+   "subject": "algebra/matrix-pencils",
+   "scope": "Same L_0, Z, L(m) pencil, det L(m)=N_k(m^2), and chamber Cham definition."
+  },
+  {
+   "new_name": "chamber equals definiteness",
+   "relation": "duplicate",
+   "existing": "U-1599",
+   "subject": "algebra/matrix-pencils",
+   "scope": "Verbatim match of the L_0 succ 0 iff (M,N) in Cham equivalence."
+  },
+  {
+   "new_name": "parity block decomposition of the pencil",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "algebra/matrix-pencils",
+   "scope": "Newly extracted named-construction giving the X_all parity-block decomposition of L_0 and Z into A, B, C blocks and T=A^{-1/2}CB^{-1/2}, feeding the spectral chamber theorem (U-1720); not previously catalogued as its own unit."
+  },
+  {
+   "new_name": "spectral chamber and physical selection",
+   "relation": "duplicate",
+   "existing": "U-1720",
+   "subject": "algebra/matrix-pencils",
+   "scope": "Verbatim match of the rank/root-reality/positivity theorem, including D_k, delta_k."
+  },
+  {
+   "new_name": "four-channel global simplicity",
+   "relation": "duplicate",
+   "existing": "U-1638",
+   "subject": "number-theory/galois-covers",
+   "scope": "Verbatim match of the k=4 simple-roots corollary."
+  },
+  {
+   "new_name": "physical analytic section",
+   "relation": "duplicate",
+   "existing": "U-1686",
+   "subject": "number-theory/galois-covers",
+   "scope": "Verbatim match of the real-analytic, monodromy-fixed physical-root corollary."
+  },
+  {
+   "new_name": "S5 obstruction",
+   "relation": "duplicate",
+   "existing": "U-1576",
+   "subject": "number-theory/galois-theory",
+   "scope": "Verbatim match of the conditional S_5-irreducibility theorem for N_4."
+  },
+  {
+   "new_name": "totally real arithmetic, correctly scoped",
+   "relation": "duplicate",
+   "existing": "U-1740",
+   "subject": "number-theory/galois-theory",
+   "scope": "Verbatim match of the totally-real-quintic-field corollary."
+  },
+  {
+   "new_name": "specialization guardrail: (2,1,1,1,1) collapse",
+   "relation": "duplicate",
+   "existing": "U-1719",
+   "subject": "number-theory/galois-theory",
+   "scope": "Same worked example (N_4(U)=2^30(3-U)(15-U)^4, simple physical root, four colliding shadow sheets); only the introductory framing sentence differs."
+  },
+  {
+   "new_name": "ordered horizon reconstruction",
+   "relation": "duplicate",
+   "existing": "U-1682",
+   "subject": "mathematical-physics/kerr-newman-geometry",
+   "scope": "Verbatim match of the conditional horizon-field-generation proposition."
+  },
+  {
+   "new_name": "fixed-germ parity",
+   "relation": "duplicate",
+   "existing": "U-1636",
+   "subject": "differential-geometry/asymptotic-curvature",
+   "scope": "Verbatim match of the even-in-x invariant lemma."
+  },
+  {
+   "new_name": "generic quadratic collapse",
+   "relation": "duplicate",
+   "existing": "U-1645",
+   "subject": "differential-geometry/asymptotic-curvature",
+   "scope": "Verbatim match of the pole-order-three proposition for the diagonal metric germ."
+  },
+  {
+   "new_name": "pure parity-fixed inverse-channel normal form",
+   "relation": "duplicate",
+   "existing": "U-1694",
+   "subject": "differential-geometry/asymptotic-curvature",
+   "scope": "Verbatim match of the R=-m(m+5)/B x^{-4} normal-form theorem."
+  },
+  {
+   "new_name": "asymptotic fixed face",
+   "relation": "duplicate",
+   "existing": "U-1587",
+   "subject": "differential-geometry/asymptotic-curvature",
+   "scope": "Verbatim match of the polyhomogeneous-germ asymptotic corollary."
+  },
+  {
+   "new_name": "conditional corner vertex rule",
+   "relation": "duplicate",
+   "existing": "U-1602",
+   "subject": "differential-geometry/asymptotic-curvature",
+   "scope": "Verbatim match of the candidate-vertex proposition for monomial-weight metrics."
+  },
+  {
+   "new_name": "open-stratum inverse-channel complementarity (3/4/4 law)",
+   "relation": "duplicate",
+   "existing": "U-1681",
+   "subject": "differential-geometry/asymptotic-curvature",
+   "scope": "Verbatim match of the (i)/(ii)/(iii) pole-order stratification theorem."
+  },
+  {
+   "new_name": "local and global symmetry are independent",
+   "relation": "duplicate",
+   "existing": "U-1668",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Verbatim match of the commuting-but-not-identified local/global action proposition."
+  },
+  {
+   "new_name": "primary surface-to-link close-off",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "differential-geometry/gauss-bonnet-links",
+   "scope": "Genuinely new theorem: total curvature integral over S_s equals -2L(Gamma_s^+), plus the explicit Legendre-reduced elliptic-integral evaluation at s=1. No prior catalogued unit covers this identity."
+  },
+  {
+   "new_name": "primary and dual channel status (weighted residue, principal-value jump)",
+   "relation": "supersedes-existing",
+   "existing": "U-1708",
+   "subject": "differential-geometry/gauss-bonnet-links",
+   "scope": "Core residue computation (weighted residue 4, oriented indentations differ from principal value by ±4πi, hence from one another by 8πi) is unchanged from U-1708, but the remark is now reframed to distinguish the primary channel (identified as the proved total curvature of S_1 via the new primary surface-to-link close-off theorem) from the dual third-kind-differential channel, replacing the old 'safe algebraic statement' framing."
+  },
+  {
+   "new_name": "intrinsic orbit-quotient-selection principle",
+   "relation": "duplicate",
+   "existing": "U-1650",
+   "subject": "differential-geometry/curvature-invariants",
+   "scope": "Same content (carrier/symmetry/quotient/chamber/section/wall-data class and its properties); relabeled from kind 'prediction' to kind 'conjecture' with no mathematical change."
+  },
+  {
+   "new_name": "source absorption map (appendix disposition table)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "meta/documentation-conventions",
+   "scope": "New appendix bookkeeping table tracking disposition (Absorbed/Retired memo/etc.) of prior theorem sources into the current spine; not previously catalogued."
+  },
+  {
+   "new_name": "notation collision ledger",
+   "relation": "duplicate",
+   "existing": "U-1678",
+   "subject": "meta/documentation-conventions",
+   "scope": "Verbatim match of the notation-collision avoidance table."
+  },
+  {
+   "new_name": "Header / scope statement",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New scope/front-matter statement for the closeoff document; no prior corpus unit states this scope."
+  },
+  {
+   "new_name": "Surface \\(S_s\\) and asymptotic-cone link \\(\\Gamma_s\\)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New one-parameter (shear s) generalization of the keystone surface D^2+DS+P^2=3 and its asymptotic-cone link; the s-family definition is not previously in the corpus (existing surface/link units are s=1-specific)."
+  },
+  {
+   "new_name": "Theorem (0.1) — exact surface-to-link curvature identity",
+   "relation": "supersedes-existing",
+   "existing": "U-1467",
+   "subject": "curvature-integrals-quadrics",
+   "scope": "Proves rigorously, for the full one-parameter shear family, the identity int_{S_s} K_G dA = -2 L(Gamma_s^+), previously only established empirically to 19 digits (U-1467, 'Empirical arc-length identity for total curvature'). Supplies a global algebraic primitive and two-cone-end boundary evaluation in place of numerical quadrature."
+  },
+  {
+   "new_name": "Family-wide closed form (0.2)",
+   "relation": "supersedes-existing",
+   "existing": "U-0618",
+   "subject": "curvature-integrals-quadrics",
+   "scope": "Combines the new Theorem 0.1 with the already-established link-to-Legendre reduction to PROVE the family-wide closed form int int_S K_G dA = -4g(s)[Pi(n(s);A(s))-(1-C(s))K(A(s))], which existed in the corpus only as the semi-rigorous 'Stage A closed-form family' (U-0618) resting on the empirical arc-length identity. Formula itself (A(s), C(s), n(s), g(s)) is unchanged; its proof status is upgraded from Stage-A to fully proven."
+  },
+  {
+   "new_name": "Primary DBP curvature constant at s=1 (0.4)",
+   "relation": "supersedes-existing",
+   "existing": "U-0672",
+   "subject": "curvature-integrals-quadrics",
+   "scope": "Supplies a rigorous derivation (specializing the new general surface-to-link theorem to s=1) of the primary DBP curvature constant closed form, which already existed as a numerically-confirmed (60-digit, three independent routes) standing result (U-0672 / U-0749) but lacked this direct geometric proof route. Numeric value and closed form are unchanged."
+  },
+  {
+   "new_name": "Section 1 — Orthogonal diagonalization",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New proof step: orthogonal diagonalization of the shear-family quadric into ax^2-by^2+z^2=3 form; part of the new Theorem 0.1 proof machinery."
+  },
+  {
+   "new_name": "Section 2 — Global parametrization and curvature form",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New proof step: global hyperbolic-trig parametrization of the diagonalized surface and the curvature-form density; part of the new Theorem 0.1 proof."
+  },
+  {
+   "new_name": "Section 3 — A global algebraic primitive",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New proof step: construction of a global algebraic primitive eta with d(eta)=K_G dA, avoiding the purely-local Gauss-map primitive used previously; core new machinery of Theorem 0.1."
+  },
+  {
+   "new_name": "Section 4 — Boundary evaluation at the two ends",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New proof step: evaluation of the primitive's boundary limits at the two asymptotic cone ends via Stokes/dominated convergence; part of the new Theorem 0.1 proof."
+  },
+  {
+   "new_name": "Section 5 — Exact identification with the spherical-link length",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New proof step: exact identification of the boundary density with the spherical-link speed via direct differentiation; completes the new Theorem 0.1 proof."
+  },
+  {
+   "new_name": "Section 6 — Period corollary and theorem-interface status",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New derivation combining Theorem 0.1 with the previously-established spherical-link-to-Legendre parametrization (matching U-0618's L(s) formula) to prove the family-wide closed form (0.2) rather than merely retrodict it numerically; also records the s=1 boxed sub-values feeding Corollary 0.4."
+  },
+  {
+   "new_name": "Section 7 — Audit consequences",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New audit/consequences note: declares the former empirical Stage-A label superseded by Theorem 0.1, downgrades the old numerical comparisons to regression-only status, and contrasts the new global primitive with the earlier local Gauss-map primitive. This meta-audit statement itself does not exist previously."
+  },
+  {
+   "new_name": "Curve E_128 and differential Theta (§0 setup)",
+   "relation": "duplicate",
+   "existing": "U-1261",
+   "subject": "periods-elliptic",
+   "scope": "Restates, as background setup, the already-catalogued curve E_128 (Y^2=X^3-X^2+X-1) and trace differential Theta=8(X-3)/(X+7) dX/Y, unchanged from U-1261 (DBP Landen-Trace Theorem)."
+  },
+  {
+   "new_name": "DBP constants via Landen-Trace reduction (I_primary, I_dual,CPV)",
+   "relation": "duplicate",
+   "existing": "U-0722",
+   "subject": "periods-elliptic",
+   "scope": "Restates the already-established completed-period formulas I_primary=(1/2)J_+ - 2*pi and I_dual,CPV=(1/2)H_- (with J_+=int_{Gamma_+}Theta, H_-=-i CPV int_{Gamma_-}Theta), matching U-0722 'Completed primary channel period formula' and U-0721 'Completed dual CPV channel period formula' exactly; unchanged."
+  },
+  {
+   "new_name": "Pole-free compilation of J_+ (0.1)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New result: compiles the contour integral J_+ into an ordinary pole-free integral of an explicit rational-algebraic kernel g_+(t) over [0,1]; not previously in the corpus."
+  },
+  {
+   "new_name": "Pole-free compilation of H_- (0.2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New result: compiles the CPV integral H_- into an ordinary pole-free integral of an explicit kernel g_-(t) over [0,1], eliminating the runtime principal-value operation entirely; not previously in the corpus."
+  },
+  {
+   "new_name": "Primary kernel g_+(t) and P_+(t) (0.3)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New explicit closed-form primary kernel g_+(t) and radicand P_+(t); part of the new pole-free compilation."
+  },
+  {
+   "new_name": "Dual kernel g_-(t) and P_-(t) (0.4)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New explicit closed-form dual kernel g_-(t) and radicand P_-(t), rationalized to remove the former pole; part of the new pole-free compilation."
+  },
+  {
+   "new_name": "Positivity and continuity of radicands (§0 closing remark)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New supporting proposition: strict positivity/continuity of the radicands P_+, P_- on [0,1], certifying the new kernels are well-defined everywhere with no residual CPV operation."
+  },
+  {
+   "new_name": "Geometric identification of I_primary with total curvature integral (0A.1)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "curvature-integrals-quadrics",
+   "scope": "New linkage: identifies I_primary (as compiled by the native kernel g_+) with the total curvature integral int_{S_1} K_G dA = -2 L(Gamma_1^+), invoking the companion surface-to-link theorem (DBP_SURFACE_TO_LINK_CLOSEOFF). While I_primary's definition as the curvature integral is old (U-0315), the proof that it equals -2L(Gamma_1^+) is new (from the sibling document) and its use to certify the native kernel is new here."
+  },
+  {
+   "new_name": "No geometric promotion for dual value (§0A remark)",
+   "relation": "duplicate",
+   "existing": "U-0815",
+   "subject": "periods-elliptic",
+   "scope": "Restates the already-established caveat that no real surface region or cycle has been shown to realize I_dual,CPV geometrically ('unsupported until a cycle is exhibited', U-0815); no new content beyond re-affirming this after the primary route's proof."
+  },
+  {
+   "new_name": "Primary path derivation: substitution X=1+z^2 and J_+ integral (§1, eq 1.1)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New derivation step: substitution X=1+z^2 producing the explicit primary-path integral (1.1), then t=z/(1+z) compactification to (0.1)/(0.3); new proof content."
+  },
+  {
+   "new_name": "Endpoint values of g_+ (1.2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New explicit endpoint values g_+(0)=-2*sqrt(2), g_+(1)=16, with positivity argument for P_+; part of the new compilation's certification."
+  },
+  {
+   "new_name": "Dual path setup: physical sheet and X=1-z^2 substitution (§2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New derivation step: dual-path setup on the physical sheet via X=1-z^2, producing the CPV integral (2.1); part of the new pole-free compilation proof."
+  },
+  {
+   "new_name": "Pole location, residue, and exact polar kernel p(z) (2.2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New explicit polar kernel p(z)=16*sqrt(2)/(z^2-8) with matching residue and log antiderivative, used to regularize the dual integrand; while the underlying residue value (4, at z0=2*sqrt(2)) already appears abstractly in the certification gates (U-0992 G1-G2), this explicit rational polar-kernel construction and its antiderivative are new."
+  },
+  {
+   "new_name": "Vanishing of CPV integral of polar kernel (2.3)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New lemma: CPV of the polar kernel vanishes identically, justifying its subtraction without altering the CPV value; new proof content."
+  },
+  {
+   "new_name": "Polar-subtracted regular integrand r_-(z) (2.4)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New polar-subtracted regular integrand r_-(z), replacing the CPV integral with an ordinary one; core new construction."
+  },
+  {
+   "new_name": "Removable-singularity value of r_- at z_0 (2.5)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New removable-singularity value r_-(z0) = -16*sqrt(2)/25 at the former pole; new certified detail of the compilation."
+  },
+  {
+   "new_name": "Rationalizing identity A^2 - 2P_- = -t^2 D (3.2)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New algebraic rationalizing identity A^2-2P_- = -t^2 D used to cancel the apparent pole and derive kernel (0.4) without runtime branch/pole tests; new proof content."
+  },
+  {
+   "new_name": "Endpoint values of g_- (3.3)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New explicit endpoint values g_-(0)=0, g_-(1)=16(1-sqrt(2)); part of the new compilation's certification."
+  },
+  {
+   "new_name": "Value of g_- at former pole location t_0 (3.4)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New explicit value of the smooth dual kernel at the former pole location t0=2*sqrt(2)/(1+2*sqrt(2)), confirming the removable singularity is correctly resolved in the compactified (t,w) coordinates."
+  },
+  {
+   "new_name": "Evaluator consequences list (§4, items 1-7)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New audit note: lists evaluator-design consequences of the pole-free kernels (single ordinary integral plus certified pi; no runtime CPV; pole/residue data retained in the certificate). Closes the corresponding rows of the pre-existing gap ledger (U-1173 'Primary compactification to smooth g_+', U-0957 'Dual cancellation to smooth g_-', U-0958 'Dual exact zero-CPV polar subtraction'), which already carry a 'Closed | Native route theorem v1.0' status pointing to this document, but the actual math being catalogued here is new."
+  },
+  {
+   "new_name": "Numerical regression pins for I_primary, I_dual,CPV, J_+, H_- (§5)",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New regression-pin numbers for the transformed quantities J_+ and H_- (derived from, but not previously stated for, the already-known I_primary and I_dual,CPV pins); provides new numerical infrastructure for testing the native evaluator kernels."
+  },
+  {
+   "new_name": "I_primary / I_dual keystone-constant pair",
+   "relation": "duplicate",
+   "existing": "U-0743",
+   "subject": "periods-elliptic",
+   "scope": "Restates the already-catalogued closed forms for I_primary (U-0743 'Primary dual constant (physical total curvature)') and I_dual (U-0726 'Dual formal expression I_dual') as a bundled pair; unchanged."
+  },
+  {
+   "new_name": "I_dual_CPV 220-digit certified value",
+   "relation": "supersedes-existing",
+   "existing": "U-0912",
+   "subject": "periods-elliptic",
+   "scope": "Extends the certified I_dual_CPV decimal pin from the previously catalogued ~55 digits (U-0912) to 220 digits, two-route certified (complex-contour and regular PV-interchange routes agree to 3.2e-136 at dps 270). The value itself is unchanged and consistent with U-0912 throughout the overlapping digits."
+  },
+  {
+   "new_name": "Correction record / certification case law",
+   "relation": "supersedes-existing",
+   "existing": "U-0949",
+   "subject": "periods-elliptic",
+   "scope": "Adds root-cause diagnosis (mpmath's singular-path ellippi(n>1,m) loses ~25 internal digits) explaining why the deprecated old tail (already flagged in U-0949) was wrong from digit 40, plus an audit note owning a related session verification error; U-0949 only recorded the deprecated numeric value without this explanation."
+  },
+  {
+   "new_name": "Stage 1 residue theorem",
+   "relation": "supersedes-existing",
+   "existing": "U-0992",
+   "subject": "periods-elliptic",
+   "scope": "Adds a machine-checked minimal-polynomial verification (minimal_polynomial(P*Res_bare) = x-4) confirming, without sign/branch ambiguity, the residue facts already certified as gates G1-G2 in U-0992 ('Exact Certification Gates G1-G9'). The residue values themselves are unchanged."
+  },
+  {
+   "new_name": "Continuation-offset and pairwise-cancellation corollaries",
+   "relation": "supersedes-existing",
+   "existing": "U-0992",
+   "subject": "periods-elliptic",
+   "scope": "Adds an explicit pairwise-cancellation detail (new sub-gate G3b: residues at the four curve points over +/-x0 cancel pairwise) supporting the already-certified branch-jump facts (gate G3: +/-4*pi*i, 8*pi*i) in U-0992. The branch-jump values themselves are unchanged."
+  },
+  {
+   "new_name": "Two-route CPV agreement certification",
+   "relation": "supersedes-existing",
+   "existing": "U-0992",
+   "subject": "periods-elliptic",
+   "scope": "Tightens the two-route CPV agreement bound already certified as gate G4 in U-0992 (previously >=1e-130) to 3.2e-136 at dps 270, backing the newly extended 220-digit certified pin (see I_dual_CPV 220-digit certified value)."
+  },
+  {
+   "new_name": "Paper-ready regular closed form for I_dual",
+   "relation": "supersedes-existing",
+   "existing": "U-0726",
+   "subject": "periods-elliptic",
+   "scope": "Rewrites I_dual using the regular (n<1) elliptic integral of the third kind via the PV interchange identity Pi(n';m) = K(m) - Pi(m/n';m), avoiding the numerically unstable singular-path Pi(n>1,m) evaluation identified as the root cause of the digit-40 certification error. Mathematically equivalent value to U-0726's original singular-path form; the closed-form expression itself is new/safer."
+  },
+  {
+   "new_name": "Period controls (ω1, ω2, rhombic relation)",
+   "relation": "supersedes-existing",
+   "existing": "U-0992",
+   "subject": "periods-elliptic",
+   "scope": "Adds the rhombic period relation Re(omega_2) = omega_1/2 to the period controls already certified as gate G9 in U-0992 (omega_1 = 2^(7/4)K(k^2), Im(omega_2) = -2^(3/4)K(k_dual^2)); the two period values themselves are unchanged."
+  },
+  {
+   "new_name": "Structural duality: shared j-invariant and Galois period swap",
+   "relation": "supersedes-existing",
+   "existing": "U-0843",
+   "subject": "periods-elliptic",
+   "scope": "Adds the explicit mechanism (the Legendre-modulus isomorphism lambda -> 1-lambda) showing the primary and dual Legendre curves are literally the same curve, which explains WHY Galois conjugation manifests as the period swap already stated abstractly in U-0843 ('duality = period swap'). The j-invariants (10976/128), isogeny fact (Phi_2=0), and period-swap conclusion are unchanged."
+  },
+  {
+   "new_name": "Keystone quadric S_1",
+   "relation": "duplicate",
+   "existing": "U-1612",
+   "subject": "curvature-integrals-quadrics",
+   "scope": "Restates the already-defined keystone quadric D^2+DS+P^2=3 (the m_D=m_P=2 case of the DBP surface family in U-1612, also the surface named directly in U-0749); unchanged, just relabeled S_1."
+  },
+  {
+   "new_name": "Surface-to-link identity closing the primary geometric interface",
+   "relation": "supersedes-existing",
+   "existing": "U-1467",
+   "subject": "curvature-integrals-quadrics",
+   "scope": "Restates, in the dual-constant closeoff narrative, that the companion surface-to-link theorem proves int_{S_1} K_G dA = -2 L(Gamma_1^+) = I_primary exactly, closing what U-1467 recorded as only a 19-digit empirical identity. Same underlying supersession as the sibling document's Theorem 0.1; recorded here as this document's own scope-closing statement."
+  },
+  {
+   "new_name": "Scope caveat on the primary geometric closure",
+   "relation": "duplicate",
+   "existing": "U-0815",
+   "subject": "periods-elliptic",
+   "scope": "Restates the already-established caveat that proving the primary geometric closure does not transport the surface or produce a dual real integration cycle via Galois conjugation ('unsupported until a cycle is exhibited', U-0815); no new content."
+  },
+  {
+   "new_name": "Refuted lattice-completion claim",
+   "relation": "duplicate",
+   "existing": "U-0745",
+   "subject": "periods-elliptic",
+   "scope": "Restates the already-refuted claim that the primary and dual constants complete the period lattice (U-0745 'Refuted period-lattice-completion claim'), together with the already-existing PSLQ non-relation evidence (U-0733 'No low-height PSLQ relation among period controls'); unchanged conclusion, same refutation."
+  },
+  {
+   "new_name": "Unsupported thermodynamic-shadow claim for the dual",
+   "relation": "duplicate",
+   "existing": "U-0815",
+   "subject": "periods-elliptic",
+   "scope": "Restates the already-established unsupported status of a physical/geometric interpretation for the dual constant (U-0815: 'status of dual as physical ambient light: unsupported until a cycle is exhibited'), now phrased as 'thermodynamic shadow'; no new mathematical content."
+  },
+  {
+   "new_name": "Stage 2 open proof plan",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New forward-looking proof plan for a Stage-2 companion statement (third-kind periods/quasi-periods/residues via Riemann bilinear relations and the 2-isogeny transfer); not previously in the corpus."
+  },
+  {
+   "new_name": "Safer theorem statement summary table",
+   "relation": "distinct",
+   "existing": null,
+   "subject": "periods-elliptic",
+   "scope": "New consolidated PROVEN/CERTIFIED/CANDIDATE status summary table for the whole primary/dual constant program; a genuinely new audit artifact even though many of its individual line items reference already-established facts."
+  }
+ ]
+}

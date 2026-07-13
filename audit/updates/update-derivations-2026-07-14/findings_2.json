@@ -1,0 +1,140 @@
+{
+ "file": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md",
+ "units": [
+  {
+   "kind": "unit-header",
+   "name": "Header / scope statement",
+   "statement": "**Scope:** the primary Gaussian-curvature constant for the shear family \\(F_s=D^2+sDS+P^2-3\\), with \\(s\\ne0\\)  **Closes:** the Stage-A reduction \\(\\int_{S_s}K_G\\,dA=-2L(\\Gamma_s)\\), previously supported only by independent numerical quadratures  **Does not claim:** a surface cycle or forbidden surface region for the Galois-dual constant",
+   "tag_from_source": "closes",
+   "reuse_shelf": true,
+   "internal_terms": ["shear family", "Stage-A reduction", "Galois-dual constant"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L1-13"
+  },
+  {
+   "kind": "definition",
+   "name": "Surface \\(S_s\\) and asymptotic-cone link \\(\\Gamma_s\\)",
+   "statement": "\\[ S_s=\\{(D,S,P)\\in\\mathbb R^3:D^2+sDS+P^2=3\\},\\qquad s\\ne0, \\] and let \\(\\Gamma_s^+\\) be either component of the spherical link of its asymptotic cone, \\[ \\Gamma_s=\\{D^2+sDS+P^2=0\\}\\cap S^2. \\] Write \\(L(\\Gamma_s^+)\\) for the length of one component.",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": ["shear-family quadric S_s", "asymptotic cone", "spherical link Gamma_s", "component length L(Gamma_s^+)"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L16-31"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem (0.1) — exact surface-to-link curvature identity",
+   "statement": "\\[ \\boxed{\\displaystyle \\int_{S_s}K_G\\,dA=-2L(\\Gamma_s^+). } \\tag{0.1} \\] The factor two is the contribution of the two antipodal cone ends. The proof below is direct: it diagonalizes the quadric, constructs a global algebraic primitive for \\(K_GdA\\), evaluates that primitive at both ends, and identifies the resulting one-dimensional integral with the spherical-link length by an explicit substitution. No Cohn--Vossen, Gauss--Bonnet, or Booth reduction is used as a black box.",
+   "tag_from_source": "Result / boxed theorem, direct proof (no black-box reductions)",
+   "reuse_shelf": true,
+   "internal_terms": ["total Gaussian curvature integral", "spherical link length", "antipodal cone ends", "global algebraic primitive"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L33-45"
+  },
+  {
+   "kind": "corollary",
+   "name": "Family-wide closed form (0.2)",
+   "statement": "Combined with the independently established Legendre reduction of the link, (0.1) gives the family-wide closed form \\[ \\int_{S_s}K_G\\,dA =-4g(s)\\bigl[\\Pi(n(s);A(s))-(1-C(s))K(A(s))\\bigr], \\tag{0.2} \\] where, with \\(r=\\sqrt{1+s^2}\\), \\[ A(s)=\\frac12-\\frac1{2r},\\qquad C(s)=\\frac{r-1}{r+1},\\qquad n(s)=\\frac{A-C}{1-C},\\qquad g(s)=2\\sqrt{\\frac{1-A}{C(1-C)}}. \\tag{0.3} \\]",
+   "tag_from_source": "Result, proves (rather than merely retrodicting numerically) per section 6",
+   "reuse_shelf": true,
+   "internal_terms": ["Legendre reduction of the link", "third-kind elliptic integral Pi", "complete elliptic integral K", "family parameters A(s), C(s), n(s), g(s)"],
+   "subject": "periods-elliptic",
+   "loc": "L47-64"
+  },
+  {
+   "kind": "corollary",
+   "name": "Primary DBP curvature constant at s=1 (0.4)",
+   "statement": "At \\(s=1\\), (0.2) is the primary DBP curvature constant \\[ I_{\\rm primary} =-2^{7/4}\\left[(3+2\\sqrt2)\\Pi\\!\\left(\\frac{4-3\\sqrt2}{8}; \\frac{2-\\sqrt2}{4}\\right) -(2+2\\sqrt2)K\\!\\left(\\frac{2-\\sqrt2}{4}\\right)\\right]. \\tag{0.4}",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": ["primary DBP curvature constant I_primary"],
+   "subject": "periods-elliptic",
+   "loc": "L66-74"
+  },
+  {
+   "kind": "unit-1",
+   "name": "Section 1 — Orthogonal diagonalization",
+   "statement": "Put \\[ r=\\sqrt{1+s^2},\\qquad a=\\frac{1+r}{2},\\qquad b=\\frac{r-1}{2}. \\tag{1.1} \\] Then \\(a,b>0\\), \\(a-b=1\\), and \\(ab=s^2/4\\). The \\((D,S)\\)-block has eigenvalues \\(a\\) and \\(-b\\). An orthogonal change of coordinates therefore puts the surface in the form \\[ S_s:\\qquad ax^2-by^2+z^2=3. \\tag{1.2} \\] Orthogonal changes preserve both \\(K_GdA\\) and the spherical length of the asymptotic link, so it is enough to prove the theorem for (1.2). For reference, one may take an angle \\(\\varphi\\) satisfying \\[ \\cos(2\\varphi)=\\frac1r,\\qquad \\sin(2\\varphi)=\\frac{s}{r}, \\] and set \\[ x=\\cos\\varphi\\,D+\\sin\\varphi\\,S,\\ y=-\\sin\\varphi\\,D+\\cos\\varphi\\,S,\\ z=P. \\tag{1.3}",
+   "tag_from_source": "proof step (reduction of theorem to diagonal form)",
+   "reuse_shelf": true,
+   "internal_terms": ["diagonalized quadric ax^2-by^2+z^2=3", "eigenvalues a, -b", "rotation angle phi"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L78-114"
+  },
+  {
+   "kind": "unit-2",
+   "name": "Section 2 — Global parametrization and curvature form",
+   "statement": "A global parametrization of (1.2) is \\[ X(u,t)=\\left( \\sqrt{\\frac3a}\\cosh u\\cos t, \\sqrt{\\frac3b}\\sinh u, \\sqrt3\\cosh u\\sin t \\right), \\tag{2.1} \\] with \\(u\\in\\mathbb R\\) and \\(t\\in\\mathbb R/2\\pi\\mathbb Z\\). Define \\[ p(t)=a\\cos^2t+\\sin^2t,\\qquad \\Delta(u,t)=p(t)\\cosh^2u+b\\sinh^2u. \\tag{2.2} \\] For \\[ F=ax^2-by^2+z^2-3,\\qquad q=\\lVert\\nabla F\\rVert^2, \\] the implicit-surface formula gives \\[ K_G=\\frac{\\nabla F^{T}\\operatorname{adj}(\\operatorname{Hess}F)\\nabla F}{q^2} =-\\frac{48ab}{q^2} =-\\frac{12s^2}{q^2}. \\tag{2.3} \\] Moreover, \\[ q\\circ X=12\\Delta, \\] and direct evaluation of \\(X_u\\times X_t\\) yields \\[ \\boxed{\\displaystyle X^*(K_GdA) =-\\frac{\\sqrt{ab}\\cosh u}{\\Delta(u,t)^{3/2}}\\,du\\wedge dt. } \\tag{2.4} \\] The right-hand side is \\(O(e^{-2|u|})\\), uniformly in \\(t\\), proving absolute convergence of the total-curvature integral.",
+   "tag_from_source": "proof step; boxed pulled-back curvature form (2.4); \"proving absolute convergence\"",
+   "reuse_shelf": true,
+   "internal_terms": ["global hyperbolic-cylinder parametrization X(u,t)", "p(t)", "Delta(u,t)", "implicit-surface Gauss curvature formula", "pulled-back curvature form K_G dA", "absolute convergence of total curvature"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L117-171"
+  },
+  {
+   "kind": "unit-3",
+   "name": "Section 3 — A global algebraic primitive",
+   "statement": "Since \\[ \\Delta=p+(p+b)\\sinh^2u, \\] define \\[ \\eta=A(u,t)\\,dt, \\qquad A(u,t)=-\\frac{\\sqrt{ab}\\sinh u} {p(t)\\sqrt{p(t)+(p(t)+b)\\sinh^2u}}. \\tag{3.1} \\] The elementary identity \\[ \\frac{d}{du} \\left[ \\frac{\\sinh u}{\\sqrt{p+(p+b)\\sinh^2u}} \\right] =\\frac{p\\cosh u}{[p+(p+b)\\sinh^2u]^{3/2}} \\tag{3.2} \\] immediately gives \\[ \\boxed{d\\eta=K_GdA.} \\tag{3.3} \\] This primitive is global on the cylinder. In the eigenframe coordinates it is the algebraic one-form \\[ \\boxed{\\displaystyle \\eta=-\\frac{2ab\\,y}{\\sqrt q\\,(a^2x^2+z^2)}(x\\,dz-z\\,dx). } \\tag{3.4} \\] Indeed, \\[ dt=\\frac{\\sqrt a\\,(x\\,dz-z\\,dx)}{ax^2+z^2}, \\] and substituting (2.1) into (3.4) gives (3.1). The denominator \\(a^2x^2+z^2\\) cannot vanish on (1.2), since \\(x=z=0\\) would imply \\(-by^2=3\\). Thus (3.4) has none of the pole-chart singularities of the standard spherical Gauss-map potential.",
+   "tag_from_source": "proof step; two boxed results: primitive identity d(eta)=K_G dA (3.3) and global algebraic one-form (3.4); \"none of the pole-chart singularities\"",
+   "reuse_shelf": true,
+   "internal_terms": ["global algebraic primitive eta", "primitive one-form A(u,t)dt", "pole-chart singularities", "spherical Gauss-map potential"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L175-230"
+  },
+  {
+   "kind": "unit-4",
+   "name": "Section 4 — Boundary evaluation at the two ends",
+   "statement": "Let \\[ S_U=X([-U,U]\\times S^1). \\] From (3.1), \\[ \\lim_{U\\to\\infty}A(U,t)=-f(t),\\qquad \\lim_{U\\to\\infty}A(-U,t)=+f(t), \\tag{4.1} \\] where \\[ f(t)=\\frac{\\sqrt{ab}}{p(t)\\sqrt{p(t)+b}}. \\tag{4.2} \\] The boundary orientation is \\(+dt\\) at \\(u=U\\) and \\(-dt\\) at \\(u=-U\\). Stokes' theorem and dominated convergence therefore give \\[ \\int_{S_s}K_G\\,dA =\\lim_{U\\to\\infty}\\int_{\\partial S_U}\\eta =-2\\int_0^{2\\pi}f(t)\\,dt. \\tag{4.3} \\] The two terms in (4.3) are the equal contributions of the two cone ends.",
+   "tag_from_source": "proof step (Stokes' theorem + dominated convergence)",
+   "reuse_shelf": true,
+   "internal_terms": ["truncated cylinder S_U", "boundary limit function f(t)", "Stokes' theorem application", "dominated convergence"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L234-267"
+  },
+  {
+   "kind": "unit-5",
+   "name": "Section 5 — Exact identification with the spherical-link length",
+   "statement": "The positive component of the spherical link of \\[ ax^2-by^2+z^2=0 \\] is parametrized by \\[ w(\\theta)=\\left(\\frac{\\cos\\theta}{\\sqrt a}, \\frac1{\\sqrt b},\\sin\\theta\\right), \\qquad \\gamma(\\theta)=\\frac{w(\\theta)}{\\lVert w(\\theta)\\rVert}. \\tag{5.1} \\] A direct differentiation gives \\[ \\lVert\\gamma'(\\theta)\\rVert =\\frac{\\sqrt{ab}\\sqrt{p(\\theta)+b}} {a+b\\cos^2\\theta+ab\\sin^2\\theta}. \\tag{5.2} \\] Both (4.2) and (5.2) have fourfold symmetry. On one quadrant set \\[ \\tan t=\\sqrt{\\frac{a+b}{1+b}}\\cot\\theta. \\tag{5.3} \\] Writing \\(x=\\tan\\theta\\) and \\(y=\\tan t=\\sqrt{(a+b)/(1+b)}/x\\), direct substitution gives \\[ f(t)\\,|dt|=\\lVert\\gamma'(\\theta)\\rVert\\,d\\theta. \\tag{5.4} \\] Consequently, \\[ \\int_0^{2\\pi}f(t)\\,dt =\\int_0^{2\\pi}\\lVert\\gamma'(\\theta)\\rVert\\,d\\theta =L(\\Gamma_s^+). \\tag{5.5} \\] Combining (4.3) and (5.5) proves (0.1).",
+   "tag_from_source": "proof step; \"Combining (4.3) and (5.5) proves (0.1)\"",
+   "reuse_shelf": true,
+   "internal_terms": ["spherical link parametrization gamma(theta)", "arclength element identity", "quadrant substitution tan t", "fourfold symmetry"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L271-322"
+  },
+  {
+   "kind": "unit-6",
+   "name": "Section 6 — Period corollary and theorem-interface status",
+   "statement": "The previously established spherical-link parametrization gives \\[ L(\\Gamma_s^+) =2g(s)\\bigl[\\Pi(n(s);A(s))-(1-C(s))K(A(s))\\bigr]. \\tag{6.1} \\] Equations (0.1) and (6.1) prove (0.2), rather than merely retrodicting it numerically. At \\(s=1\\), \\[ n(1)=\\frac{4-3\\sqrt2}{8},\\qquad 4g(1)=2^{7/4}(3+2\\sqrt2),\\qquad 4g(1)(1-C(1))=2^{7/4}(2+2\\sqrt2), \\] so (0.4) follows. The primary scalar chain is therefore closed: \\[ \\text{DBP surface curvature} \\longrightarrow \\text{spherical-link length} \\longrightarrow \\text{third-kind elliptic period} \\longrightarrow \\text{Landen--trace formula}. \\] This close-off does not identify the Galois-conjugate principal-value period with curvature over another real region or cycle of the original DBP surface. That dual geometric interpretation remains a separate problem.",
+   "tag_from_source": "\"prove (0.2), rather than merely retrodicting it numerically\"; \"does not identify\" (explicit non-claim); \"remains a separate problem\"",
+   "reuse_shelf": true,
+   "internal_terms": ["primary scalar chain (curvature -> link length -> elliptic period -> Landen-trace formula)", "Galois-conjugate principal-value period", "dual geometric interpretation (open)"],
+   "subject": "periods-elliptic",
+   "loc": "L326-361"
+  },
+  {
+   "kind": "unit-7",
+   "name": "Section 7 — Audit consequences",
+   "statement": "1. The former Stage-A label \"empirical arc-length identity\" is superseded by Theorem (0.1). 2. The earlier numerical comparisons at \\(s\\in\\{1/2,1,2\\}\\) remain useful regression checks but are no longer proof-bearing. 3. The later Gauss-map primitive correctly established local exactness; (3.4) supplies a global end-adapted primitive and (4.1)--(5.5) supply the missing boundary calculation. 4. The family-wide \\(K/\\Pi\\) expression is now unconditional. 5. No claim about a dual surface cycle is promoted by this result.",
+   "tag_from_source": "superseded / no longer proof-bearing / correctly established local exactness / now unconditional / no claim promoted (source's own audit-status language)",
+   "reuse_shelf": true,
+   "internal_terms": ["Stage-A empirical arc-length identity (superseded label)", "regression checks", "Gauss-map primitive (local exactness)", "unconditional K/Pi expression", "dual surface cycle (non-claim)"],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L365-376"
+  }
+ ],
+ "dispositions": [
+  {"loc": "L1-13", "unit": "Header / scope statement", "disposition": "non-result", "reason": "Metadata/scope framing, not itself a mathematical statement; contextualizes the rest of the document."},
+  {"loc": "L16-31", "unit": "Definition of S_s and Gamma_s", "disposition": "unit-N", "reason": "Named objects (quadric family, asymptotic cone, spherical link) reused throughout; genuine definitional unit."},
+  {"loc": "L33-45", "unit": "Theorem (0.1)", "disposition": "unit-N", "reason": "Central boxed theorem of the document, proved directly in Sections 1-5."},
+  {"loc": "L47-64", "unit": "Corollary (0.2)/(0.3)", "disposition": "unit-N", "reason": "Derived family-wide closed form combining (0.1) with prior Legendre reduction; distinct reusable result."},
+  {"loc": "L66-74", "unit": "Corollary (0.4)", "disposition": "unit-N", "reason": "Specific numeric instantiation at s=1; the 'primary DBP curvature constant', a named quantity of independent interest."},
+  {"loc": "L78-114", "unit": "Section 1", "disposition": "unit-N", "reason": "Self-contained diagonalization construction reducing theorem to normal form; reusable coordinate change with explicit formulas."},
+  {"loc": "L117-171", "unit": "Section 2", "disposition": "unit-N", "reason": "Contains boxed pulled-back curvature 2-form (2.4) plus supporting parametrization/formula (2.1)-(2.3); reusable computational unit."},
+  {"loc": "L175-230", "unit": "Section 3", "disposition": "unit-N", "reason": "Contains two boxed results: the primitive identity (3.3) and explicit global one-form (3.4); core of the 'no black-box' construction."},
+  {"loc": "L234-267", "unit": "Section 4", "disposition": "unit-N", "reason": "Boundary-evaluation argument (Stokes + dominated convergence) yielding (4.3), a distinct proof step with its own formulas."},
+  {"loc": "L271-322", "unit": "Section 5", "disposition": "unit-N", "reason": "Final identification step proving the theorem via explicit substitution; contains standalone parametrization (5.1) and identity (5.5)."},
+  {"loc": "L326-361", "unit": "Section 6", "disposition": "unit-N", "reason": "Period corollary (6.1) plus explicit statement of what is proved vs. not claimed (Galois-dual period); substantive continuation/closure unit."},
+  {"loc": "L365-376", "unit": "Section 7", "disposition": "continuation", "reason": "Audit/status commentary listing consequences of the theorem for prior labels; carries the source's own status verdicts (superseded, no longer proof-bearing, unconditional) rather than new mathematical content."}
+ ],
+ "counts": {"units": 12}
+}

@@ -1,0 +1,291 @@
+{
+  "decisions": [
+    {
+      "new_name": "the spine (local-to-global logical order)",
+      "relation": "duplicate",
+      "existing": "U-1730",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Unchanged spine diagram (carrier -> orbit quotient -> account fibre -> admissible selection -> typed strata -> local normal form) with local/global parallel columns; identical to catalogued unit."
+    },
+    {
+      "new_name": "status discipline vocabulary (Established/Realization/Bridge/Conditional)",
+      "relation": "duplicate",
+      "existing": "U-1724",
+      "subject": "meta/documentation-conventions",
+      "scope": "Unchanged status-label glossary; identical content, cosmetic name wording only."
+    },
+    {
+      "new_name": "active chart-jet carrier",
+      "relation": "duplicate",
+      "existing": "U-1582",
+      "subject": "differential-geometry/jet-bundles",
+      "scope": "Verbatim match: G_act=S_3 orbit definition of O_r(x) and O_r^+(x)."
+    },
+    {
+      "new_name": "global cover data (signed norm, axial lift, sign/deck groups)",
+      "relation": "duplicate",
+      "existing": "U-1647",
+      "subject": "number-theory/galois-covers",
+      "scope": "Verbatim match: w_i(U), s_epsilon(U), N_k(U), q_k(m), H_sign, G_deck definitions."
+    },
+    {
+      "new_name": "non-identification guardrail",
+      "relation": "duplicate",
+      "existing": "U-1674",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Verbatim match of the three non-identification claims."
+    },
+    {
+      "new_name": "active-recharting invariant",
+      "relation": "duplicate",
+      "existing": "U-1584",
+      "subject": "differential-geometry/jet-bundles",
+      "scope": "Verbatim match of the order-r invariance definition."
+    },
+    {
+      "new_name": "Active Recharting Orbit Theorem",
+      "relation": "duplicate",
+      "existing": "U-1583",
+      "subject": "differential-geometry/jet-bundles",
+      "scope": "Verbatim match of the orbit-map factorization theorem."
+    },
+    {
+      "new_name": "rational finite-jet action",
+      "relation": "duplicate",
+      "existing": "U-1696",
+      "subject": "differential-geometry/jet-bundles",
+      "scope": "Verbatim match of the rationality-of-action claim at orders 1,2 and general finite order."
+    },
+    {
+      "new_name": "curvature-channel account (bordered-minor construction)",
+      "relation": "duplicate",
+      "existing": "U-1592",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Same construction (g, H, H_c/H_s split, Ĉ_r(t,v), κ_{r;p,s}) restated with preamble trimmed; no mathematical change."
+    },
+    {
+      "new_name": "bordered-minor channel reduction",
+      "relation": "duplicate",
+      "existing": "U-1593",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Verbatim match of sigma_r(S) reduction and the ker Sigma_r exact sequence."
+    },
+    {
+      "new_name": "gauge transport identities",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Newly extracted named-construction giving the explicit conformal gauge transformation formulas (g~=g, H~=H+ga^T+ag^T, PH~P=PHP) underlying the already-catalogued gauge-channel transport corollary (U-1641); not previously catalogued as its own unit."
+    },
+    {
+      "new_name": "gauge-channel transport",
+      "relation": "duplicate",
+      "existing": "U-1641",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Verbatim match of the corollary that sigma_r and the shape operator are gauge-fixed while C_r shifts within ker Sigma_r."
+    },
+    {
+      "new_name": "Gaussian three-channel theorem (named-in-text, informal)",
+      "relation": "duplicate",
+      "existing": "U-1728",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Same K_G=kc+kint+ks decomposition and graph formulas; identical mathematics."
+    },
+    {
+      "new_name": "two-realization quotient-selection separation",
+      "relation": "duplicate",
+      "existing": "U-1742",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Verbatim match of the local/global separation statement (a)/(b)."
+    },
+    {
+      "new_name": "family-relative Kerr-Newman inverse-channel metric family",
+      "relation": "duplicate",
+      "existing": "U-1653",
+      "subject": "mathematical-physics/kerr-newman-geometry",
+      "scope": "Same g_F(eta) family formula and domain Wp; identical mathematics."
+    },
+    {
+      "new_name": "family-relative Kerr-Newman selection",
+      "relation": "duplicate",
+      "existing": "U-1632",
+      "subject": "mathematical-physics/kerr-newman-geometry",
+      "scope": "Verbatim match of the eta>0/eta<0/eta=0 trichotomy theorem."
+    },
+    {
+      "new_name": "analytic corridor",
+      "relation": "duplicate",
+      "existing": "U-1586",
+      "subject": "mathematical-physics/kerr-newman-geometry",
+      "scope": "Verbatim match of the analyticity/singular-support corollary."
+    },
+    {
+      "new_name": "generic algebraic setup for the axial cover",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "number-theory/galois-covers",
+      "scope": "Newly extracted named-construction fixing the field-theoretic data (F_0, L, algebraically independent N_i, E=L(w_1,...,w_k), s, F, U=m^2) that underlies the generic normalization-reflection chain (U-1644) but was not previously catalogued as its own unit."
+    },
+    {
+      "new_name": "generic normalization-reflection chain",
+      "relation": "duplicate",
+      "existing": "U-1644",
+      "subject": "number-theory/galois-covers",
+      "scope": "Verbatim match of the (i)/(ii)/(iii) multiquadratic-extension theorem."
+    },
+    {
+      "new_name": "sign-conjugate NPS pencil",
+      "relation": "duplicate",
+      "existing": "U-1715",
+      "subject": "algebra/matrix-pencils",
+      "scope": "Same L_0, Z, L(m) pencil, det L(m)=N_k(m^2), and chamber Cham definition."
+    },
+    {
+      "new_name": "chamber equals definiteness",
+      "relation": "duplicate",
+      "existing": "U-1599",
+      "subject": "algebra/matrix-pencils",
+      "scope": "Verbatim match of the L_0 succ 0 iff (M,N) in Cham equivalence."
+    },
+    {
+      "new_name": "parity block decomposition of the pencil",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "algebra/matrix-pencils",
+      "scope": "Newly extracted named-construction giving the X_all parity-block decomposition of L_0 and Z into A, B, C blocks and T=A^{-1/2}CB^{-1/2}, feeding the spectral chamber theorem (U-1720); not previously catalogued as its own unit."
+    },
+    {
+      "new_name": "spectral chamber and physical selection",
+      "relation": "duplicate",
+      "existing": "U-1720",
+      "subject": "algebra/matrix-pencils",
+      "scope": "Verbatim match of the rank/root-reality/positivity theorem, including D_k, delta_k."
+    },
+    {
+      "new_name": "four-channel global simplicity",
+      "relation": "duplicate",
+      "existing": "U-1638",
+      "subject": "number-theory/galois-covers",
+      "scope": "Verbatim match of the k=4 simple-roots corollary."
+    },
+    {
+      "new_name": "physical analytic section",
+      "relation": "duplicate",
+      "existing": "U-1686",
+      "subject": "number-theory/galois-covers",
+      "scope": "Verbatim match of the real-analytic, monodromy-fixed physical-root corollary."
+    },
+    {
+      "new_name": "S5 obstruction",
+      "relation": "duplicate",
+      "existing": "U-1576",
+      "subject": "number-theory/galois-theory",
+      "scope": "Verbatim match of the conditional S_5-irreducibility theorem for N_4."
+    },
+    {
+      "new_name": "totally real arithmetic, correctly scoped",
+      "relation": "duplicate",
+      "existing": "U-1740",
+      "subject": "number-theory/galois-theory",
+      "scope": "Verbatim match of the totally-real-quintic-field corollary."
+    },
+    {
+      "new_name": "specialization guardrail: (2,1,1,1,1) collapse",
+      "relation": "duplicate",
+      "existing": "U-1719",
+      "subject": "number-theory/galois-theory",
+      "scope": "Same worked example (N_4(U)=2^30(3-U)(15-U)^4, simple physical root, four colliding shadow sheets); only the introductory framing sentence differs."
+    },
+    {
+      "new_name": "ordered horizon reconstruction",
+      "relation": "duplicate",
+      "existing": "U-1682",
+      "subject": "mathematical-physics/kerr-newman-geometry",
+      "scope": "Verbatim match of the conditional horizon-field-generation proposition."
+    },
+    {
+      "new_name": "fixed-germ parity",
+      "relation": "duplicate",
+      "existing": "U-1636",
+      "subject": "differential-geometry/asymptotic-curvature",
+      "scope": "Verbatim match of the even-in-x invariant lemma."
+    },
+    {
+      "new_name": "generic quadratic collapse",
+      "relation": "duplicate",
+      "existing": "U-1645",
+      "subject": "differential-geometry/asymptotic-curvature",
+      "scope": "Verbatim match of the pole-order-three proposition for the diagonal metric germ."
+    },
+    {
+      "new_name": "pure parity-fixed inverse-channel normal form",
+      "relation": "duplicate",
+      "existing": "U-1694",
+      "subject": "differential-geometry/asymptotic-curvature",
+      "scope": "Verbatim match of the R=-m(m+5)/B x^{-4} normal-form theorem."
+    },
+    {
+      "new_name": "asymptotic fixed face",
+      "relation": "duplicate",
+      "existing": "U-1587",
+      "subject": "differential-geometry/asymptotic-curvature",
+      "scope": "Verbatim match of the polyhomogeneous-germ asymptotic corollary."
+    },
+    {
+      "new_name": "conditional corner vertex rule",
+      "relation": "duplicate",
+      "existing": "U-1602",
+      "subject": "differential-geometry/asymptotic-curvature",
+      "scope": "Verbatim match of the candidate-vertex proposition for monomial-weight metrics."
+    },
+    {
+      "new_name": "open-stratum inverse-channel complementarity (3/4/4 law)",
+      "relation": "duplicate",
+      "existing": "U-1681",
+      "subject": "differential-geometry/asymptotic-curvature",
+      "scope": "Verbatim match of the (i)/(ii)/(iii) pole-order stratification theorem."
+    },
+    {
+      "new_name": "local and global symmetry are independent",
+      "relation": "duplicate",
+      "existing": "U-1668",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Verbatim match of the commuting-but-not-identified local/global action proposition."
+    },
+    {
+      "new_name": "primary surface-to-link close-off",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "differential-geometry/gauss-bonnet-links",
+      "scope": "Genuinely new theorem: total curvature integral over S_s equals -2L(Gamma_s^+), plus the explicit Legendre-reduced elliptic-integral evaluation at s=1. No prior catalogued unit covers this identity."
+    },
+    {
+      "new_name": "primary and dual channel status (weighted residue, principal-value jump)",
+      "relation": "supersedes-existing",
+      "existing": "U-1708",
+      "subject": "differential-geometry/gauss-bonnet-links",
+      "scope": "Core residue computation (weighted residue 4, oriented indentations differ from principal value by ±4πi, hence from one another by 8πi) is unchanged from U-1708, but the remark is now reframed to distinguish the primary channel (identified as the proved total curvature of S_1 via the new primary surface-to-link close-off theorem) from the dual third-kind-differential channel, replacing the old 'safe algebraic statement' framing."
+    },
+    {
+      "new_name": "intrinsic orbit-quotient-selection principle",
+      "relation": "duplicate",
+      "existing": "U-1650",
+      "subject": "differential-geometry/curvature-invariants",
+      "scope": "Same content (carrier/symmetry/quotient/chamber/section/wall-data class and its properties); relabeled from kind 'prediction' to kind 'conjecture' with no mathematical change."
+    },
+    {
+      "new_name": "source absorption map (appendix disposition table)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "meta/documentation-conventions",
+      "scope": "New appendix bookkeeping table tracking disposition (Absorbed/Retired memo/etc.) of prior theorem sources into the current spine; not previously catalogued."
+    },
+    {
+      "new_name": "notation collision ledger",
+      "relation": "duplicate",
+      "existing": "U-1678",
+      "subject": "meta/documentation-conventions",
+      "scope": "Verbatim match of the notation-collision avoidance table."
+    }
+  ]
+}

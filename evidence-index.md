@@ -1,6 +1,6 @@
 # Evidence Index
 
-_Every cited artifact → the entries/items resting on it. 189/189 resolve on disk._
+_Every cited artifact → the entries/items resting on it. 193/193 resolve on disk._
 
 | Artifact | Cited by |
 |---|---|
@@ -60,7 +60,7 @@ _Every cited artifact → the entries/items resting on it. 189/189 resolve on di
 | `cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md` | E-0036, U-0040, U-0042, U-0043, U-0051, U-0060, U-0061, U-0150, U-0261, U-0268, U-0341, U-0345 …+13 |
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` | U-0165, U-0194, U-0315, U-0459, U-0460, U-0519, U-0568, U-0569, U-0667, U-0671, U-0716, U-0723 …+46 |
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md` | E-0044, U-0008, U-0041, U-0062, U-0144, U-0198, U-0248, U-0253, U-0259, U-0269, U-0305, U-0367 …+33 |
-| `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | U-1576, U-1582, U-1583, U-1584, U-1586, U-1587, U-1592, U-1593, U-1599, U-1602, U-1632, U-1636 …+24 |
+| `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | U-1576, U-1582, U-1583, U-1584, U-1586, U-1587, U-1592, U-1593, U-1599, U-1602, U-1632, U-1636 …+29 |
 | `cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md` | E-0038, U-0019, U-0059, U-0114, U-0120, U-0121, U-0164, U-0166, U-0167, U-0168, U-0176, U-0187 …+30 |
 | `cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md` | U-0026, U-0030, U-0031, U-0032, U-0033, U-0034, U-0035, U-0036, U-0037, U-0095, U-0145, U-0158 …+40 |
 | `cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md` | E-0087, U-1441, U-1442, U-1443, U-1455, U-1461, U-1473, U-1479, U-1482, U-1483, U-1489, U-1499 …+21 |
@@ -87,6 +87,7 @@ _Every cited artifact → the entries/items resting on it. 189/189 resolve on di
 | `cella:docs/files/ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md` | E-0101, E-0104, U-1577, U-1578, U-1579, U-1589, U-1590, U-1596, U-1607, U-1634, U-1640, U-1646 …+13 |
 | `cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md` | E-0109, E-0139, E-0140, U-1581, U-1605, U-1630, U-1631, U-1635, U-1642, U-1652, U-1662, U-1664 …+17 |
 | `cella:docs/files/AUDIT_REPORT_R6_R7_GENERIC_DESCENT.md` | E-0106, E-0117, E-0119, U-1298, U-1301, U-1326, U-1327, U-1336, U-1340, U-1342, U-1351, U-1354 …+8 |
+| `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` | U-1817, U-1818, U-1819, U-1820, U-1821, U-1822, U-1823, U-1824, U-1825, U-1826, U-1827, U-1828 …+3 |
 | `cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | E-0105 |
 | `cella:docs/files/DEGREE_20_CROWN_CERTIFICATE_REPORT_2026-07-10.md` | E-0115 |
 | `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md` | E-0106, E-0110, E-0112 |
@@ -153,6 +154,9 @@ _Every cited artifact → the entries/items resting on it. 189/189 resolve on di
 | `cella:research/campaigns/G02_two_species_account/stage_c/battery_stage_c.py` | E-0143, E-0149 |
 | `cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md` | E-0052 |
 | `cella:research/campaigns/G12_sensor_set/stage_a/normalization_pin.py` | E-0061 |
+| `cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md` | U-1852, U-1853, U-1854, U-1855, U-1856, U-1857, U-1858, U-1859, U-1860, U-1861, U-1862, U-1863 …+6 |
+| `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md` | U-1840, U-1841, U-1842, U-1843, U-1844, U-1845, U-1846, U-1847, U-1848, U-1849, U-1850, U-1851 |
+| `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md` | U-1870, U-1871, U-1872, U-1873, U-1874, U-1875, U-1876, U-1877, U-1878, U-1879, U-1880 |
 | `cella:research/derivations/legendre_native.py` | E-0003, E-0017, E-0019 |
 | `cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt` | U-0347, U-0884, U-0916, U-0922, U-1081, U-1096, U-1105, U-1250, U-1251, U-1259, U-1449, U-1460 …+6 |
 | `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` | U-0090, U-0097, U-0147, U-0662, U-0719, U-0720, U-0721, U-0722, U-0724, U-0747, U-0752, U-0755 …+35 |

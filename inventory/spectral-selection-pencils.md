@@ -1,6 +1,6 @@
 # Inventory — Definite pencils, total reality and physical-root selection
 
-_74 consolidated items (49 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/spectral-selection-pencils.md)._
+_75 consolidated items (49 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/spectral-selection-pencils.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/spectral-selection-pencils.md)
 
@@ -751,3 +751,18 @@ All generic mass-square roots are real/nonnegative in the strict physical chambe
 Source: `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
 - *restatement*: Theorem R5(iii) — strict positivity of every u-root (U-1735, `cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md`)
 - *earlier-conjecture*: PRED-003 status strengthening (U-1689, `cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md`)
+
+
+## Named-Constructions
+
+### U-1836 · parity block decomposition of the pencil · 🔧 shelf
+Let $X_{\mathrm{all}}=\sigma_x^{\otimes k}$. It commutes with $L_0$
+and anticommutes with $Z$. In its two eigenspaces,
+\[
+L_0=\begin{pmatrix}A&0\\0&B\end{pmatrix},\qquad
+Z=\begin{pmatrix}0&C\\C^{\mathsf T}&0\end{pmatrix},
+\qquad A,B\succ0.
+\]
+Set $T=A^{-1/2}CB^{-1/2}$. — *(definitional setup, no status tag)*
+
+Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`

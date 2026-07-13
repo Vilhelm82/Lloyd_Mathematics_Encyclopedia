@@ -1,0 +1,257 @@
+{
+ "note": "adjudicate each: duplicate|supersedes-existing|superseded-by-existing|clash|distinct",
+ "candidates": [
+  {
+   "new_name": "Exact parameter relations (1.3)-(1.4)",
+   "new_kind": "proposition",
+   "new_statement": "The exact parameter relations are\n\\[\nm_++m_-=1,\n\\qquad\nm_+m_-=\\frac18,\n\\qquad\nn_++n_-=1,\n\\tag{1.3}\n\\]\n\\[\nn_\\epsilon\n=\n-\\frac{m_\\epsilon^2}{1-2m_\\epsilon}.\n\\tag{1.4}\n\\]\nIn particular,\n\\[\nn_+<0,\n\\qquad\nn_->1.\n\\]",
+   "candidates": [
+    {
+     "existing": "U-0995",
+     "existing_name": "Exact parameter relations",
+     "jaccard": 0.29,
+     "existing_source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": "exact"
+    }
+   ]
+  },
+  {
+   "new_name": "Weierstrass form of C_epsilon (2.2)",
+   "new_kind": "proposition",
+   "new_statement": "\\[\nC_\\epsilon:\n\\qquad\ny^2=u^3+a_\\epsilon u^2+bu.\n\\tag{2.2}\n\\]",
+   "candidates": [
+    {
+     "existing": "U-1283",
+     "existing_name": "Weierstrass form of C_epsilon",
+     "jaccard": 1.0,
+     "existing_source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "j-invariants and modular polynomial vanishing (2.10)",
+   "new_kind": "proposition",
+   "new_statement": "It satisfies\n\\[\nj(C_\\epsilon)=10976,\n\\qquad\nj(E_{128})=128,\n\\qquad\n\\Phi_2(128,10976)=0.\n\\tag{2.10}\n\\]",
+   "candidates": [
+    {
+     "existing": "U-1069",
+     "existing_name": "j-invariants and modular polynomial vanishing",
+     "jaccard": 0.67,
+     "existing_source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "Trace differential Theta on E_128 (3.1)",
+   "new_kind": "definition",
+   "new_statement": "On \\(E_{128}\\), define\n\\[\n\\boxed{\n\\Theta\n=\n8\\frac{X-3}{X+7}\\frac{dX}{Y}.\n}\n\\tag{3.1}\n\\]",
+   "candidates": [
+    {
+     "existing": "U-1261",
+     "existing_name": "Trace differential Theta on E_128",
+     "jaccard": 0.5,
+     "existing_source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "Rational function f_epsilon (5.7)",
+   "new_kind": "definition",
+   "new_statement": "Define the rational function\n\\[\n\\boxed{\nf_\\epsilon\n=\n\\frac{y-\\ell_\\epsilon u}\n{y+\\ell_\\epsilon u}.\n}\n\\tag{5.7}\n\\]",
+   "candidates": [
+    {
+     "existing": "U-1186",
+     "existing_name": "Rational function f_epsilon",
+     "jaccard": 0.33,
+     "existing_source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "Theorem 6.2 — Dual anti-period (6.5)-(6.7)",
+   "new_kind": "theorem",
+   "new_statement": "### Theorem 6.2 — Dual anti-period\nIn the dual channel,\n\\[\nf_-\n=\n\\frac{y+2tu}{y-2tu}.\n\\]\nThe real path crosses the simple zero corresponding to the third-kind pole. The real principal value is the endpoint difference of \\(\\log|f_-|\\):\n\\[\n\\log|1|-\\log|-1|=0.\n\\]\nHence\n\\[\n\\boxed{\n\\operatorname{CPV}\n\\le",
+   "candidates": [
+    {
+     "existing": "U-0747",
+     "existing_name": "Theorem 6.2 -- Dual anti-period",
+     "jaccard": 0.84,
+     "existing_source": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "active chart-jet carrier",
+   "new_kind": "definition",
+   "new_statement": "The group $G_{\\mathrm{act}}=S_3$ acts by re-solving the same relation in\neach output coordinate and transporting the jet by the finite inverse-function\ntheorem. The carrier is\n\\[\n\\mathcal O_r(x)=G_{\\mathrm{act}}\\cdot J_r(x).\n\\]\nRetaining coordinate values gives\n\\[\n\\mathcal O_r^+(x)\n=G_{\\mathrm{act}}",
+   "candidates": [
+    {
+     "existing": "U-1582",
+     "existing_name": "active chart-jet carrier",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "non-identification guardrail",
+   "new_kind": "proposition",
+   "new_statement": "The constructions do not provide canonical identifications\n\\[\nS_3\\not\\cong(C_2)^k,\\qquad\nX_r/S_3\\not\\cong\\operatorname{Spec}\\Q[U]/(N_k),\\qquad\n\\Sigma_r\\not\\equiv\\operatorname{Norm}.\n\\]\nLocal chart recharting and global analytic-continuation monodromy also act on\ndifferent sets.",
+   "candidates": [
+    {
+     "existing": "U-1674",
+     "existing_name": "non-identification guardrail",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "active-recharting invariant",
+   "new_kind": "definition",
+   "new_statement": "A function $\\phi:X_r\\to Y$ is an order-$r$ active-recharting invariant if\n\\[\n\\phi(\\mathcal T_\\sigma\\xi)=\\phi(\\xi)\n\\]\nfor every $\\sigma\\in S_3$ wherever both sides are defined.",
+   "candidates": [
+    {
+     "existing": "U-1584",
+     "existing_name": "active-recharting invariant",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "four-channel global simplicity",
+   "new_kind": "corollary",
+   "new_statement": "For $k=4$, if $N_i^2\\neq N_j^2$ for $i\\neq j$, then all five roots are\nsimple at every strict-chamber point. The physical root is first, and larger\n$|N_i|$ gives the later associated single-minus shadow root.",
+   "candidates": [
+    {
+     "existing": "U-1638",
+     "existing_name": "four-channel global simplicity",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "physical analytic section",
+   "new_kind": "corollary",
+   "new_statement": "The map $(M,N)\\mapsto U_{\\mathrm{phys}}(M,N)$ is real-analytic on the\nstrict chamber and is fixed by continuation around every loop contained in\nthat chamber.",
+   "candidates": [
+    {
+     "existing": "U-1686",
+     "existing_name": "physical analytic section",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "totally real arithmetic, correctly scoped",
+   "new_kind": "corollary",
+   "new_statement": "Every strict-chamber specialization has five positive real roots counted\nwith multiplicity. Any rational or algebraic chamber specialization that is\nseparately certified irreducible with Galois group $S_5$ defines a totally\nreal $S_5$ quintic field.",
+   "candidates": [
+    {
+     "existing": "U-1740",
+     "existing_name": "totally real arithmetic, correctly scoped",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "ordered horizon reconstruction",
+   "new_kind": "proposition",
+   "new_statement": "\\conditional. Under the generic descent and square-class hypotheses, signed radicals lie\nin $F(U)$, the oriented axis field is obtained by adjoining $m$, and the\nordered horizon field is generated by either normalized horizon entropy.\nThe rational entropy product reconstructs its conjugate.",
+   "candidates": [
+    {
+     "existing": "U-1682",
+     "existing_name": "ordered horizon reconstruction",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": "Conditional"
+    }
+   ]
+  },
+  {
+   "new_name": "fixed-germ parity",
+   "new_kind": "lemma",
+   "new_statement": "If a scalar invariant $R(x,y)$ is constructed naturally from a metric germ\nwhose components are even in $x$, then $R(-x,y)=R(x,y)$. Its Laurent\nexpansion contains no odd powers of $x$.",
+   "candidates": [
+    {
+     "existing": "U-1636",
+     "existing_name": "fixed-germ parity",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "asymptotic fixed face",
+   "new_kind": "corollary",
+   "new_statement": "Assume a diagonal, even, $C^2$ polyhomogeneous germ for which\n\\[\ng_{xx}=B(y)x^2+O(x^4),\\qquad\ng_{\\alpha\\alpha}=A_\\alpha(y)x^{-2}+O(1),\n\\]\nwith positive $B,A_\\alpha$ and uniform control of the stated remainders\nand transverse derivatives. Then\n\\[\nR=-\\frac{m(m+5)}{B(y)}x^{-4}+O(x^{-2}).\n\\]",
+   "candidates": [
+    {
+     "existing": "U-1587",
+     "existing_name": "asymptotic fixed face",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  },
+  {
+   "new_name": "local and global symmetry are independent",
+   "new_kind": "proposition",
+   "new_statement": "\\bridge. After lifting local chart-labelled data to every analytically continued\nsolution sheet, global monodromy acts on the sheet index while local chart\npermutation acts on the coordinate index. When analytic continuation preserves\nthe coordinate labels, the two actions commute; they are not cano",
+   "candidates": [
+    {
+     "existing": "U-1668",
+     "existing_name": "local and global symmetry are independent",
+     "jaccard": 1.0,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": "Bridge"
+    }
+   ]
+  },
+  {
+   "new_name": "intrinsic orbit-quotient-selection principle",
+   "new_kind": "conjecture",
+   "new_statement": "There is a class of systems equipped with\n(carrier, symmetry, quotient, real chamber, selected section, wall data)\nand morphisms preserving these data, such that:\n(i) the local active-recharting systems and global horizon-cover systems are\nobjects of the class;\n(ii) invariant observables factor thro",
+   "candidates": [
+    {
+     "existing": "U-1650",
+     "existing_name": "intrinsic orbit--quotient--selection principle",
+     "jaccard": 0.89,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": "conjecture"
+    }
+   ]
+  },
+  {
+   "new_name": "notation collision ledger",
+   "new_kind": "notation",
+   "new_statement": "mass square: $U=m^2$ (avoid metric-family $u$); coordinate--coordinate metric weight: $\\eta$ (avoid mass-square $u$); channel polynomial variable: $v$ (avoid mass-square $U$); gradient norm: $q=g^{\\mathsf T}g$ (avoid charge $Q$ without context); active chart group: $G_{\\mathrm{act}}=S_3$ (avoid glob",
+   "candidates": [
+    {
+     "existing": "U-1678",
+     "existing_name": "Notation collision ledger",
+     "jaccard": 0.96,
+     "existing_source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+     "existing_status": ""
+    }
+   ]
+  }
+ ]
+}

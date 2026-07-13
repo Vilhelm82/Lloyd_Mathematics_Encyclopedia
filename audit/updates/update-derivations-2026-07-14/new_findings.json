@@ -1,0 +1,2277 @@
+{
+ "units": [
+  {
+   "kind": "theorem",
+   "name": "Corrected result (0.1) — master trace/anti-translation decomposition",
+   "statement": "\\[\n\\boxed{\n\\omega_\\epsilon\n=\n\\frac12\\phi_\\epsilon^*\n\\left(\\iota_\\epsilon^{-1}\\Theta\\right)\n+\n\\frac12R_\\epsilon\\,d\\log f_\\epsilon.\n}\n\\tag{0.1}\n\\]\nThe trace term is a non-torsion third-kind period on \\(E_{128}\\). The anti-translation term is logarithmic and elementary.",
+   "tag_from_source": "corrected result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "omega_epsilon",
+    "phi_epsilon",
+    "iota_epsilon",
+    "Theta",
+    "R_epsilon",
+    "f_epsilon",
+    "E_128"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "28-40",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "Scope disclaimer on I_primary vs I_dual,CPV relation",
+   "statement": "This theorem does **not** assert a scalar algebraic relation directly between the two different path values \\(I_{\\rm primary}\\) and \\(I_{\\rm dual,CPV}\\). Such a relation would additionally require a theorem comparing the two relative trace paths \\(\\Gamma_+\\) and \\(\\Gamma_-\\).",
+   "tag_from_source": "does not assert",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "I_primary",
+    "I_dual,CPV",
+    "Gamma_+",
+    "Gamma_-"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "42",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Parameters t, s, epsilon",
+   "statement": "\\[\nt=2^{1/4}>0,\n\\qquad\ns=t^2=\\sqrt2,\n\\qquad\n\\epsilon\\in\\{+1,-1\\}.\n\\]\nThe primary channel is \\(\\epsilon=+1\\); the dual channel is \\(\\epsilon=-1\\).",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "t",
+    "s",
+    "epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "48-58",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "DBP moduli m_epsilon, n_epsilon (1.1)",
+   "statement": "\\[\nm_\\epsilon=\\frac{2-\\epsilon s}{4},\n\\qquad\nn_\\epsilon=\\frac{4-3\\epsilon s}{8},\n\\tag{1.1}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "m_epsilon",
+    "n_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "60-65",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Coefficients A_epsilon, B_epsilon (1.2)",
+   "statement": "\\[\nA_\\epsilon=3+2\\epsilon s,\n\\qquad\nB_\\epsilon=2+2\\epsilon s.\n\\tag{1.2}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "A_epsilon",
+    "B_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "67-72",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Exact parameter relations (1.3)-(1.4)",
+   "statement": "The exact parameter relations are\n\\[\nm_++m_-=1,\n\\qquad\nm_+m_-=\\frac18,\n\\qquad\nn_++n_-=1,\n\\tag{1.3}\n\\]\n\\[\nn_\\epsilon\n=\n-\\frac{m_\\epsilon^2}{1-2m_\\epsilon}.\n\\tag{1.4}\n\\]\nIn particular,\n\\[\nn_+<0,\n\\qquad\nn_->1.\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "m_epsilon",
+    "n_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "74-98",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "notation",
+   "name": "Complete elliptic integrals K(m), Pi(n;m) (1.5)",
+   "statement": "\\[\nK(m)=\n\\int_0^1\n\\frac{dr}{\\sqrt{(1-r^2)(1-mr^2)}},\n\\]\n\\[\n\\Pi(n;m)=\n\\int_0^1\n\\frac{dr}\n{(1-nr^2)\\sqrt{(1-r^2)(1-mr^2)}}.\n\\tag{1.5}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "K(m)",
+    "Pi(n;m)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "100-114",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "DBP values I_epsilon (1.6)",
+   "statement": "\\[\nI_\\epsilon\n=\n-t^7\n\\left[\nA_\\epsilon\\Pi(n_\\epsilon;m_\\epsilon)\n-B_\\epsilon K(m_\\epsilon)\n\\right],\n\\tag{1.6}\n\\]\nwith \\(I_-\\) interpreted as a Cauchy principal value on the real path.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_epsilon",
+    "t",
+    "A_epsilon",
+    "B_epsilon",
+    "Pi",
+    "K"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "116-129",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "DBP elliptic curve family C_epsilon (1.7)",
+   "statement": "\\[\nC_\\epsilon:\n\\qquad\ny^2=x(x-1)(x-m_\\epsilon).\n\\tag{1.7}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "C_epsilon",
+    "m_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "131-138",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Parametrization x,y and F_epsilon(x) (1.8)-(1.9)",
+   "statement": "Under\n\\[\nx=m_\\epsilon r^2,\n\\qquad\ny=m_\\epsilon r\n\\sqrt{(1-r^2)(1-m_\\epsilon r^2)},\n\\tag{1.8}\n\\]\ndefine\n\\[\nF_\\epsilon(x)\n=\nA_\\epsilon\n\\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon x}\n-B_\\epsilon,\n\\tag{1.9}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "F_epsilon",
+    "x",
+    "y",
+    "r"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "140-159",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Differential omega_epsilon (1.10)",
+   "statement": "\\[\n\\boxed{\n\\omega_\\epsilon\n=\n-\\frac{t^7}{2}\nF_\\epsilon(x)\\frac{dx}{y}.\n}\n\\tag{1.10}\n\\]\nIf \\(\\gamma_\\epsilon\\) is the upper real path \\(x:0\\to m_\\epsilon\\), then\n\\[\n\\int_{\\gamma_\\epsilon}\\omega_\\epsilon=I_\\epsilon.\n\\tag{1.11}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "omega_epsilon",
+    "F_epsilon",
+    "gamma_epsilon",
+    "I_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "161-176",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Weierstrass shift u, a_epsilon, b (2.1)",
+   "statement": "\\[\nu=x-m_\\epsilon,\n\\qquad\na_\\epsilon=2m_\\epsilon-1=-\\frac{\\epsilon s}{2},\n\\qquad\nb=m_\\epsilon(m_\\epsilon-1)=-\\frac18.\n\\tag{2.1}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "u",
+    "a_epsilon",
+    "b"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "184-191",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Weierstrass form of C_epsilon (2.2)",
+   "statement": "\\[\nC_\\epsilon:\n\\qquad\ny^2=u^3+a_\\epsilon u^2+bu.\n\\tag{2.2}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "C_epsilon",
+    "u"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "193-200",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Order-two point T_epsilon and translation law (2.3)",
+   "statement": "The point\n\\[\nT_\\epsilon=(0,0)\n\\]\nhas order two, and translation by it is\n\\[\nT_\\epsilon(u,y)\n=\n\\left(\n\\frac bu,\n-\\frac{b}{u^2}y\n\\right).\n\\tag{2.3}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "T_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "202-218",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Quotient coordinates z, v (2.4)",
+   "statement": "\\[\nz=u+a_\\epsilon+\\frac bu,\n\\qquad\nv=y\\left(1-\\frac b{u^2}\\right).\n\\tag{2.4}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "z",
+    "v"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "220-227",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Quotient curve equation (2.5)",
+   "statement": "Direct expansion gives\n\\[\nv^2=z^3+\\epsilon s z^2+z.\n\\tag{2.5}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "z",
+    "v",
+    "epsilon",
+    "s"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "229-234",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "notation",
+   "name": "Choice of iota_epsilon (2.6)",
+   "statement": "\\[\n\\iota_\\epsilon^2=\\epsilon,\n\\qquad\n\\iota_+=1,\n\\qquad\n\\iota_-=i.\n\\tag{2.6}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "iota_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "236-245",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Map to (X,Y) coordinates (2.7)-(2.8)",
+   "statement": "\\[\nX=1+\\epsilon sz,\n\\qquad\nY=\\iota_\\epsilon t^3v\n\\tag{2.7}\n\\]\nmaps the quotient to\n\\[\nE_{128}:\n\\qquad\nY^2=X^3-X^2+X-1.\n\\tag{2.8}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "X",
+    "Y",
+    "E_128"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "247-263",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Composite degree-two isogeny phi_epsilon (2.9)",
+   "statement": "The composite degree-two isogeny is\n\\[\n\\boxed{\n\\phi_\\epsilon(u,y)\n=\n\\left(\n1+\\epsilon s\n\\left(u+a_\\epsilon+\\frac bu\\right),\n\\\n\\iota_\\epsilon t^3y\n\\left(1-\\frac b{u^2}\\right)\n\\right).\n}\n\\tag{2.9}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "phi_epsilon",
+    "C_epsilon",
+    "E_128"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "265-280",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "j-invariants and modular polynomial vanishing (2.10)",
+   "statement": "It satisfies\n\\[\nj(C_\\epsilon)=10976,\n\\qquad\nj(E_{128})=128,\n\\qquad\n\\Phi_2(128,10976)=0.\n\\tag{2.10}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "j(C_epsilon)",
+    "j(E_128)",
+    "Phi_2"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "282-291",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Trace differential Theta on E_128 (3.1)",
+   "statement": "On \\(E_{128}\\), define\n\\[\n\\boxed{\n\\Theta\n=\n8\\frac{X-3}{X+7}\\frac{dX}{Y}.\n}\n\\tag{3.1}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Theta",
+    "E_128",
+    "X",
+    "Y"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "297-306",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 3.1 — Common trace differential (3.2)-(3.4)",
+   "statement": "### Theorem 3.1 — Common trace differential\n\\[\n\\boxed{\n\\omega_\\epsilon+T_\\epsilon^*\\omega_\\epsilon\n=\n\\phi_\\epsilon^*\n\\left(\\iota_\\epsilon^{-1}\\Theta\\right).\n}\n\\tag{3.2}\n\\]\nEquivalently,\n\\[\n(\\phi_\\epsilon)_*\\omega_\\epsilon\n=\n\\iota_\\epsilon^{-1}\\Theta.\n\\tag{3.3}\n\\]\nThus\n\\[\n(\\phi_+)_*\\omega_+=\\Theta,\n\\qquad\n(\\phi_-)_*\\omega_-=-i\\Theta.\n\\tag{3.4}\n\\]",
+   "tag_from_source": "Theorem 3.1",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "omega_epsilon",
+    "T_epsilon",
+    "phi_epsilon",
+    "Theta",
+    "iota_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "308-336",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "lemma",
+   "name": "Exact rational trace identity (3.7), used in proof of Theorem 3.1",
+   "statement": "From (2.4),\n\\[\n\\frac{dz}{v}=\\frac{du}{y}.\n\\]\nFrom (2.7),\n\\[\n\\frac{dX}{Y}\n=\n\\frac{\\iota_\\epsilon}{t}\\frac{du}{y}.\n\\tag{3.5}\n\\]\nPut\n\\[\nd_\\epsilon=m_\\epsilon(1-n_\\epsilon)\n=\n\\frac{1+\\epsilon s}{16}.\n\\]\nIn the \\(u\\)-coordinate,\n\\[\nF_\\epsilon(u)\n=\nA_\\epsilon\n\\frac{m_\\epsilon}{d_\\epsilon-n_\\epsilon u}\n-B_\\epsilon.\n\\tag{3.6}\n\\]\nThe exact rational trace identity is\n\\[\n\\boxed{\nF_\\epsilon(u)+F_\\epsilon(b/u)\n=\n-4+\\frac{40}{X+7}\n=\n-4\\frac{X-3}{X+7}.\n}\n\\tag{3.7}\n\\]\nTranslation preserves \\(du/y\\). Substitution of (3.7) into (1.10), followed by (3.5) and \\(t^8=4\\), yields (3.2). \\(\\square\\)",
+   "tag_from_source": "proof of Theorem 3.1",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "F_epsilon",
+    "d_epsilon",
+    "X"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "338-387",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Anti-translation differential alpha_epsilon (4.1)",
+   "statement": "\\[\n\\boxed{\n\\alpha_\\epsilon\n=\n\\omega_\\epsilon-T_\\epsilon^*\\omega_\\epsilon.\n}\n\\tag{4.1}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "alpha_epsilon",
+    "omega_epsilon",
+    "T_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "396-402",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Exact anti-invariant coefficient (4.2)",
+   "statement": "The exact coefficient is\n\\[\n\\boxed{\nF_\\epsilon(u)-F_\\epsilon(b/u)\n=\nA_\\epsilon m_\\epsilon n_\\epsilon\n\\frac{u-b/u}\n{(d_\\epsilon-n_\\epsilon u)\n(d_\\epsilon-n_\\epsilon b/u)}.\n}\n\\tag{4.2}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "F_epsilon",
+    "A_epsilon",
+    "m_epsilon",
+    "n_epsilon",
+    "d_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "404-416",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Anti-invariance and vanishing pushforward (4.3)-(4.4)",
+   "statement": "Consequently,\n\\[\nT_\\epsilon^*\\alpha_\\epsilon=-\\alpha_\\epsilon\n\\tag{4.3}\n\\]\nand\n\\[\n(\\phi_\\epsilon)_*\\alpha_\\epsilon=0.\n\\tag{4.4}\n\\]\nThus \\(\\alpha_\\epsilon\\) does not descend as an ordinary meromorphic differential on the quotient.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "alpha_epsilon",
+    "T_epsilon",
+    "phi_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "418-432",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Complete-interval reduction quantities (4.5)-(4.7)",
+   "statement": "### 4.1 Complete-interval reduction\nLet\n\\[\n\\bar m_\\epsilon=1-m_\\epsilon,\n\\qquad\nc_\\epsilon=\\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon}.\n\\tag{4.5}\n\\]\nFor the DBP parameters,\n\\[\n\\frac{d_\\epsilon}{m_\\epsilon-n_\\epsilon}\n=\n\\bar m_\\epsilon.\n\\tag{4.6}\n\\]\nUnder \\(u=m_\\epsilon(r^2-1)\\),\n\\[\nF_\\epsilon(b/u)\n=\nA_\\epsilon c_\\epsilon\n\\frac{1-r^2}{1-\\bar m_\\epsilon r^2}\n-B_\\epsilon.\n\\tag{4.7}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "barm_epsilon",
+    "c_epsilon",
+    "d_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "434-463",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Complete-period reduction of the anti-period (4.8)",
+   "statement": "Therefore the anti-period remains on the complete interval \\(r\\in[0,1]\\):\n\\[\n\\boxed{\n\\begin{aligned}\nI_\\epsilon-I_\\epsilon^T\n=\n-t^7A_\\epsilon\n\\Bigg[\n&\\Pi(n_\\epsilon;m_\\epsilon)\n-\\frac{c_\\epsilon}{\\bar m_\\epsilon}K(m_\\epsilon)\\\\\n&+\n\\frac{c_\\epsilon m_\\epsilon}{\\bar m_\\epsilon}\n\\Pi(\\bar m_\\epsilon;m_\\epsilon)\n\\Bigg].\n\\end{aligned}\n}\n\\tag{4.8}\n\\]\nThere is no incomplete amplitude. Equation (4.8) is already a complete-period reduction.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_epsilon",
+    "I_epsilon^T",
+    "Pi",
+    "K",
+    "c_epsilon",
+    "barm_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "465-485",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Roots u0, u1 and z0 (5.1)-(5.2)",
+   "statement": "Put\n\\[\nu_{0,\\epsilon}=\\frac{d_\\epsilon}{n_\\epsilon},\n\\qquad\nu_{1,\\epsilon}=\\frac b{u_{0,\\epsilon}}.\n\\tag{5.1}\n\\]\nThen\n\\[\nz_{0,\\epsilon}\n=\nu_{0,\\epsilon}+a_\\epsilon+\\frac b{u_{0,\\epsilon}}\n=\n-4\\epsilon s.\n\\tag{5.2}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "u_0,epsilon",
+    "u_1,epsilon",
+    "z_0,epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "493-509",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Logarithmic-closure constants ell_epsilon, R_epsilon (5.3)-(5.5)",
+   "statement": "Define\n\\[\n\\ell_\\epsilon\n=\n-\\frac{2it}{\\iota_\\epsilon},\n\\qquad\nR_\\epsilon\n=\n\\frac{4i}{\\iota_\\epsilon}.\n\\tag{5.3}\n\\]\nThus\n\\[\n\\ell_+=-2it,\n\\qquad\nR_+=4i,\n\\tag{5.4}\n\\]\n\\[\n\\ell_-=-2t,\n\\qquad\nR_-=4.\n\\tag{5.5}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "ell_epsilon",
+    "R_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "511-538",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Exact normalization identities (5.6)",
+   "statement": "The identities\n\\[\n\\ell_\\epsilon^2=z_{0,\\epsilon},\n\\qquad\nR_\\epsilon\\ell_\\epsilon\n=\n\\frac{t^7A_\\epsilon m_\\epsilon}{2d_\\epsilon}\n\\tag{5.6}\n\\]\nare exact.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "ell_epsilon",
+    "z_0,epsilon",
+    "R_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "540-551",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Rational function f_epsilon (5.7)",
+   "statement": "Define the rational function\n\\[\n\\boxed{\nf_\\epsilon\n=\n\\frac{y-\\ell_\\epsilon u}\n{y+\\ell_\\epsilon u}.\n}\n\\tag{5.7}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "f_epsilon",
+    "ell_epsilon",
+    "u",
+    "y"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "553-563",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 5.1 — Exact logarithmic anti differential (5.8)",
+   "statement": "### Theorem 5.1 — Exact logarithmic anti differential\n\\[\n\\boxed{\n\\alpha_\\epsilon\n=\nR_\\epsilon\\,d\\log f_\\epsilon.\n}\n\\tag{5.8}\n\\]",
+   "tag_from_source": "Theorem 5.1",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "alpha_epsilon",
+    "R_epsilon",
+    "f_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "565-574",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "lemma",
+   "name": "Proof identities for Theorem 5.1 (5.9)-(5.12)",
+   "statement": "#### Proof\nLet\n\\[\nG_\\epsilon(u)\n=\nu^3+a_\\epsilon u^2+bu\n=\ny^2.\n\\]\nFrom (4.2),\n\\[\nF_\\epsilon(u)-F_\\epsilon(b/u)\n=\n-\\frac{A_\\epsilon m_\\epsilon}{d_\\epsilon}\n\\frac{u^2-b}\n{(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})}.\n\\tag{5.9}\n\\]\nThe curve equation gives\n\\[\nuG_\\epsilon'(u)-2G_\\epsilon(u)\n=\nu(u^2-b).\n\\tag{5.10}\n\\]\nBecause \\(\\ell_\\epsilon^2=z_{0,\\epsilon}\\),\n\\[\nG_\\epsilon(u)-\\ell_\\epsilon^2u^2\n=\nu(u-u_{0,\\epsilon})(u-u_{1,\\epsilon}).\n\\tag{5.11}\n\\]\nDifferentiating (5.7), then using (5.10) and (5.11), gives\n\\[\nd\\log f_\\epsilon\n=\n\\ell_\\epsilon\n\\frac{u^2-b}\n{y(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})}\n\\,du.\n\\tag{5.12}\n\\]\nEquations (1.10), (5.9), (5.12), and the normalization in (5.6) prove (5.8). \\(\\square\\)",
+   "tag_from_source": "proof of Theorem 5.1",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "G_epsilon",
+    "F_epsilon",
+    "ell_epsilon",
+    "f_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "576-629",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Corollary 5.2 — Principal anti pole divisor",
+   "statement": "### Corollary 5.2 — Principal anti pole divisor\nThe pole-residue divisor of \\(\\alpha_\\epsilon\\) is the divisor of \\(f_\\epsilon\\). Hence it is principal.\nThis is why non-torsion of the descended pole \\(P=(-7,20i)\\) does not obstruct reduction of the anti differential: the trace and anti sectors are different. Indeed, the trace of \\(\\alpha_\\epsilon\\) is zero.",
+   "tag_from_source": "Corollary 5.2",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "alpha_epsilon",
+    "f_epsilon",
+    "P"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "631-635",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Endpoint values of f_epsilon (6.1)",
+   "statement": "Along the upper complete-integral path,\n\\[\nf_\\epsilon(-m_\\epsilon,0)=-1,\n\\qquad\n\\lim_{u\\to0^-}f_\\epsilon(u,y)=1.\n\\tag{6.1}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "f_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "641-648",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 6.1 — Primary anti-period (6.2)-(6.4)",
+   "statement": "### Theorem 6.1 — Primary anti-period\nIn the primary channel,\n\\[\nf_+\n=\n\\frac{y+2itu}{y-2itu}.\n\\]\nFor \\(-m_+<u<0\\) on the upper oval, \\(f_+\\) lies on the unit circle and its continuous argument increases from \\(-\\pi\\) to \\(0\\). Therefore\n\\[\n\\Delta_{\\gamma_+}\\log f_+=i\\pi.\n\\]\nUsing \\(R_+=4i\\),\n\\[\n\\boxed{\nI_{\\rm primary}-I_{\\rm primary}^T\n=\n-4\\pi.\n}\n\\tag{6.2}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm primary}^T\n=\nI_{\\rm primary}+4\\pi.\n}\n\\tag{6.3}\n\\]\nWith the standing numerical pin,\n\\[\nI_{\\rm primary}^T\n\\approx\n7.55587991169875418480055237259123388873168274077882.\n\\tag{6.4}\n\\]",
+   "tag_from_source": "Theorem 6.1",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_primary",
+    "I_primary^T",
+    "f_+",
+    "gamma_+"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "650-695",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem 6.2 — Dual anti-period (6.5)-(6.7)",
+   "statement": "### Theorem 6.2 — Dual anti-period\nIn the dual channel,\n\\[\nf_-\n=\n\\frac{y+2tu}{y-2tu}.\n\\]\nThe real path crosses the simple zero corresponding to the third-kind pole. The real principal value is the endpoint difference of \\(\\log|f_-|\\):\n\\[\n\\log|1|-\\log|-1|=0.\n\\]\nHence\n\\[\n\\boxed{\n\\operatorname{CPV}\n\\left(\nI_{\\rm dual}-I_{\\rm dual}^T\n\\right)\n=\n0.\n}\n\\tag{6.5}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm dual}^{T,\\rm CPV}\n=\nI_{\\rm dual,CPV}.\n}\n\\tag{6.6}\n\\]\nThe two one-sided logarithmic continuations have\n\\[\n\\boxed{\nI_{\\rm dual}-I_{\\rm dual}^T\n\\in\n\\{-4\\pi i,+4\\pi i\\}.\n}\n\\tag{6.7}\n\\]\nTheir difference has magnitude \\(8\\pi i\\).",
+   "tag_from_source": "Theorem 6.2",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_dual",
+    "I_dual^T",
+    "I_dual,CPV",
+    "f_-"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "697-749",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Pushforward paths Gamma_epsilon and their endpoints (7.1)-(7.2)",
+   "statement": "Let\n\\[\n\\Gamma_\\epsilon=\\phi_\\epsilon(\\gamma_\\epsilon).\n\\]\nThen\n\\[\n\\Gamma_+:\n\\quad\nX=1\\longrightarrow+\\infty,\n\\]\n\\[\n\\Gamma_-:\n\\quad\nX=1\\longrightarrow-\\infty.\n\\tag{7.1}\n\\]\nThe trace theorem gives\n\\[\nI_\\epsilon+I_\\epsilon^T\n=\n\\iota_\\epsilon^{-1}\n\\int_{\\Gamma_\\epsilon}\\Theta,\n\\tag{7.2}\n\\]\nwith CPV in the dual channel. Combining (7.2) with the exact anti-periods yields the final channel formulas.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Gamma_epsilon",
+    "phi_epsilon",
+    "gamma_epsilon",
+    "Theta"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "755-786",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Primary completed period formula (7.3)-(7.4)",
+   "statement": "### Primary\n\\[\n\\boxed{\n\\int_{\\Gamma_+}\\Theta\n=\n2I_{\\rm primary}+4\\pi.\n}\n\\tag{7.3}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm primary}\n=\n\\frac12\\int_{\\Gamma_+}\\Theta-2\\pi.\n}\n\\tag{7.4}\n\\]",
+   "tag_from_source": "Primary",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_primary",
+    "Theta",
+    "Gamma_+"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "788-808",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Dual CPV completed period formula (7.5)-(7.6)",
+   "statement": "### Dual CPV\n\\[\n\\boxed{\n-i\\,\n\\operatorname{CPV}\n\\int_{\\Gamma_-}\\Theta\n=\n2I_{\\rm dual,CPV}.\n}\n\\tag{7.5}\n\\]\nEquivalently,\n\\[\n\\boxed{\nI_{\\rm dual,CPV}\n=\n-\\frac i2\n\\operatorname{CPV}\n\\int_{\\Gamma_-}\\Theta.\n}\n\\tag{7.6}\n\\]\nEquations (7.4) and (7.6) are the completed DBP Landen–Trace reductions.",
+   "tag_from_source": "Dual CPV",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_dual,CPV",
+    "Theta",
+    "Gamma_-"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "810-836",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Surface family S_s and asymptotic-cone link Gamma_s^+",
+   "statement": "Let\n\\[\nS_s=\\{D^2+sDS+P^2=3\\},\\qquad s\\ne0,\n\\]\nand let \\(\\Gamma_s^+\\) be one component of the spherical link of the\nasymptotic cone \\(D^2+sDS+P^2=0\\).",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "S_s",
+    "Gamma_s^+"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "842-849",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Surface-to-link close-off (7A.1)",
+   "statement": "The surface-to-link close-off proves\n\\[\n\\boxed{\n\\int_{S_s}K_G\\,dA=-2L(\\Gamma_s^+).\n}\n\\tag{7A.1}\n\\]\nThe proof is algebraic and family-wide.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "S_s",
+    "K_G",
+    "Gamma_s^+",
+    "L"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "849-858",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "construction",
+   "name": "Global primitive eta (7A.2)",
+   "statement": "After orthogonal diagonalization to\n\\(ax^2-by^2+z^2=3\\), it exhibits the global primitive\n\\[\n\\eta=-\\frac{2ab\\,y}{\\sqrt q\\,(a^2x^2+z^2)}(x\\,dz-z\\,dx),\n\\qquad d\\eta=K_G\\,dA,\n\\tag{7A.2}\n\\]\nand evaluates its two oriented end limits exactly. An explicit reciprocal\ntangent substitution identifies each end integral with the length of one\nspherical-link component.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "eta",
+    "K_G"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "858-869",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Keystone s=1 exact evaluation to I_primary (7A.3)",
+   "statement": "Combining (7A.1) with the exact Legendre reduction of that link gives, at the\nkeystone \\(s=1\\),\n\\[\n\\boxed{\n\\int_{S_1}K_G\\,dA\n=-2^{7/4}\\left[(3+2\\sqrt2)\\Pi(n_+;m_+)\n-(2+2\\sqrt2)K(m_+)\\right]\n=I_{\\rm primary}.\n}\n\\tag{7A.3}\n\\]\nThus the primary scalar curvature constant is now an input proved from the\noriginal surface, rather than a numerically retrodicted period value. This\ndoes not identify \\(I_{\\rm dual,CPV}\\) with a real region or cycle of the DBP\nsurface.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "S_1",
+    "K_G",
+    "I_primary",
+    "Pi",
+    "K"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "871-887",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Common pole image X=-7 and points P, -P (8.1)-(8.2)",
+   "statement": "Both complementary pole pairs map to\n\\[\nX=-7.\n\\tag{8.1}\n\\]\nOn \\(E_{128}\\),\n\\[\nP=(-7,20i),\n\\qquad\n-P=(-7,-20i).\n\\tag{8.2}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "X",
+    "P",
+    "E_128"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "893-906",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Residues of Theta and -i Theta at P (8.3)",
+   "statement": "The residues are\n\\[\n\\operatorname{Res}_{P}(\\Theta)=4i,\n\\qquad\n\\operatorname{Res}_{P}(-i\\Theta)=4.\n\\tag{8.3}\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Theta",
+    "P"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "909-916",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "example",
+   "name": "Reduction orders of P mod 13 and mod 29",
+   "statement": "The point \\(P\\) is non-torsion. Exact good reductions give:\n\\[\n\\operatorname{ord}_{\\mathbb F_{13}}(\\bar P)=4,\n\\qquad\n\\operatorname{ord}_{\\mathbb F_{29}}(\\bar P)=6.\n\\]",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "internal_terms": [
+    "P",
+    "F_13",
+    "F_29"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "918-924",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Non-torsion of P via incompatible order constraints",
+   "statement": "If \\(P\\) had finite order \\(N\\), good reduction would force both\n\\[\nN=4\\cdot13^a\n\\qquad\\text{and}\\qquad\nN=6\\cdot29^b,\n\\]\nwhich is impossible. Therefore the pole divisor of \\(\\Theta\\) is non-torsion.\nThis non-torsion statement belongs to the **trace sector**. It does not imply non-reducibility of \\(\\alpha_\\epsilon\\), because\n\\[\n(\\phi_\\epsilon)_*\\alpha_\\epsilon=0\n\\]\nand \\(\\alpha_\\epsilon=R_\\epsilon d\\log f_\\epsilon\\).",
+   "tag_from_source": "trace sector",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "P",
+    "Theta",
+    "alpha_epsilon",
+    "phi_epsilon"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "926-942",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "Exact completion boundary — Closed list (Section 9)",
+   "statement": "### Closed\n1. Complementary DBP parameters and coefficient involution.\n2. Explicit degree-two isogenies \\(C_\\epsilon\\to E_{128}\\).\n3. Common trace differential \\(\\Theta\\).\n4. Exact trace identity.\n5. Explicit anti-invariant rational coefficient.\n6. Complete-interval \\(K/\\Pi\\) reduction of the anti-period.\n7. Exact logarithmic form of the anti differential.\n8. Primary anti-period \\(-4\\pi\\).\n9. Dual CPV anti-period \\(0\\), with one-sided values \\(\\pm4\\pi i\\).\n10. Exact primary and dual trace-path formulas.\n11. Pole transport to \\(X=-7\\), residue \\(4\\), and non-torsion of the trace pole.\n12. Primary scalar surface-to-link-to-period interface, including an explicit\n    global primitive and exact evaluation of both cone ends.",
+   "tag_from_source": "Closed",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "C_epsilon",
+    "E_128",
+    "Theta",
+    "alpha_epsilon",
+    "I_primary",
+    "I_dual,CPV",
+    "X",
+    "P"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "946-963",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "Not claimed — scope exclusion on I_primary vs I_dual,CPV algebraic relation",
+   "statement": "### Not claimed\nThe theorem does not claim\n\\[\nI_{\\rm primary}\n=\n\\alpha(\\sqrt2)I_{\\rm dual,CPV}\n+\\text{elementary correction}.\n\\]\nEquations (7.4) and (7.6) involve different relative paths of the non-torsion differential \\(\\Theta\\). Comparing those paths is a separate relative-homology problem. Non-torsion alone neither proves nor disproves every possible scalar relation between their special values.\nThe primary scalar identity\n\\(\\int_{S_1}K_GdA=I_{\\rm primary}\\) is now proved by the surface-to-link\nclose-off and the exact link-to-Legendre reduction. What remains separate is a\nchain-level pushforward of the original curvature two-form to\n\\(\\omega_+\\), the interface with the local curvature valuation calculus, and\nany surface-cycle interpretation of \\(I_{\\rm dual,CPV}\\).",
+   "tag_from_source": "Not claimed",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "I_primary",
+    "I_dual,CPV",
+    "Theta",
+    "S_1",
+    "omega_+"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "964-982",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "Verification checklist (Section 10)",
+   "statement": "Run:\n    python3 verify_dbp_landen_trace_theorem_v1_1.py\nThe verifier first executes every v1.0 isogeny, trace, residue, modular-polynomial, and non-torsion gate. It then checks:\n- \\(n_\\epsilon=-m_\\epsilon^2/(1-2m_\\epsilon)\\);\n- \\(A_\\epsilon m_\\epsilon=1-m_\\epsilon\\);\n- \\(d_\\epsilon/(m_\\epsilon-n_\\epsilon)=1-m_\\epsilon\\);\n- the explicit anti-invariant rational coefficient;\n- its complete-interval pullback;\n- the complete \\(K/\\Pi\\) partial fraction;\n- the logarithmic numerator identity;\n- the logarithmic denominator factorization;\n- the \\(d\\log\\) kernel;\n- \\(\\ell_\\epsilon^2=z_{0,\\epsilon}\\);\n- the exact residue normalization;\n- the two endpoint values.\nAll 75 exact gates pass. No special-function package, floating-point comparison, imported Landen formula, or transcendence assumption is used.",
+   "tag_from_source": "All 75 exact gates pass",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "verify_dbp_landen_trace_theorem_v1_1.py"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "986-1007",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "Document header/status metadata",
+   "statement": "**Date:** 2026-07-12\n**Supersedes mathematically:** v1.0 wherever v1.0 described the anti-translation period as an unresolved analytic component\n**Preservation policy:** v1.0 and every supplied source remain unchanged\n**Primary surface interface:** \\`DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md\\`\n**Verification:** verify_dbp_landen_trace_theorem_v1_1.py; 75 exact gates, no floating-point arithmetic",
+   "tag_from_source": "Supersedes mathematically",
+   "reuse_shelf": false,
+   "internal_terms": [],
+   "subject": "periods-elliptic",
+   "loc": "5-9",
+   "source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  },
+  {
+   "kind": "named-construction",
+   "name": "the spine (local-to-global logical order)",
+   "statement": "\\boxed{\\begin{gathered}\n\\text{carrier}\\longrightarrow\\text{orbit quotient}\n\\longrightarrow\\text{account fibre}\\\\\n\\longrightarrow\\text{admissible selection}\n\\longrightarrow\\text{typed strata}\n\\longrightarrow\\text{local normal form}\n\\end{gathered}}\n[with parallel columns] \\textbf{framed constraint geometry} vs \\textbf{global cover geometry}:\nactive output-chart atlas / signed radical carrier -> chart-orbit quotient / norm eliminant and $U=m^2$ -> curvature-channel account / physical-shadow root fibre -> admissible metric / first definite-pencil exit -> chart/isotropy strata / collision/wall strata.",
+   "tag_from_source": "none (unlabelled boxed diagram)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "carrier",
+    "orbit quotient",
+    "account fibre",
+    "admissible selection",
+    "typed strata",
+    "local normal form"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "sec.1.2 (lines 87-111)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "notation",
+   "name": "status discipline vocabulary (Established/Realization/Bridge/Conditional)",
+   "statement": "Established & A self-contained proof is included or reduces to a precise\nclassical theorem whose hypotheses are checked.\\\\\nRealization & Proved for a named family, not promoted to a universal statement\nfor framed constraint hypersurfaces.\\\\\nBridge & An exact comparison or common architecture; no equivalence is\nasserted.\\\\\nConditional & Depends on a banked computation, certificate, or companion\nproof that must be re-verified before publication.",
+   "tag_from_source": "none (defines the paper's own status tags)",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "Established",
+    "Realization",
+    "Bridge",
+    "Conditional"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "sec.1.3 (lines 117-130)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "definition",
+   "name": "active chart-jet carrier",
+   "statement": "The group $G_{\\mathrm{act}}=S_3$ acts by re-solving the same relation in\neach output coordinate and transporting the jet by the finite inverse-function\ntheorem. The carrier is\n\\[\n\\mathcal O_r(x)=G_{\\mathrm{act}}\\cdot J_r(x).\n\\]\nRetaining coordinate values gives\n\\[\n\\mathcal O_r^+(x)\n=G_{\\mathrm{act}}\\cdot(x_1,x_2,x_3,J_r(x)).\n\\]",
+   "tag_from_source": "(definition, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "active chart-jet carrier",
+    "G_act=S_3",
+    "O_r(x)",
+    "O_r^+(x)"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "sec.2.1 (lines 147-159)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "global cover data (signed norm, axial lift, sign/deck groups)",
+   "statement": "$w_i(U)=\\sqrt{U+N_i^2}$, $s_\\varepsilon(U)=\\sum_i\\varepsilon_iw_i(U)$, $\\varepsilon\\in\\{\\pm1\\}^k$.\nThe signed norm is the polynomial\n\\[\nN_k(U)=\\prod_{\\varepsilon\\in\\{\\pm1\\}^k}\n\\left(4M-s_\\varepsilon(U)\\right),\n\\]\nand its oriented axial lift is $q_k(m)=N_k(m^2)$. We distinguish\n$H_{\\mathrm{sign}}=(C_2)^k$, $G_{\\mathrm{deck}}=\\langle\\tau\\rangle$, $\\tau(m)=-m$,\nfrom $G_{\\mathrm{act}}$ and any global monodromy group.",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "w_i(U)",
+    "s_eps(U)",
+    "N_k(U)",
+    "q_k(m)",
+    "H_sign",
+    "G_deck"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "sec.2.2 (lines 163-180)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "proposition",
+   "name": "non-identification guardrail",
+   "statement": "The constructions do not provide canonical identifications\n\\[\nS_3\\not\\cong(C_2)^k,\\qquad\nX_r/S_3\\not\\cong\\operatorname{Spec}\\Q[U]/(N_k),\\qquad\n\\Sigma_r\\not\\equiv\\operatorname{Norm}.\n\\]\nLocal chart recharting and global analytic-continuation monodromy also act on\ndifferent sets.",
+   "tag_from_source": "(no status tag; proved directly)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "S_3",
+    "(C_2)^k",
+    "X_r/S_3",
+    "Spec Q[U]/(N_k)",
+    "Sigma_r",
+    "Norm"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "sec.2.2 (lines 182-197)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "definition",
+   "name": "active-recharting invariant",
+   "statement": "A function $\\phi:X_r\\to Y$ is an order-$r$ active-recharting invariant if\n\\[\n\\phi(\\mathcal T_\\sigma\\xi)=\\phi(\\xi)\n\\]\nfor every $\\sigma\\in S_3$ wherever both sides are defined.",
+   "tag_from_source": "(definition, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "active-recharting invariant",
+    "T_sigma"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "sec.3 (lines 205-211)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "Active Recharting Orbit Theorem",
+   "statement": "Let $\\pi_r:X_r\\to X_r/S_3$ be the set-orbit map. Then\n$\\phi:X_r\\to Y$ is an order-$r$ active-recharting invariant if and only if\nthere is a unique $\\bar\\phi:X_r/S_3\\to Y$ satisfying\n\\[\n\\phi=\\bar\\phi\\circ\\pi_r.\n\\]\nThe same holds for the value-plus-jet carrier $X_r^+$.",
+   "tag_from_source": "(no status tag; proof included)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "orbit map pi_r",
+    "X_r/S_3",
+    "X_r^+"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "thm:orbit, sec.3 (lines 213-227)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "proposition",
+   "name": "rational finite-jet action",
+   "statement": "At orders one and two, active output-chart recharting is a rational $S_3$\naction whose denominators are powers of the relevant first derivatives. At each fixed\nfinite order the same conclusion follows recursively from the finite\ninverse-function theorem.",
+   "tag_from_source": "(no status tag; flagged by following STOP-PROOF for all-$r$ generalization)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "rational S_3 action",
+    "finite inverse-function theorem"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "prop:rationalaction, sec.3 (lines 229-235)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "curvature-channel account (bordered-minor construction)",
+   "statement": "$g=\\nabla F,\\ H=\\nabla^2F,\\ q=g^{\\mathsf T}g\\neq0$. Split $H=H_c+H_s$, $H_s=\\operatorname{diag}(H)$, $H_c=H-H_s$. For $1\\leq r\\leq n-1$,\n\\[\n\\widehat{\\mathcal C}_r(t,v)\n=(-1)^{r+1}\\sum_{|I|=r+1}\n\\det\\begin{pmatrix}\n0&g_I^{\\mathsf T}\\\\\ng_I&(tH_c+vH_s)_I\n\\end{pmatrix}\n=\\sum_{p+s=r}t^pv^s\\widehat\\kappa_{r;p,s},\n\\]\nand $\\kappa_{r;p,s}=\\widehat\\kappa_{r;p,s}/q^{(r+2)/2}$.",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "H_c",
+    "H_s",
+    "hat C_r(t,v)",
+    "kappa_{r;p,s}"
+   ],
+   "subject": "three-channel-curvature-decomposition",
+   "loc": "sec.4 (lines 250-274)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "bordered-minor channel reduction",
+   "statement": "Fix the oriented shape operator $P=I-\\frac{gg^{\\mathsf T}}q$, $S=-\\frac{PHP}{\\sqrt q}$. Then\n\\[\n\\sigma_r(S)\n=\\frac{\\widehat{\\mathcal C}_r(1,1)}{q^{(r+2)/2}}\n=\\sum_{p+s=r}\\kappa_{r;p,s}.\n\\]\nIf $V_r=\\R^{r+1}$ is the ambient coefficient space and $\\Sigma_r:V_r\\to\\R$, $(c_0,\\ldots,c_r)\\mapsto\\sum_jc_j$, then\n\\[\n0\\to\\ker\\Sigma_r\\to V_r\\xrightarrow{\\Sigma_r}\\R\\to0\n\\]\nis exact. A geometrically realizable channel vector lies in the affine\nhyperplane over the reduced elementary extrinsic curvature $\\sigma_r$.",
+   "tag_from_source": "(no status tag; proof route given, STOP-PROOF flags arbitrary-$(n,r)$ generalization)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "shape operator P,S",
+    "sigma_r(S)",
+    "Sigma_r",
+    "ker Sigma_r"
+   ],
+   "subject": "three-channel-curvature-decomposition",
+   "loc": "thm:reduction, sec.4 (lines 275-309)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "gauge transport identities",
+   "statement": "For $\\widetilde F=\\mu F$ with $\\mu(x)=1$ and $a=\\nabla\\log\\mu(x)$,\n\\[\n\\widetilde g=g,\\qquad\n\\widetilde H=H+ga^{\\mathsf T}+ag^{\\mathsf T},\\qquad\nP\\widetilde HP=PHP.\n\\]",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "gauge transport",
+    "mu",
+    "a=grad log mu"
+   ],
+   "subject": "three-channel-curvature-decomposition",
+   "loc": "sec.4.1 (lines 317-323)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "corollary",
+   "name": "gauge-channel transport",
+   "statement": "The oriented shape operator and every $\\sigma_r$ are fixed, while\n\\[\nC_r(\\widetilde F)-C_r(F)\\in\\ker\\Sigma_r.\n\\]\nFor $n=3,r=2$ this is\n\\[\n\\delta\\kc+\\delta\\kint+\\delta\\ks=0.\n\\]",
+   "tag_from_source": "(no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "C_r(F)",
+    "ker Sigma_r",
+    "delta kappa_c + delta kappa_int + delta kappa_s = 0"
+   ],
+   "subject": "three-channel-curvature-decomposition",
+   "loc": "cor:gauge, sec.4.1 (lines 325-334)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "Gaussian three-channel theorem (named-in-text, informal)",
+   "statement": "For a regular implicit surface in $\\R^3$,\n\\[\n\\KG=\\kc+\\kint+\\ks.\n\\]\nFor a graph $z=h(x,y)$, with $Q_0=1+h_x^2+h_y^2$,\n\\[\n\\kc=-\\frac{h_{xy}^2}{Q_0^2},\\qquad\n\\ks=\\frac{h_{xx}h_{yy}}{Q_0^2},\\qquad\n\\kint=0.\n\\]\nThus the three active output-chart graph records lie on the one-dimensional\nslice\n\\[\n\\kint=0,\\qquad \\kc+\\ks=\\KG\n\\]\ninside the two-dimensional affine account plane over $\\KG$.",
+   "tag_from_source": "(no status tag; stated as inline result under subsection title, not a numbered environment)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "K_G",
+    "kappa_c",
+    "kappa_int",
+    "kappa_s",
+    "Q_0"
+   ],
+   "subject": "three-channel-curvature-decomposition",
+   "loc": "sec.4.2 (lines 343-360)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "two-realization quotient-selection separation",
+   "statement": "(a) In the local realization, the reduced invariant $\\sigma_r$ does not\ndetermine a channel representative whenever $\\ker\\Sigma_r\\neq0$.\nGraph normalization, defining-function gauge, or a metric construction\nsupplies additional representative data.\n(b) In the global realization, the polynomial $N_k(U)$ determines an\nunordered root multiset and does not by itself label one root as physical.\nOn the strict chamber, an oriented definite pencil selects the physical root\nas its first positive boundary exit.\n(c) Neither selection is part of the bare invariant quotient.",
+   "tag_from_source": "(no status tag; proof included, references Theorem thm:reduction and thm:cover)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "sigma_r",
+    "ker Sigma_r",
+    "N_k(U)",
+    "definite pencil",
+    "first positive boundary exit"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "thm:separation, sec.5 (lines 376-398)",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "family-relative Kerr-Newman inverse-channel metric family",
+   "statement": "For the Kerr--Newman relation $M^2=U(S,J,Q)$, each output coordinate $i$\ncarries two mass--coordinate couplings and one coordinate--coordinate\ncoupling. Denote the coordinate--coordinate weight by $\\eta$:\n\\[\ng_F(\\eta)_{ii}\n=q_i^2\\left(\n\\Lambda_{i,\\{M,j\\}}^{-2}\n+\\Lambda_{i,\\{M,k\\}}^{-2}\n+\\eta\\Lambda_{i,\\{j,k\\}}^{-2}\n\\right).\n\\]\nLet $\\Wp=\\{S,J,Q>0:U_S>0\\}$ be the outer physical wedge.",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "g_F(eta)",
+    "Lambda_{i,{M,j}}",
+    "outer physical wedge W_+"
+   ],
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "loc": "sec.6 (lines 407-423)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "family-relative Kerr-Newman selection",
+   "statement": "\\realization. Within the displayed weighted family:\n(i) each $\\eta>0$ produces an interior metric and curvature pole at a\ncoordinate--coordinate coupling zero;\n(ii) each $\\eta<0$ loses positive definiteness near that zero;\n(iii) $\\eta=0$ is positive definite and interior-regular on $\\Wp$,\nwhile retaining the desired mass--coordinate boundary divergences.\nThus $g_F(0)$ is the unique admissible member of this family.",
+   "tag_from_source": "Realization",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "g_F(0)",
+    "eta",
+    "Davies surface (implicit)"
+   ],
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "loc": "thm:metricselection, sec.6 (lines 425-437)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "corollary",
+   "name": "analytic corridor",
+   "statement": "\\conditional. The scalar curvature of $g_F(0)$ is analytic on $\\Wp$, including the\nDavies surface, and its singular support in the closure is contained in\n\\[\n\\{T=0\\}\\cup\\{\\Omega=0\\}\\cup\\{\\Phi_e=0\\}.\n\\]",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "scalar curvature of g_F(0)",
+    "Davies surface",
+    "T=0",
+    "Omega=0",
+    "Phi_e=0"
+   ],
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "loc": "cor:interior, sec.6 (lines 454-461)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "generic algebraic setup for the axial cover",
+   "statement": "$F_0=\\Q(N_1,\\ldots,N_k)$, $L=F_0(m)$, $w_i^2=m^2+N_i^2$, the $N_i$ algebraically independent.\n$E=L(w_1,\\ldots,w_k)$, $s=\\sum_iw_i$, $F=F_0(M)$, $U=m^2$.",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "F_0",
+    "L",
+    "E",
+    "s=sum w_i",
+    "F",
+    "U=m^2"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "sec.7.1 (lines 474-483)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "generic normalization-reflection chain",
+   "statement": "Assume the square classes of $m^2+N_i^2$ are independent. Then:\n(i) $E/L$ is multiquadratic with group $H_{\\mathrm{sign}}=(C_2)^k$;\n(ii) the stabilizer of $s$ in $H_{\\mathrm{sign}}$ is trivial, hence $L(s)=E$;\n(iii) the orbit norm $\\Phi_k(m,M)=\\prod_{\\varepsilon\\in\\{\\pm1\\}^k}(4M-\\sum_i\\varepsilon_iw_i)$ lies in $F_0[m,M]$, is even in $m$, and equals $N_k(U,M)$;\n(iv) the observable-field map induces $F[m]/(\\Phi_k)\\cong E$;\n(v) $N_k(U)$ is irreducible over $F$ and has degree $\\delta_k=\\frac12(2^k-\\mathbf 1_{2\\mid k}\\binom{k}{k/2})$;\n(vi) the involution $\\tau(m)=-m$, $\\tau(w_i)=w_i$ has fixed field $E^\\tau=F(U)$, and every $w_i$ descends to $F(U)$.",
+   "tag_from_source": "(no status tag; proof route given, STOP-PROOF flags an affine-normalization overclaim)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "multiquadratic extension",
+    "orbit norm Phi_k",
+    "N_k(U,M)",
+    "delta_k",
+    "fixed field E^tau=F(U)"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "thm:genericcover, sec.7.1 (lines 485-524)",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "sign-conjugate NPS pencil",
+   "statement": "Let $X_i,Z_i$ be Pauli matrices acting in the $i$th tensor slot and put\n\\[\nL_0=4MI+\\sum_iN_iX_i,\\qquad\nZ=\\sum_iZ_i,\\qquad\nL(m)=L_0-mZ.\n\\]\nThis is the sign-conjugate form of the Nie--Parrilo--Sturmfels pencil, with\n\\[\n\\det L(m)=N_k(m^2).\n\\]\nDefine $\\Cham=\\{(M,N):4M>\\sum_i|N_i|\\}$.",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Pauli matrices X_i,Z_i",
+    "L_0",
+    "Z",
+    "L(m)",
+    "chamber C"
+   ],
+   "subject": "spectral-selection-pencils",
+   "loc": "sec.7.2 (lines 535-548)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "lemma",
+   "name": "chamber equals definiteness",
+   "statement": "\\[\nL_0\\succ0\\quad\\Longleftrightarrow\\quad(M,N)\\in\\Cham.\n\\]",
+   "tag_from_source": "(no status tag; proof included)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "L_0 succ 0",
+    "chamber C"
+   ],
+   "subject": "spectral-selection-pencils",
+   "loc": "lem:definite, sec.7.2 (lines 550-559)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "parity block decomposition of the pencil",
+   "statement": "Let $X_{\\mathrm{all}}=\\sigma_x^{\\otimes k}$. It commutes with $L_0$\nand anticommutes with $Z$. In its two eigenspaces,\n\\[\nL_0=\\begin{pmatrix}A&0\\\\0&B\\end{pmatrix},\\qquad\nZ=\\begin{pmatrix}0&C\\\\C^{\\mathsf T}&0\\end{pmatrix},\n\\qquad A,B\\succ0.\n\\]\nSet $T=A^{-1/2}CB^{-1/2}$.",
+   "tag_from_source": "(definitional setup, no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "X_all=sigma_x^{otimes k}",
+    "block A,B,C",
+    "T=A^{-1/2}CB^{-1/2}"
+   ],
+   "subject": "spectral-selection-pencils",
+   "loc": "sec.7.2 (lines 561-568)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "spectral chamber and physical selection",
+   "statement": "\\established. Let $D_k=2^k$ ($k$ odd), $D_k=2^k-\\binom{k}{k/2}$ ($k$ even), $\\delta_k=D_k/2$.\nFor every real $(M,N)\\in\\Cham$, including zero or repeated charges:\n(i) $\\rank C=\\delta_k$ and $N_k(U)=\\det(L_0)\\prod_{j=1}^{\\delta_k}(1-U\\sigma_j(T)^2)$;\n(ii) every root of $N_k$ is real and strictly positive;\n(iii) each sign vector with positive imbalance $a_\\varepsilon=\\sum_i\\varepsilon_i>0$ crosses the level $4M$ exactly once and transversely, while zero- and negative-imbalance sheets do not cross;\n(iv) the all-plus root $U_{\\mathrm{phys}}$ is the unique least root;\n(v) $U_{\\mathrm{phys}}=\\lambda_{\\max}(L_0^{-1/2}ZL_0^{-1/2})^{-2}=[\\max_{v\\neq0}\\frac{v^{\\mathsf T}Zv}{v^{\\mathsf T}L_0v}]^{-2}$;\n(vi) if $N_k(U)=\\sum_{r=0}^{\\delta_k}c_rU^r$, then $(-1)^rc_r>0$ for every $r$.",
+   "tag_from_source": "Established",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "D_k",
+    "delta_k",
+    "rank C",
+    "U_phys",
+    "singular values sigma_j(T)"
+   ],
+   "subject": "spectral-selection-pencils",
+   "loc": "thm:cover, sec.7.2 (lines 570-632)",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "corollary",
+   "name": "four-channel global simplicity",
+   "statement": "For $k=4$, if $N_i^2\\neq N_j^2$ for $i\\neq j$, then all five roots are\nsimple at every strict-chamber point. The physical root is first, and larger\n$|N_i|$ gives the later associated single-minus shadow root.",
+   "tag_from_source": "(no status tag; proof included)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "k=4 case",
+    "five simple roots",
+    "single-minus shadow root"
+   ],
+   "subject": "spectral-selection-pencils",
+   "loc": "sec.7.2 (lines 634-644)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "corollary",
+   "name": "physical analytic section",
+   "statement": "The map $(M,N)\\mapsto U_{\\mathrm{phys}}(M,N)$ is real-analytic on the\nstrict chamber and is fixed by continuation around every loop contained in\nthat chamber.",
+   "tag_from_source": "(no status tag; proof included)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "U_phys(M,N)",
+    "real-analytic section",
+    "monodromy-trivial continuation"
+   ],
+   "subject": "spectral-selection-pencils",
+   "loc": "sec.7.2 (lines 646-656)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "S5 obstruction",
+   "statement": "\\conditional. Assuming the exact Dedekind certificates described in the companion\ncalculation, $N_4$ is irreducible over $F$ with generic Galois group $S_5$.\nConsequently the generic seed mass-square is not expressible by radicals\nover the observable field.",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "N_4(U)",
+    "Galois group S_5",
+    "radical solvability obstruction"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "thm:S5, sec.8 (lines 670-676)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "corollary",
+   "name": "totally real arithmetic, correctly scoped",
+   "statement": "Every strict-chamber specialization has five positive real roots counted\nwith multiplicity. Any rational or algebraic chamber specialization that is\nseparately certified irreducible with Galois group $S_5$ defines a totally\nreal $S_5$ quintic field.",
+   "tag_from_source": "(no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "totally real S_5 quintic field"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "sec.8 (lines 690-695)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "worked-example",
+   "name": "specialization guardrail: (2,1,1,1,1) collapse",
+   "statement": "At $(M,N_1,N_2,N_3,N_4)=(2,1,1,1,1)$,\n\\[\nN_4(U)=2^{30}(3-U)(15-U)^4.\n\\]\nThe physical root is simple while four shadow sheets collide.",
+   "tag_from_source": "(remark, no status tag; illustrates generic $S_5$ does not persist at every chamber point)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "N_4(U) specialization",
+    "collision of shadow sheets"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "sec.8 (lines 697-704)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "proposition",
+   "name": "ordered horizon reconstruction",
+   "statement": "\\conditional. Under the generic descent and square-class hypotheses, signed radicals lie\nin $F(U)$, the oriented axis field is obtained by adjoining $m$, and the\nordered horizon field is generated by either normalized horizon entropy.\nThe rational entropy product reconstructs its conjugate.",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "ordered horizon field",
+    "normalized horizon entropy",
+    "rational entropy product"
+   ],
+   "subject": "kummer-wreath-towers",
+   "loc": "sec.8 (lines 706-712)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "lemma",
+   "name": "fixed-germ parity",
+   "statement": "If a scalar invariant $R(x,y)$ is constructed naturally from a metric germ\nwhose components are even in $x$, then $R(-x,y)=R(x,y)$. Its Laurent\nexpansion contains no odd powers of $x$.",
+   "tag_from_source": "(no status tag; proof included)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "fixed-germ parity",
+    "Laurent expansion",
+    "reflection isometry"
+   ],
+   "subject": "local-curvature-asymptotics",
+   "loc": "sec.9 (lines 725-729)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "proposition",
+   "name": "generic quadratic collapse",
+   "statement": "Let a diagonal metric satisfy\n\\[\ng_{xx}=Ax^2+O(x^3),\\qquad\ng_{\\alpha\\alpha}\n=P_{\\alpha0}+P_{\\alpha1}x+O(x^2),\n\\quad AP_{\\alpha0}\\neq0.\n\\]\nThen\n\\[\nR=\n\\frac1A\\sum_{\\alpha=1}^{m}\n\\frac{P_{\\alpha1}}{P_{\\alpha0}}x^{-3}\n+O(x^{-2}).\n\\]\nThe pole has exact order three only if the displayed coefficient is nonzero.",
+   "tag_from_source": "(no status tag)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "diagonal metric germ",
+    "pole order three",
+    "coefficient P_alpha1/P_alpha0"
+   ],
+   "subject": "local-curvature-asymptotics",
+   "loc": "prop:generic, sec.9 (lines 736-752)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "pure parity-fixed inverse-channel normal form",
+   "statement": "For $m\\geq1$, $B>0$, and $A_\\alpha>0$,\n\\[\nds^2=Bx^2dx^2+x^{-2}\\sum_{\\alpha=1}^{m}\nA_\\alpha dy_\\alpha^2\n\\]\nhas scalar curvature\n\\[\nR=-\\frac{m(m+5)}B x^{-4}.\n\\]\nThe coefficient is independent of all transverse amplitudes.",
+   "tag_from_source": "(no status tag; proof included via warped-product substitution)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "parity-fixed metric ds^2",
+    "R=-m(m+5)/B x^-4",
+    "warped product w propto rho^{-1/2}"
+   ],
+   "subject": "local-curvature-asymptotics",
+   "loc": "thm:paritynormal, sec.9 (lines 754-778)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "corollary",
+   "name": "asymptotic fixed face",
+   "statement": "Assume a diagonal, even, $C^2$ polyhomogeneous germ for which\n\\[\ng_{xx}=B(y)x^2+O(x^4),\\qquad\ng_{\\alpha\\alpha}=A_\\alpha(y)x^{-2}+O(1),\n\\]\nwith positive $B,A_\\alpha$ and uniform control of the stated remainders\nand transverse derivatives. Then\n\\[\nR=-\\frac{m(m+5)}{B(y)}x^{-4}+O(x^{-2}).\n\\]",
+   "tag_from_source": "(no status tag; STOP-PROOF flags full asymptotic expansion as owed)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "polyhomogeneous germ",
+    "B(y)",
+    "transverse-dependent pole coefficient"
+   ],
+   "subject": "local-curvature-asymptotics",
+   "loc": "sec.9 (lines 780-791)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "proposition",
+   "name": "conditional corner vertex rule",
+   "statement": "\\conditional. Suppose a diagonal metric has specified monomial weights\n\\[\ng_i=h_i(s)x^{p_i}y^{q_i}u_i(x,y,s),\n\\]\nwhere each $u_i$ is a nonvanishing polyhomogeneous unit and the polar\ncoefficients below are nonzero. Then the polar part of scalar curvature is\nsupported on the candidate vertices\n\\[\nV_1=(-(p_1+2),-q_1),\\quad\nV_2=(-p_2,-(q_2+2)),\\quad\nV_0=(-p_0,-q_0).\n\\]\nAlong $x=\\rho\\epsilon^{a_x}$, $y=\\epsilon^{a_y}$, the pole order is\nthe support function of the surviving vertices.",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Newton polytope vertices V_0,V_1,V_2",
+    "support function pole order"
+   ],
+   "subject": "local-curvature-asymptotics",
+   "loc": "prop:corner, sec.9.1 (lines 802-818)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "open-stratum inverse-channel complementarity (3/4/4 law)",
+   "statement": "\\conditional. For the selected metric $g_F(0)$:\n(i) scalar curvature is analytic in the open outer wedge, including on\nthe Davies surface;\n(ii) on the open generic extremal stratum $T=0$, away from its\nintersections with reflection faces, curvature has exact pole order three;\n(iii) on the open reflection-fixed strata $\\Omega=0$ and $\\Phi_e=0$,\naway from further intersections, curvature has exact pole order four and\nleading coefficient $-14/B$;\n(iv) the verified Schwarzschild intersection\n$\\Omega=\\Phi_e=0$ has a direction-dependent Newton wedge.",
+   "tag_from_source": "Conditional",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "3/4/4 complementarity law",
+    "T=0",
+    "Omega=0",
+    "Phi_e=0",
+    "Schwarzschild intersection"
+   ],
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "loc": "thm:344, sec.10 (lines 833-848)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "proposition",
+   "name": "local and global symmetry are independent",
+   "statement": "\\bridge. After lifting local chart-labelled data to every analytically continued\nsolution sheet, global monodromy acts on the sheet index while local chart\npermutation acts on the coordinate index. When analytic continuation preserves\nthe coordinate labels, the two actions commute; they are not canonically\nidentified.",
+   "tag_from_source": "Bridge",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "sheet index vs coordinate index",
+    "commuting non-identified actions"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "sec.11.1 (lines 883-890)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "theorem",
+   "name": "primary surface-to-link close-off",
+   "statement": "\\established. For $S_s=\\{D^2+sDS+P^2=3\\}$, $s\\ne0$, let $\\Gamma_s^+$ be either component of the spherical link of the\nasymptotic cone. Then\n\\[\n\\int_{S_s}K_G\\,dA=-2L(\\Gamma_s^+).\n\\]\nAt $s=1$, exact Legendre reduction of $L(\\Gamma_1^+)$ gives\n\\[\n\\int_{S_1}K_G\\,dA\n=-2^{7/4}\\left[\n(3+2\\sqrt2)\\Pi\\!\\left(\\frac{4-3\\sqrt2}{8};\n\\frac{2-\\sqrt2}{4}\\right)\n-(2+2\\sqrt2)K\\!\\left(\\frac{2-\\sqrt2}{4}\\right)\n\\right]\n=I_{\\rm primary}.\n\\]",
+   "tag_from_source": "Established",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "S_s quadric",
+    "link Gamma_s^+",
+    "total curvature integral",
+    "I_primary Legendre form"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "thm:surface-link, sec.11.2 (lines 906-927)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "remark",
+   "name": "primary and dual channel status (weighted residue, principal-value jump)",
+   "statement": "The primary and dual channels now have different geometric status.  The\nprimary period is the proved total curvature of $S_1$.  For the explicitly\ndefined dual third-kind differential, the weighted residue is four and the\ntwo oriented indentations differ from the principal value by $\\pm4\\pi i$,\nhence from one another by $8\\pi i$; its interpretation in the original DBP\nrealization still requires a new differential-and-cycle theorem.",
+   "tag_from_source": "(remark, no status tag; dual geometric cycle explicitly left open)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "dual third-kind differential",
+    "weighted residue four",
+    "principal-value jump 4 pi i",
+    "8 pi i"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "sec.11.2 (lines 963-970)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "conjecture",
+   "name": "intrinsic orbit-quotient-selection principle",
+   "statement": "There is a class of systems equipped with\n(carrier, symmetry, quotient, real chamber, selected section, wall data)\nand morphisms preserving these data, such that:\n(i) the local active-recharting systems and global horizon-cover systems are\nobjects of the class;\n(ii) invariant observables factor through the quotient;\n(iii) physical observables require the selected section;\n(iv) selected sections avoid the interior branch locus;\n(v) boundary degenerations are typed functorially by stabiliser and wall\ndata.",
+   "tag_from_source": "(no status tag; explicitly flagged by following STOP-PROOF as not a theorem)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "carrier-symmetry-quotient-chamber-section-wall data class",
+    "functorial boundary typing"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "sec.13 (lines 995-1011)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "named-construction",
+   "name": "source absorption map (appendix disposition table)",
+   "statement": "Active role-jet orbit calculus -> Foundational local theorem, with faithfulness correction (Absorbed).\nCanonical Invariant Reduction and Gauge Transport -> Channel polynomial and gauge section (Absorbed).\nTheorem 8.1 curvature correction -> Passive/active distinction and value-plus-jet guardrail (Retired memo).\nThree-channel $K_G$ specifications -> Gaussian specialization and verification appendix (Absorbed in part).\nKerr--Newman inverse-channel metric -> Selection and complementarity realization (Conditional).\nParity-fixed normal forms -> Local valuation section (Absorbed; corner proof owed).\nGalois horizon cover and R5--R7 entries -> Global cover module (Conditional arithmetic).\nSelf-glue monodromy -> Global continuation companion (Not load-bearing).\nCorrected curvature constants -> Primary surface-to-link theorem absorbed; dual arithmetic-period companion (Primary established; dual geometric cycle open).",
+   "tag_from_source": "source-manuscript status column verbatim: Absorbed / Retired memo / Absorbed in part / Conditional / Absorbed (corner proof owed) / Conditional arithmetic / Not load-bearing / Primary established, dual geometric cycle open",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "source absorption disposition table"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "Appendix A (lines 1036-1066)",
+   "compressed": true,
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "notation",
+   "name": "notation collision ledger",
+   "statement": "mass square: $U=m^2$ (avoid metric-family $u$); coordinate--coordinate metric weight: $\\eta$ (avoid mass-square $u$); channel polynomial variable: $v$ (avoid mass-square $U$); gradient norm: $q=g^{\\mathsf T}g$ (avoid charge $Q$ without context); active chart group: $G_{\\mathrm{act}}=S_3$ (avoid global monodromy group); sign group: $H_{\\mathrm{sign}}=(C_2)^k$ (avoid axial deck group); axial deck group: $G_{\\mathrm{deck}}=\\langle\\tau\\rangle$ (avoid charge reflection); mass chamber: $\\Cham$ (avoid outer KN wedge $\\Wp$); channel tuple: $(\\kc,\\kint,\\ks)$ (avoid alternating tuple orders).",
+   "tag_from_source": "(house notation-collision ledger, no status tag)",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "U=m^2",
+    "eta",
+    "v",
+    "q",
+    "G_act",
+    "H_sign",
+    "G_deck",
+    "Cham",
+    "channel tuple"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "Appendix B (lines 1068-1086)",
+   "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  },
+  {
+   "kind": "unit-header",
+   "name": "Header / scope statement",
+   "statement": "**Scope:** the primary Gaussian-curvature constant for the shear family \\(F_s=D^2+sDS+P^2-3\\), with \\(s\\ne0\\)  **Closes:** the Stage-A reduction \\(\\int_{S_s}K_G\\,dA=-2L(\\Gamma_s)\\), previously supported only by independent numerical quadratures  **Does not claim:** a surface cycle or forbidden surface region for the Galois-dual constant",
+   "tag_from_source": "closes",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "shear family",
+    "Stage-A reduction",
+    "Galois-dual constant"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L1-13",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Surface \\(S_s\\) and asymptotic-cone link \\(\\Gamma_s\\)",
+   "statement": "\\[ S_s=\\{(D,S,P)\\in\\mathbb R^3:D^2+sDS+P^2=3\\},\\qquad s\\ne0, \\] and let \\(\\Gamma_s^+\\) be either component of the spherical link of its asymptotic cone, \\[ \\Gamma_s=\\{D^2+sDS+P^2=0\\}\\cap S^2. \\] Write \\(L(\\Gamma_s^+)\\) for the length of one component.",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "shear-family quadric S_s",
+    "asymptotic cone",
+    "spherical link Gamma_s",
+    "component length L(Gamma_s^+)"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L16-31",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Theorem (0.1) — exact surface-to-link curvature identity",
+   "statement": "\\[ \\boxed{\\displaystyle \\int_{S_s}K_G\\,dA=-2L(\\Gamma_s^+). } \\tag{0.1} \\] The factor two is the contribution of the two antipodal cone ends. The proof below is direct: it diagonalizes the quadric, constructs a global algebraic primitive for \\(K_GdA\\), evaluates that primitive at both ends, and identifies the resulting one-dimensional integral with the spherical-link length by an explicit substitution. No Cohn--Vossen, Gauss--Bonnet, or Booth reduction is used as a black box.",
+   "tag_from_source": "Result / boxed theorem, direct proof (no black-box reductions)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "total Gaussian curvature integral",
+    "spherical link length",
+    "antipodal cone ends",
+    "global algebraic primitive"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L33-45",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Family-wide closed form (0.2)",
+   "statement": "Combined with the independently established Legendre reduction of the link, (0.1) gives the family-wide closed form \\[ \\int_{S_s}K_G\\,dA =-4g(s)\\bigl[\\Pi(n(s);A(s))-(1-C(s))K(A(s))\\bigr], \\tag{0.2} \\] where, with \\(r=\\sqrt{1+s^2}\\), \\[ A(s)=\\frac12-\\frac1{2r},\\qquad C(s)=\\frac{r-1}{r+1},\\qquad n(s)=\\frac{A-C}{1-C},\\qquad g(s)=2\\sqrt{\\frac{1-A}{C(1-C)}}. \\tag{0.3} \\]",
+   "tag_from_source": "Result, proves (rather than merely retrodicting numerically) per section 6",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Legendre reduction of the link",
+    "third-kind elliptic integral Pi",
+    "complete elliptic integral K",
+    "family parameters A(s), C(s), n(s), g(s)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L47-64",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Primary DBP curvature constant at s=1 (0.4)",
+   "statement": "At \\(s=1\\), (0.2) is the primary DBP curvature constant \\[ I_{\\rm primary} =-2^{7/4}\\left[(3+2\\sqrt2)\\Pi\\!\\left(\\frac{4-3\\sqrt2}{8}; \\frac{2-\\sqrt2}{4}\\right) -(2+2\\sqrt2)K\\!\\left(\\frac{2-\\sqrt2}{4}\\right)\\right]. \\tag{0.4}",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "primary DBP curvature constant I_primary"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L66-74",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-1",
+   "name": "Section 1 — Orthogonal diagonalization",
+   "statement": "Put \\[ r=\\sqrt{1+s^2},\\qquad a=\\frac{1+r}{2},\\qquad b=\\frac{r-1}{2}. \\tag{1.1} \\] Then \\(a,b>0\\), \\(a-b=1\\), and \\(ab=s^2/4\\). The \\((D,S)\\)-block has eigenvalues \\(a\\) and \\(-b\\). An orthogonal change of coordinates therefore puts the surface in the form \\[ S_s:\\qquad ax^2-by^2+z^2=3. \\tag{1.2} \\] Orthogonal changes preserve both \\(K_GdA\\) and the spherical length of the asymptotic link, so it is enough to prove the theorem for (1.2). For reference, one may take an angle \\(\\varphi\\) satisfying \\[ \\cos(2\\varphi)=\\frac1r,\\qquad \\sin(2\\varphi)=\\frac{s}{r}, \\] and set \\[ x=\\cos\\varphi\\,D+\\sin\\varphi\\,S,\\ y=-\\sin\\varphi\\,D+\\cos\\varphi\\,S,\\ z=P. \\tag{1.3}",
+   "tag_from_source": "proof step (reduction of theorem to diagonal form)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "diagonalized quadric ax^2-by^2+z^2=3",
+    "eigenvalues a, -b",
+    "rotation angle phi"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L78-114",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-2",
+   "name": "Section 2 — Global parametrization and curvature form",
+   "statement": "A global parametrization of (1.2) is \\[ X(u,t)=\\left( \\sqrt{\\frac3a}\\cosh u\\cos t, \\sqrt{\\frac3b}\\sinh u, \\sqrt3\\cosh u\\sin t \\right), \\tag{2.1} \\] with \\(u\\in\\mathbb R\\) and \\(t\\in\\mathbb R/2\\pi\\mathbb Z\\). Define \\[ p(t)=a\\cos^2t+\\sin^2t,\\qquad \\Delta(u,t)=p(t)\\cosh^2u+b\\sinh^2u. \\tag{2.2} \\] For \\[ F=ax^2-by^2+z^2-3,\\qquad q=\\lVert\\nabla F\\rVert^2, \\] the implicit-surface formula gives \\[ K_G=\\frac{\\nabla F^{T}\\operatorname{adj}(\\operatorname{Hess}F)\\nabla F}{q^2} =-\\frac{48ab}{q^2} =-\\frac{12s^2}{q^2}. \\tag{2.3} \\] Moreover, \\[ q\\circ X=12\\Delta, \\] and direct evaluation of \\(X_u\\times X_t\\) yields \\[ \\boxed{\\displaystyle X^*(K_GdA) =-\\frac{\\sqrt{ab}\\cosh u}{\\Delta(u,t)^{3/2}}\\,du\\wedge dt. } \\tag{2.4} \\] The right-hand side is \\(O(e^{-2|u|})\\), uniformly in \\(t\\), proving absolute convergence of the total-curvature integral.",
+   "tag_from_source": "proof step; boxed pulled-back curvature form (2.4); \"proving absolute convergence\"",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "global hyperbolic-cylinder parametrization X(u,t)",
+    "p(t)",
+    "Delta(u,t)",
+    "implicit-surface Gauss curvature formula",
+    "pulled-back curvature form K_G dA",
+    "absolute convergence of total curvature"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L117-171",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-3",
+   "name": "Section 3 — A global algebraic primitive",
+   "statement": "Since \\[ \\Delta=p+(p+b)\\sinh^2u, \\] define \\[ \\eta=A(u,t)\\,dt, \\qquad A(u,t)=-\\frac{\\sqrt{ab}\\sinh u} {p(t)\\sqrt{p(t)+(p(t)+b)\\sinh^2u}}. \\tag{3.1} \\] The elementary identity \\[ \\frac{d}{du} \\left[ \\frac{\\sinh u}{\\sqrt{p+(p+b)\\sinh^2u}} \\right] =\\frac{p\\cosh u}{[p+(p+b)\\sinh^2u]^{3/2}} \\tag{3.2} \\] immediately gives \\[ \\boxed{d\\eta=K_GdA.} \\tag{3.3} \\] This primitive is global on the cylinder. In the eigenframe coordinates it is the algebraic one-form \\[ \\boxed{\\displaystyle \\eta=-\\frac{2ab\\,y}{\\sqrt q\\,(a^2x^2+z^2)}(x\\,dz-z\\,dx). } \\tag{3.4} \\] Indeed, \\[ dt=\\frac{\\sqrt a\\,(x\\,dz-z\\,dx)}{ax^2+z^2}, \\] and substituting (2.1) into (3.4) gives (3.1). The denominator \\(a^2x^2+z^2\\) cannot vanish on (1.2), since \\(x=z=0\\) would imply \\(-by^2=3\\). Thus (3.4) has none of the pole-chart singularities of the standard spherical Gauss-map potential.",
+   "tag_from_source": "proof step; two boxed results: primitive identity d(eta)=K_G dA (3.3) and global algebraic one-form (3.4); \"none of the pole-chart singularities\"",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "global algebraic primitive eta",
+    "primitive one-form A(u,t)dt",
+    "pole-chart singularities",
+    "spherical Gauss-map potential"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L175-230",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-4",
+   "name": "Section 4 — Boundary evaluation at the two ends",
+   "statement": "Let \\[ S_U=X([-U,U]\\times S^1). \\] From (3.1), \\[ \\lim_{U\\to\\infty}A(U,t)=-f(t),\\qquad \\lim_{U\\to\\infty}A(-U,t)=+f(t), \\tag{4.1} \\] where \\[ f(t)=\\frac{\\sqrt{ab}}{p(t)\\sqrt{p(t)+b}}. \\tag{4.2} \\] The boundary orientation is \\(+dt\\) at \\(u=U\\) and \\(-dt\\) at \\(u=-U\\). Stokes' theorem and dominated convergence therefore give \\[ \\int_{S_s}K_G\\,dA =\\lim_{U\\to\\infty}\\int_{\\partial S_U}\\eta =-2\\int_0^{2\\pi}f(t)\\,dt. \\tag{4.3} \\] The two terms in (4.3) are the equal contributions of the two cone ends.",
+   "tag_from_source": "proof step (Stokes' theorem + dominated convergence)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "truncated cylinder S_U",
+    "boundary limit function f(t)",
+    "Stokes' theorem application",
+    "dominated convergence"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L234-267",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-5",
+   "name": "Section 5 — Exact identification with the spherical-link length",
+   "statement": "The positive component of the spherical link of \\[ ax^2-by^2+z^2=0 \\] is parametrized by \\[ w(\\theta)=\\left(\\frac{\\cos\\theta}{\\sqrt a}, \\frac1{\\sqrt b},\\sin\\theta\\right), \\qquad \\gamma(\\theta)=\\frac{w(\\theta)}{\\lVert w(\\theta)\\rVert}. \\tag{5.1} \\] A direct differentiation gives \\[ \\lVert\\gamma'(\\theta)\\rVert =\\frac{\\sqrt{ab}\\sqrt{p(\\theta)+b}} {a+b\\cos^2\\theta+ab\\sin^2\\theta}. \\tag{5.2} \\] Both (4.2) and (5.2) have fourfold symmetry. On one quadrant set \\[ \\tan t=\\sqrt{\\frac{a+b}{1+b}}\\cot\\theta. \\tag{5.3} \\] Writing \\(x=\\tan\\theta\\) and \\(y=\\tan t=\\sqrt{(a+b)/(1+b)}/x\\), direct substitution gives \\[ f(t)\\,|dt|=\\lVert\\gamma'(\\theta)\\rVert\\,d\\theta. \\tag{5.4} \\] Consequently, \\[ \\int_0^{2\\pi}f(t)\\,dt =\\int_0^{2\\pi}\\lVert\\gamma'(\\theta)\\rVert\\,d\\theta =L(\\Gamma_s^+). \\tag{5.5} \\] Combining (4.3) and (5.5) proves (0.1).",
+   "tag_from_source": "proof step; \"Combining (4.3) and (5.5) proves (0.1)\"",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "spherical link parametrization gamma(theta)",
+    "arclength element identity",
+    "quadrant substitution tan t",
+    "fourfold symmetry"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L271-322",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-6",
+   "name": "Section 6 — Period corollary and theorem-interface status",
+   "statement": "The previously established spherical-link parametrization gives \\[ L(\\Gamma_s^+) =2g(s)\\bigl[\\Pi(n(s);A(s))-(1-C(s))K(A(s))\\bigr]. \\tag{6.1} \\] Equations (0.1) and (6.1) prove (0.2), rather than merely retrodicting it numerically. At \\(s=1\\), \\[ n(1)=\\frac{4-3\\sqrt2}{8},\\qquad 4g(1)=2^{7/4}(3+2\\sqrt2),\\qquad 4g(1)(1-C(1))=2^{7/4}(2+2\\sqrt2), \\] so (0.4) follows. The primary scalar chain is therefore closed: \\[ \\text{DBP surface curvature} \\longrightarrow \\text{spherical-link length} \\longrightarrow \\text{third-kind elliptic period} \\longrightarrow \\text{Landen--trace formula}. \\] This close-off does not identify the Galois-conjugate principal-value period with curvature over another real region or cycle of the original DBP surface. That dual geometric interpretation remains a separate problem.",
+   "tag_from_source": "\"prove (0.2), rather than merely retrodicting it numerically\"; \"does not identify\" (explicit non-claim); \"remains a separate problem\"",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "primary scalar chain (curvature -> link length -> elliptic period -> Landen-trace formula)",
+    "Galois-conjugate principal-value period",
+    "dual geometric interpretation (open)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L326-361",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "unit-7",
+   "name": "Section 7 — Audit consequences",
+   "statement": "1. The former Stage-A label \"empirical arc-length identity\" is superseded by Theorem (0.1). 2. The earlier numerical comparisons at \\(s\\in\\{1/2,1,2\\}\\) remain useful regression checks but are no longer proof-bearing. 3. The later Gauss-map primitive correctly established local exactness; (3.4) supplies a global end-adapted primitive and (4.1)--(5.5) supply the missing boundary calculation. 4. The family-wide \\(K/\\Pi\\) expression is now unconditional. 5. No claim about a dual surface cycle is promoted by this result.",
+   "tag_from_source": "superseded / no longer proof-bearing / correctly established local exactness / now unconditional / no claim promoted (source's own audit-status language)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Stage-A empirical arc-length identity (superseded label)",
+    "regression checks",
+    "Gauss-map primitive (local exactness)",
+    "unconditional K/Pi expression",
+    "dual surface cycle (non-claim)"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L365-376",
+   "source": "cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Curve E_128 and differential Theta (§0 setup)",
+   "statement": "E_{128}:\\qquad Y^2=X^3-X^2+X-1=(X-1)(X^2+1) and \\Theta=8\\frac{X-3}{X+7}\\frac{dX}{Y}.",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "E_128",
+    "Theta",
+    "X",
+    "Y"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L13-25",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "DBP constants via Landen-Trace reduction (I_primary, I_dual,CPV)",
+   "statement": "I_{\\rm primary}=\\frac12J_+-2\\pi, \\qquad I_{\\rm dual,CPV}=\\frac12H_-, where J_+=\\int_{\\Gamma_+}\\Theta, \\qquad H_-=-i\\operatorname{CPV}\\int_{\\Gamma_-}\\Theta.",
+   "tag_from_source": "corrected Landen--Trace theorem reduces the two DBP constants",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_primary",
+    "I_dual,CPV",
+    "J_+",
+    "H_-",
+    "Gamma_+",
+    "Gamma_-",
+    "Theta",
+    "CPV"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L27-41",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Pole-free compilation of J_+ (0.1)",
+   "statement": "\\boxed{ J_+=\\int_0^1 g_+(t)\\,dt } \\tag{0.1}",
+   "tag_from_source": "Result / boxed",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "J_+",
+    "g_+",
+    "t"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L43-51",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Pole-free compilation of H_- (0.2)",
+   "statement": "\\boxed{ H_-=\\int_0^1 g_-(t)\\,dt. } \\tag{0.2}",
+   "tag_from_source": "Result / boxed",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "H_-",
+    "g_-",
+    "t"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L53-60",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Primary kernel g_+(t) and P_+(t) (0.3)",
+   "statement": "Put (w=1-t) and (s=\\sqrt2). P_+(t)=t^4+2t^2w^2+2w^4, \\boxed{ g_+(t)= 16\\frac{t^2-2w^2}{t^2+8w^2}\\frac1{\\sqrt{P_+(t)}} } \\tag{0.3}",
+   "tag_from_source": "boxed",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "w",
+    "s",
+    "P_+",
+    "g_+",
+    "t"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L62-74",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Dual kernel g_-(t) and P_-(t) (0.4)",
+   "statement": "P_-(t)=t^4-2t^2w^2+2w^4=(t^2-w^2)^2+w^4, \\boxed{ g_-(t)= -\\frac{16t^2} {\\sqrt{P_-(t)}\\left(t^2+2w^2+s\\sqrt{P_-(t)}\\right)}. } \\tag{0.4}",
+   "tag_from_source": "boxed",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "P_-",
+    "g_-",
+    "t",
+    "w",
+    "s"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L78-89",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "proposition",
+   "name": "Positivity and continuity of radicands (§0 closing remark)",
+   "statement": "The radicands are strictly positive on ([0,1]), and both integrands extend continuously to the endpoints. No principal-value operation remains in (0.4).",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "P_+",
+    "P_-",
+    "g_+",
+    "g_-"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L91-92",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "theorem",
+   "name": "Geometric identification of I_primary with total curvature integral (0A.1)",
+   "statement": "\\boxed{ I_{\\rm primary} =\\int_{S_1}K_G\\,dA =-2L(\\Gamma_1^+). } \\tag{0A.1}\nHere \\(S_1=\\{D^2+DS+P^2=3\\}\\), and \\(\\Gamma_1^+\\) is one component of the spherical link of its asymptotic cone. The proof supplies a global algebraic primitive, evaluates both cone ends, and then applies the exact link-to-Legendre reduction. Consequently, the primary kernel \\(g_+\\) is an end-to-end scalar evaluator for the original DBP curvature constant, not only for an independently supplied elliptic-period value.",
+   "tag_from_source": "The surface-to-link close-off now proves",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_primary",
+    "K_G",
+    "S_1",
+    "Gamma_1^+",
+    "g_+"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L98-115",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "No geometric promotion for dual value (§0A remark)",
+   "statement": "No parallel geometric promotion is made for \\(I_{\\rm dual,CPV}\\). The dual kernel \\(g_-\\) evaluates the certified conjugate relative period, but no real surface region or cycle of the original DBP quadric has been proved to realize that value.",
+   "tag_from_source": "No parallel geometric promotion is made",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "I_dual,CPV",
+    "g_-"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "L117-120",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "worked-example",
+   "name": "Primary path derivation: substitution X=1+z^2 and J_+ integral (§1, eq 1.1)",
+   "statement": "The primary trace path is \\Gamma_+: X=1\\longrightarrow+\\infty, \\qquad Y>0. Set X=1+z^2,\\qquad z\\in[0,\\infty). Then Y=z\\sqrt{z^4+2z^2+2} and therefore J_+ = \\int_0^\\infty 16\\frac{z^2-2}{z^2+8} \\frac{dz}{\\sqrt{z^4+2z^2+2}}. \\tag{1.1} Now set z=\\frac{t}{1-t}=\\frac{t}{w}. After clearing the common power (w^{-4}) under the square root, (1.1) becomes (0.1)--(0.3).",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Gamma_+",
+    "X",
+    "Y",
+    "z",
+    "J_+",
+    "t",
+    "w"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L126-163",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Endpoint values of g_+ (1.2)",
+   "statement": "g_+(0)=-2\\sqrt2, \\qquad g_+(1)=16. \\tag{1.2} Since (P_+) is a sum of nonnegative terms and (t,w) cannot vanish simultaneously, (P_+>0) on the closed interval.",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "g_+",
+    "P_+",
+    "t",
+    "w"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L165-173",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "worked-example",
+   "name": "Dual path setup: physical sheet and X=1-z^2 substitution (§2)",
+   "statement": "The dual trace path is \\Gamma_-: X=1\\longrightarrow-\\infty, with the physical sheet Y=+i\\sqrt{-(X-1)(X^2+1)} \\qquad (X<1). Set X=1-z^2,\\qquad z\\in[0,\\infty). For the real differential (\\beta=-i\\Theta), H_- = \\operatorname{CPV}\\int_0^\\infty h_-(z)\\,dz, h_-(z)= 16\\frac{z^2+2}{z^2-8} \\frac1{\\sqrt{z^4-2z^2+2}}. \\tag{2.1}",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Gamma_-",
+    "X",
+    "Y",
+    "z",
+    "beta",
+    "Theta",
+    "H_-",
+    "h_-",
+    "CPV"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L179-211",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Pole location, residue, and exact polar kernel p(z) (2.2)",
+   "statement": "The pole is at z_0=\\sqrt8=2\\sqrt2 and has residue (4). Introduce the exact polar kernel p(z)=\\frac{16\\sqrt2}{z^2-8}. \\tag{2.2} It has the same residue, and p(z)= \\frac{d}{dz} \\left[ 4\\log\\left|\\frac{z-2\\sqrt2}{z+2\\sqrt2}\\right| \\right].",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "z_0",
+    "p(z)",
+    "h_-",
+    "residue"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L213-234",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "lemma",
+   "name": "Vanishing of CPV integral of polar kernel (2.3)",
+   "statement": "\\operatorname{CPV}\\int_0^\\infty p(z)\\,dz=0. \\tag{2.3}",
+   "tag_from_source": "Consequently",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "p(z)",
+    "CPV"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L236-241",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "definition",
+   "name": "Polar-subtracted regular integrand r_-(z) (2.4)",
+   "statement": "H_-=\\int_0^\\infty r_-(z)\\,dz, r_-(z)= \\frac{16}{z^2-8} \\left( \\frac{z^2+2}{\\sqrt{z^4-2z^2+2}}-\\sqrt2 \\right). \\tag{2.4}",
+   "tag_from_source": "Thus",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "H_-",
+    "r_-",
+    "z"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L243-256",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Removable-singularity value of r_- at z_0 (2.5)",
+   "statement": "The apparent singularity in (2.4) is removable. Its value at (z_0) is r_-(z_0)=-\\frac{16\\sqrt2}{25}. \\tag{2.5}",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "r_-",
+    "z_0"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L258-263",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "lemma",
+   "name": "Rationalizing identity A^2 - 2P_- = -t^2 D (3.2)",
+   "statement": "Use (z=t/w), and write A=t^2+2w^2, \\qquad D=t^2-8w^2. The compactified form of (2.4) is initially 16\\frac{A/\\sqrt{P_-}-\\sqrt2}{D}. \\tag{3.1} The exact identity A^2-2P_-=-t^2D \\tag{3.2} rationalizes the numerator and cancels (D) identically. This gives (0.4) without a branch or pole test at runtime.",
+   "tag_from_source": "The exact identity ... rationalizes",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "A",
+    "D",
+    "P_-",
+    "t",
+    "w",
+    "z"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L269-292",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Endpoint values of g_- (3.3)",
+   "statement": "The endpoint values are g_-(0)=0, \\qquad g_-(1)=16(1-\\sqrt2). \\tag{3.3}",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "g_-",
+    "t"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L294-301",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "corollary",
+   "name": "Value of g_- at former pole location t_0 (3.4)",
+   "statement": "At the former pole, where t_0=\\frac{2\\sqrt2}{1+2\\sqrt2}, the smooth formula has value g_-(t_0) = -\\frac{128+144\\sqrt2}{25}. \\tag{3.4} Finally, P_-=(t^2-w^2)^2+w^4>0 on ([0,1]), so (0.4) is real and finite everywhere.",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "t_0",
+    "g_-",
+    "P_-",
+    "w"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "L303-324",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "non-result",
+   "name": "Evaluator consequences list (§4, items 1-7)",
+   "statement": "For these two DBP claims, the native evaluator may compile directly to the two fixed algebraic kernels (0.3) and (0.4). In particular: 1. the primary route needs one ordinary integral plus a certified value of (\\pi); 2. the dual route needs one ordinary integral and no runtime CPV operation; 3. the dual pole and its residue remain in the certificate ledger even though they disappear from the execution kernel; 4. complete (K), (E), and (\\Pi) atoms are not execution dependencies; 5. AGM, Carlson forms, Arb, mpmath, SymPy, and generic elliptic libraries are not production dependencies; 6. decimal pins are regression oracles only and must never be used to form a certificate; 7. the primary output is now certified as the scalar curvature integral \\(\\int_{S_1}K_GdA\\), while the dual output retains only its relative-period interpretation. This route retires generic elliptic evaluation only for the two stated DBP path claims. It does not retire general period normal forms or general elliptic evaluation methods.",
+   "tag_from_source": "retires generic elliptic evaluation only for the two stated DBP path claims",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "g_+",
+    "g_-",
+    "K",
+    "E",
+    "Pi",
+    "AGM",
+    "Carlson forms",
+    "S_1",
+    "K_G"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "L328-348",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "kind": "prediction",
+   "name": "Numerical regression pins for I_primary, I_dual,CPV, J_+, H_- (§5)",
+   "statement": "Using the standing independent values from the corrected DBP corpus, I_{\\rm primary} \\approx -5.01049070266041876905002116052677764805699485672160, I_{\\rm dual,CPV} \\approx -3.988001085974558097719762257539087379694121855552360291. Therefore the transformed targets have the regression prefixes J_+ \\approx 2.54538920903833541575053121206445624067468788405722, H_- \\approx -7.976002171949116195439524515078174759388243711104720582. These decimals are not part of the proof. A successful native run must emit a dyadic bracket that contains the target and independently rounds to these prefixes.",
+   "tag_from_source": "regression pins / not part of the proof",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_primary",
+    "I_dual,CPV",
+    "J_+",
+    "H_-",
+    "dyadic bracket"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "L352-383",
+   "source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md"
+  },
+  {
+   "id": "unit-1",
+   "kind": "boxed-formula",
+   "name": "I_primary / I_dual keystone-constant pair",
+   "statement": "\"I_primary = -2^(7/4) [ (3+2√2)·Π(n; k²)  − (2+2√2)·K(k²)  ],  k² = (2−√2)/4, n  = (4−3√2)/8\\nI_dual    = -2^(7/4) [ (3−2√2)·Π(n′;k′²) − (2−2√2)·K(k′²) ],  k′² = (2+√2)/4, n′ = (4+3√2)/8 > 1\"",
+   "tag_from_source": "the keystone total-curvature constant and its Galois companion (re-verified by hand)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_primary",
+    "I_dual",
+    "elliptic curve Y²=X³−X²+X−1",
+    "j=128",
+    "Legendre modulus k²",
+    "characteristic n",
+    "complete elliptic integral of third kind Π",
+    "complete elliptic integral of first kind K"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 16-23",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-2",
+   "kind": "worked-example",
+   "name": "I_dual_CPV 220-digit certified value",
+   "statement": "\"I_dual_CPV = -3.98800108597455809771976225753908737969412185555236029134797282037438\\n2044301620084374998184536780571825905599613640469999524934769838194516\\n297015969913667980232572633733216813738631005097537291913139724257892149600355947\"",
+   "tag_from_source": "the certified Cauchy-principal-value",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_dual_CPV",
+    "Cauchy principal value",
+    "branch convention (n′>1)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 25-32",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-3",
+   "kind": "named-construction",
+   "name": "Correction record / certification case law",
+   "statement": "\"the originating PDF's printed value is wrong from digit 40 (`…9694131413…` → certified `…9694121855…`). Root cause: mpmath's singular-path `ellippi(n>1, m)` loses ~25 internal digits. A session error of ours is owned in the same breath: an initial \\\"reproduces\\\" check compared two runs of the same singular path and missed that they disagreed at digit 40 — reproduction of an artifact is not certification of a value. Case law: **never certify from a singular-path special-function evaluation; always two independent routes.**\"",
+   "tag_from_source": "Case law",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "ellippi(n>1,m) singular-path digit loss",
+    "reproduction vs certification distinction",
+    "two-independent-routes rule"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "lines 34-40",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-4",
+   "kind": "Theorem",
+   "name": "Stage 1 residue theorem",
+   "statement": "\"For `ω = P·dx/((1−n′x²)·y)` on `y² = (1−x²)(1−k′²x²)`, `P = −2^(7/4)(3−2√2)`, pole `x₀ = 1/√n′`:\\nx₀² = 12√2−16 ;  1−x₀² = (3−2√2)² ;  1−k′²x₀² = 3−2√2 ;  n′·(3−2√2) = √2/8\\nRes_bare(+x₀) = −2^(1/4)(3+2√2) ;   P·Res_bare = 4   (exactly)\\nHand derivation plus machine proof: `minimal_polynomial(P·Res_bare) = x − 4` (sign carried; no branch ambiguity).\"",
+   "tag_from_source": "PROVEN (Stage 1 — the residue theorem)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "differential ω",
+    "elliptic curve y²=(1−x²)(1−k′²x²)",
+    "pole x₀",
+    "bare residue Res_bare",
+    "minimal_polynomial machine proof"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 42-52",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-5",
+   "kind": "Corollary",
+   "name": "Continuation-offset and pairwise-cancellation corollaries",
+   "statement": "\"Corollaries: one-sided continuation differs from CPV by ±4πi; the two continuations differ by 8πi; residues at the four curve points over ±x₀ cancel pairwise (gate G3b).\"",
+   "tag_from_source": "PROVEN (Stage 1 — the residue theorem)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "one-sided continuation",
+    "±4πi offset",
+    "8πi offset",
+    "four curve points over ±x₀",
+    "gate G3b"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 52-55",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-6",
+   "kind": "Proposition",
+   "name": "Two-route CPV agreement certification",
+   "statement": "\"Two independent CPV routes — complex-contour and the regular interchange identity `PV Π(n′;m) = K(m) − Π(m/n′; m)` with `m/n′ = 2√2−2 < 1` — agree to `3.2e−136` at dps 270. The 220-digit pin above is two-route certified to that floor and single-route (regular path, dps-stable) beyond.\"",
+   "tag_from_source": "CERTIFIED (numerics, with scope)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "complex-contour route",
+    "regular interchange identity PV Π(n′;m)=K(m)−Π(m/n′;m)",
+    "m/n′=2√2−2",
+    "dps 270 agreement floor"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "lines 59-62",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-7",
+   "kind": "boxed-formula",
+   "name": "Paper-ready regular closed form for I_dual",
+   "statement": "\"I_dual = -2^(7/4) [ K(k′²) − (3−2√2)·Π(2√2−2; k′²) ]\"",
+   "tag_from_source": "CERTIFIED (numerics, with scope) — the paper-ready regular closed form (no CPV, every parameter in (0,1))",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "I_dual regular form",
+    "characteristic 2√2−2 ∈(0,1)",
+    "modulus k′²"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 63-67",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-8",
+   "kind": "Proposition",
+   "name": "Period controls (ω1, ω2, rhombic relation)",
+   "statement": "\"Period controls, gated against independent Carlson-RF computation (exact to working precision): `ω₁ = 2^(7/4)·K(k²)`, `Im ω₂ = −2^(3/4)·K(k′²)`, `Re ω₂ = ω₁/2` (rhombic). The 2^(7/4) scale in both constants is the period normalization.\"",
+   "tag_from_source": "CERTIFIED (numerics, with scope)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "period ω1",
+    "period ω2",
+    "Carlson RF computation",
+    "rhombic period lattice",
+    "2^(7/4) normalization scale"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 69-72",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-9",
+   "kind": "Proposition",
+   "name": "Structural duality: shared j-invariant and Galois period swap",
+   "statement": "\"λ(1−λ) = 1/8 for both moduli  ⟹  j(Legendre curve) = 10976 for primary AND dual\\nΦ₂(128, 10976) = 0            ⟹  2-isogenous to the minimal j = 128 model\\nλ ↦ 1−λ is an isomorphism      ⟹  primary/dual Legendre curves are THE SAME curve;\\n                                   Galois conjugation acts as the period swap\"",
+   "tag_from_source": "STRUCTURAL (the honest duality)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Legendre modulus λ",
+    "λ(1−λ)=1/8",
+    "j=10976",
+    "modular polynomial Φ₂(128,10976)=0",
+    "2-isogeny",
+    "λ↦1−λ isomorphism",
+    "Galois conjugation as period swap"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 74-84",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-10",
+   "kind": "Definition",
+   "name": "Keystone quadric S_1",
+   "statement": "\"S_1=\\\\{D^2+DS+P^2=3\\\\}\"",
+   "tag_from_source": "PRIMARY GEOMETRIC INTERFACE (closed subsequently)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "keystone quadric S_1",
+    "D,S,P coordinates"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "lines 89-93",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-11",
+   "kind": "Theorem",
+   "name": "Surface-to-link identity closing the primary geometric interface",
+   "statement": "\"the surface-to-link theorem proves \\\\int_{S_1}K_G\\\\,dA=-2L(\\\\Gamma_1^+)=I_{\\\\rm primary}. The proof constructs a global algebraic primitive for K_GdA, evaluates its two cone-end limits, and identifies the resulting density with the spherical-link speed by an exact substitution. The established link-to-Legendre reduction then yields the primary formula in §1.\"",
+   "tag_from_source": "PRIMARY GEOMETRIC INTERFACE (closed subsequently)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "surface-to-link theorem",
+    "∫_{S1} K_G dA",
+    "link functional L(Γ1+)",
+    "cone-end limits",
+    "global algebraic primitive",
+    "spherical-link speed",
+    "link-to-Legendre reduction"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "lines 95-104",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-12",
+   "kind": "continuation",
+   "name": "Scope caveat on the primary geometric closure",
+   "statement": "\"This closes the primary scalar surface-to-period route only. Galois conjugation of its Legendre parameters does not itself transport the original real surface or produce a dual real integration cycle.\"",
+   "tag_from_source": "PRIMARY GEOMETRIC INTERFACE (closed subsequently)",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "primary scalar surface-to-period route",
+    "dual real integration cycle (not produced)"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "lines 106-108",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-13",
+   "kind": "non-result",
+   "name": "Refuted lattice-completion claim",
+   "statement": "\"REFUTED as stated: \\\"primary + dual = the period lattice / complete topological basis.\\\" PSLQ over ℚ(2^(1/4)) at 100 dps (controls validated, coefficients ≤ 10⁶) finds no relation placing either constant in the span of {ω₁, Im ω₂}; both are third-kind-dominated (differentials with poles — where the 4π residue lives), and two real numbers cannot span a complex lattice.\"",
+   "tag_from_source": "REFUTED as stated",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "PSLQ integer-relation search over ℚ(2^(1/4))",
+    "span of {ω1, Im ω2}",
+    "third-kind-dominated differentials",
+    "4π residue"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 110-116",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-14",
+   "kind": "non-result",
+   "name": "Unsupported thermodynamic-shadow claim for the dual",
+   "statement": "\"UNSUPPORTED FOR THE DUAL: \\\"curvature over the classically forbidden region / thermodynamic shadow\\\" — the primary surface route is now proved, but no change of variables connects the conjugated Legendre parameters to a second region or cycle of the DBP surface. The defensible dual statement is still the period-swap mechanism of §4.\"",
+   "tag_from_source": "UNSUPPORTED FOR THE DUAL",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "classically forbidden region",
+    "thermodynamic shadow claim",
+    "conjugated Legendre parameters",
+    "DBP surface second cycle (absent)",
+    "period-swap mechanism"
+   ],
+   "subject": "thermodynamic-inverse-channel-geometry",
+   "loc": "lines 117-121",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-15",
+   "kind": "non-result",
+   "name": "Stage 2 open proof plan",
+   "statement": "\"Stage 2 of the proof plan: normalize ω as a third-kind differential on the λ-curve, Riemann bilinear relations with the Abel–Jacobi position of the pole divisor, transfer through the 2-isogeny to the j = 128 model. Only a module-level \\\"companion\\\" statement (third-kind periods + quasi-periods + residues) can survive §5's refutation.\"",
+   "tag_from_source": "OPEN (if the paper wants more)",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "Stage 2 proof plan",
+    "third-kind differential normalization on λ-curve",
+    "Riemann bilinear relations",
+    "Abel-Jacobi position of pole divisor",
+    "transfer through 2-isogeny to j=128 model",
+    "module-level companion statement"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 123-129",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  },
+  {
+   "id": "unit-16",
+   "kind": "non-result",
+   "name": "Safer theorem statement summary table",
+   "statement": "\"PROVEN:   I_primary is the original DBP total-curvature integral; the branch structure of I_dual — residue 4, offsets ±4πi / 8πi.\\nCERTIFIED: I_primary period evaluation, I_dual_CPV (two-route), the regular form, the period identities, j/isogeny structure.\\nCANDIDATE: I_dual as a principal-value third-kind companion on the conjugate reduction (Stage 2 to make precise).\\nNOT CLAIMED: lattice completion.\"",
+   "tag_from_source": "Safer theorem statement (agreed frame)",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "PROVEN/CERTIFIED/CANDIDATE/NOT CLAIMED status ledger",
+    "I_primary",
+    "I_dual branch structure",
+    "I_dual_CPV",
+    "j/isogeny structure",
+    "lattice completion (not claimed)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "lines 133-140",
+   "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md"
+  }
+ ]
+}

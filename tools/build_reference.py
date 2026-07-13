@@ -46,10 +46,14 @@ def rebuild_all(root: Path):
         sl = t["slug"]
         cons = json.loads((AUDIT / "consolidated" / f"{sl}.json").read_text()) if (AUDIT / "consolidated" / f"{sl}.json").exists() else {"clusters": [], "singletons": []}
         merged_of = {cl["canonical"]: cl.get("members", []) for cl in cons.get("clusters", [])}
-        covered = set(merged_of) | {m["id"] for cl in cons.get("clusters", []) for m in cl.get("members", [])} | set(cons.get("singletons", []))
+        # a member is only "covered" (shown as a cross-ref) if its canonical is itself SHOWN.
+        # If a canonical was superseded by an update, its non-superseded members resurface as items.
+        covered = set(cons.get("singletons", []))
+        for c, members in merged_of.items():
+            if MUD.get(c, {}).get("superseded_by"): continue
+            covered.add(c); covered.update(m["id"] for m in members)
         subj_units = [u["id"] for u in MU if u.get("subject") == sl]
-        # items shown = canonicals + declared singletons + any new unit not covered (superseded ones excluded)
-        items = [c for c in merged_of] + list(cons.get("singletons", [])) + [i for i in subj_units if i not in covered]
+        items = [c for c in merged_of if not MUD.get(c, {}).get("superseded_by")] + list(cons.get("singletons", [])) + [i for i in subj_units if i not in covered]
         items = [i for i in items if i in MUD and not MUD[i].get("superseded_by")]
         items.sort(key=lambda i: (_krank(MUD[i].get("kind")), _norm(MUD[i].get("name", ""))))
         shown_ids.update(items)

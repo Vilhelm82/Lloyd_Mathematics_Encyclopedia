@@ -46,12 +46,20 @@ Alongside the closed-form and exactness results, a companion asymptotic
 account handles a distinct end-behavior: on a complete, genus-zero,
 two-cone-ended quadric with Euler characteristic zero, total Gauss curvature
 equals $-2$ times the arc length of the spherical link of the asymptotic
-cone — a Cohn-Vossen-type end reduction verified computationally to 16-19
-significant digits before its closed-form derivation, with an exact modulus
-identity linking the link's extremal squared eigen-coordinate to the
-relevant elliptic modulus. A polar-dual candidate mechanism for a related
-Galois-conjugate constant was tested and refuted; the geometric meaning of
-that dual constant, if any, remains an open branch.
+cone. This Cohn-Vossen-type end reduction is now a proved theorem rather
+than a numerically-corroborated identity: an explicit global algebraic
+primitive for $K_G\,dA$ is constructed on the diagonalized surface, its
+limits at the two cone ends are evaluated directly by Stokes' theorem and
+dominated convergence, and the resulting boundary integral is identified
+exactly with the spherical-link length by an explicit substitution — with
+an exact modulus identity linking the link's extremal squared eigen-coordinate
+to the relevant elliptic modulus. The same argument upgrades the
+family-wide total-curvature closed form $L(s)$ (and its keystone $s=1$
+evaluation) from a semi-rigorous reduction resting on the earlier empirical
+arc-length identity to a fully proved result; the closed-form formula itself
+is unchanged, only its proof status. A polar-dual candidate mechanism for a
+related Galois-conjugate constant was tested and refuted; the geometric
+meaning of that dual constant, if any, remains an open branch.
 
 ## Entries
 
@@ -74,11 +82,11 @@ that dual constant, if any, remains an open branch.
 **Connections.** (none recorded)
 
 ### E-0025 · Cohn-Vossen-type total-curvature reduction to the asymptotic-cone link arc length
-**Corpus alias.** called the "asymptotic-cone link" and "speed² collapse" in source material
-**In plain terms.** For a complete quadric surface with two cone-shaped ends and zero Euler characteristic, the surface's total Gauss curvature is exactly $-2$ times the length of the curve you get by taking the spherical link at infinity of the asymptotic cone — a concrete instance of the classical Cohn-Vossen relation between total curvature and end geometry.
-**Precise statement.** On the complete, genus-zero, two-cone-ended quadric surface with Euler characteristic zero, the total Gaussian curvature equals $-2$ times the arc length of the spherical link of the asymptotic cone, corroborated by two independent computational routes agreeing to 16-17 significant digits across shear values, with the link speed-squared collapsing exactly to the rational form $(C+\nu\sin^2t)/(1+\nu\sin^2t)$.
-**Status.** machine-verified
-**Evidence.** `cella:research/reports/arithmetic_track/arith_i_stageA.py` · `cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md` · `cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md` · `cella:archive/pre-canon/LEADS.md`
+**Corpus alias.** called the "asymptotic-cone link" and "speed² collapse" in source material; the proof is titled the "surface-to-link close-off" (Theorem 0.1)
+**In plain terms.** For a complete quadric surface with two cone-shaped ends and zero Euler characteristic, the surface's total Gauss curvature is exactly $-2$ times the length of the curve you get by taking the spherical link at infinity of the asymptotic cone — a concrete instance of the classical Cohn-Vossen relation between total curvature and end geometry, now established by a direct construction rather than by numerical corroboration alone.
+**Precise statement.** For $S_s=\{D^2+sDS+P^2=3\}$, $s\ne0$, with $\Gamma_s^+$ one component of the spherical link of the asymptotic cone $D^2+sDS+P^2=0$: $\int_{S_s}K_G\,dA=-2L(\Gamma_s^+)$ exactly (Theorem 0.1). The proof diagonalizes the surface, constructs a global algebraic primitive $\eta$ with $d\eta=K_G\,dA$, evaluates its two cone-end limits by Stokes' theorem and dominated convergence, and identifies the resulting boundary integral with the spherical-link length by an explicit substitution, with the link speed-squared collapsing exactly to the rational form $(C+\nu\sin^2t)/(1+\nu\sin^2t)$. This supersedes the earlier status of the identity as a 16-19-digit empirical corroboration across shear values — those numerical checks are retained only as regression checks, no longer as the proof.
+**Status.** proved
+**Evidence.** `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md` · `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md` · `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` · `cella:research/reports/arithmetic_track/arith_i_stageA.py` · `cella:research/reports/arithmetic_track/ADDENDUM_2026-07-06_reduction.md` · `cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md` · `cella:archive/pre-canon/LEADS.md`
 **Relationship to classical.** special-case-of the classical Cohn-Vossen total-curvature computation for a complete surface with conical ends; confidence high. See NOMENCLATURE row N-113.
 **Connections.** (none recorded)
 
@@ -93,10 +101,10 @@ that dual constant, if any, remains an open branch.
 
 ### E-0022 · Family-wide closed form for the total Gauss curvature of the shear family F_s
 **Corpus alias.** called the "family-tier closed form L(s)" and "shear family $F_s$" in source material
-**In plain terms.** Across an entire one-parameter family of quadric surfaces, not just at one special value, the total Gauss curvature integral reduces to an explicit formula in complete elliptic integrals of the first and third kind, with every constant appearing as a computed output of the shear parameter $s$ rather than an input; at the distinguished parameter value the formula reproduces classically-known Booth-curve constants.
-**Precise statement.** For the quadric family $F_s=D^2+sDS+P^2-3$, the total Gauss curvature integral equals $-2L(s)$ where $L(s)=2g(s)[\Pi(n(s);k^2(s))-(1-C(s))K(k^2(s))]$, with $k^2(s)=A(s)=\tfrac12-\tfrac1{2\sqrt{1+s^2}}$, $n(s)=(A-C)/(1-C)$, $C(s)=(\sqrt{1+s^2}-1)/(\sqrt{1+s^2}+1)$ and $g(s)=2\sqrt{(1-A)/(C(1-C))}$, derived by an explicit Möbius/Legendre reduction; the keystone $s=1$ reproduces $n=(4-3\sqrt2)/8$ and the Booth weights $(3+2\sqrt2)$, $(2+2\sqrt2)$ as outputs.
-**Status.** machine-verified
-**Evidence.** `cella:research/reports/arithmetic_track/arith_i_stageA_family.py` · `cella:research/reports/arithmetic_track/arith_i_stageA.py` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md` · `cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md` · `cella:research/verification/arith_i_open_pins.py` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/BRIEF.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md`
+**In plain terms.** Across an entire one-parameter family of quadric surfaces, not just at one special value, the total Gauss curvature integral reduces to an explicit formula in complete elliptic integrals of the first and third kind, with every constant appearing as a computed output of the shear parameter $s$ rather than an input; at the distinguished parameter value the formula reproduces classically-known Booth-curve constants. This reduction is now a fully proved theorem, not a Stage-A derivation resting on an empirical arc-length identity.
+**Precise statement.** For the quadric family $F_s=D^2+sDS+P^2-3$, the total Gauss curvature integral equals $-2L(s)$ where $L(s)=2g(s)[\Pi(n(s);k^2(s))-(1-C(s))K(k^2(s))]$, with $k^2(s)=A(s)=\tfrac12-\tfrac1{2\sqrt{1+s^2}}$, $n(s)=(A-C)/(1-C)$, $C(s)=(\sqrt{1+s^2}-1)/(\sqrt{1+s^2}+1)$ and $g(s)=2\sqrt{(1-A)/(C(1-C))}$; the keystone $s=1$ reproduces $n=(4-3\sqrt2)/8$ and the Booth weights $(3+2\sqrt2)$, $(2+2\sqrt2)$ as outputs. The formula is unchanged from its earlier statement, but its derivation is now a proof: it combines the surface-to-link identity $\int_{S_s}K_G\,dA=-2L(\Gamma_s^+)$ (Theorem 0.1, established by an explicit global primitive and Stokes' theorem at the two cone ends) with the independently established exact Legendre reduction of the link length, superseding the earlier semi-rigorous Stage-A derivation that rested on an empirical arc-length identity.
+**Status.** proved
+**Evidence.** `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md` · `cella:research/reports/arithmetic_track/arith_i_stageA_family.py` · `cella:research/reports/arithmetic_track/arith_i_stageA.py` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md` · `cella:research/reports/arithmetic_track/ARITH_I_STAGE_A_SESSION1.md` · `cella:research/verification/arith_i_open_pins.py` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/BRIEF.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md`
 **Relationship to classical.** identical-to a Byrd-Friedman-type reduction of an elliptic arc-length family to the complete integrals $K$ and $\Pi(n;k)$ via a Möbius substitution; confidence high. See NOMENCLATURE row N-046.
 **Connections.** B-008
 

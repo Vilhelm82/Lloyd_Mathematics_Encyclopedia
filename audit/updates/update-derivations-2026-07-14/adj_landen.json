@@ -1,0 +1,375 @@
+{
+  "decisions": [
+    {
+      "new_name": "Corrected result (0.1) — master trace/anti-translation decomposition",
+      "relation": "duplicate",
+      "existing": "U-1111",
+      "subject": "landen-trace/master-decomposition",
+      "scope": "Boxed formula identical to existing U-1111; the extra prose merely restates already-catalogued facts (non-torsion of the pole, logarithmic/elementary form of the anti-translation term, cf. U-1189, U-1519) as framing text. Not a mathematical change relative to this corpus."
+    },
+    {
+      "new_name": "Scope disclaimer on I_primary vs I_dual,CPV relation",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/scope-notes",
+      "scope": "New non-result note clarifying that (7.4)/(7.6) do not by themselves yield a direct scalar relation between I_primary and I_dual,CPV; would require a further theorem comparing relative paths Gamma_+ and Gamma_-. No existing counterpart."
+    },
+    {
+      "new_name": "Parameters t, s, epsilon",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/parameters",
+      "scope": "Base parameter definitions t=2^{1/4}, s=t^2=sqrt2, epsilon in {+1,-1} not separately catalogued; existing U-0147 begins at the derived quantities m_epsilon, n_epsilon, A_epsilon, B_epsilon."
+    },
+    {
+      "new_name": "DBP moduli m_epsilon, n_epsilon (1.1)",
+      "relation": "duplicate",
+      "existing": "U-0147",
+      "subject": "landen-trace/dbp-moduli",
+      "scope": "Half (1.1) of existing combined definition (1.1)-(1.2); math unchanged."
+    },
+    {
+      "new_name": "Coefficients A_epsilon, B_epsilon (1.2)",
+      "relation": "duplicate",
+      "existing": "U-0147",
+      "subject": "landen-trace/dbp-moduli",
+      "scope": "Other half (1.2) of existing combined definition (1.1)-(1.2); math unchanged."
+    },
+    {
+      "new_name": "Exact parameter relations (1.3)-(1.4)",
+      "relation": "duplicate",
+      "existing": "U-0995",
+      "subject": "landen-trace/parameter-relations",
+      "scope": "Concatenation of existing (1.3)=U-0995 and (1.4)+sign statement=U-1120; no new math."
+    },
+    {
+      "new_name": "Complete elliptic integrals K(m), Pi(n;m) (1.5)",
+      "relation": "duplicate",
+      "existing": "U-0719",
+      "subject": "landen-trace/elliptic-integrals",
+      "scope": "Identical notation/definitions."
+    },
+    {
+      "new_name": "DBP values I_epsilon (1.6)",
+      "relation": "duplicate",
+      "existing": "U-0724",
+      "subject": "landen-trace/dbp-values",
+      "scope": "Identical formula including CPV interpretation for I_-."
+    },
+    {
+      "new_name": "DBP elliptic curve family C_epsilon (1.7)",
+      "relation": "duplicate",
+      "existing": "U-1043",
+      "subject": "landen-trace/curve-family",
+      "scope": "Identical curve equation."
+    },
+    {
+      "new_name": "Parametrization x,y and F_epsilon(x) (1.8)-(1.9)",
+      "relation": "duplicate",
+      "existing": "U-1151",
+      "subject": "landen-trace/parametrization",
+      "scope": "Concatenation of existing (1.8)=U-1151 and (1.9)=U-1030; no new math."
+    },
+    {
+      "new_name": "Differential omega_epsilon (1.10)",
+      "relation": "supersedes-existing",
+      "existing": "U-1154",
+      "subject": "landen-trace/differential-omega",
+      "scope": "Adds the explicit boxed defining formula omega_epsilon = -(t^7/2) F_epsilon(x) dx/y (1.10), which was not separately catalogued; existing U-1154 only recorded the derived path-integral fact (1.11) that this new unit also restates."
+    },
+    {
+      "new_name": "Weierstrass shift u, a_epsilon, b (2.1)",
+      "relation": "duplicate",
+      "existing": "U-1284",
+      "subject": "landen-trace/weierstrass-model",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Weierstrass form of C_epsilon (2.2)",
+      "relation": "duplicate",
+      "existing": "U-1283",
+      "subject": "landen-trace/weierstrass-model",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Order-two point T_epsilon and translation law (2.3)",
+      "relation": "duplicate",
+      "existing": "U-1145",
+      "subject": "landen-trace/weierstrass-model",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Quotient coordinates z, v (2.4)",
+      "relation": "duplicate",
+      "existing": "U-0831",
+      "subject": "landen-trace/isogeny",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Quotient curve equation (2.5)",
+      "relation": "duplicate",
+      "existing": "U-1263",
+      "subject": "landen-trace/isogeny",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Choice of iota_epsilon (2.6)",
+      "relation": "duplicate",
+      "existing": "U-1219",
+      "subject": "landen-trace/isogeny",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Map to (X,Y) coordinates (2.7)-(2.8)",
+      "relation": "duplicate",
+      "existing": "U-1109",
+      "subject": "landen-trace/isogeny",
+      "scope": "Identical, including target curve E_128 equation."
+    },
+    {
+      "new_name": "Composite degree-two isogeny phi_epsilon (2.9)",
+      "relation": "duplicate",
+      "existing": "U-0818",
+      "subject": "landen-trace/isogeny",
+      "scope": "Identical formula (kind label differs: theorem vs construction, math unchanged)."
+    },
+    {
+      "new_name": "j-invariants and modular polynomial vanishing (2.10)",
+      "relation": "duplicate",
+      "existing": "U-1069",
+      "subject": "landen-trace/isogeny",
+      "scope": "Identical numeric j-invariants and modular polynomial vanishing statement."
+    },
+    {
+      "new_name": "Trace differential Theta on E_128 (3.1)",
+      "relation": "duplicate",
+      "existing": "U-1261",
+      "subject": "landen-trace/trace-differential",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Theorem 3.1 — Common trace differential (3.2)-(3.4)",
+      "relation": "supersedes-existing",
+      "existing": "U-1005",
+      "subject": "landen-trace/trace-differential",
+      "scope": "Adds the general functorial identities omega_epsilon+T_epsilon^*omega_epsilon=phi_epsilon^*(iota_epsilon^{-1}Theta) (3.2) and (phi_epsilon)_*omega_epsilon=iota_epsilon^{-1}Theta (3.3), of which the previously catalogued specialized pushforwards (3.4)=U-1005 are the epsilon=+1/-1 corollary."
+    },
+    {
+      "new_name": "Exact rational trace identity (3.7), used in proof of Theorem 3.1",
+      "relation": "duplicate",
+      "existing": "U-0755",
+      "subject": "landen-trace/trace-identity",
+      "scope": "Reproduces already-catalogued (3.5)=U-0813, (3.6)=U-0924, and (3.7)=U-0755 together; no new math."
+    },
+    {
+      "new_name": "Anti-translation differential alpha_epsilon (4.1)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/anti-translation-differential",
+      "scope": "Base definition alpha_epsilon = omega_epsilon - T_epsilon^*omega_epsilon (4.1) not separately catalogued; existing entries U-0991 and U-0883 use alpha_epsilon without ever defining it."
+    },
+    {
+      "new_name": "Exact anti-invariant coefficient (4.2)",
+      "relation": "duplicate",
+      "existing": "U-0991",
+      "subject": "landen-trace/anti-translation-differential",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Anti-invariance and vanishing pushforward (4.3)-(4.4)",
+      "relation": "duplicate",
+      "existing": "U-0883",
+      "subject": "landen-trace/anti-translation-differential",
+      "scope": "Identical (naming difference \"pushforward\" vs \"trace\" is terminological only)."
+    },
+    {
+      "new_name": "Complete-interval reduction quantities (4.5)-(4.7)",
+      "relation": "duplicate",
+      "existing": "U-0090",
+      "subject": "landen-trace/complete-interval-reduction",
+      "scope": "Concatenation of existing (4.5)-(4.6)=U-0090 and (4.7)=U-1012; no new math."
+    },
+    {
+      "new_name": "Complete-period reduction of the anti-period (4.8)",
+      "relation": "duplicate",
+      "existing": "U-0720",
+      "subject": "landen-trace/complete-interval-reduction",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Roots u0, u1 and z0 (5.1)-(5.2)",
+      "relation": "duplicate",
+      "existing": "U-1753",
+      "subject": "landen-trace/logarithmic-closure",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Logarithmic-closure constants ell_epsilon, R_epsilon (5.3)-(5.5)",
+      "relation": "duplicate",
+      "existing": "U-0097",
+      "subject": "landen-trace/logarithmic-closure",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Exact normalization identities (5.6)",
+      "relation": "duplicate",
+      "existing": "U-0993",
+      "subject": "landen-trace/logarithmic-closure",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Rational function f_epsilon (5.7)",
+      "relation": "duplicate",
+      "existing": "U-1186",
+      "subject": "landen-trace/logarithmic-closure",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Theorem 5.1 — Exact logarithmic anti differential (5.8)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/logarithmic-anti-differential",
+      "scope": "The boxed theorem alpha_epsilon = R_epsilon d log f_epsilon (5.8) is not separately catalogued; only its proof ingredients (5.9)-(5.12) exist as U-0881/U-0877/U-1013/U-1003."
+    },
+    {
+      "new_name": "Proof identities for Theorem 5.1 (5.9)-(5.12)",
+      "relation": "duplicate",
+      "existing": "U-0881",
+      "subject": "landen-trace/logarithmic-anti-differential",
+      "scope": "Visible content reproduces existing (5.9)=U-0881 and (5.10)=U-0877 verbatim; no new math shown before truncation."
+    },
+    {
+      "new_name": "Corollary 5.2 — Principal anti pole divisor",
+      "relation": "duplicate",
+      "existing": "U-1519",
+      "subject": "landen-trace/logarithmic-anti-differential",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Endpoint values of f_epsilon (6.1)",
+      "relation": "duplicate",
+      "existing": "U-0971",
+      "subject": "landen-trace/anti-period",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Theorem 6.1 — Primary anti-period (6.2)-(6.4)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/primary-anti-period",
+      "scope": "Exact closed-form result I_primary - I_primary^T = -4*pi is not previously catalogued; existing U-1227 only gives a numeric pin for I_primary^T alone, with no exact primary-channel anti-period theorem."
+    },
+    {
+      "new_name": "Theorem 6.2 — Dual anti-period (6.5)-(6.7)",
+      "relation": "duplicate",
+      "existing": "U-0747",
+      "subject": "landen-trace/dual-anti-period",
+      "scope": "Reproduces existing Theorem 6.2 (=U-0747) together with its (6.7) corollary (=U-0752); no new math."
+    },
+    {
+      "new_name": "Pushforward paths Gamma_epsilon and their endpoints (7.1)-(7.2)",
+      "relation": "duplicate",
+      "existing": "U-1262",
+      "subject": "landen-trace/pushforward-paths",
+      "scope": "Concatenation of existing (7.1)=U-1262 and (7.2)=U-0662; no new math."
+    },
+    {
+      "new_name": "Primary completed period formula (7.3)-(7.4)",
+      "relation": "duplicate",
+      "existing": "U-0722",
+      "subject": "landen-trace/completed-period-formula",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Dual CPV completed period formula (7.5)-(7.6)",
+      "relation": "duplicate",
+      "existing": "U-0721",
+      "subject": "landen-trace/completed-period-formula",
+      "scope": "Identical."
+    },
+    {
+      "new_name": "Surface family S_s and asymptotic-cone link Gamma_s^+",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "differential-geometry/surface-cone-links",
+      "scope": "Entirely new Section 7A content; no existing counterpart for the surface family S_s={D^2+sDS+P^2=3} or the asymptotic-cone link Gamma_s^+."
+    },
+    {
+      "new_name": "Surface-to-link close-off (7A.1)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "differential-geometry/gauss-bonnet-surface-link",
+      "scope": "New Gauss-Bonnet-type theorem integral_{S_s} K_G dA = -2*L(Gamma_s^+); no existing counterpart."
+    },
+    {
+      "new_name": "Global primitive eta (7A.2)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "differential-geometry/gauss-bonnet-surface-link",
+      "scope": "New explicit global primitive eta with d(eta)=K_G dA and its two oriented end-limit evaluations; no existing counterpart."
+    },
+    {
+      "new_name": "Keystone s=1 exact evaluation to I_primary (7A.3)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "differential-geometry/gauss-bonnet-surface-link",
+      "scope": "New theorem identifying integral_{S_1} K_G dA with I_primary via the DBP formula; verified consistent with existing U-0724 at epsilon=+1 (t^7=2^{7/4}, A_+=3+2*sqrt2, B_+=2+2*sqrt2) but the identification with the surface curvature integral itself is new; no existing counterpart."
+    },
+    {
+      "new_name": "Common pole image X=-7 and points P, -P (8.1)-(8.2)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/trace-pole-points",
+      "scope": "Definition of the shared pole image X=-7 and the points P=(-7,20i), -P=(-7,-20i) is not separately catalogued; existing U-1189 uses P without defining it."
+    },
+    {
+      "new_name": "Residues of Theta and -i Theta at P (8.3)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/trace-pole-points",
+      "scope": "Residue values Res_P(Theta)=4i, Res_P(-i*Theta)=4 are not previously catalogued."
+    },
+    {
+      "new_name": "Reduction orders of P mod 13 and mod 29",
+      "relation": "duplicate",
+      "existing": "U-1189",
+      "subject": "landen-trace/non-torsion",
+      "scope": "Reduction-order portion of existing combined worked-result U-1189; math unchanged."
+    },
+    {
+      "new_name": "Non-torsion of P via incompatible order constraints",
+      "relation": "duplicate",
+      "existing": "U-1189",
+      "subject": "landen-trace/non-torsion",
+      "scope": "Non-torsion-argument portion of existing combined worked-result U-1189; math unchanged."
+    },
+    {
+      "new_name": "Exact completion boundary — Closed list (Section 9)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "meta/completion-checklist",
+      "scope": "New meta-summary enumerating closed results 1-7 of the theorem package; not previously catalogued as a standalone unit."
+    },
+    {
+      "new_name": "Not claimed — scope exclusion on I_primary vs I_dual,CPV algebraic relation",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "landen-trace/scope-notes",
+      "scope": "New formal 'Not claimed' note (Section 9); substantively overlaps the new unit 'Scope disclaimer on I_primary vs I_dual,CPV relation' but appears as a separately catalogued remark in the document; no existing counterpart for either."
+    },
+    {
+      "new_name": "Verification checklist (Section 10)",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "meta/verification",
+      "scope": "New meta-note describing the v1.1 verifier script and the identities it checks; not previously catalogued."
+    },
+    {
+      "new_name": "Document header/status metadata",
+      "relation": "distinct",
+      "existing": null,
+      "subject": "meta/document-metadata",
+      "scope": "New document header/status block (date, supersession note relative to v1.0, preservation policy, verifier filename); not previously catalogued."
+    }
+  ]
+}
