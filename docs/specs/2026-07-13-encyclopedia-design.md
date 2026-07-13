@@ -70,8 +70,8 @@ fixed internal gradient so one artifact serves all three readers:
 **Precise statement.** <the mathematics exactly: definition/claim, hypotheses,
   domain of validity, and explicit scope limits.>
 **Status.** machine-verified            # one of the six values in §3.1
-**Evidence.** cella:research/derivations/legendre_native.py ·
-  cella:archive/pre-canon/E_ATOM_DERIVATION.md
+**Evidence.** `cella:research/derivations/legendre_native.py` ·
+  `cella:archive/pre-canon/E_ATOM_DERIVATION.md`
 **Relationship to classical.** special-case-of → complete elliptic integral of the
   second kind E(m); the pinning pairing is novel (nearest neighbor: Legendre
   relation). See NOMENCLATURE row N-014.
@@ -96,6 +96,15 @@ Evidence pointers are namespaced by corpus: `cella:<repo-relative-path>` now,
 `lev4:<path>` when Lloyd_Engine_V4 is audited. Adding the second corpus extends
 subjects and adds entries; no restructuring. A short `CORPORA.md` maps each
 namespace to its absolute repo root.
+
+**Pointer delimiter convention (mandatory).** Corpus paths contain spaces,
+parentheses, and unicode (e.g. `Theorems and Papers Library/(H_c) ≥ 2 Lemma.md`).
+Every evidence pointer in prose is therefore **wrapped in backticks** —
+`` `cella:<path>` `` — so it is unambiguously delimited, renders as code (immune
+to markdown emphasis/link processing), and is machine-extractable by a
+`` `(cella|lev4):[^`]+` `` regex. In JSON finding records the `evidence_artifacts`
+values are plain strings (JSON quoting suffices); the backtick rule applies to
+rendered markdown (entries, indexes, ledgers).
 
 ## 4. Nomenclature normalization (§ first-class deliverable)
 
