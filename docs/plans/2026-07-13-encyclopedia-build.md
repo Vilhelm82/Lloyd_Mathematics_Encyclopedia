@@ -15,7 +15,8 @@
 - **Never strip content on verification failure:** a missing/broken artifact downgrades status and adds a `VF-` row to `audit/verification-followups.md`; the mathematical claim stays.
 - **Standard names primary:** entry titles and prose use externally-recognized terminology; internal names are tracked aliases; `relationship` is one of exactly five values (`identical-to` · `special-case-of` · `generalization-of` · `variant-of` · `novel (nearest-neighbor: X)`); novel work is presented as novel, not force-fit.
 - **Evidence pointers are namespaced:** `cella:<repo-relative-path>` (this build). `CORPORA.md` maps namespace → absolute root (`cella` → `/home/wlloyd/Cella Framework`).
-- **Corpus scope default (Phase 0, confirm at review):** IN as the work — `research/{campaigns,verification,reports,paper,derivations}`, `docs/{files,m2_out_2026-07-10,architecture,pathfinder}`, `archive/pre-canon`. REFERENCE-ONLY (mined for classical nomenclature/context, not claimed as original results) — `archive/Reference_Material`. EXCLUDED (process) — `archive/handoffs`, `STATE/`, `.superpowers/`, `docs/superpowers`, `docs/PROJECT_INSTRUCTIONS.md`, `.mcp.json`, reorg specs. Every file gets a manifest disposition regardless.
+- **Corpus scope (confirmed with maintainer 2026-07-13):** IN as the work — `research/{campaigns,verification,reports,paper,derivations}`, `docs/{files,m2_out_2026-07-10,architecture,pathfinder}`, `archive/pre-canon`, **and `archive/Reference_Material` (all of it — it is the maintainer's own in-repo work, NOT external reference; there is no external material in the corpus).** EXCLUDED (process only) — `archive/handoffs`, `STATE/`, `.superpowers/`, `docs/superpowers`, `docs/PROJECT_INSTRUCTIONS.md`, `.mcp.json`, reorg specs/plans. Every file gets a manifest disposition regardless.
+- **Status discipline for narrative-only results (esp. Reference_Material):** including a file as the maintainer's work does NOT upgrade its evidence. A claim found only in prose/narrative with no re-runnable artifact is `proved`/`demonstrated`/`conjectured` per what the document actually shows — `machine-verified` requires an existing re-runnable artifact. Status follows evidence, always; in-scope ≠ machine-verified.
 - **Spec is authoritative** for all schemas/templates: `docs/specs/2026-07-13-encyclopedia-design.md`.
 
 ---
@@ -152,14 +153,13 @@ def test_empty_renders_shell(tmp_path):
 
 ```bash
 cd "/home/wlloyd/Cella Framework"
-git ls-files research docs/files docs/m2_out_2026-07-10 docs/architecture docs/pathfinder archive/pre-canon > /tmp/enc_inscope.txt
-git ls-files archive/Reference_Material > /tmp/enc_refonly.txt
-wc -l /tmp/enc_inscope.txt /tmp/enc_refonly.txt
+git ls-files research docs/files docs/m2_out_2026-07-10 docs/architecture docs/pathfinder archive/pre-canon archive/Reference_Material > /tmp/enc_inscope.txt
+wc -l /tmp/enc_inscope.txt   # ~290 files
 ```
 
-- [ ] **Step 2: Partition into ~10–12 balanced chunks** by area and content volume (huge `.md`/`.tex` count more than a tiny `.json`). Write `audit/chunks.md`: each chunk = an id, a file list (namespaced `cella:` paths), and a one-line area label. Reference-only files form their own 1–2 chunks flagged `reference-only` (readers mine them for nomenclature/classical mapping, not for original results). Binary/zip/pdf files: list them with an intended handling note (pdf → read text; zip → list-contents only unless a member is uniquely cited).
+- [ ] **Step 2: Partition into ~14–16 balanced chunks** by area and content volume (huge `.md`/`.tex` count more than a tiny `.json`). Write `audit/chunks.md`: each chunk = an id, a file list (namespaced `cella:` paths), and a one-line area label. `archive/Reference_Material` is in-scope work — chunk it by its subdirectories, same as any other area. Binary/zip/pdf files: list them with an intended handling note (pdf → read text; zip → list-contents only unless a member is uniquely cited).
 
-- [ ] **Step 3: Sanity-check coverage** — every path in `/tmp/enc_inscope.txt` and `/tmp/enc_refonly.txt` appears in exactly one chunk:
+- [ ] **Step 3: Sanity-check coverage** — every path in `/tmp/enc_inscope.txt` appears in exactly one chunk:
 
 ```bash
 # count files assigned in chunks.md vs enumerated; must match
