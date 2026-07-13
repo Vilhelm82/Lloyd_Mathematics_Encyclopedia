@@ -1,0 +1,20 @@
+{
+  "subject": "exact-certified-computation",
+  "nomenclature": [
+    {"internal": "base-defect cross-term F1", "standard": "exact all-orders sensitivity of a gauge-slice projection under perturbation of the gauge-defining vector, via the wedge of true and perturbed vectors", "relationship": "novel", "basis": "cella:research/campaigns/G02_two_species_account/stage_b/STAGE_B_CLOSE.md", "deprecated": false},
+    {"internal": "dyadic death", "standard": "2-adic valuation threshold governing collapse of refined dyadic orbits", "relationship": "identical-to", "basis": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md rows 133-136", "deprecated": false},
+    {"internal": "exact inertia classifier", "standard": "Sylvester's law of inertia via congruence reduction with hyperbolic 2x2 pivots", "relationship": "identical-to", "basis": "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 17.1", "deprecated": false},
+    {"internal": "floor doctrine", "standard": "hierarchy separating coefficient-level (symmetric-function) invariants from spectrum-level (root) data", "relationship": "variant-of", "basis": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md D2", "deprecated": false},
+    {"internal": "fresh-variable monic sequence", "standard": "regular sequence via successive monic-in-new-variable non-zero-divisors", "relationship": "special-case-of", "basis": "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md section 11.7", "deprecated": false},
+    {"internal": "Noetherian termination measure", "standard": "Noetherian induction on the closed-subscheme lattice under strict inclusion", "relationship": "identical-to", "basis": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md E1", "deprecated": false},
+    {"internal": "owned holonomy", "standard": "exact identity: route-order value discrepancy equals residue-account difference, via error-free transformations (TwoSum)", "relationship": "novel", "basis": "cella:research/campaigns/G02_two_species_account/stage_0/RC3_HOLONOMY_NOTE.md", "deprecated": false},
+    {"internal": "REAL_EMPTY_PREORDERING", "standard": "Krivine-Stengle Positivstellensatz preordering certificate of real emptiness", "relationship": "identical-to", "basis": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md C5", "deprecated": false},
+    {"internal": "restricted composition lemma", "standard": "rigorous forward error propagation for fixed straight-line programs via error-free transforms with a bounded terminal remainder", "relationship": "variant-of", "basis": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md section 8.3", "deprecated": false},
+    {"internal": "two-species account", "standard": "direct-sum decomposition of symmetric-tensor perturbations into a gauge-orbit (representation) species and a residual (measurement) species with additive accounting", "relationship": "novel", "basis": "cella:research/campaigns/G02_two_species_account/BRIEF.md", "deprecated": false}
+  ],
+  "open_directions": [
+    {"type": "branch", "statement": "Whether membership in a computational factoring class is decidable in advance from the operation-DAG or only discoverable empirically -- open re-derivation target: a decidability theorem (or refutation) for structural factorability of expression DAGs.", "tag": "still_live: yes", "source": "cella:archive/pre-canon/LEVER_AUDIT.md, cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md", "from": "B-043"},
+    {"type": "branch", "statement": "Whether to prove a general analytic-atom composition theorem for arbitrary computation graphs (deferred, restricted lemma taken instead) -- would yield a general certified-arithmetic composition calculus reusable for any straight-line program.", "tag": "still_live: yes", "source": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md", "from": "B-045"}
+  ],
+  "counts": {"new_nomenclature": 0, "open_directions": 2}
+}

@@ -162,6 +162,16 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- The C-extractor E = log2|base_operand| has a local log-log slope at the branch that converges across fixtures toward alpha=1 (Gate-2 candidate cross-fixture-inv — *verified, eval-layer; open lead* · `cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex`
+- Precision-scaling slope separation: whether F1/F2/F4 slopes are statistically distinguishable (they currently are not, with only 3-6 distinct u_p values) and wh — *open/refuted (F1/F2/F4 distinguishability); partial (cbrt F1 intercept)* · `cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex`
+- The over-strong prediction that b_k vanishes inside the Sterbenz-exact half-space is not supported: the F2 Sterbenz-region b_k confidence-interval upper bound i — *refuted, reframed* · `cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex`
+- Operation-level derivation/characterization of the transfer-function exponent family remains an open forward task (item 3 of the six-item roadmap; source text t — *open* · `cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex`
+- The Shattering Limit: for native higher-degree (n growing, non-composed) root implementations, cumulative intermediate truncation error is expected to eventuall — *expected / projected* · `cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md`
+- Sterbenz Phase Transition Hypothesis: the optimal cancellation pre-alignment route may switch at the Sterbenz boundary -- 'late' reassociation favored inside th — *Hypothesis; working hypothesis pending a definitive cross-boundary F2 campaign* · `cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md`
+
+
 - **B-033.** Whether the local chart-orbit/metric-selection theory and the global rounding-cover/monodromy theory are readouts of one categorical object is open; the rounding/precision-flow realization succeeds only in a corrected two-cover form (state cover plus selection map), not the founding one-cover tuple, so resolving it would give either a genuine unification theorem or a definitive obstruction, with the wall dichotomy and selection-transport obstruction already candidate axioms.
 - **B-046.** How to state the integer-lattice residual bound for radical degrees $n\ge3$ is still open: only the qualitative route ordering (route- and grid-dependent spread) is asserted, with a fixed numeric rank bound abandoned as a grid artifact; a substrate-independent residual bound for correctly rounded higher-degree roots would resolve it.
 - **B-047.** Which algebraically equivalent cancellation routing is canonical — the exact-subtraction-preferred $c_1$ or the lattice-aligned $c_2$ — remains open: $c_2$ is adopted as Pareto-dominant under a burden policy minimizing non-integer lattice grain, but $c_1$ is retained under an alternative policy that reads the lattice grain as boundary information worth preserving, both honest readings; a principled selection criterion (or a proof the choice is policy-relative) would resolve it.

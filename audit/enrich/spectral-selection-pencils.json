@@ -1,0 +1,123 @@
+{
+  "subject": "spectral-selection-pencils",
+  "nomenclature": [
+    {
+      "internal": "Multiquadratic curve X_a",
+      "standard": "multiquadratic (elementary abelian 2-group) cover curve with function field C(u)(sqrt(u+a_1),...,sqrt(u+a_k))",
+      "relationship": "identical-to",
+      "basis": "U-1671",
+      "deprecated": false
+    },
+    {
+      "internal": "Parameter space B",
+      "standard": "Zariski-open genericity locus (complement of the discriminant/degeneracy divisor: a_i != 0, a_i != a_j, balanced infinity coefficients nonzero)",
+      "relationship": "special-case-of",
+      "basis": "U-1683",
+      "deprecated": false
+    },
+    {
+      "internal": "Universal finite critical locus C",
+      "standard": "relative critical/discriminant locus of a family (hypersurface {C_1=0} in the total space Y)",
+      "relationship": "special-case-of",
+      "basis": "U-1744",
+      "deprecated": false
+    },
+    {
+      "internal": "Critical-value difference h",
+      "standard": "difference of critical values (Morse-theoretic level gap), h = c_P - c_Q",
+      "relationship": "special-case-of",
+      "basis": "U-1609",
+      "deprecated": false
+    },
+    {
+      "internal": "Phi_k(m,M) / N_k norm form",
+      "standard": "sign-pattern product / resolvent (norm) polynomial over a multiquadratic extension",
+      "relationship": "variant-of",
+      "basis": "U-1790",
+      "deprecated": false
+    },
+    {
+      "internal": "Sign-conjugate NPS pencil (R1 repair)",
+      "standard": "orthogonally conjugate sign convention of the NPS definite matrix pencil (same determinant and spectrahedral region)",
+      "relationship": "variant-of",
+      "basis": "U-1716",
+      "deprecated": false
+    },
+    {
+      "internal": "Core variables a_i, w_i, sigma",
+      "standard": "radical substitution/branch coordinates for a multiquadratic curve (a_i = N_i^2, w_i = sqrt(u+a_i), sigma = sum w_i)",
+      "relationship": "variant-of",
+      "basis": "U-1606",
+      "deprecated": false
+    },
+    {
+      "internal": "Physical root u_phys",
+      "standard": "monotone-selected distinguished real root of a definite pencil's boundary function (implicit-function/monotonicity selection)",
+      "relationship": "special-case-of",
+      "basis": "U-1789",
+      "deprecated": false
+    },
+    {
+      "internal": "Hypotheses (H1), (H2)",
+      "standard": "genericity/nondegeneracy hypotheses (non-vanishing and pairwise distinctness of parameters N_i)",
+      "relationship": "special-case-of",
+      "basis": "U-1784",
+      "deprecated": false
+    },
+    {
+      "internal": "Matricial deck avatar X_all = sigma_x^{⊗k}",
+      "standard": "Pauli tensor representation of the Z/2 deck involution (parity-grading operator realizing tau: m -> -m by conjugation)",
+      "relationship": "variant-of",
+      "basis": "U-1800",
+      "deprecated": false
+    },
+    {
+      "internal": "NS-007 Subobject/degeneration (wall restriction, branch collision, channel shutoff)",
+      "standard": "wall-crossing degeneration of a spectral cover family (sheet-collision sub-balances and critical-sheet condition sum eps_i/w_i = 0)",
+      "relationship": "novel",
+      "basis": "U-0452",
+      "deprecated": false
+    },
+    {
+      "internal": "Distinguished BPS wall component (physically selected branch)",
+      "standard": "BPS wall-crossing component identified with the first spectrahedral exit of the physical branch",
+      "relationship": "identical-to",
+      "basis": "U-1808",
+      "deprecated": false
+    }
+  ],
+  "open_directions": [
+    {
+      "type": "conjecture",
+      "statement": "All (not just generic) mass-square roots are real and strictly positive in the strict physical chamber, with N_k(0) = det L_0 > 0",
+      "tag": "CONFIRMED [v0.3] — STRENGTHENED: all roots (not just generic) real and STRICTLY POSITIVE; `N_k(0) = det L_0 > 0`",
+      "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+      "from": "U-1769"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Separate and classify horizon-swap, simultaneous entropy-sign reversal, and charge-sign actions on the pencil (the matricial avatar supplies the arena: spin-flip vs slot-wise sign actions)",
+      "tag": "OPEN",
+      "source": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+      "from": "U-1765"
+    },
+    {
+      "type": "conjecture",
+      "statement": "THM-005a: definite pencil over the strict chamber implies real axial fiber; parity involution implies positive quotient fiber; first-exit eigenvalue formula",
+      "tag": "TRANSLATED / PROVED in this realization. Native count: NO.",
+      "source": "cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md",
+      "from": "U-1807"
+    },
+    {
+      "type": "branch",
+      "statement": "THM-005b: whether the physically selected branch (first spectrahedral exit = distinguished BPS wall component) admits an abstract, cover-and-wall-data-compatible candidate-native formulation",
+      "tag": "CANDIDATE-NATIVE BRIDGE; PROVED in the founding realization; abstract candidate-language form remains LEAD. Native count: NOT YET.",
+      "source": "cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md",
+      "from": "U-1808"
+    }
+  ],
+  "counts": {
+    "new_nomenclature": 12,
+    "open_directions": 4
+  }
+}

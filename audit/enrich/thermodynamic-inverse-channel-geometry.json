@@ -1,0 +1,165 @@
+{
+  "subject": "thermodynamic-inverse-channel-geometry",
+  "nomenclature": [
+    {
+      "internal": "Candidate F (elementary pair-channel inverse metric)",
+      "standard": "per-elementary-channel harmonic-inverse diagonal metric construction, generalizing the n=2 DBP inverse-channel metric to n=3 output charges",
+      "relationship": "generalization-of",
+      "basis": "U-0035",
+      "deprecated": false
+    },
+    {
+      "internal": "Λ_i,{a,b} (input-pair couplings)",
+      "standard": "elementary pairwise coupling coefficients of output charge E_i to input pair {a,b} (partial-derivative/Jacobian-type coupling constants)",
+      "relationship": "novel",
+      "basis": "U-0464",
+      "deprecated": false
+    },
+    {
+      "internal": "C_i,{a,b} (elementary channel strength)",
+      "standard": "squared coupling-to-graph-norm ratio Λ_i,{a,b}^2 / q_i^2, a per-channel Fisher/Ruppeiner-type strength quantity",
+      "relationship": "novel",
+      "basis": "U-0171",
+      "deprecated": false
+    },
+    {
+      "internal": "q_i = 1 + |∇f_i|^2",
+      "standard": "graph/Monge normalization factor (1 + squared gradient norm), standard in graph-hypersurface (Monge-patch) metric normalization",
+      "relationship": "identical-to",
+      "basis": "U-0171",
+      "deprecated": false
+    },
+    {
+      "internal": "W_i,{a,b} (inverse-channel / direct-channel weight choice)",
+      "standard": "harmonic-type (inverse) vs. arithmetic-type (direct) per-channel weighting scheme for whether the channel collapses or poles",
+      "relationship": "variant-of",
+      "basis": "U-0033",
+      "deprecated": false
+    },
+    {
+      "internal": "θ_i,{M,j}, θ_i,{j,k} (incidence one-forms)",
+      "standard": "ad hoc incidence differential one-forms (e.g. dE_j - dE_k) assigned to a pair-coupling channel rather than the single differential dE_i",
+      "relationship": "variant-of",
+      "basis": "U-1057",
+      "deprecated": false
+    },
+    {
+      "internal": "outer physical wedge W_p",
+      "standard": "positive-temperature (outer-horizon) branch of the Kerr-Newman parameter space, {S,J,Q>0, U_S>0}",
+      "relationship": "identical-to",
+      "basis": "U-0939",
+      "deprecated": false
+    },
+    {
+      "internal": "Davies surface",
+      "standard": "Davies curve/locus of fixed-(J,Q) heat-capacity divergence, ∂_S T|_{J,Q}=0 (Davies 1977 black-hole thermodynamics)",
+      "relationship": "identical-to",
+      "basis": "U-0938",
+      "deprecated": false
+    },
+    {
+      "internal": "h_3 (candidate n=3 channel form)",
+      "standard": "S3-symmetric, canonicity-constrained tensor generalizing the n=2 harmonic-weight object h = Σ κ_{c,i} dE_i⊗dE_i to three charge roles",
+      "relationship": "generalization-of",
+      "basis": "U-0044",
+      "deprecated": false
+    },
+    {
+      "internal": "carrier O",
+      "standard": "carrier/pullback map through which the metric construction must factor (directional normal-curvature object), as opposed to the raw Hessian",
+      "relationship": "novel",
+      "basis": "U-0613",
+      "deprecated": false
+    },
+    {
+      "internal": "raw H",
+      "standard": "raw (unfactored) Hessian-type second-derivative object explicitly disallowed as a direct basis for h_3",
+      "relationship": "variant-of",
+      "basis": "U-0613",
+      "deprecated": false
+    },
+    {
+      "internal": "n=3 Davies surface D3",
+      "standard": "three-charge-role generalization of the Davies heat-capacity-divergence locus, used as an interior comparison/test surface",
+      "relationship": "generalization-of",
+      "basis": "U-0044",
+      "deprecated": false
+    },
+    {
+      "internal": "role-boundary divisors T=0, Ω=0, Φ_e=0",
+      "standard": "physical phase-boundary loci of black-hole thermodynamics (extremal/temperature-vanishing and reflection-fixed angular-velocity/electric-potential-vanishing hypersurfaces)",
+      "relationship": "variant-of",
+      "basis": "U-0044",
+      "deprecated": false
+    },
+    {
+      "internal": "NS-005 covariants",
+      "standard": "odd and mixed branch-oriented thermodynamic covariant quantities (parity-classified invariants under the role/reflection symmetry)",
+      "relationship": "novel",
+      "basis": "U-1132",
+      "deprecated": false
+    }
+  ],
+  "open_directions": [
+    {
+      "type": "conjecture",
+      "statement": "Candidate F (elementary pair-channel inverse metric) is expected to satisfy the full complementarity pole-order law: R pole order 3 at T=0, pole order 4 at Ω=0 and at Φ_e=0, R finite at the Davies surface D3, Kretschmann K diverging at all role boundaries and finite on D3, and clean reduction to the n=2 metric including the Kerr Q→0 limit.",
+      "tag": "expected/Targets",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-1243"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Candidate D's failure to make curvature diverge on the reflection-fixed faces Ω=0 and Φ_e=0 indicates that its norm-aggregation-before-inversion erased the individual channel-zero mechanism responsible for the order-4 pole.",
+      "tag": "indicates",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-0158"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Carrier faithfulness alone is not sufficient for a correct DBP metric; the construction must also preserve the inverse-channel valuation law, i.e. invert elementary channel values individually before assembling rather than inverting an aggregated channel norm.",
+      "tag": "Bank this lesson",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-1490"
+    },
+    {
+      "type": "conjecture",
+      "statement": "At n=2, Candidate F reduces exactly to the paper's channel-inverse metric g_DBP=-h^{-1}, and by inverting each elementary channel separately (rather than a summed norm) it preserves individual channel zeros, so a vanishing elementary channel still forces a divergence.",
+      "tag": "",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-0037"
+    },
+    {
+      "type": "conjecture",
+      "statement": "If Candidate F passes its tests, the correct n=3 lift is not an output-norm inverse construction but elementary pair-channel inverse geometry, with the reflection-fixed pole-order law forcing preservation of individual channel zeros.",
+      "tag": "If Candidate F passes, it gives a stronger result than Candidate D",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-0095"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Because Candidate F inverts each elementary channel separately, it may blow up wherever any elementary channel Λ_i,{a,b}=0, introducing interior singularities; whether these are genuine channel-isotropy strata or spurious poles (a failure mode unless they coincide with known role/Davies boundaries) is an open target of the interior singularity scan.",
+      "tag": "",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-0340"
+    },
+    {
+      "type": "conjecture",
+      "statement": "If Candidate F works, is the weight exponent u=1 forced, or does every positive u work? If every positive u works, the canonical selector remains to be found.",
+      "tag": "Question",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-1245"
+    },
+    {
+      "type": "conjecture",
+      "statement": "A valid n=3 DBP complementarity metric must be zero-sensitive at the elementary pair-channel level; aggregating channels by a positive norm before inversion is too coarse to reproduce the pole-order law.",
+      "tag": "theorem-shaped criterion",
+      "source": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+      "from": "U-0026"
+    }
+  ],
+  "counts": {
+    "new_nomenclature": 14,
+    "open_directions": 8
+  }
+}

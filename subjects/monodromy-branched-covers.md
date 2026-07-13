@@ -238,6 +238,25 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- The wreath monodromy law (full C_{m_P}\wr C_{m_P} / S_{m_D}\wr S_{m_D} structure with coprime directive coupling) extends from the DBP family to general separab — *[conjecture; layer law and assembly now established for the separable case]* · `cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex`
+- Promote (omega-multiplicity, signature) to a defined diagnostic coordinate and retrodict the curvature ladder against it (CALC-25 open 4) — *[open]* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+- Determine the complete involution group on K(m,y) — *OPEN* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
+- For k=6 (and beyond) the Galois/monodromy group of the mass-square norm (degree 22 at k=6) is unknown/predicted, continuing the k=1..5 ladder — *known and predicted* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
+- Extend the alpha,beta tower with J to resolve the rotating entropy obstruction (Register R13) — *OPEN* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
+- Derive one physical weighted relation for weighted multifocal black holes (Register R14) — *EXPLORATORY* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
+- Does the active-recharting orbit of a generic discriminant germ determine the local inertia conjugacy class? (local-to-global falsifiable question) — *falsifiable question* · `cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
+- The recovery asymmetry (m_D/m_P)^n gives root-cause inversion a derived hardness type per stage on fitted staged (cascade) surfaces; exact-cover theorem, untest — *TRANSFER CONJECTURE [interpretation]* · `cella:archive/pre-canon/LEVER_AUDIT.md`
+- Four independent charges give the first generic nonsolvable mass inversion — *CONFIRMED* · `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
+- The same cover/chamber/parity/norm structure occurs in a third independent family — *OPEN* · `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
+- The five-charge (k=5) mass-square norm has degree 16, matching the NPS k-ellipse degree formula (also confirmed by constructor for k=1..4 with the k=5 predictio — *CONFIRMED GENERICALLY* · `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
+- Omega_L vanishes identically · `cella:docs/files/RESEARCH_LOG.md`
+- The role group's normal-subgroup lattice (S3 gains V4 to become S4; S4 collapses it to become S5) is the common source of both the n=3->4 and n=4->5 transitions — *[both transitions verified — CALC-03/08/10 + solvability of S3,S4; lattice-as-common-source is a working frame on 2 data points]* · `cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md`
+- The residue-cycle-type bridge (discriminant-germ pole residue vs. monodromy cycle type at the ramification locus) is named as open in three papers but never com — *named in 3 papers; never calculated* · `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+- Whether seam-imprimitivity survives or shatters for non-separable cross-terms, and where the full derived series of Sym(m) wr Sym(m) stops terminating for m=2.. — *m<=3 measured; full derived series + m>=5 + non-separable unmapped* · `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+
+
 - **B-022.** Whether the local role-permutation symmetric group appearing in the chart-recharting theory and the global sign group / monodromy group of the composed-surface construction are canonically the same group is settled in the negative: no canonical bijection of index sets, commuting joint action, or functionally independent invariant identifies them.
 - **B-030.** Extending the self-glue wreath law beyond the coprime, separable case — the non-coprime coupling case (an intermediate imprimitive layer per stage) and non-separable cross terms — is still open, and would give the full iterated-wreath classification of composed constraint covers.
 - **B-031.** Whether an equal-charge point can witness generic five-root simplicity is settled in the negative: it is a genuine multiplicity degeneracy, and a distinct-charge, Sturm-certified point is the correct witness instead.

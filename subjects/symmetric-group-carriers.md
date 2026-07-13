@@ -131,6 +131,16 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- Determine the minimal coupling degree p for mixed bidegree κ_{r;p,q} to reach representation depth r (general threshold open; p≥1 established at depth 2 per CAL — *[open]* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+- Prove [S^(n−2,1,1)] = [S^(n−2,2)] + [D^(n)] for all n, and identify the extra trivial phantom summand D^(n). — *[open]* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+- Establish all-n faithfulness of RoleChSpec in characteristic 2 (CL-H10 analog) and other primes, and determine whether S^(n−2,2) stays irreducible mod p, includ — *[open], char-2 gauge/carrier dimension mapped all n; RoleChSpec char-2 faithfulness all-n + modular rep theory open* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md, cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`
+- (C1) Pascal-type coefficient recurrence across mixed bidegrees (p,q). — *staked conjecture candidate* · `cella:archive/pre-canon/LEADS.md`
+- (C3) Specht-depth threshold — determine which mixed bidegrees see which representation depth. — *staked conjecture candidate* · `cella:archive/pre-canon/LEADS.md`
+- (C4) Forced vanishing for low p below a depth threshold. — *staked conjecture candidate* · `cella:archive/pre-canon/LEADS.md`
+
+
 - **B-021.** Whether the fixed-$g$ coupling form lies exactly in the 3-dimensional isotypic span, or only its orbit average does, is settled in favor of the shadow (orbit-averaged) reading, proved exactly via the triangle decomposition and Johnson-scheme shadow law; the fixed-$g$ exact span-membership claim is refuted at every $n\ge4$ fixture for both weight normalizations, with the residual fully characterized as weight fluctuation. Source: `cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md` · `cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md`
 - **B-022.** Whether the local role-permutation $S_3$ and the global directive-cubic/monodromy $S_3$ are canonically the same group is settled in the negative: no canonical bijection of index sets, a commuting joint action, and functionally independent invariants rule out the working hypothesis that abstract isomorphism implied canonical identification. Source: `cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex` · `cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md` · `cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md`
 

@@ -136,6 +136,13 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- All (not just generic) mass-square roots are real and strictly positive in the strict physical chamber, with N_k(0) = det L_0 > 0 — *CONFIRMED [v0.3] — STRENGTHENED: all roots (not just generic) real and STRICTLY POSITIVE; `N_k(0) = det L_0 > 0`* · `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
+- Separate and classify horizon-swap, simultaneous entropy-sign reversal, and charge-sign actions on the pencil (the matricial avatar supplies the arena: spin-fli — *OPEN* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
+- THM-005a: definite pencil over the strict chamber implies real axial fiber; parity involution implies positive quotient fiber; first-exit eigenvalue formula — *TRANSLATED / PROVED in this realization. Native count: NO.* · `cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md`
+
+
 - **B-036.** Whether to extend the static (non-rotating) tower to rotation via algebraic structure first or via the physical-selection problem was resolved in favor of the algebraic route — the Kummer-rank-jump and three-channel closure theorems are both now proved — leaving the rotating physical/spectral selection problem, where the definite-pencil machinery of the static case fails on an indefinite pencil, explicitly deferred as high-risk and still live; resolving it would give a rotating analogue of the total-reality/selection package developed here, the last missing physical layer of the rotating tower. Sources: `cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md` · `cella:docs/files/ROTATING_KUMMER_RANK_JUMP_LEMMA_REPORT_2026-07-10.md`
 - **B-040.** Whether the total-reality/selection theorem is native mathematics or is absorbed by classical hyperbolic-polynomial/spectrahedral theory was audited: reality, positivity, multiplicity, and least-root selection are translated (absorbed) by equivariant definite-pencil theory, leaving only the physical chamber/ray selection and its thermodynamic coupling as a candidate-native residue — a sharper statement of exactly which selection content is new remains an identified but open theorem target. Source: `cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md`
 

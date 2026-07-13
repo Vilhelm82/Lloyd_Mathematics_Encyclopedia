@@ -1,0 +1,161 @@
+{
+  "subject": "symmetric-group-carriers",
+  "nomenclature": [
+    {
+      "internal": "parity law (normalization boundary)",
+      "standard": "sign/normalization boundary condition governing the coupling-form invariant under parity of n (novel boundary-behavior clause of the depth theorem, not a classical named law)",
+      "relationship": "novel",
+      "basis": "U-0418",
+      "deprecated": false
+    },
+    {
+      "internal": "std⊗std with swap τ",
+      "standard": "tensor square of the standard representation of S_n equipped with the flip (swap) involution τ",
+      "relationship": "identical-to",
+      "basis": "U-0479",
+      "deprecated": false
+    },
+    {
+      "internal": "carrier (+1 eigenspace of τ)",
+      "standard": "symmetric square Sym²(std), the +1-eigenspace of the swap involution τ on std⊗std",
+      "relationship": "identical-to",
+      "basis": "U-0479",
+      "deprecated": false
+    },
+    {
+      "internal": "∧² (−1 eigenspace of τ)",
+      "standard": "exterior square Λ²(std), the −1-eigenspace of the swap involution τ on std⊗std",
+      "relationship": "identical-to",
+      "basis": "U-0479",
+      "deprecated": false
+    },
+    {
+      "internal": "coupling form Δ_c^(n)(h)",
+      "standard": "quadratic invariant of the pair-module coordinates defined via the second elementary symmetric function of eigenvalues of the projected symmetric matrix PMP (a Schur-complement-type quadratic form)",
+      "relationship": "novel",
+      "basis": "U-0115",
+      "deprecated": false
+    },
+    {
+      "internal": "P = I − ggᵀ/q",
+      "standard": "orthogonal projector onto the hyperplane perpendicular to g",
+      "relationship": "identical-to",
+      "basis": "U-0115",
+      "deprecated": false
+    },
+    {
+      "internal": "e_2(A)",
+      "standard": "second elementary symmetric polynomial of the eigenvalues of A, computed via the trace identity (tr(A)²−tr(A²))/2",
+      "relationship": "identical-to",
+      "basis": "U-0115",
+      "deprecated": false
+    },
+    {
+      "internal": "triangle weight T_S",
+      "standard": "novel per-3-subset weighting function T_S := 1/∏_{m∉S} g_m² used in the triangle/shadow-law decomposition",
+      "relationship": "novel",
+      "basis": "U-1265",
+      "deprecated": false
+    },
+    {
+      "internal": "(2,2) irrep",
+      "standard": "Specht module S^(n−2,2), the two-row-partition irreducible representation of S_n",
+      "relationship": "identical-to",
+      "basis": "U-0867",
+      "deprecated": false
+    },
+    {
+      "internal": "κ_{r;p,q} mixed bidegree",
+      "standard": "novel bidegree-indexed family of coupling invariants graded by depth r and polynomial degrees (p,q)",
+      "relationship": "novel",
+      "basis": "U-0489",
+      "deprecated": false
+    },
+    {
+      "internal": "S^(n−r,1^r)",
+      "standard": "classical hook-shape Specht module of S_n",
+      "relationship": "identical-to",
+      "basis": "U-0489",
+      "deprecated": false
+    },
+    {
+      "internal": "S^(n−r−1,r,1)",
+      "standard": "classical three-row-partition Specht module of S_n",
+      "relationship": "identical-to",
+      "basis": "U-0498",
+      "deprecated": false
+    },
+    {
+      "internal": "M_flags^(r)",
+      "standard": "novel order-r flag/partial-flag incidence module used as the target of the density-surjectivity conjecture",
+      "relationship": "novel",
+      "basis": "U-0489",
+      "deprecated": false
+    },
+    {
+      "internal": "D^(n) (phantom summand)",
+      "standard": "conjectural extra trivial-isotypic summand appearing alongside S^(n−2,2) in the decomposition of [S^(n−2,1,1)] (novel diagnostic object, unidentified)",
+      "relationship": "novel",
+      "basis": "U-0497",
+      "deprecated": false
+    },
+    {
+      "internal": "RoleChSpec",
+      "standard": "novel internal character-specification object recording the character data of the 'role' representation, used to test faithfulness across characteristics/primes",
+      "relationship": "novel",
+      "basis": "U-0495",
+      "deprecated": false
+    }
+  ],
+  "open_directions": [
+    {
+      "type": "conjecture",
+      "statement": "Determine the minimal coupling degree p for mixed bidegree κ_{r;p,q} to reach representation depth r (general threshold open; p≥1 established at depth 2 per CALC-26); classify the other depth-r irreps arising (hook S^(n−r,1^r), three-row S^(n−r−1,r,1)); establish full-density surjectivity of the order-r density map onto M_flags^(r) for general n (verified only at r=3, n=6).",
+      "tag": "[open]",
+      "source": ["cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md"],
+      "from": ["U-0489", "U-0498"]
+    },
+    {
+      "type": "conjecture",
+      "statement": "Prove [S^(n−2,1,1)] = [S^(n−2,2)] + [D^(n)] for all n, and identify the extra trivial phantom summand D^(n).",
+      "tag": "[open]",
+      "source": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+      "from": "U-0497"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Establish all-n faithfulness of RoleChSpec in characteristic 2 (CL-H10 analog) and other primes, and determine whether S^(n−2,2) stays irreducible mod p, including whether new phantoms appear at primes dividing the structure constants (char-2 gauge/carrier-dimension case already mapped all n per CALC-16).",
+      "tag": ["[open]", "char-2 gauge/carrier dimension mapped all n; RoleChSpec char-2 faithfulness all-n + modular rep theory open"],
+      "source": [
+        "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+        "cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md"
+      ],
+      "from": ["U-0495", "U-0244"]
+    },
+    {
+      "type": "conjecture",
+      "statement": "(C1) Pascal-type coefficient recurrence across mixed bidegrees (p,q).",
+      "tag": "staked conjecture candidate",
+      "source": "cella:archive/pre-canon/LEADS.md",
+      "from": "U-1092"
+    },
+    {
+      "type": "conjecture",
+      "statement": "(C3) Specht-depth threshold — determine which mixed bidegrees see which representation depth.",
+      "tag": "staked conjecture candidate",
+      "source": "cella:archive/pre-canon/LEADS.md",
+      "from": "U-1811"
+    },
+    {
+      "type": "conjecture",
+      "statement": "(C4) Forced vanishing for low p below a depth threshold.",
+      "tag": "staked conjecture candidate",
+      "source": "cella:archive/pre-canon/LEADS.md",
+      "from": "U-1093"
+    }
+  ],
+  "counts": {
+    "new_nomenclature": 15,
+    "open_directions": 6
+  }
+}

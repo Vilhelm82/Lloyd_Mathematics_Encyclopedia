@@ -203,6 +203,16 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- Determine the exact Galois group of the normal closure of the ordered-horizon field K(m,y) over F, equivalently the Kummer relation-module rank r: if r=10 the g — *OPEN; open theorem* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md; cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
+- The rotating closure of the combined field sits inside (C_2^3) wr S_5, giving a Kummer-rank comparison between the static and rotating towers, as a credible rou · `cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
+- For the augmented rotating cover, the three families u, gamma, delta_J=gamma-4P-16J^2 are anticipated to have valuation matrix B_rot with determinant one, pendi — *anticipated; application target, not promoted by the present abstract theorem alone* · `cella:docs/files/KUMMER_MODULE_WREATH_LIFT_THEOREM_2026-07-10.md`
+- The full static ordered-horizon field has degree 20. — *CONDITIONAL* · `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
+- The augmented rotating closure kernel W_rot = span{[u_i],[gamma_i],[delta_{J,i}]} is predicted to have dim_F2 = 15 via the private-prime argument for delta_J, g — *prediction only; not part of the present static proof* · `cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md`
+- The rotating ordered-horizon closure (omitting [u_i]) should retain a rank-10 kernel. — *prediction only; not part of the present static proof* · `cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md`
+
+
 - **B-035.** For establishing independence of $[u]$ and $[\gamma]$ in the degree-20 crown, the generic contact-wall valuation proof was taken over resting the theorem on a single rational specialization with an unproven good-specialization transfer; this route is settled and no longer live.
 - **B-036.** For extending the static tower to rotation, the algebraic Kummer-rank-jump and three-channel closure theorems were taken over the rotating physical/spectral selection problem — indefinite-pencil geometry where the static case's definite-pencil machinery fails — which remains live and would yield a rotating analogue of the static tower's total-reality/selection package.
 - **B-037.** The exact Galois group of the static ordered-horizon field's normal closure was settled as the full wreath product $C_2^2\wr S_5$ (rank 10, no relations) via the two-witness valuation matrix, closing off the alternative of a proper signed-permutation subgroup.

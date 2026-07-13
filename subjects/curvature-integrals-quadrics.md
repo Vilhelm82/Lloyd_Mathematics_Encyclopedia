@@ -163,6 +163,11 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- Prove the general-n (r=n-1) closed form for the top-order pure-coupling channel constant, predicted to carry a sqrt(n+1) odd-parity factor, extending the proved — *Open follow-ups (paper-track)* · `cella:archive/pre-canon/LEADS.md`
+
+
 - **B-005.** Whether the dual (Galois-conjugate) constant arising alongside the elliptic-period reduction has a genuine geometric meaning as curvature over some classically-forbidden integration cycle of the original surface is unresolved — only the algebraic statement (that it is the complementary-Legendre principal-value third-kind period on the isogenous model) is certified. Sources: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/16-DBP_Curvature_Constants_Corrected_Formulation.md` · `cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md`
 - **B-008.** How the keystone Booth closed form extends across the shear family is settled by the family-tier closed form $L(s)$; the untaken naive-substitution and polynomial-fit generalizations were both directly refuted. Sources: `cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md` · `cella:research/reports/arithmetic_track/arith_i_stageA_s2.py`
 - **B-009.** The closed form of the top-order pure-coupling channel constant for general ambient dimension $n$ remains open beyond $n=4$: the standard-normalized spherical-integral formula with predicted $\sqrt{n+1}$ odd-parity factor is staked but unconfirmed at $n=5$, and the general-$n$ theorem (with its algebraic-irrational-times-$\pi^2$ arithmetic character in all dimensions) is still to be proved. Sources: `cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md`

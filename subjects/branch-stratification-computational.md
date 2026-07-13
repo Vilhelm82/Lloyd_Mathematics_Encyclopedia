@@ -224,6 +224,11 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- Whether the square-lead law is D-borne (i.e. dies under separating deformation) is left as an open internal sub-verdict, alongside the CERTIFIED rational-point- — *[GROUNDED — Will "accept defaults" S-2026-07-05]; internal sub-verdicts CERTIFIED / EMPIRICAL / REFUTED / OPEN as quoted* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+
+
 - **B-039.** Whether the discriminant of the projected mass-eliminant can serve as a proxy for the
   true ramification locus was tested directly against the elimination of the ramification ideal
   itself, and the discriminant was shown to over-count at a collision slice, so the question is

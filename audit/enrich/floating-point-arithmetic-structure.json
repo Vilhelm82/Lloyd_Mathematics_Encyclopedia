@@ -1,0 +1,88 @@
+{
+  "subject": "floating-point-arithmetic-structure",
+  "nomenclature": [
+    {
+      "internal": "status vocabulary (\\status{...} tags)",
+      "standard": "informal confidence/status annotation scheme for empirical claims (proven / verified-eval-layer / partial / open / refuted), analogous to proof-status tagging conventions",
+      "relationship": "novel",
+      "basis": "U-0788",
+      "deprecated": false
+    },
+    {
+      "internal": "controlled branch expansion (def:controlled-branch), controlled exponent alpha",
+      "standard": "Karamata-type regularly varying asymptotic expansion g(f) = g0 + c f^alpha L(f)(1+r(f)) with slowly varying factor L and a remainder vanishing to second order",
+      "relationship": "variant-of",
+      "basis": "U-0770",
+      "deprecated": false
+    },
+    {
+      "internal": "four-form classification (F1, F2, F3, F4)",
+      "standard": "four algebraically equivalent computational routings of the identity R^n - f = 0, used as arithmetic-path residual/backward-error probes (no standard classical name; ad hoc numerical-testing construct)",
+      "relationship": "novel",
+      "basis": "U-0778",
+      "deprecated": false
+    },
+    {
+      "internal": "The Information Loss Function (Backward Navigation), W(k)",
+      "standard": "bit-width bound on backward-error amplification when inverting the exact (Sterbenz) subtraction node: W(k) = min(53, -floor(alpha k + log2|c|)), a condition/uncertainty bound in the style of backward error analysis",
+      "relationship": "variant-of",
+      "basis": "U-1558",
+      "deprecated": false
+    }
+  ],
+  "open_directions": [
+    {
+      "type": "conjecture",
+      "statement": "The C-extractor E = log2|base_operand| has a local log-log slope at the branch that converges across fixtures toward alpha=1 (Gate-2 candidate cross-fixture-invariant object); consolidates with roadmap item (2) of U-0782.",
+      "tag": "verified, eval-layer; open lead",
+      "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+      "from": "U-0773"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Precision-scaling slope separation: whether F1/F2/F4 slopes are statistically distinguishable (they currently are not, with only 3-6 distinct u_p values) and whether the cbrt F1 geometric intercept is identifiable beyond an upper bound (CI excludes zero but lies below the oracle precision floor) remain open; consolidates roadmap item (1) of U-0782.",
+      "tag": "open/refuted (F1/F2/F4 distinguishability); partial (cbrt F1 intercept)",
+      "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+      "from": "U-0793"
+    },
+    {
+      "type": "conjecture",
+      "statement": "The over-strong prediction that b_k vanishes inside the Sterbenz-exact half-space is not supported: the F2 Sterbenz-region b_k confidence-interval upper bound is larger than the regular-region bound in every tested fixture, refuting and reframing the original hypothesis.",
+      "tag": "refuted, reframed",
+      "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+      "from": "U-0794"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Operation-level derivation/characterization of the transfer-function exponent family remains an open forward task (item 3 of the six-item roadmap; source text truncated).",
+      "tag": "open",
+      "source": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+      "from": "U-0782"
+    },
+    {
+      "type": "branch",
+      "statement": "PRED-006: whether the precision-flow rounding structure (pi = degree-2 dyadic/rounding cover; C = binade/representable chamber; s_phys = round-to-nearest as branch selection; W = ULP/binade walls plus dyadic-death locus; Omega = Refinement-Law flow) forms a faithful CAND-001 tuple is the active candidate structural realization under development.",
+      "tag": "OPEN — [v0.3] ACTIVE HEAD of the queue",
+      "source": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+      "from": "U-0848"
+    },
+    {
+      "type": "conjecture",
+      "statement": "The Shattering Limit: for native higher-degree (n growing, non-composed) root implementations, cumulative intermediate truncation error is expected to eventually violate the binade-preservation constraint, causing the integer lattice rank to undergo a discrete topological shattering into unstructured noise.",
+      "tag": "expected / projected",
+      "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+      "from": "U-1775"
+    },
+    {
+      "type": "conjecture",
+      "statement": "Sterbenz Phase Transition Hypothesis: the optimal cancellation pre-alignment route may switch at the Sterbenz boundary -- 'late' reassociation favored inside the Sterbenz region (V_n ~= 1) to avoid trapping absolute error, 'early' classic subtraction favored outside it.",
+      "tag": "Hypothesis; working hypothesis pending a definitive cross-boundary F2 campaign",
+      "source": "cella:archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+      "from": "U-0873"
+    }
+  ],
+  "counts": {
+    "new_nomenclature": 4,
+    "open_directions": 7
+  }
+}

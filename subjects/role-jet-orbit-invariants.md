@@ -156,6 +156,18 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 ## Open problems & live directions
 
+**Open conjectures & directions (from the inventory):**
+
+- KC3 (passive triviality kill condition): does there exist a permutation that changes channel_vector(g,H,r)? If so the invariant construction is falsified. — *armed* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md`
+- KC7 (completeness sanity, soft kill condition): do two surfaces exist with the same {sigma_1,...,sigma_{n-1}} and orientation data that are not related by gauge — *armed; soft* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md`
+- L3 (higher jets): is there an order-3 curvature analog (cubic/third fundamental form), and does the channel split extend to a holonomy tower HolSpec_r? — *[OPEN]* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md`
+- Intrinsic orbit-quotient-selection principle: conjectured common categorical framework (carrier, symmetry, quotient, real chamber, selected section, wall data)  — *conjecture* · `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
+- Healthy-system invariant closure identity: in a healthy (well-posed) system, phi_1 = phi_2 = phi_3 for every invariant phi in the invariant family I. · `cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf`
+- Frontier map (F3/F4/F6/F7): degeneracy varieties beyond generic ranks remain unfactored (F3, consolidated with the 'boundary varieties unmapped' note); the loca — *[open]* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+- Gate A/B/C: verify the S3 group-law identities s^2=t^2=e, (st)^3=e hold on random exact-rational first-, second-, and third-order jets. · `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
+- Gate D/E: for the power-law coupling P=D^m S^n, pin the orbit E(m,n) of exponent pairs under the S3 action, and verify the Euler-tower identities E_2/E_1=m+n an · `cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md`
+
+
 No branches are catalogued for this subject in the audited bundle (the `branches` list is empty). Several entries above carry `connections` to branch IDs — B-014, B-015, B-017, B-018, B-024 — that are defined elsewhere in the corpus's branch registry and are not resolved within this bundle; they are recorded here only as pointers, not described, to avoid fabricating their content. The one substantive open direction that *is* stated within this bundle's own units is the unresolved converse of the fingerprint-faithfulness conjecture (E-0051): whether vanishing of the gauge obstruction is not just implied by but is *equivalent to* equality of the RoleChSpec fingerprint on the regular locus at three roles remains open despite exhaustive adversarial search for a counterexample.
 
 ## Sources
