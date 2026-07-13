@@ -40,10 +40,13 @@ KATEX_AUTORENDER_JS = (
 )
 
 TOP_DOCS = [
+    ("INDEX.md", "A–Z Index"),
+    ("INVENTORY.md", "Inventory (master)"),
     ("TAXONOMY.md", "Taxonomy"),
     ("NOMENCLATURE.md", "Nomenclature"),
     ("GLOSSARY.md", "Glossary"),
     ("branch-ledger.md", "Branch Ledger"),
+    ("evidence-index.md", "Evidence Index"),
     ("gaps-handoff.md", "Gaps Handoff"),
     ("README.md", "About"),
 ]
@@ -407,10 +410,33 @@ def render_site(src_dir: Path) -> str:
                 f'<section id="{anchor}" class="subject">\n{body}\n</section>'
             )
         nav_sections.append(
-            '<div class="nav-group"><h3>Subjects</h3>' + "".join(
+            '<div class="nav-group"><h3>Subjects (prose)</h3>' + "".join(
                 f"<div>{link}</div>" for link in subject_links
             ) + "</div>"
         )
+
+        # --- Inventory (itemised, consolidated companion)
+        inv_dir = src_dir / "inventory"
+        if inv_dir.is_dir():
+            inv_links = []
+            for path in sorted(inv_dir.glob("*.md")):
+                text = _read_text(path)
+                slug = path.stem
+                title = _doc_title(text, fallback=slug)
+                anchor = f"inventory-{slug}"
+                inv_links.append(
+                    f'<a href="#{anchor}">{html.escape(title, quote=False)}</a>'
+                )
+                body = markdown_to_html(text)
+                main_sections.append(
+                    f'<section id="{anchor}" class="inventory">\n{body}\n</section>'
+                )
+            if inv_links:
+                nav_sections.append(
+                    '<div class="nav-group"><h3>Inventory (itemised)</h3>' + "".join(
+                        f"<div>{link}</div>" for link in inv_links
+                    ) + "</div>"
+                )
     else:
         main_sections.append(
             '<section id="subjects-empty" class="subject">'
