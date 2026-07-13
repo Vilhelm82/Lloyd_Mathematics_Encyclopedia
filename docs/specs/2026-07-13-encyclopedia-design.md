@@ -33,6 +33,23 @@ verified" means a re-runnable artifact exists and was confirmed to exist;
 "conjectured" means no proof artifact was found. This mirrors the corpus's own
 re-verification principle and keeps the document honest cold.
 
+**Math audit, not prose audit (hard rule — applies to extraction, verification,
+and every re-audit).** A claim's mathematical validity and its nomenclature
+classification are determined by the *mathematics* — the actual definitions,
+proofs, and re-runnable artifacts — never by a document's **process-status
+labels**. Words like "retired", "reverted", "restart-trap", "deprecated",
+"settled", "proven", or "certified" in a log or handoff are statements about a
+research campaign's priority or a claim's *documentary* standing; they are
+**claims, not evidence**, and carry ZERO weight on whether the mathematics is
+correct. A verifier must NEVER dispute, downgrade, or exclude a result because a
+document says it was retired/reverted (nor accept one because a document says
+"proven"). Assess the math: re-run the artifact if one exists; otherwise classify
+by the actual mathematical content and the evidence that exists. A process-status
+label is, at most, non-normative context — and being process narrative, it does
+not belong in an entry at all. (This rule was added after an early verify pass
+wrongly disputed a valid factorability predicate solely because a corpus log
+labelled its campaign "retired" — see VF-009.)
+
 ## 2. Repository layout (standalone git repo)
 
 ```

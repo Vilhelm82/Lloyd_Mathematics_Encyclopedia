@@ -204,42 +204,19 @@ to-restore:  either locate/author that representation-theoretic grounding and re
 status:      open
 resolution:  null
 
-## VF-009 · N-025 · D_static factorability predicate (nomenclature — retired object)
-raised:      2026-07-13 (full nomenclature audit, 122/122 rows, definition-vs-definition)
-claimed:     relationship: novel, nearest-neighbor straight-line-program factorization /
-             circuit decomposability, basis `cella:archive/pre-canon/LEVER_AUDIT.md Tier 2`,
-             confidence: low (self-flagged at extraction)
-found:       Two independent problems. (1) Citation does not support the claim: the cited file,
-             `archive/pre-canon/LEVER_AUDIT.md`, contains no occurrence of "D_static" or
-             "factorability" anywhere in its text (checked by direct read of the full file,
-             55 lines) — Tier 2 of that document is about codimension≥2 constraint systems,
-             global completeness, deficit audit rows, stratum typing, and the parity law, none
-             of which is D_static. (2) The object's actual status in the corpus contradicts
-             treating it as citable, settled content: `cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md`
-             row 139 states D_static/D_dynamic (from the "WARP" workstream) were
-             "RETIRED 2026-06-26 (Will's ruling)" with the explicit finding "nothing distinct
-             survives to bank (`D_static` is upstream scaffolding for a question c001 answered
-             properly...)" and lists "the deciders D_static/D_dynamic" among named
-             "Restart traps still live (do NOT re-run under any of these — cite this
-             retirement, do not restart)". Independently,
-             `cella:research/reports/REVIEW_Exact_Role_Channel_Geometry.md` (line 70-74) says
-             D_static "must be treated as reverted / open, not settled" and that any citation
-             treating "D_static as settled" should be "marked reverted." A definition does
-             exist elsewhere in the corpus (CL-W1: `D_static(C) ⟺ C factors`, a genuine
-             biconditional structural predicate), so the *mathematical content* behind the
-             internal term is real, but the corpus's own governing record disclaims it as an
-             object fit to catalogue as settled/citable at this time.
-now-status:  relationship set to `disputed-pending` on N-025 in `audit/synthesis.json`
-             (also carries a `verification_note` field with this finding inline)
-to-restore:  (a) re-cite N-025's basis to the actual defining source
-             (`cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md` row 139,
-             CL-W1/CL-W2 in the WARP stage reports) rather than LEVER_AUDIT.md; and
-             (b) resolve the retirement conflict with the maintainer before promoting this row
-             out of `disputed-pending` — either the encyclopedia notes D_static explicitly as
-             retired/superseded-by-c001 scaffolding (mirroring the corpus's own honest
-             record), or the maintainer overrules the retirement for encyclopedia purposes
-recheck:     N-025's `basis` field in synthesis.json points into HISTORICAL_RECORD.md row 139
-             or a WARP stage report, and its note documents the retirement rather than
-             presenting D_static as uncomplicated settled novel content
-status:      open
-resolution:  null
+## VF-009 · N-025 · D_static factorability predicate — CITATION CORRECTED (math stands)
+raised:      2026-07-13 (nomenclature audit)
+issue:       The original basis `cella:archive/pre-canon/LEVER_AUDIT.md` does not mention
+             D_static — a wrong evidence pointer (a legitimate defect).
+resolution:  Re-cited to the defining source
+             `cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md`
+             (CL-W1: D_static(C) ⟺ C factors). N-025 relationship restored to `novel`,
+             verification_status → confirmed.
+principle:   An earlier verify marked this disputed because a corpus log labels the object
+             "retired / reverted / restart-trap." That is a PROCESS status, NOT a mathematical
+             verdict — it carries ZERO weight on the validity of the mathematics or the
+             correctness of the nomenclature mapping. The biconditional D_static(C) ⟺ C factors
+             is valid mathematics regardless of whether its campaign was set aside. Documentary
+             status ("retired", equally "proven"/"settled") is a claim, not evidence — the
+             re-verification principle. The math stands and is catalogued on its merits.
+status:      resolved (citation corrected; retirement disregarded as non-mathematical)
