@@ -28,22 +28,28 @@ internal_terms across sources → refinement candidates). MR-001 doubles as the
 known-answer test: the sweep must rediscover it independently or the sweep is
 too weak to trust.
 
-## MR-002 · DBP_LANDEN_TRACE_THEOREM v1.0 is FLAWED (not merely superseded)
-date:    2026-07-13
-ruling:  `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md` contains flawed
-         mathematics, corrected by v1.1 (maintainer comparison). The campaign copy of
-         v1.1 states the correction scope in-corpus: "Supersedes mathematically: v1.0
-         wherever v1.0 described the anti-translation period as an unresolved analytic
-         component."
-apply:   (1) v1.0 must NEVER be cited as evidence/basis for a current claim. Known
-         exposure at ruling time: ~7 citations in audit/synthesis.json (incl. one
-         nomenclature basis "v1.0 section 3" and an entry citing "v1.0 Theorem 7.1").
-         The merge stage redirects each to the corresponding v1.1 content; any claim
-         resting on v1.0-ONLY content (nothing corresponding in v1.1) is flagged for
-         maintainer review, not silently kept or dropped.
-         (2) Manifest disposition for v1.0: "flawed — corrected by v1.1; do not cite;
-         kept for provenance only."
-         (3) Distinction for the pipeline: superseded = older but sound (cite latest
-         by preference); FLAWED = never citable. The relations sweep should
-         distinguish `corrects` (implies prior flaw) from `supersedes` (newer
-         version) — this ruling is the calibration example for `corrects`.
+## MR-002 · DBP_LANDEN_TRACE_THEOREM v1.0 — flaw SCOPED to the anti-translation sector (revised 2026-07-13 after review)
+date:    2026-07-13 (revised same day after full v1.1 review vs banked v1.0 claims)
+ruling:  v1.0 was NOT wholly flawed. Sound and retained in v1.1 (whose verifier
+         re-runs every v1.0 gate): the degree-two isogenies to E_128, the trace
+         identity (v1.1 Thm 3.1), pole transport/residues, the non-torsion proof of
+         P=(-7,20i), and the not-claimed scalar-relation boundary. The FLAW is
+         confined to v1.0's treatment of the anti-translation sector: it described
+         the anti-translation period as an unresolved analytic component (and let
+         non-torsion suggest an obstruction it does not imply — cf. v1.1 Cor 5.2).
+         v1.1 corrects it: alpha_eps = R_eps d log f_eps is exactly logarithmic
+         (Thm 5.1), anti-periods exact (-4pi primary; CPV 0 dual, one-sided +-4pi*i),
+         completing the splitting and period formulas (7.4)/(7.6).
+apply:   (1) All citations redirect to v1.1 — it contains every sound v1.0 result
+         plus the correction. This is also forced: v1.0 is DELETED from disk (was
+         never git-tracked); the ~7 backbone citations to it dangle and are
+         re-pointed to the corresponding v1.1 sections at merge.
+         (2) Inventory/manifest disposition for v1.0: "deleted; partially flawed
+         (anti-translation sector), wholly contained-and-corrected in v1.1; cite
+         v1.1 only; historical provenance."
+         (3) Anything citing v1.0 specifically for the anti-translation
+         characterization is flagged — that content is corrected, not carried.
+         (4) Relations-sweep calibration stands: `corrects` (sector-scoped) vs
+         `supersedes`. Flaw scoping matters: a corrects-edge names WHAT it corrects.
+note:    v1.1 itself is untracked in git (docs/files copy) — recommend committing it
+         in the Cella repo; it is now the sole defining source for this theorem.
