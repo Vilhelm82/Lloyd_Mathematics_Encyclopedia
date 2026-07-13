@@ -1,0 +1,505 @@
+{
+  "file": "cella:docs/files/ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Field tower F, K, F_J, K_J",
+      "statement": "F   = Q(M,N_1,N_2,N_3,N_4),\nK   = F(u),\nF_J = F(J),\nK_J = K(J),\n\nwhere `N_i=4Q_i` and `u` satisfies the irreducible four-charge mass quintic. The fields written with the `N_i` or the `Q_i` are identical because `4` is invertible in `Q`.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 1, opening display and following sentence"
+    },
+    {
+      "kind": "definition",
+      "name": "delta_J and P",
+      "statement": "delta_J = gamma-4P-16J^2,\nP       = product_i N_i.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "definition",
+      "name": "Rotating ordered-horizon field H_J",
+      "statement": "H_J = K_J(sqrt(gamma),sqrt(delta_J))",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "definition",
+      "name": "Augmented axial-horizon field L_J",
+      "statement": "L_J = K_J(sqrt(u),sqrt(gamma),sqrt(delta_J))",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Normal closure of the augmented axial-horizon field L_J (1.3)-(1.4)",
+      "statement": "Gal(L_J_tilde/F_J)\n  ~= (C_2^3)^5 semidirect S_5\n   = C_2^3 wreath S_5,                       (1.3)\n\n|Gal(L_J_tilde/F_J)|\n  = 2^15*120\n  = 3932160.                                 (1.4)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "corollary",
+      "name": "Rotation preserves abstract closure group while changing Kummer channels",
+      "statement": "Thus rotation preserves the abstract closure group of the ordered-horizon field while changing its two Kummer channels from `{u,gamma}` to `{gamma,delta_J}`. The independently adjoined axial channel produces the genuine rank-three wreath lift.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 1, closing paragraph"
+    },
+    {
+      "kind": "notation",
+      "name": "Conjugate embedding labels u_i, gamma_i, beta_i, delta_i",
+      "statement": "Label the five embeddings of `K` into `E` by `i=1,...,5`, and write\n\nu_i     = i(u),\ngamma_i = i(gamma),\nbeta_i  = i(beta),\n\ndelta_i = gamma_i-4P-16J^2 in E[J].          (2.1)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 2, opening"
+    },
+    {
+      "kind": "formula",
+      "name": "Static identity transported to every sheet (2.2)",
+      "statement": "gamma_i(gamma_i-4P)=4u_i beta_i^2.           (2.2)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "corollary",
+      "name": "Distinctness of conjugate radicands gamma_i (2.3)",
+      "statement": "The entropy-sum primitive-element theorem `K=F(gamma)` implies that\n\ngamma_i != gamma_j for i!=j.                 (2.3)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "proposition",
+      "name": "Standing nonvanishing hypotheses (2.4)",
+      "statement": "The standing nonvanishing hypotheses give\n\nu_i != 0,\ngamma_i != 0,\nbeta_i != 0,\ngamma_i-4P != 0.                             (2.4)\n\nFor the final assertion, use (2.2): its right side is nonzero, hence both factors on its left are nonzero.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "definition",
+      "name": "E_J",
+      "statement": "Set\n\nE_J=E(J).",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "proposition",
+      "name": "Splitting-field group preserved under pure transcendental base extension (2.5)",
+      "statement": "Pure transcendental base extension preserves the splitting-field group:\n\nGal(E_J/F_J)=S_5.                             (2.5)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 2, closing"
+    },
+    {
+      "kind": "construction",
+      "name": "Static contact-wall valuations v_i^+, v_i^-",
+      "statement": "The R9 dossier supplies, for every sheet `i`, geometric discrete valuations\n\nv_i^+  from an even signed contact wall,\nv_i^-  from an odd signed contact wall,",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 3, opening"
+    },
+    {
+      "kind": "formula",
+      "name": "Static parity rows on conjugate radicands (3.1)",
+      "statement": "whose parity rows on the static conjugate radicands are\n\nv_i^+ : (e_i | 0),\nv_i^- : (e_i | e_i)                          (3.1)\n\non the columns `(u_1,...,u_5 | gamma_1,...,gamma_5)`.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "construction",
+      "name": "Gauss valuation extension to E(J) (3.2)",
+      "statement": "These valuations are trivial on `Q^*`, and the R9 integral model makes every `gamma_j-4P` regular at the selected walls. Extend each valuation to the Gauss valuation on `E(J)` by\n\nv_hat(sum_n a_n J^n)=min_n v(a_n).           (3.2)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "proposition",
+      "name": "Vanishing of Gauss valuations on delta_j (3.3)",
+      "statement": "Because the coefficient of `J^2` in every `delta_j` is the unit `-16`,\n\nv_hat_i^+(delta_j)=0,\nv_hat_i^-(delta_j)=0                         (3.3)\n\nfor all `i,j`.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "formula",
+      "name": "Rotating three-channel parity rows (3.4)",
+      "statement": "Therefore the rotating three-channel parity rows are\n\nv_hat_i^+ : (e_i | 0   | 0),\nv_hat_i^- : (e_i | e_i | 0).                 (3.4)\n\nNo cancellation is possible in (3.2): the constant and quadratic terms have different powers of the indeterminate `J`.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 3, closing"
+    },
+    {
+      "kind": "proposition",
+      "name": "Strengthening: squarefreeness suffices, irreducibility not required",
+      "statement": "The lemma does **not** require `delta_i` to be irreducible over `E`. It may remain quadratic or split into two linear factors. Squarefreeness and pairwise coprimeness are sufficient. This removes the unjustified step of trying to transport nonsquareness from `K` into its normal closure `E`.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 4, 'Important strengthening'"
+    },
+    {
+      "kind": "formula",
+      "name": "Private-prime rows modulo two (4.5)",
+      "statement": "Modulo two, the five private-prime rows are therefore\n\nv_{q_i} : (0 | 0 | e_i).                     (4.5)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 4, closing"
+    },
+    {
+      "kind": "notation",
+      "name": "Ordering of the fifteen conjugate square classes",
+      "statement": "Order the fifteen conjugate square classes as\n\nu_1,...,u_5,\ngamma_1,...,gamma_5,\ndelta_1,...,delta_5.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 5, opening"
+    },
+    {
+      "kind": "formula",
+      "name": "Rank-fifteen parity matrix V_rot (5.1)",
+      "statement": "Stack the five even contact rows, five odd contact rows, and five private-prime rows. By (3.4) and (4.5), the parity matrix is\n\nV_rot = [ I_5  0    0  ]\n        [ I_5  I_5  0  ]\n        [ 0    0    I_5].                    (5.1)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "proposition",
+      "name": "Rank of V_rot over F_2 (5.2)",
+      "statement": "It is invertible over `F_2`. Subtracting the first block row from the second gives the identity in block-diagonal form. Therefore\n\nrank_F2 V_rot=15.                             (5.2)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "corollary",
+      "name": "Independence of fifteen conjugate square classes",
+      "statement": "By the valuation-separation theorem, the fifteen classes\n\n[u_i], [gamma_i], [delta_i],  i=1,...,5\n\nare independent in `E_J^*/E_J^{*2}`.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "proposition",
+      "name": "Gal(L_J~/E_J) rank fifteen (5.3)",
+      "statement": "Consequently\n\nGal(L_J_tilde/E_J)~=(C_2)^15.                (5.3)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 5, closing"
+    },
+    {
+      "kind": "formula",
+      "name": "Rank-ten parity matrix V_hor (6.1)",
+      "statement": "The ordered-horizon field uses only the conjugate families `[gamma_i]` and `[delta_i]`. Restrict the valuation data to those ten columns and retain the five odd contact rows and five private-prime rows. The resulting matrix is\n\nV_hor = [ I_5  0  ]\n        [ 0    I_5],                         (6.1)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "proposition",
+      "name": "Rank of V_hor over F_2 (6.2)",
+      "statement": "rank_F2 V_hor=10.                             (6.2)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "corollary",
+      "name": "Independence of ten conjugate square classes",
+      "statement": "Thus the ten classes\n\n[gamma_i], [delta_i],  i=1,...,5\n\nare independent",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "proposition",
+      "name": "Gal(H_J~/E_J) rank ten (6.3)",
+      "statement": "Gal(H_J_tilde/E_J)~=(C_2)^10.                (6.3)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 6, closing"
+    },
+    {
+      "kind": "corollary",
+      "name": "Global rank calculation stronger than sheetwise rank-jump lemma",
+      "statement": "This global calculation is stronger than the sheetwise rank-jump lemma: that lemma proves rank two for one ordered-horizon sheet and rank three after adding `sqrt(u)`; the present matrices prove that all five conjugate copies remain simultaneously independent over the splitting field.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 6, closing paragraph"
+    },
+    {
+      "kind": "formula",
+      "name": "Explicit generators of the normal closures H_J~ and L_J~ (7.1)-(7.2)",
+      "statement": "The conjugate Kummer-module theorem identifies the normal closures as\n\nH_J_tilde\n  = E_J(\n      sqrt(gamma_i),sqrt(delta_i):1<=i<=5\n    ),                                        (7.1)\n\nL_J_tilde\n  = E_J(\n      sqrt(u_i),sqrt(gamma_i),sqrt(delta_i):1<=i<=5\n    ).                                        (7.2)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "proposition",
+      "name": "Faithful signed-permutation representations into wreath products (7.3)",
+      "statement": "Every automorphism acts by a permutation of the five sheets together with signs on the radical channels. Hence there are faithful signed-permutation representations\n\nGal(H_J_tilde/F_J) -> C_2^2 wreath S_5,\nGal(L_J_tilde/F_J) -> C_2^3 wreath S_5.       (7.3)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Sheet degrees for H_J and L_J over K_J and F_J (8.1)",
+      "statement": "The rotating rank-jump lemma remains unchanged:\n\n[H_J:K_J]=4,\n[H_J:F_J]=20,\n\n[L_J:K_J]=8,\n[L_J:F_J]=40.                                (8.1)\n\nThese are degrees of one decorated mass sheet. They must not be confused with the orders of the normal-closure groups:",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 8"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Table of sheet degrees versus closure-group orders",
+      "statement": "| Object | Degree over observable field | Normal-closure group |\n|---|---:|---|\n| rotating ordered-horizon field `H_J` | `20` | `C_2^2 wreath S_5` |\n| augmented axial--horizon field `L_J` | `40` | `C_2^3 wreath S_5` |",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 8, table"
+    },
+    {
+      "kind": "formula",
+      "name": "Sheetwise relation recovered at the J=0 special fiber",
+      "statement": "The generic theorem is over `F(J)`. At `J=0`, the sheetwise relation\n\n[delta_0]=[u][gamma]\n\nreturns, and the rank-three augmented Kummer algebra has the split special fiber described in the rotating rank-jump lemma.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 9"
+    },
+    {
+      "kind": "proposition",
+      "name": "Static crown recovered on selected branch at J=0 (9.1)",
+      "statement": "After selecting either branch-compatible component, one recovers the static crown and its normal closure\n\nC_2^2 wreath S_5.                             (9.1)",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 9"
+    },
+    {
+      "kind": "proposition",
+      "name": "J=0 is a genuine Kummer-rank-drop locus, not a constant specialization",
+      "statement": "Therefore the generic augmented closure group does not specialize as a constant finite group of the same order: the `J=0` divisor is a genuine Kummer-rank-drop locus. The ordered-horizon closure has the same abstract wreath group on the generic rotating fiber and on the selected static component, but its channel interpretation changes.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": false,
+      "loc": "Section 9, closing"
+    },
+    {
+      "kind": "formula",
+      "name": "Bottom-line block matrix and channel description",
+      "statement": "The rotating closure problem is controlled by the block matrix\n\n[ 1 0 0 ]\n[ 1 1 0 ]\n[ 0 0 1 ].\n\nThe first two rows are the static even/odd contact strata carried unchanged along the `J`-line. The third row is supplied by any squarefree prime factor of `gamma_i-4P-16J^2`; different sheets cannot share such a factor because their `gamma_i` are distinct.",
+      "tag_from_source": "Internal proof complete; ready for independent counter-audit",
+      "reuse_shelf": true,
+      "loc": "Section 11"
+    }
+  ],
+  "dispositions": [
+    {
+      "loc": "Header/metadata (title, Date, Status, Purpose, Depends on)",
+      "status": "non-result"
+    },
+    {
+      "loc": "Section 1, field-tower display",
+      "status": "unit-1"
+    },
+    {
+      "loc": "Section 1, sentence on N_i vs Q_i identification",
+      "status": "continuation"
+    },
+    {
+      "loc": "Section 1, banked results [K:F]=5, Gal(E/F)=S_5, K=F(gamma)",
+      "status": "non-result (cites banked prior results, not established here)"
+    },
+    {
+      "loc": "Section 1, delta_J and P display",
+      "status": "unit-2"
+    },
+    {
+      "loc": "Section 1, H_J definition display",
+      "status": "unit-3"
+    },
+    {
+      "loc": "Section 1, Gal(H_J~/F_J) display (1.1)-(1.2)",
+      "status": "already-captured (item 1)"
+    },
+    {
+      "loc": "Section 1, L_J definition display",
+      "status": "unit-4"
+    },
+    {
+      "loc": "Section 1, Gal(L_J~/F_J) display (1.3)-(1.4)",
+      "status": "unit-5"
+    },
+    {
+      "loc": "Section 1, closing 'Thus rotation preserves...' paragraph",
+      "status": "unit-6"
+    },
+    {
+      "loc": "Section 2, embedding labels display (2.1)",
+      "status": "unit-7"
+    },
+    {
+      "loc": "Section 2, static identity display (2.2)",
+      "status": "unit-8"
+    },
+    {
+      "loc": "Section 2, distinctness display (2.3)",
+      "status": "unit-9"
+    },
+    {
+      "loc": "Section 2, nonvanishing hypotheses display (2.4) plus justification sentence",
+      "status": "unit-10"
+    },
+    {
+      "loc": "Section 2, E_J definition",
+      "status": "unit-11"
+    },
+    {
+      "loc": "Section 2, Gal(E_J/F_J)=S_5 display (2.5)",
+      "status": "unit-12"
+    },
+    {
+      "loc": "Section 3, valuation introduction v_i^+, v_i^-",
+      "status": "unit-13"
+    },
+    {
+      "loc": "Section 3, parity rows display (3.1)",
+      "status": "unit-14"
+    },
+    {
+      "loc": "Section 3, Gauss valuation display (3.2) with preceding sentence",
+      "status": "unit-15"
+    },
+    {
+      "loc": "Section 3, vanishing display (3.3)",
+      "status": "unit-16"
+    },
+    {
+      "loc": "Section 3, rotating parity rows display (3.4) with closing sentence",
+      "status": "unit-17"
+    },
+    {
+      "loc": "Section 4, Lemma 4.1 statement",
+      "status": "already-captured (item 2)"
+    },
+    {
+      "loc": "Section 4, Proof of Lemma 4.1",
+      "status": "continuation (proof of already-captured lemma)"
+    },
+    {
+      "loc": "Section 4, 'Important strengthening' paragraph",
+      "status": "unit-18"
+    },
+    {
+      "loc": "Section 4, private-prime rows mod two display (4.5)",
+      "status": "unit-19"
+    },
+    {
+      "loc": "Section 5, ordering of fifteen classes",
+      "status": "unit-20"
+    },
+    {
+      "loc": "Section 5, V_rot matrix display (5.1)",
+      "status": "unit-21"
+    },
+    {
+      "loc": "Section 5, rank statement (5.2)",
+      "status": "unit-22"
+    },
+    {
+      "loc": "Section 5, independence-of-fifteen-classes sentence",
+      "status": "unit-23"
+    },
+    {
+      "loc": "Section 5, Gal(L_J~/E_J) display (5.3)",
+      "status": "unit-24"
+    },
+    {
+      "loc": "Section 6, V_hor matrix display (6.1) with preceding sentence",
+      "status": "unit-25"
+    },
+    {
+      "loc": "Section 6, rank statement (6.2)",
+      "status": "unit-26"
+    },
+    {
+      "loc": "Section 6, independence-of-ten-classes sentence",
+      "status": "unit-27"
+    },
+    {
+      "loc": "Section 6, Gal(H_J~/E_J) display (6.3)",
+      "status": "unit-28"
+    },
+    {
+      "loc": "Section 6, closing comparison paragraph",
+      "status": "unit-29"
+    },
+    {
+      "loc": "Section 7, normal-closure generator displays (7.1)-(7.2)",
+      "status": "unit-30"
+    },
+    {
+      "loc": "Section 7, signed-permutation representation display (7.3)",
+      "status": "unit-31"
+    },
+    {
+      "loc": "Section 7, closing sentence 'Equations (5.3), (6.3), and (2.5)...isomorphisms'",
+      "status": "continuation (concludes already-captured/unit-5 results)"
+    },
+    {
+      "loc": "Section 8, degrees display (8.1) with lead sentence",
+      "status": "unit-32"
+    },
+    {
+      "loc": "Section 8, degree-vs-closure table",
+      "status": "unit-33"
+    },
+    {
+      "loc": "Section 9, sheetwise relation at J=0 with lead sentence",
+      "status": "unit-34"
+    },
+    {
+      "loc": "Section 9, static crown display (9.1)",
+      "status": "unit-35"
+    },
+    {
+      "loc": "Section 9, closing paragraph on genuine rank-drop locus",
+      "status": "unit-36"
+    },
+    {
+      "loc": "Section 10, Proof gates and status table",
+      "status": "non-result (process/status summary of already-listed results)"
+    },
+    {
+      "loc": "Section 10, 'Remaining external action' list and closing sentence",
+      "status": "non-result (process/audit checklist)"
+    },
+    {
+      "loc": "Section 11, block matrix display with surrounding sentences",
+      "status": "unit-37"
+    },
+    {
+      "loc": "Section 11, closing statements 'C_2^3 wreath S_5' and 'C_2^2 wreath S_5'",
+      "status": "continuation (restates unit-5 and already-captured item 1)"
+    }
+  ],
+  "counts": {
+    "units": 37,
+    "by_kind": {
+      "definition": 5,
+      "theorem": 1,
+      "corollary": 5,
+      "notation": 2,
+      "formula": 9,
+      "proposition": 11,
+      "construction": 2,
+      "worked-result": 2
+    },
+    "dispositioned": 47
+  }
+}

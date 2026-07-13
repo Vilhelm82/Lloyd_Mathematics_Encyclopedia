@@ -1,0 +1,238 @@
+{
+  "file": "cella:docs/files/GS_GENERIC_MORSE_LEMMA_PROOF_2026-07-10.md",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Core variables a_i, w_i, sigma",
+      "statement": "a_i = N_i^2,\nw_i^2 = u+a_i,\nsigma = w_1+...+w_k.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "definition",
+      "name": "Parameter space B",
+      "statement": "Let `B` be the open parameter space on which\n\n```text\na_i != 0,\na_i != a_j for i != j,\n```\n\nand, for even `k`, every balanced infinity coefficient\n\n```text\nsum_i eta_i a_i\n```\n\nis nonzero.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "definition",
+      "name": "Multiquadratic curve X_a",
+      "statement": "Let `X_a` be the smooth projective multiquadratic curve with function field\n\n```text\nC(u)(sqrt(u+a_1),...,sqrt(u+a_k)).\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "proposition",
+      "name": "Boundary unramification",
+      "statement": "The banked boundary lemmas show that `sigma` is unramified:\n\n```text\nat every place above u=infinity;\nat every radical branch place u=-a_i;\nat every balanced infinity place when k is even.\n```\n\nConsequently every critical point is finite and lies away from `w_i=0`.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "formula",
+      "name": "First derivative of sigma (C_1)",
+      "statement": "d sigma/du\n  = (1/2) C_1,\n\nC_1 = sum_i 1/w_i.                            (2.1)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2, eq. (2.1)"
+    },
+    {
+      "kind": "formula",
+      "name": "Second derivative of sigma (C_3)",
+      "statement": "d^2 sigma/du^2\n  = -(1/4) C_3,\n\nC_3 = sum_i 1/w_i^3.                          (2.2)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2, eq. (2.2)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Degeneracy criterion",
+      "statement": "Thus a critical point is degenerate exactly when\n\n```text\nC_1 = C_3 = 0.                                (2.3)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2, eq. (2.3)"
+    },
+    {
+      "kind": "construction",
+      "name": "Universal parameter space Y and map q",
+      "statement": "Work on\n\n```text\nY = A^1_u x (G_m)^k_w\n```\n\nwith the parameter map\n\n```text\nq:Y -> A^k_a,\nq(u,w)_i = w_i^2-u.                           (3.1)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 3, eq. (3.1)"
+    },
+    {
+      "kind": "definition",
+      "name": "Universal finite critical locus C",
+      "statement": "The universal finite critical locus is the hypersurface\n\n```text\nC = {C_1=0} subset Y.                         (3.2)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 3, eq. (3.2)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Irreducibility and dimension of C",
+      "statement": "The equation `C_1=0` is irreducible on the torus. Indeed, after choosing `w_1,...,w_{k-1}`, it uniquely determines\n\n```text\n1/w_k = -sum_{i<k}1/w_i,\n```\n\nand the right side cannot vanish at a point of `C`. Hence `C` is isomorphic to a nonempty open subset of\n\n```text\nA^1_u x (G_m)^(k-1),\n```\n\nso `C` is irreducible of dimension `k`.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "proposition",
+      "name": "Dominance, generic finiteness, and ramification degree of C -> B",
+      "statement": "The map `C -> B` is dominant and generically finite. One route is the banked Riemann–Hurwitz count: every generic fiber has the finite positive ramification degree\n\n```text\n2^(k-1)(k-3)+2 delta_k,\n```\n\nand all ramification lies in the finite locus (2.1).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Witness point showing C_3 not identically zero",
+      "statement": "take\n\n```text\nw_1=...=w_{k-1}=1,\nw_k=-1/(k-1).\n```\n\nThen\n\n```text\nC_1 = (k-1)-(k-1) = 0,\n\nC_3 = (k-1)-(k-1)^3\n    = (k-1)(1-(k-1)^2) != 0                  (4.1)\n```\n\nfor every `k>=3`.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 4, eq. (4.1)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Nondegeneracy on B_1",
+      "statement": "Since `C` is irreducible, the degenerate locus\n\n```text\nD = {C_1=C_3=0}\n```\n\nis a proper closed subset of `C`, of dimension at most `k-1`. Its image in the `k`-dimensional parameter space therefore has proper Zariski closure. Remove that closure from `B`.\n\nOn the resulting nonempty open subset `B_1`, every critical point satisfies `C_3!=0`, so (2.2) shows that every critical point is a nondegenerate fold.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "proposition",
+      "name": "Relative critical scheme R -> B_1 is finite étale",
+      "statement": "Equivalently, the relative critical scheme\n\n```text\nR -> B_1\n```\n\nis finite étale: finiteness follows because it is a closed quasi-finite subscheme of the proper family `X -> B_1`, and étaleness is the implicit-function consequence of `C_3!=0`.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "formula",
+      "name": "Differential of the critical value",
+      "statement": "Therefore the differential of the critical value is\n\n```text\nd c_P\n  = (1/2) sum_i da_i/w_i(P).                  (5.1)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5, eq. (5.1)"
+    },
+    {
+      "kind": "formula",
+      "name": "Critical-value gradient in parameter coordinates",
+      "statement": "In coordinates on the parameter space,\n\n```text\npartial c_P/partial a_i = 1/(2w_i(P)).         (5.2)\n```\n\nThis formula is the separation mechanism.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5, eq. (5.2)"
+    },
+    {
+      "kind": "construction",
+      "name": "Off-diagonal ordered-pair scheme",
+      "statement": "Form the off-diagonal ordered-pair scheme\n\n```text\nP = (R x_{B_1} R) minus diagonal.              (6.1)\n```\n\nIt is finite étale over `B_1`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6, eq. (6.1)"
+    },
+    {
+      "kind": "definition",
+      "name": "Critical-value difference h",
+      "statement": "define the critical-value difference\n\n```text\nh = c_P-c_Q = sum_i w_i-sum_i z_i.            (6.2)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6, eq. (6.2)"
+    },
+    {
+      "kind": "formula",
+      "name": "Differential of h",
+      "statement": "By (5.1),\n\n```text\nd h\n = (1/2) sum_i (1/w_i-1/z_i) da_i.            (6.3)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6, eq. (6.3)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Nonvanishing of the covector (6.3)",
+      "statement": "The covector in (6.3) never vanishes on the off-diagonal pair scheme. If it vanished, then\n\n```text\n1/w_i = 1/z_i for every i,\n```\n\nso `w_i=z_i` for every `i`. The relations\n\n```text\nw_i^2=u+a_i,\nz_i^2=v+a_i\n```\n\nwould then give `u=v`, making `P=Q`, contrary to (6.1).",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "proposition",
+      "name": "Proper closed non-separation locus and construction of B_GS",
+      "statement": "Therefore `h` is not identically zero on any irreducible component of the pair scheme. Its zero locus has codimension one wherever nonempty. Because the pair scheme is finite over `B_1`, the image of this zero locus is a proper closed subset of `B_1`.\n\nRemove the union of these images and call the remaining nonempty open subset `B_GS`. For every parameter point in `B_GS`, no two distinct critical points have equal critical value.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "corollary",
+      "name": "Transfer of (GS) to charge parameters N_i",
+      "statement": "On the open set `N_i!=0`, the map\n\n```text\n(N_1,...,N_k) -> (a_1,...,a_k)\n```\n\nis finite étale. The inverse image of `B_GS` is therefore a nonempty Zariski-open subset of the charge-parameter space. Thus (GS) holds for generic `N` for every `k>=3`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "formula",
+      "name": "Definition of delta_k by parity",
+      "statement": "with\n\n```text\ndelta_k = 2^(k-1)                                  for k odd,\ndelta_k = 2^(k-1)-(1/2)binom(k,k/2)                for k even,\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 8"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Section 1, definitions of a_i/w_i/sigma", "status": "unit-1"},
+    {"loc": "Section 1, definition of B", "status": "unit-2"},
+    {"loc": "Section 1, definition of X_a", "status": "unit-3"},
+    {"loc": "Section 1, Theorem (GS)", "status": "already-captured"},
+    {"loc": "Header consequence line (line 6)", "status": "continuation"},
+    {"loc": "Section 2, boundary unramification claim", "status": "unit-4"},
+    {"loc": "Section 2, eq. (2.1)", "status": "unit-5"},
+    {"loc": "Section 2, eq. (2.2)", "status": "unit-6"},
+    {"loc": "Section 2, eq. (2.3)", "status": "unit-7"},
+    {"loc": "Section 3, eq. (3.1) Y and q", "status": "unit-8"},
+    {"loc": "Section 3, eq. (3.2) C", "status": "unit-9"},
+    {"loc": "Section 3, irreducibility/dimension proposition", "status": "unit-10"},
+    {"loc": "Section 3, dominance/generic finiteness + RH degree", "status": "unit-11"},
+    {"loc": "Section 4, eq. (4.1) witness computation", "status": "unit-12"},
+    {"loc": "Section 4, nondegeneracy on B_1 proposition", "status": "unit-13"},
+    {"loc": "Section 4, R -> B_1 finite étale proposition", "status": "unit-14"},
+    {"loc": "Section 5, eq. (5.1)", "status": "unit-15"},
+    {"loc": "Section 5, eq. (5.2)", "status": "unit-16"},
+    {"loc": "Section 6, eq. (6.1) pair scheme", "status": "unit-17"},
+    {"loc": "Section 6, eq. (6.2) definition of h", "status": "unit-18"},
+    {"loc": "Section 6, eq. (6.3)", "status": "unit-19"},
+    {"loc": "Section 6, nonvanishing-covector lemma", "status": "unit-20"},
+    {"loc": "Section 6, proper closed locus / B_GS construction", "status": "unit-21"},
+    {"loc": "Section 6, closing sentence 'this proves (GS)'", "status": "continuation"},
+    {"loc": "Section 7, N_i -> a_i étale transfer proposition", "status": "unit-22"},
+    {"loc": "Section 7, remark on no rational witness point needed", "status": "non-result"},
+    {"loc": "Section 8, five-step consequence list", "status": "continuation"},
+    {"loc": "Section 8, delta_k formula", "status": "unit-23"},
+    {"loc": "Section 8, Theorem — all-k symmetric monodromy", "status": "already-captured"},
+    {"loc": "Section 8, remark on certified cases k=3,4,5,6", "status": "non-result"},
+    {"loc": "Section 9, exact splice / editorial instructions", "status": "non-result"},
+    {"loc": "Section 10, scope statement re: wreath-lifting theorem", "status": "non-result"},
+    {"loc": "Section 11, bottom-line restatement of gradient/separation", "status": "continuation"}
+  ],
+  "counts": {
+    "units": 23,
+    "by_kind": {
+      "notation": 1,
+      "definition": 4,
+      "proposition": 7,
+      "formula": 6,
+      "construction": 2,
+      "worked-result": 1,
+      "lemma": 1,
+      "corollary": 1
+    },
+    "dispositioned": 33
+  }
+}

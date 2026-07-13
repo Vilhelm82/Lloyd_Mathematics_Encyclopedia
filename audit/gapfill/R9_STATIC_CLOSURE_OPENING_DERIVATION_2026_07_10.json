@@ -1,0 +1,170 @@
+{
+  "file": "cella:docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Static R9 tower setup (F, K, quintic, splitting field)",
+      "statement": "Let F = Q(M,N_1,N_2,N_3,N_4), K = F(u), where u=m^2 satisfies the irreducible four-charge mass quintic N_4(U). The following are already established: [K:F] = 5, Gal(E/F) = S_5, where E is the splitting field of N_4. The static ordered-horizon field is H = K(sqrt(u),sqrt(gamma)).",
+      "tag_from_source": "already established",
+      "reuse_shelf": true,
+      "loc": "Section 1, Banked inputs"
+    },
+    {
+      "kind": "formula",
+      "name": "Gamma definition and defining identity (1.1)",
+      "statement": "gamma = 2(alpha+P), P = product_i N_i, gamma(gamma-4P) = 4u beta^2. (1.1)",
+      "tag_from_source": "(none stated; presented as banked defining relation)",
+      "reuse_shelf": true,
+      "loc": "Section 1, equation (1.1)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Crown certificate independence of [u] and [gamma]",
+      "statement": "The degree-20 crown certificate proves that `[u]` and `[gamma]` are independent in `K^*/K^{*2}`.",
+      "tag_from_source": "proves",
+      "reuse_shelf": true,
+      "loc": "Section 1, Banked inputs"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Regularity of descended channel radicals via incidence-normalization theorem",
+      "statement": "The generic incidence-normalization theorem supplies regular descended channel radicals `w_i` on each mass sheet, and therefore regular functions `alpha`, `beta`, and `gamma` at the finite signed contact divisors considered below.",
+      "tag_from_source": "(banked / already established)",
+      "reuse_shelf": true,
+      "loc": "Section 1, Banked inputs"
+    },
+    {
+      "kind": "definition",
+      "name": "S_5-stable Kummer module W (2.3)",
+      "statement": "W = span_F2 { [u_1],...,[u_5], [gamma_1],...,[gamma_5] } subset E^*/E^{*2}. (2.3) R9 reduces to computing dim_F2 W.",
+      "tag_from_source": "(definition)",
+      "reuse_shelf": true,
+      "loc": "Section 2, equation (2.3)"
+    },
+    {
+      "kind": "construction",
+      "name": "Localized integral model (R, A, S) for the mass quintic algebra",
+      "statement": "Put R_0 = Q[M,N_1,N_2,N_3,N_4]. Choose the primitive polynomial f(U) in R_0[U] representing the mass quintic, with leading coefficient a, and write Delta=disc_U(f)... Localize R_0 by inverting 2aP Delta c_+ c_- product_{i<j}(N_i^2-N_j^2), and call the resulting regular UFD R. After dividing by the unit a, the polynomial f is monic, and A = R[U]/(f) is a finite étale domain of rank five over R; its fraction field is K. The descended channel elements belong to A, not merely to its fraction field. Indeed, each w_r in K satisfies the monic equation X^2-(U+N_r^2)=0 over A, so it is integral over A. A finite étale algebra over the normal ring R is normal; since A is a domain, it is integrally closed in K, and therefore w_r in A. It follows that alpha, beta, and gamma ... are regular elements of A. Let S be the integral closure of R in the splitting field E. Because Delta is inverted, S/R is finite étale. The five embeddings A -> S give regular elements u_i, beta_i, gamma_i in S.",
+      "tag_from_source": "(constructed, discharged as proof-writing gate 'Regular localized model')",
+      "reuse_shelf": true,
+      "loc": "Section 2.2, Localized integral model",
+      "compressed": true
+    },
+    {
+      "kind": "proposition",
+      "name": "Signed contact divisor valuation parities (Section 3)",
+      "statement": "For a sign vector epsilon=(epsilon_1,...,epsilon_4), put ell_epsilon = 4M-sum_i epsilon_i N_i, s_epsilon = product_i epsilon_i. ... w_i = epsilon_i N_i +(epsilon_i/(2N_i))u +O(u^2), ell_epsilon = (u/2) sum_i epsilon_i/N_i + O(u^2). (3.1) Away from the reciprocal sub-balance locus sum_i epsilon_i/N_i = 0, equation (3.1) shows that u has order one on the contact divisor. At u=0, alpha = s_epsilon P, beta = s_epsilon P sum_i epsilon_i/N_i, gamma = 2P(1+s_epsilon). (3.2) Hence: | Contact parity | gamma mod ell_epsilon | Odd valuations on the distinguished sheet | |---|---|---| | s_epsilon=+1 | 4P | v(u)=1, v(gamma)=0 | | s_epsilon=-1 | 0 | v(u)=1, v(gamma)=1 | The second row uses (2.1), beta a unit, and gamma-4P a unit.",
+      "tag_from_source": "(derived; stated as established local computation)",
+      "reuse_shelf": true,
+      "loc": "Section 3, equations (3.1)-(3.2) and table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Even wall exact rational witness N=(4,8,12,20)",
+      "statement": "Take N = (4,8,12,20), P=7680. Even wall: all-plus. The wall equation is 4M = 4+8+12+20 = 44, M = 11. The exact specialized mass polynomial has coefficients, low power first, [0, 15319222242508800, -216521474310144, 1095834792448, -2342574641, 1771561]. Thus U divides the polynomial exactly once, and an exact gcd with its derivative is 1. The full quintic is separable on this wall specialization. Moreover sum_i 1/N_i = 61/120, beta_contact = P*(61/120) = 3904 != 0.",
+      "tag_from_source": "verified (exact specialization computation)",
+      "reuse_shelf": false,
+      "loc": "Section 4, Even wall witness"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Odd wall exact rational witness, epsilon=(-1,+1,+1,+1)",
+      "statement": "Choose epsilon=(-1,+1,+1,+1). The wall equation is 4M = -4+8+12+20 = 36, M = 9. The exact specialized mass polynomial has coefficients [0, -8878502707200, -3620457938944, 66987813888, -353250801, 531441]. Again U divides exactly once and the exact polynomial gcd with the derivative is 1. Also -1/4+1/8+1/12+1/20 = 1/120, beta_contact = -P*(1/120) = -64 != 0. Since the quintic discriminant is nonzero at one rational point on each wall, neither wall equation divides the generic discriminant. Therefore the generic point of each wall is outside the mass branch divisor. The corresponding discrete valuations of F are unramified in the splitting field E.",
+      "tag_from_source": "verified (exact specialization computation)",
+      "reuse_shelf": false,
+      "loc": "Section 4, Odd wall witness"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 6.1 — full conjugate Kummer rank",
+      "statement": "For each i=1,...,5, choose prolongations v_i^+ above the even wall, v_i^- above the odd wall, such that u_i is the unique vanishing mass root. Order the ten square-class columns as u_1,...,u_5, gamma_1,...,gamma_5. Modulo two, the valuation rows are v_i^+ : (e_i | 0), v_i^- : (e_i | e_i), (6.1) where e_i is the ith standard basis vector of F_2^5. Stacking the five even rows and five odd rows gives V = [ I_5 0 ] [ I_5 I_5]. (6.2) This matrix is invertible over F_2; subtracting the first block row from the second reduces it to diag(I_5,I_5). Hence rank_F2 V = 10. Any square-class relation among the ten radicands would be annihilated by every discrete valuation and therefore would give a vector in the kernel of V. Since V has trivial kernel, no nontrivial relation exists. Theorem 6.1: dim_F2 W = 10. (6.3) Equivalently, Gal(H_tilde/E) ~= (C_2)^10. (6.4)",
+      "tag_from_source": "(proved via invertible matrix argument)",
+      "reuse_shelf": true,
+      "loc": "Section 6, Theorem 6.1, equations (6.1)-(6.4)"
+    },
+    {
+      "kind": "construction",
+      "name": "Faithful signed-permutation representation into C_2^2 wreath S_5 (7.1)",
+      "statement": "Every element of Gal(H_tilde/F) restricts to a permutation sigma in S_5 of the mass roots and acts on the quadratic generators by sqrt(u_i) -> +/- sqrt(u_{sigma(i)}), sqrt(gamma_i) -> +/- sqrt(gamma_{sigma(i)}). This gives an injective homomorphism Gal(H_tilde/F) -> (C_2^2)^5 semidirect S_5 = C_2^2 wreath S_5. (7.1) By Theorem 6.1, [H_tilde:E] = 2^10, [E:F] = 120, so |Gal(H_tilde/F)| = 2^10*120 = 122880. (7.2) The target wreath product in (7.1) has the same order. Therefore the injection is an isomorphism.",
+      "tag_from_source": "(proved)",
+      "reuse_shelf": true,
+      "loc": "Section 7, equations (7.1)-(7.2)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Imprimitive block-action description of the static closure group",
+      "statement": "On the twenty conjugates of one normalized horizon entropy, the group acts imprimitively with five mass-sheet blocks of size four. The S_5 quotient permutes the five blocks, and the independent V_4 factor in each block acts regularly on {S_+, S_-, -S_+, -S_-} for that mass sheet.",
+      "tag_from_source": "(stated consequence of Theorem 7.1)",
+      "reuse_shelf": true,
+      "loc": "Section 7, paragraph following (7.3)"
+    },
+    {
+      "kind": "construction",
+      "name": "Reusable two-radical wreath-lift architecture template",
+      "statement": "Your nearly complete all-k monodromy theorem therefore plugs into a reusable architecture: all-k symmetric base monodromy + a realization with two parity-separated radical channels + unramified contact walls => maximal two-radical wreath closure. This is a conditional general mechanism, not yet an all-k horizon theorem: beyond four charges one must first supply the relevant decorated radicands and their two valuation types.",
+      "tag_from_source": "conditional general mechanism (not yet an all-k horizon theorem)",
+      "reuse_shelf": true,
+      "loc": "Section 9, closing paragraph"
+    },
+    {
+      "kind": "prediction",
+      "name": "Predicted rank-15 rotating closure kernel and augmented wreath group",
+      "statement": "The next closure problem is rotating: W_rot = span_F2 { [u_i], [gamma_i], [delta_{J,i}] : i=1,...,5 }. The private-prime argument for delta_J suggests dim_F2 W_rot = 15, which would give the augmented rotating closure candidate (C_2^3)^5 semidirect S_5 = C_2^3 wreath S_5.",
+      "tag_from_source": "prediction only; not part of the present static proof",
+      "reuse_shelf": false,
+      "loc": "Section 10"
+    },
+    {
+      "kind": "prediction",
+      "name": "Predicted rank-10 kernel for rotating ordered-horizon closure omitting [u_i]",
+      "statement": "The rotating ordered-horizon closure itself omits [u_i] and should retain a rank-10 kernel. Those statements are predictions only; they are not part of the present static proof.",
+      "tag_from_source": "prediction only; not part of the present static proof",
+      "reuse_shelf": false,
+      "loc": "Section 10"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/metadata block, lines 1-6", "status": "non-result"},
+    {"loc": "Verdict box, lines 7-14", "status": "already-captured (matches Theorem 7.1 group/order)"},
+    {"loc": "Section 1, tower setup", "status": "unit-1"},
+    {"loc": "Section 1, H definition", "status": "already-captured (matches item 1)"},
+    {"loc": "Section 1, equation (1.1)", "status": "unit-2"},
+    {"loc": "Section 1, crown certificate independence sentence", "status": "unit-3"},
+    {"loc": "Section 1, incidence-normalization regularity sentence", "status": "unit-4"},
+    {"loc": "Section 2, root labeling u_1..u_5 and conjugates gamma_i, beta_i, equation (2.1)", "status": "continuation (setup for Lemma 2.1)"},
+    {"loc": "Section 2, Lemma 2.1 statement and proof", "status": "already-captured (matches item 1)"},
+    {"loc": "Section 2, equation (2.3) Kummer module W", "status": "unit-5"},
+    {"loc": "Section 2.2, localized integral model (R, A, S)", "status": "unit-6"},
+    {"loc": "Section 3, signed contact divisors, (3.1)-(3.2), table", "status": "unit-7"},
+    {"loc": "Section 4, Lemma 4.1 statement", "status": "already-captured (matches item 2)"},
+    {"loc": "Section 4, even wall witness computation", "status": "unit-8"},
+    {"loc": "Section 4, odd wall witness computation", "status": "unit-9"},
+    {"loc": "Section 5, valuation derivation using Lemma 4.1 and S_5-transitivity, equation (5.1) and gamma_j parity argument", "status": "already-captured (matches item 2)"},
+    {"loc": "Section 6, matrix (6.1)-(6.2) and Theorem 6.1 (6.3)-(6.4)", "status": "unit-10"},
+    {"loc": "Section 7, homomorphism (7.1) and order computation (7.2)", "status": "unit-11"},
+    {"loc": "Section 7, Theorem 7.1 statement", "status": "already-captured (matches item 3)"},
+    {"loc": "Section 7, imprimitive block-action paragraph", "status": "unit-12"},
+    {"loc": "Section 8, formal audit discharge table", "status": "non-result (process/summary of already-covered gates)"},
+    {"loc": "Section 8, two scope fences", "status": "non-result (clarifying remarks)"},
+    {"loc": "Section 9, Proposition 9.1 statement and proof", "status": "already-captured (matches item 4)"},
+    {"loc": "Section 9, instantiation sentence (d=5, a_i=u_i, b_i=gamma_i, G=S_5)", "status": "continuation"},
+    {"loc": "Section 9, reusable architecture template paragraph", "status": "unit-13"},
+    {"loc": "Section 10, W_rot definition and dim 15 prediction", "status": "unit-14"},
+    {"loc": "Section 10, rotating closure rank-10 prediction sentence", "status": "unit-15"},
+    {"loc": "Section 11, Bottom line", "status": "non-result (summary)"}
+  ],
+  "counts": {
+    "units": 15,
+    "by_kind": {
+      "definition": 2,
+      "formula": 1,
+      "worked-result": 4,
+      "construction": 3,
+      "proposition": 1,
+      "theorem": 1,
+      "corollary": 1,
+      "prediction": 2
+    },
+    "dispositioned": 27
+  }
+}

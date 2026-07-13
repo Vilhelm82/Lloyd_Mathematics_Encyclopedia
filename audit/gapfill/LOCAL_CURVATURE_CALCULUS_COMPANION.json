@@ -1,0 +1,190 @@
+{
+  "file": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Inverse-channel subclass (parity-fixed face)",
+      "statement": "The special collapse pattern\n\\[\ng_x \\sim B\\, x^2,\\qquad\ng_{y_\\alpha} \\sim A_\\alpha\\, x^{-2}\n\\]\n(with all components even in the collapsing coordinate \\(x\\)).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1.2 Inverse-channel subclass (parity-fixed face)"
+    },
+    {
+      "kind": "definition",
+      "name": "Curvature valuation",
+      "statement": "\\[\n\\operatorname{val}_D\\bigl(R[g]\\bigr)\n:=\n\\text{pole order of the scalar curvature \\(R\\) along \\(D\\)}.\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1.3 Curvature valuation"
+    },
+    {
+      "kind": "definition",
+      "name": "Metric valuation vector",
+      "statement": "The exponent matrix \\((p_i)\\) (or \\((p_i,q_i)\\) in codimension two) appearing in the monomial expansions of the metric coefficients.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1.4 Metric valuation vector"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem A — Generic quadratic collapse",
+      "statement": "**Hypothesis.**\n\\[\ng_x = A x^2 + O(x^3),\\qquad\ng_{y_\\alpha} = P_{\\alpha 0} + P_{\\alpha 1} x + O(x^2).\n\\]\n\n**Conclusion.**\n\\[\nR\n=\n\\frac{1}{A}\n\\sum_{\\alpha=1}^{m}\n\\frac{P_{\\alpha 1}}{P_{\\alpha 0}}\n\\, x^{-3}\n+\nO(x^{-2}).\n\\]\n\n**Message.** Generic collapse detects transverse first drift.\nPole order = 3; leading coefficient = transverse first drift scaled by \\(1/A\\).",
+      "tag_from_source": "already established",
+      "reuse_shelf": true,
+      "loc": "§2 Single-face theorems (already established), Theorem A"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem B — Parity-fixed inverse-channel face",
+      "statement": "**Hypothesis.**\n\\[\ng_x = B x^2 + O(x^4),\\qquad\ng_{y_\\alpha} = A_\\alpha x^{-2} + O(1),\n\\]\nall components even in \\(x\\).\n\n**Conclusion.**\n\\[\nR\n=\n-\\frac{m(m+5)}{B}\\, x^{-4}\n+\nO(x^{-2}).\n\\]",
+      "tag_from_source": "already established",
+      "reuse_shelf": true,
+      "loc": "§2 Single-face theorems (already established), Theorem B"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Exact model (pure parity-fixed) and Kerr–Newman special case m=2",
+      "statement": "**Exact model (pure parity-fixed).**\n\\[\nds^2 = B x^2\\, dx^2 + x^{-2}\\sum_{\\alpha=1}^{m} A_\\alpha\\, dy_\\alpha^2\n\\quad\\Longrightarrow\\quad\nR = -\\frac{m(m+5)}{B}\\, x^{-4}.\n\\]\n\n**Special case \\(m=2\\) (Kerr–Newman faces).**\n\\[\nR = -\\frac{14}{B}\\, x^{-4}.\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2, Exact model / Special case m=2 (Kerr–Newman faces)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma E2 — Intrinsic gauge, parity-fixed faces",
+      "statement": "**Parity-fixed faces.**\n\\[\nR\\cdot d^2 \\equiv -\\frac{m(m+5)}{4}\n\\]\n(pure number; the collapsing amplitude \\(B\\) is completely absorbed).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3 Intrinsic (metric-distance) gauge — Lemma E2, parity-fixed faces"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma E2 — Intrinsic gauge, generic faces",
+      "statement": "**Generic faces.**\nIntrinsic rate \\(d^{-3/2}\\); more precisely\n\\[\n\\lim R\\cdot d^{3/2}\n=\n\\Bigl(\\sum\\frac{P_{\\alpha1}}{P_{\\alpha0}}\\Bigr)\nA^{-1/4}/2^{3/2}.\n\\]\n\nThis is the coordinate-free form that kills the objection “pole order is a chart artifact.”",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3 Intrinsic (metric-distance) gauge — Lemma E2, generic faces"
+    },
+    {
+      "kind": "notation",
+      "name": "Master quadric — three jobs (corner vertex evaluation and cancellation condition)",
+      "statement": "**Jobs performed by one formula:**\n\n1. Single-face monomial coefficient.\n2. Both corner vertex coefficients (evaluate per face).\n3. Cancellation condition (vanishing locus of \\(C\\)).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4 Master quadric (single object, three jobs), Jobs list (items 2–3)"
+    },
+    {
+      "kind": "formula",
+      "name": "Key evaluation of the master quadric on the inverse-channel exponent vector",
+      "statement": "**Key evaluation.**\n\\[\nC(2,-2,\\dots,-2) = -m(m+5).\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4 Master quadric, Key evaluation"
+    },
+    {
+      "kind": "proposition",
+      "name": "Vanishing locus of the master quadric",
+      "statement": "**Vanishing locus contains:**\n\n- generic faces (\\(p_a=0\\)),\n- flat cones,\n- scalar-flat isotropic exponents \\(p_a = 4/(m+1)\\)\n  (the metric \\(dr^2 + \\sum r^{4/(m+1)}\\, dy^2\\) is exactly scalar-flat, not merely leading-order).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4 Master quadric, Vanishing locus contains"
+    },
+    {
+      "kind": "proposition",
+      "name": "Boundary robustness under parity-preserving boundary changes (E2, computer-verified)",
+      "statement": "Under a boundary-adapted change\n\\[\nx = c(y)\\, x' + k\\, (x')^2,\\qquad c>0,\n\\]\n\n- the transformed collapsing amplitude becomes \\(B' = B\\, c^4\\);\n- the order-4 pole law remains form-invariant when read with \\(B'\\):\n  \\[\n  \\text{leading coefficient} = -\\frac{m(m+5)}{B'};\n  \\]\n- the odd (order-3) coefficient vanishes if and only if the change preserves parity (\\(k=0\\)).\n\nThus pole order is invariant, and the normalised leading coefficient is form-invariant under parity-preserving boundary changes.",
+      "tag_from_source": "computer-verified claims",
+      "reuse_shelf": true,
+      "loc": "§5 Boundary robustness (E2, computer-verified claims)"
+    },
+    {
+      "kind": "construction",
+      "name": "Codimension-two corner vertex data",
+      "statement": "For a normal-crossing corner \\(D=\\{xy=0\\}\\) the polar support of \\(R\\) is controlled by the vertices\n\\[\nV_1 = \\bigl(-(p_1+2),-q_1\\bigr),\\quad\nV_2 = \\bigl(-p_2,-(q_2+2)\\bigr),\\quad\nV_0 = (-p_0,-q_0)\n\\]\nafter deletion of vertices whose coefficients vanish (master-quadric cancellation).",
+      "tag_from_source": "already computed for KN",
+      "reuse_shelf": true,
+      "loc": "§6 Codimension-two corner data (already computed for KN)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Kerr–Newman spectator fan",
+      "statement": "**Kerr–Newman spectator fan (validated cross-check).**\n\n- Wedge support: \\(\\max(4a-2,\\,4-2a)\\).\n- Vertex coefficients (balanced assignment): \\(A=-84\\), \\(B=-12\\).\n- Sector-weight alternative (one side): \\(-28 = 2\\cdot(-14)\\).\n\n(The B1 crown experiment decides which weighting is realised.)",
+      "tag_from_source": "validated cross-check",
+      "reuse_shelf": false,
+      "loc": "§6, Kerr–Newman spectator fan"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Kerr–Newman divisor table",
+      "statement": "| Divisor              | Local type       | Pole order |\n|----------------------|------------------|------------|\n| \\(T=0\\)              | generic collapse | 3          |\n| \\(\\Omega=0\\) or \\(J=0\\) | parity-fixed   | 4          |\n| \\(\\Phi_e=0\\) or \\(Q=0\\) | parity-fixed   | 4          |\n| \\(J=Q=0\\)            | corner           | Newton polygon |\n\nThis table is the concrete payoff of Theorems A and B plus the corner rule.",
+      "tag_from_source": "flagship application",
+      "reuse_shelf": true,
+      "loc": "§7 Kerr–Newman divisor table (flagship application)"
+    },
+    {
+      "kind": "formula",
+      "name": "Lamé formula for scalar curvature of a diagonal metric (engine E1)",
+      "statement": "For a diagonal metric \\(g=\\sum_i H_i^2 (dx^i)^2\\) with Lamé coefficients \\(H_i\\) and\n\\[\n\\beta_{ij} = \\frac{\\partial_i H_j}{H_i}\\quad(i\\neq j),\n\\]\nthe scalar curvature is\n\\[\nR\n=\n-2\\sum_{i<j}\n\\frac{1}{H_i H_j}\n\\Biggl[\n\\partial_i\\beta_{ij}\n+\n\\partial_j\\beta_{ji}\n+\n\\sum_{k\\neq i,j}\n\\beta_{ki}\\beta_{kj}\n\\Biggr].\n\\]\n\nThis is the computational engine that turns a metric germ into \\(R\\) without expanding the full Christoffel–Ricci expression by hand.",
+      "tag_from_source": "Verified for fully general n=3; n=4 polynomial fixtures exist but need lightening before re-run",
+      "reuse_shelf": true,
+      "loc": "§8 Lamé formula (engine E1)"
+    },
+    {
+      "kind": "formula",
+      "name": "Primary dual constant (physical total curvature)",
+      "statement": "**Primary** (physical total curvature):\n\\[\nI_{\\rm primary}\n=\n-2^{7/4}\n\\Bigl[\n(3+2\\sqrt{2})\\,\\Pi(n;k^2)\n-\n(2+2\\sqrt{2})\\,K(k^2)\n\\Bigr],\n\\]\nwith \\(k^2=(2-\\sqrt{2})/4\\), \\(n=(4-3\\sqrt{2})/8\\).\nNumerical pin \\(\\approx -5.01049070266041876905\\ldots\\)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9 Dual constants (global context only), Primary"
+    },
+    {
+      "kind": "formula",
+      "name": "Dual (Galois conjugate, CPV) constant",
+      "statement": "**Dual** (Galois conjugate, CPV):\nobtained by \\(\\sqrt{2}\\mapsto-\\sqrt{2}\\);\n\\(I_{\\rm dual,CPV}\\approx -3.98800108597455809772\\ldots\\)\nResidue of the DBP-weighted third-kind differential = exactly 4;\none-sided jumps \\(\\pm 4\\pi i\\).\n\nStatus of dual as physical ambient light: **unsupported** until a cycle is exhibited.",
+      "tag_from_source": "unsupported until a cycle is exhibited",
+      "reuse_shelf": true,
+      "loc": "§9 Dual constants (global context only), Dual"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title / Purpose / Sources (front matter)", "status": "non-result"},
+    {"loc": "§1.1 Diagonal divisor-monomial metric germ", "status": "already-captured (item 1)"},
+    {"loc": "§1.2 Inverse-channel subclass (parity-fixed face)", "status": "unit-1"},
+    {"loc": "§1.3 Curvature valuation", "status": "unit-2"},
+    {"loc": "§1.4 Metric valuation vector", "status": "unit-3"},
+    {"loc": "§2 Theorem A", "status": "unit-4"},
+    {"loc": "§2 Theorem B", "status": "unit-5"},
+    {"loc": "§2 Exact model / Special case m=2", "status": "unit-6"},
+    {"loc": "§3 Lemma E2, parity-fixed faces", "status": "unit-7"},
+    {"loc": "§3 Lemma E2, generic faces", "status": "unit-8"},
+    {"loc": "§4 Master quadric formula C(p) itself", "status": "already-captured (item 2)"},
+    {"loc": "§4 Jobs list items 2-3", "status": "unit-9"},
+    {"loc": "§4 Key evaluation C(2,-2,...,-2)=-m(m+5)", "status": "unit-10"},
+    {"loc": "§4 Vanishing locus contains", "status": "unit-11"},
+    {"loc": "§5 Boundary robustness proposition", "status": "unit-12"},
+    {"loc": "§6 Codimension-two corner vertex data", "status": "unit-13"},
+    {"loc": "§6 Kerr-Newman spectator fan", "status": "unit-14"},
+    {"loc": "§7 Kerr-Newman divisor table", "status": "unit-15"},
+    {"loc": "§8 Lamé formula", "status": "unit-16"},
+    {"loc": "§9 opening framing (linkage to DBP dual-constant theory)", "status": "already-captured (item 3)"},
+    {"loc": "§9 Primary dual constant", "status": "unit-17"},
+    {"loc": "§9 Dual (Galois conjugate) constant", "status": "unit-18"},
+    {"loc": "§10 What the local program still owes", "status": "non-result (open-problem list, no new stated facts)"},
+    {"loc": "§11 Minimal self-contained core for immediate use", "status": "continuation (restates units already listed under §1-4, no new content)"},
+    {"loc": "End-of-file colophon", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 18,
+    "by_kind": {
+      "definition": 3,
+      "theorem": 2,
+      "worked-result": 3,
+      "lemma": 2,
+      "notation": 1,
+      "formula": 4,
+      "proposition": 2,
+      "construction": 1
+    },
+    "dispositioned": 25
+  }
+}

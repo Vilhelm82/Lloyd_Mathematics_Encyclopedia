@@ -1,0 +1,500 @@
+{
+  "file": "cella:archive/pre-canon/LEADS.md",
+  "units": [
+    {
+      "kind": "worked-result",
+      "name": "LEAD-1 normalization boundary / parity law (third mapped grid edge)",
+      "statement": "three edges of the grid are now mapped — the pure-coupling column (depth theorem...), the r = 2 row at general n (triangle/shadow law...), and the normalization boundary (parity law).",
+      "tag_from_source": "mapped",
+      "reuse_shelf": true,
+      "loc": "LEAD-1, lines 24-28"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-1 C1 — Pascal-type coefficient recurrence",
+      "statement": "(C1) Pascal-type coefficient recurrence across (p,q)",
+      "tag_from_source": "staked conjecture candidate",
+      "reuse_shelf": false,
+      "loc": "LEAD-1, lines 33-36"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-1 C2 — signature law",
+      "statement": "(C2) signature law generalizing the n=3 Lorentzian (2,1) coupling form",
+      "tag_from_source": "staked conjecture candidate",
+      "reuse_shelf": false,
+      "loc": "LEAD-1, lines 35-37"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-1 C3 — Specht-depth threshold",
+      "statement": "(C3) Specht-depth threshold — which mixed bidegrees see which representation depth",
+      "tag_from_source": "staked conjecture candidate",
+      "reuse_shelf": false,
+      "loc": "LEAD-1, lines 36-37"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-1 C4 — forced vanishing",
+      "statement": "(C4) forced vanishing for low p below a depth threshold",
+      "tag_from_source": "staked conjecture candidate",
+      "reuse_shelf": false,
+      "loc": "LEAD-1, line 37-38"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-2 Role-Singularity Valuation Law (theorem-shaped target)",
+      "statement": "the Role-Singularity Valuation Law — pole order of R[g_DBP] at a role boundary = valuation ledger + symmetry correction; representation theory only LABELS which component enters the ledger.",
+      "tag_from_source": "THEOREM-SHAPED TARGET (banked ... from the external valuation brief)",
+      "reuse_shelf": false,
+      "loc": "LEAD-2, lines 57-61"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-2 staked killable pole-order claims",
+      "statement": "generic simple role boundary (v(a) = 1) → pole order 3; reflection-fixed simple boundary → 4; higher-m candidates 2m+1 / 2m+2 [UNPROVEN — the diagonal toy model derives only the generic ladder; the reflection case needs the exact Brioschi ledger with transverse-pole cancellation]",
+      "tag_from_source": "staked killable claims / UNPROVEN",
+      "reuse_shelf": false,
+      "loc": "LEAD-2, lines 62-65"
+    },
+    {
+      "kind": "prediction",
+      "name": "LEAD-2 anti-target (to be killed, not proved)",
+      "statement": "\"pole order = dimension of the lost Specht module.\"",
+      "tag_from_source": "Anti-target to kill, never to prove",
+      "reuse_shelf": false,
+      "loc": "LEAD-2, lines 65-66"
+    },
+    {
+      "kind": "construction",
+      "name": "Triangle decomposition of the general-n coupling channel",
+      "statement": "the triangle decomposition expresses the general-n coupling channel as a T_S-weighted sum over vertex-triangles — the combinatorial machinery this lead needs already exists and is certified adjacent (I.3b lineage; RC-1's edge-vector form).",
+      "tag_from_source": "certified adjacent",
+      "reuse_shelf": true,
+      "loc": "LEAD-3, lines 80-82"
+    },
+    {
+      "kind": "construction",
+      "name": "QSqrt exact carrier for the radical (odd) sector",
+      "statement": "`QSqrt` is implemented and gate-certified (14/14 ×2), so odd-order invariants are now exactly computable in the engine for the first time.",
+      "tag_from_source": "gate-certified",
+      "reuse_shelf": true,
+      "loc": "LEAD-4, lines 90-92"
+    },
+    {
+      "kind": "corollary",
+      "name": "Candidate B (carrier-pullback primary) refuted",
+      "statement": "the carrier-pullback primary below was REFUTED (Candidate B: wrong pole orders)",
+      "tag_from_source": "REFUTED",
+      "reuse_shelf": false,
+      "loc": "LEAD-7, lines 127-128"
+    },
+    {
+      "kind": "corollary",
+      "name": "Candidate D (sum-then-invert) refuted",
+      "statement": "as was sum-then-invert (Candidate D: misses the reflection faces)",
+      "tag_from_source": "REFUTED",
+      "reuse_shelf": false,
+      "loc": "LEAD-7, line 128"
+    },
+    {
+      "kind": "theorem",
+      "name": "Uniqueness of u=0 for the n=3 DBP metric",
+      "statement": "u=0 is uniquely selected.",
+      "tag_from_source": "RESOLVED (central question)",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, line 129"
+    },
+    {
+      "kind": "theorem",
+      "name": "Test 4 theorem — analyticity/positive-definiteness on W+",
+      "statement": "On the outer physical wedge `W₊={S,J,Q>0,U_S>0}` the metric is analytic positive-definite with finite curvature interior (Test 4 theorem)",
+      "tag_from_source": "Test 4 theorem",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, lines 129-131"
+    },
+    {
+      "kind": "corollary",
+      "name": "Order-4 pole on reflection-fixed loci Ω=0, Φ_e=0",
+      "statement": "its scalar curvature obeys the full complementarity law: order-3 pole on extremal `T=0` (generic), order-4 on `Ω=0` and `Φ_e=0` (reflection-fixed).",
+      "tag_from_source": "full complementarity law",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, lines 131-132"
+    },
+    {
+      "kind": "formula",
+      "name": "Universal −14/B identity and C_ext closed form",
+      "statement": "All three leading coefficients are in exact closed form (`C_Ω`, `C_Φ` via the universal −14/B identity; `C_ext` rational in `(S,Q,π)`)",
+      "tag_from_source": "exact closed form",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, lines 132-134"
+    },
+    {
+      "kind": "corollary",
+      "name": "Extremal N_ext gate closed (C_ext<0 sign result)",
+      "statement": "the extremal `N_ext` gate is **CLOSED** — `C_ext<0` at every open point of `T=0` (`verification/lead7_test8_extremal_gate_graphnorm.py`, full-edge coefficient-positivity certificate, byte-stable ×2).",
+      "tag_from_source": "CLOSED, byte-stable ×2",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, lines 134-136"
+    },
+    {
+      "kind": "lemma",
+      "name": "Generic δ⁻³ Laurent lemma with A₂>0",
+      "statement": "extremal order-3 via the generic δ⁻³ Laurent lemma + A₂>0 (A₂ = δ²-coeff of G_S identically) + C_ext<0",
+      "tag_from_source": "fully symbolic (no fitted exponents)",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, lines 137-139"
+    },
+    {
+      "kind": "formula",
+      "name": "Reflection order-4 via −m(m+5)/B normal form at m=2 (n=3 DBP instance)",
+      "statement": "reflection order-4 via the `−m(m+5)/B` normal form at m=2 (Tests 7,8,10).",
+      "tag_from_source": "fully symbolic",
+      "reuse_shelf": true,
+      "loc": "LEAD-7, lines 139-140"
+    },
+    {
+      "kind": "worked-result",
+      "name": "RC-5 structure tier certified facts (n=2 GTD/DBP)",
+      "statement": "RC-5 structure tier DONE (`verification/recert_gtd_dbp_n2.py` `d047d21b`, 11/11 ×2: Christodoulou, Davies, jet+channels at fixture (8,6), radical cancellation, `g^DBP` pos-def, boundary=chart-singularity).",
+      "tag_from_source": "DONE, 11/11 ×2",
+      "reuse_shelf": true,
+      "loc": "LEAD-7 [Historical], lines 144-146"
+    },
+    {
+      "kind": "definition",
+      "name": "Six canonicity constraints for h_3",
+      "statement": "Canonicity constraints (all six bind): (1) exact reduction to the n=2 construction; (2) S3-symmetry on the three roles; (3) factors through the carrier O, never raw H; (4) controlled sign/definiteness on the physical Kerr-Newman wedge; (5) degenerates or blows up exactly on the role-boundary divisors T=0, Ω=0, Φ_e=0; (6) testable against the Kerr-Newman Davies surface D3.",
+      "tag_from_source": "canonicity constraints",
+      "reuse_shelf": true,
+      "loc": "LEAD-7 [Historical], lines 160-164",
+      "compressed": true
+    },
+    {
+      "kind": "worked-result",
+      "name": "Numerical complementarity confirmation for carrier-pullback candidate on Kerr",
+      "statement": "Complementarity CONFIRMED numerically on Kerr (diverges on extremal & Schwarzschild, finite on Davies; `reports/LEAD7_pullback_probe.md`).",
+      "tag_from_source": "CONFIRMED numerically",
+      "reuse_shelf": false,
+      "loc": "LEAD-7 [Historical], lines 150-152"
+    },
+    {
+      "kind": "worked-result",
+      "name": "RC-5 scoping — no tower obstruction, exact-ℚ fixture",
+      "statement": "no tower obstruction — π absorbs by frame rescale, the radical closes (fixture demonstrated exact-ℚ end-to-end through K[g^DBP] at (σ,J)=(8,6)); frame subtlety recorded (structure tier in ℚ vs retrodiction tier in ℚ(π))",
+      "tag_from_source": "PRICED",
+      "reuse_shelf": true,
+      "loc": "LEAD-7 [Historical], lines 170-174"
+    },
+    {
+      "kind": "formula",
+      "name": "PFC m(m+5) decomposition identity",
+      "statement": "`m(m+5)=6m+m(m−1)` = radial focusing + transverse fibre shear; m=2 (3D state space) ⟹ 14.",
+      "tag_from_source": "Certified for general m",
+      "reuse_shelf": true,
+      "loc": "LEAD-9, lines 195-196"
+    },
+    {
+      "kind": "theorem",
+      "name": "PFC-4 codim-2 corner valuation (Newton polytope support function)",
+      "statement": "codim-2 corner valuation — order along a corner path = support function of a Newton polytope with vertices `(−p_x,r_y)`, `(r_x,−p_y)` from the two single-face orders/residue weights; `m(a)=max(p_x a_x−r_y a_y, p_y a_y−r_x a_x)`.",
+      "tag_from_source": "PFC-4 opening (DONE, ×2)",
+      "reuse_shelf": true,
+      "loc": "LEAD-9, lines 200-203"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Corner-order / front-face facet findings (KN and synthetic (4,4),(4,3))",
+      "statement": "KN from certified face data → the `lead7_test9` wedge; synthetic (4,4),(4,3) validated by direct curvature; corner order drops below both faces; balanced facet ⟹ front-face (mixed) coefficient.",
+      "tag_from_source": "validated by direct curvature",
+      "reuse_shelf": false,
+      "loc": "LEAD-9, lines 203-205"
+    },
+    {
+      "kind": "theorem",
+      "name": "PFC Vertex Rule (closed symbolic identity)",
+      "statement": "**VERTEX RULE PROVEN** (`pfc_test3_vertex_rule.py` ×2, closed symbolic identity): polar support = `V_1=(−(p_1+2),−q_1), V_2=(−p_2,−(q_2+2)), V_0=(−p_0,−q_0)` with explicit coeffs `A/(2h_1), B/(2h_2)`, s-jet `C_0`; cancellation = `A=0/B=0`; face data ≡ raw weights (`p_x=p_1+2` …).",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "LEAD-9, lines 205-209"
+    },
+    {
+      "kind": "corollary",
+      "name": "Correction of the toric non-generic claim (swapped-weight bug)",
+      "statement": "CORRECTION: earlier \"toric non-generic\" claim was a swapped-weight bug — the single-monomial germ (correct weights) realises the polytope.",
+      "tag_from_source": "CORRECTION",
+      "reuse_shelf": false,
+      "loc": "LEAD-9, lines 208-209"
+    },
+    {
+      "kind": "prediction",
+      "name": "The legs test (cross-domain recurrence prediction for PFC/DBP)",
+      "statement": "if the same local laws recur across black-hole chemistry, cavity ensembles, ordinary thermodynamics, and non-thermodynamic implicit surfaces, DBP is a normal-form calculus, not a metric that worked once.",
+      "tag_from_source": "The legs test",
+      "reuse_shelf": false,
+      "loc": "LEAD-9, lines 211-213"
+    },
+    {
+      "kind": "theorem",
+      "name": "Stage A closed-form family for higher Cohn-Vossen",
+      "statement": "`∫∫_S K_G dA=−2L(s)`, `L=2g[Π(n;A)−(1−C)K(A)]`, `k²=A(s)=½−1/(2√(1+s²))`, `n(s)=(A−C)/(1−C)`, `g=2√((1−A)/(C(1−C)))`, Booth weights `W_Π=4g,W_K=4g(1−C)`.",
+      "tag_from_source": "Stage A delivered — family-tier closed form, every constant an OUTPUT of s",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 223-225"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone reproduced symbolically",
+      "statement": "Keystone reproduced symbolically (`n(1)=(4−3√2)/8`, weights 2^(7/4)(3+2√2),(2+2√2) — the certified Booth values, DERIVED).",
+      "tag_from_source": "DERIVED",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 226-227"
+    },
+    {
+      "kind": "corollary",
+      "name": "K-2 closed family-wide (Φ₂ identity)",
+      "statement": "Curve modulus proven `k²=A(s)`; **K-2 CLOSED family-wide** `Φ₂(j_reg(s),j_λ(s))≡0`.",
+      "tag_from_source": "K-2 CLOSED",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 227-229"
+    },
+    {
+      "kind": "corollary",
+      "name": "Naive n=(4−3r)/8 refutation stands",
+      "statement": "The earlier naive `n=(4−3r)/8` refutation stands (true n merely coincides at s=1).",
+      "tag_from_source": "Kills K-1/K-4 clean",
+      "reuse_shelf": false,
+      "loc": "LEAD-8, lines 228-229"
+    },
+    {
+      "kind": "formula",
+      "name": "r=2 explicit primitive η (Stage B session 1)",
+      "statement": "r=2 explicit primitive exhibited & verified exact (`η=−N₃(N₁dN₂−N₂dN₁)/(N₁²+N₂²)`, Gauss-map pullback, `dη=K_G dA`; the owed Gauss–Bonnet 1-form + r=3 ansatz template)",
+      "tag_from_source": "5/5 ×2",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 233-235"
+    },
+    {
+      "kind": "lemma",
+      "name": "r=3 requires n≥4 (rank obstruction at n=3)",
+      "statement": "**PROVEN r=3 needs n≥4** (`e_3(P Hc P)≡0` at n=3 by rank); r=3 density confirmed a real object at n=4.",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 235-236"
+    },
+    {
+      "kind": "formula",
+      "name": "r=2 channel exactness resolved (Stage B session 2)",
+      "statement": "r=2 channel exactness RESOLVED — `kc=(P²/3)K_G=−4P²/q²`; machinery validated (K_G control primitive recovered); **normalization load-bearing** — σ-channel not exact, **grid channel EXACT** with explicit primitive (reproduces A5's \"r=2 = end data\" premise); `H°=Hc` offdiag confirmed (r=3 is the genuine channel question).",
+      "tag_from_source": "RESOLVED, 4/4 ×2",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 242-246"
+    },
+    {
+      "kind": "lemma",
+      "name": "Compact-ellipsoid criterion for the canonical n=4 surface",
+      "statement": "The canonical n=4 surface `F=Σy_i²+Σy_iy_j−c` is a COMPACT ELLIPSOID (`M=(I+J)/2` pos. def.), so exact ⟺ ∫=0.",
+      "tag_from_source": "STAGE B CLOSED, 6/6 ×2",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 249-251"
+    },
+    {
+      "kind": "formula",
+      "name": "Gauss-map proof formulas for the r=3 verdict",
+      "statement": "Proof: Gauss map ⟹ `∫κ=∫_{S³}φ`, `φ=−(3−σ²)/(5−σ²)` (no cancellation), `∫_{S³}dΩ/(5−σ²)=π²(1−1/√5)`.",
+      "tag_from_source": "Proof",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 256-257"
+    },
+    {
+      "kind": "corollary",
+      "name": "Transcendence-type characterization of the r=3 constant",
+      "statement": "The value is **π²·(1/√5)**, an algebraic-irrational (odd-r parity `√5=√(n+1)`), NOT an elliptic period.",
+      "tag_from_source": "stated result",
+      "reuse_shelf": false,
+      "loc": "LEAD-8, lines 255-256"
+    },
+    {
+      "kind": "prediction",
+      "name": "General-n (r=n−1) prediction √(n+1)",
+      "statement": "general-n (r=n−1) redo (aux formulas VOID; expect `√(n+1)`); r=3-fixed-n>4; prior-art sweep.",
+      "tag_from_source": "Open follow-ups (paper-track)",
+      "reuse_shelf": false,
+      "loc": "LEAD-8, lines 260-262"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Empirical arc-length identity for total curvature",
+      "statement": "total curvature = −2 × asymptotic-link arc length [EMPIRICAL, 19 digits; modulus identity a²_max = k² exact]",
+      "tag_from_source": "EMPIRICAL, 19 digits",
+      "reuse_shelf": false,
+      "loc": "LEAD-8, lines 265-267"
+    },
+    {
+      "kind": "formula",
+      "name": "K_G = −12/q² derived formula",
+      "statement": "K_G = −12/q² derived in-session",
+      "tag_from_source": "derived in-session",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, line 266"
+    },
+    {
+      "kind": "corollary",
+      "name": "Polar-dual candidate refuted",
+      "statement": "polar-dual candidate REFUTED by discriminating test",
+      "tag_from_source": "REFUTED",
+      "reuse_shelf": false,
+      "loc": "LEAD-8, lines 266-267"
+    },
+    {
+      "kind": "corollary",
+      "name": "Grid normalization convergence result",
+      "statement": "the grid normalization makes ∫∫ κ_{r;p,q} dA converge for EVERY slot on the quadric (the global grid constants exist).",
+      "tag_from_source": "stated result",
+      "reuse_shelf": true,
+      "loc": "LEAD-8, lines 267-269"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Certified 220-digit CPV pin and origin-PDF error",
+      "statement": "certified 220-digit CPV pin (two-route to 1e−136; originating PDF's tail wrong from digit 40)",
+      "tag_from_source": "CLOSED OFF",
+      "reuse_shelf": false,
+      "loc": "Paper track, lines 292-294"
+    },
+    {
+      "kind": "theorem",
+      "name": "Stage-1 residue theorem (P·Res=4)",
+      "statement": "Stage-1 residue theorem PROVEN (P·Res = 4; offsets ±4πi/8πi; minpoly machine proof)",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "Paper track, lines 294-295"
+    },
+    {
+      "kind": "formula",
+      "name": "Period identities and isogeny (j=10976 / j=128)",
+      "statement": "period identities ω₁ = 2^(7/4)K(k²) / Im ω₂ = −2^(3/4)K(k′²), λ(1−λ) = 1/8 ⟹ j = 10976 Legendre curve, 2-isogenous to j = 128 (Φ₂ = 0), duality = period swap",
+      "tag_from_source": "period identities",
+      "reuse_shelf": true,
+      "loc": "Paper track, lines 295-297"
+    },
+    {
+      "kind": "corollary",
+      "name": "Lattice completion refuted as stated",
+      "statement": "\"lattice completion\" REFUTED as stated, third-kind module version OPEN (Stage 2: bilinears through the isogeny).",
+      "tag_from_source": "REFUTED as stated",
+      "reuse_shelf": false,
+      "loc": "Paper track, lines 297-299"
+    }
+  ],
+  "dispositions": [
+    {"loc": "lines 1-16 (front matter: origin, discipline)", "status": "non-result"},
+    {"loc": "LEAD-1 header/status, lines 19-23", "status": "non-result"},
+    {"loc": "LEAD-1 pure-coupling column (depth theorem), lines 25-26", "status": "already-captured"},
+    {"loc": "LEAD-1 r=2 row (triangle/shadow law), lines 26-27", "status": "already-captured"},
+    {"loc": "LEAD-1 normalization boundary (parity law), lines 24-28", "status": "unit-1"},
+    {"loc": "LEAD-1 discriminating test paragraph, lines 29-32", "status": "non-result"},
+    {"loc": "LEAD-1 C1, lines 33-36", "status": "unit-2"},
+    {"loc": "LEAD-1 C2, lines 35-37", "status": "unit-3"},
+    {"loc": "LEAD-1 C3, lines 36-37", "status": "unit-4"},
+    {"loc": "LEAD-1 C4, lines 37-38", "status": "unit-5"},
+    {"loc": "LEAD-1 calibration discipline / note, lines 39-43", "status": "non-result"},
+    {"loc": "LEAD-2 status/question, lines 45-56", "status": "non-result"},
+    {"loc": "LEAD-2 Role-Singularity Valuation Law, lines 57-61", "status": "unit-6"},
+    {"loc": "LEAD-2 staked killable claims, lines 61-65", "status": "unit-7"},
+    {"loc": "LEAD-2 anti-target, lines 65-66", "status": "unit-8"},
+    {"loc": "LEAD-2 kill set / prerequisite / engine note, lines 66-73", "status": "non-result"},
+    {"loc": "LEAD-3 status/question, lines 74-79", "status": "non-result"},
+    {"loc": "LEAD-3 triangle decomposition, lines 80-82", "status": "unit-9"},
+    {"loc": "LEAD-3 discriminating test, lines 83-85", "status": "non-result"},
+    {"loc": "LEAD-4 status/question, lines 87-90", "status": "non-result"},
+    {"loc": "LEAD-4 QSqrt construction, lines 90-92", "status": "unit-10"},
+    {"loc": "LEAD-4 question/discriminating test, lines 92-99", "status": "non-result"},
+    {"loc": "LEAD-5 (full), lines 101-109", "status": "non-result"},
+    {"loc": "LEAD-6 (full), lines 111-121", "status": "non-result"},
+    {"loc": "LEAD-7 status line (RESOLVED), line 125", "status": "non-result"},
+    {"loc": "LEAD-7 canonical metric = g_F(u=0), lines 125-127", "status": "already-captured"},
+    {"loc": "LEAD-7 Candidate B refuted, lines 127-128", "status": "unit-11"},
+    {"loc": "LEAD-7 Candidate D refuted, line 128", "status": "unit-12"},
+    {"loc": "LEAD-7 u=0 uniquely selected, line 129", "status": "unit-13"},
+    {"loc": "LEAD-7 Test 4 theorem (W+ analytic pos-def), lines 129-131", "status": "unit-14"},
+    {"loc": "LEAD-7 order-3 pole on T=0 (generic), lines 131-132", "status": "already-captured"},
+    {"loc": "LEAD-7 order-4 pole on Ω=0, Φ_e=0, lines 131-132", "status": "unit-15"},
+    {"loc": "LEAD-7 −14/B identity and C_ext closed form, lines 132-134", "status": "unit-16"},
+    {"loc": "LEAD-7 N_ext gate closed, lines 134-136", "status": "unit-17"},
+    {"loc": "LEAD-7 formal proof paper / report pointers, lines 136-137", "status": "non-result"},
+    {"loc": "LEAD-7 generic δ⁻³ Laurent lemma + A₂>0, lines 137-139", "status": "unit-18"},
+    {"loc": "LEAD-7 reflection order-4 via −m(m+5)/B at m=2, lines 139-140", "status": "unit-19"},
+    {"loc": "LEAD-7 remaining/LEVER note, line 140", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] status/context, lines 142-144", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] RC-5 structure tier certified facts, lines 144-146", "status": "unit-20"},
+    {"loc": "LEAD-7 [Historical] METRIC DESIGN carrier-pullback rationale, lines 146-150", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] Complementarity confirmed numerically on Kerr, lines 150-152", "status": "unit-22"},
+    {"loc": "LEAD-7 [Historical] Next steps, lines 153-154", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] the question (h_3 existence), lines 155-159", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] six canonicity constraints, lines 160-164", "status": "unit-21"},
+    {"loc": "LEAD-7 [Historical] prerequisite RC-5 statement, lines 165-169", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] RC-5 scoping priced result, lines 170-176", "status": "unit-23"},
+    {"loc": "LEAD-7 [Historical] exit ramp, lines 177-179", "status": "non-result"},
+    {"loc": "LEAD-7 [Historical] discriminating test, lines 180-182", "status": "non-result"},
+    {"loc": "LEAD-9 status/header, lines 184-191", "status": "non-result"},
+    {"loc": "LEAD-9 classification (generic order-3, reflection order-4 -m(m+5)/B, Newton-polygon), lines 192-196", "status": "already-captured"},
+    {"loc": "LEAD-9 m(m+5)=6m+m(m-1) decomposition, lines 195-196", "status": "unit-24"},
+    {"loc": "LEAD-9 certified-for-general-m note, lines 196-199", "status": "continuation"},
+    {"loc": "LEAD-9 PFC-4 codim-2 corner valuation, lines 200-203", "status": "unit-25"},
+    {"loc": "LEAD-9 corner-order / front-face findings, lines 203-205", "status": "unit-26"},
+    {"loc": "LEAD-9 Vertex Rule proven, lines 205-209", "status": "unit-27"},
+    {"loc": "LEAD-9 correction (swapped-weight bug), lines 208-209", "status": "unit-28"},
+    {"loc": "LEAD-9 prereg pointer / frontier note, lines 209-211", "status": "non-result"},
+    {"loc": "LEAD-9 the legs test, lines 211-213", "status": "unit-29"},
+    {"loc": "LEAD-8 status header, lines 217-222", "status": "non-result"},
+    {"loc": "LEAD-8 Stage A closed-form family, lines 223-225", "status": "unit-30"},
+    {"loc": "LEAD-8 keystone reproduced symbolically, lines 226-227", "status": "unit-31"},
+    {"loc": "LEAD-8 K-2 closed family-wide identity, lines 227-229", "status": "unit-32"},
+    {"loc": "LEAD-8 naive n=(4-3r)/8 refutation stands, lines 228-229", "status": "unit-33"},
+    {"loc": "LEAD-8 no parked family tier / correction note, lines 229-231", "status": "non-result"},
+    {"loc": "LEAD-8 r=2 explicit primitive (Stage B session 1), lines 232-235", "status": "unit-34"},
+    {"loc": "LEAD-8 r=3 needs n>=4 (Stage B session 1), lines 235-236", "status": "unit-35"},
+    {"loc": "LEAD-8 gate OPEN B-1, lines 237-240", "status": "non-result"},
+    {"loc": "LEAD-8 r=2 channel exactness resolved (Stage B session 2), lines 241-246", "status": "unit-36"},
+    {"loc": "LEAD-8 gate-singular note, line 246-247", "status": "non-result"},
+    {"loc": "LEAD-8 compact-ellipsoid lemma and r=3 verdict, lines 248-254", "status": "already-captured"},
+    {"loc": "LEAD-8 compact-ellipsoid criterion isolated, lines 249-251", "status": "unit-37"},
+    {"loc": "LEAD-8 correction re channel normalization, lines 251-254", "status": "non-result"},
+    {"loc": "LEAD-8 transcendence-type characterization of the value, lines 255-256", "status": "unit-39"},
+    {"loc": "LEAD-8 Gauss-map proof formulas, lines 256-257", "status": "unit-38"},
+    {"loc": "LEAD-8 resolution/species-change note, lines 257-259", "status": "non-result"},
+    {"loc": "LEAD-8 open follow-ups (general-n prediction), lines 260-262", "status": "unit-40"},
+    {"loc": "LEAD-8 both central questions resolved summary, lines 263-264", "status": "non-result"},
+    {"loc": "LEAD-8 empirical arc-length identity, lines 265-267", "status": "unit-41"},
+    {"loc": "LEAD-8 K_G=-12/q^2 derived, line 266", "status": "unit-42"},
+    {"loc": "LEAD-8 polar-dual candidate refuted, lines 266-267", "status": "unit-43"},
+    {"loc": "LEAD-8 grid normalization convergence, lines 267-269", "status": "unit-44"},
+    {"loc": "LEAD-8 the question (r>=3 exactness framing), lines 270-274", "status": "non-result"},
+    {"loc": "LEAD-8 discriminating test / also delivers, lines 275-279", "status": "non-result"},
+    {"loc": "Paper track intro, lines 283-289", "status": "non-result"},
+    {"loc": "Paper track arithmetic note description, lines 290-292", "status": "non-result"},
+    {"loc": "Paper track certified CPV pin / origin-PDF error, lines 292-294", "status": "unit-45"},
+    {"loc": "Paper track Stage-1 residue theorem, lines 294-295", "status": "unit-46"},
+    {"loc": "Paper track period identities and isogeny, lines 295-297", "status": "unit-47"},
+    {"loc": "Paper track lattice completion refuted, lines 297-299", "status": "unit-48"},
+    {"loc": "Paper track precision case law note, lines 299-300", "status": "non-result"},
+    {"loc": "Paper track RN/vdW symbolic coefficients bullet, lines 301-303", "status": "non-result"},
+    {"loc": "Paper track disposition line, line 305", "status": "non-result"},
+    {"loc": "Register discipline closing note, lines 309-311", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 48,
+    "by_kind": {
+      "corollary": 11,
+      "prediction": 9,
+      "worked-result": 8,
+      "formula": 8,
+      "theorem": 6,
+      "lemma": 3,
+      "construction": 2,
+      "definition": 1
+    },
+    "dispositioned": 94
+  }
+}

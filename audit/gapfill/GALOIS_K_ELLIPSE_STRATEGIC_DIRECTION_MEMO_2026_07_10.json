@@ -1,0 +1,224 @@
+{
+  "file": "cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Normal closure of the static ordered-horizon field, H~_0",
+      "statement": "H~_0 = E(sqrt(u_1),...,sqrt(u_5), sqrt(gamma_1),...,sqrt(gamma_5)).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 2, 'The central spine', normal-closure display"
+    },
+    {
+      "kind": "formula",
+      "name": "Closure group extension bound",
+      "statement": "1 -> (C_2)^r -> Gal(H~_0/F) -> S_5 -> 1,       r <= 10,",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 2, exact-sequence display"
+    },
+    {
+      "kind": "construction",
+      "name": "Kummer-tower wreath embedding",
+      "statement": "Gal(H~_0/F) -> V_4 wr S_5 = (C_2^2)^5 semidirect S_5.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 2, wreath-embedding display"
+    },
+    {
+      "kind": "prediction",
+      "name": "Headline open theorem (exact closure group / rank r)",
+      "statement": "The **headline open theorem** is to determine `r` and the resulting group exactly. ... If `r = 10`, the group is the full `V_4 wr S_5`. If relations occur, the relations identify the true `S_5`-stable Kummer module and hence the exact proper subgroup. Either outcome is mathematically informative.",
+      "tag_from_source": "open theorem",
+      "reuse_shelf": false,
+      "loc": "Sec. 2, paragraphs following the wreath-embedding display"
+    },
+    {
+      "kind": "notation",
+      "name": "Ten Kummer classes of horizon data",
+      "statement": "[u_1],...,[u_5], [gamma_1],...,[gamma_5].",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 3.1, 'Establish the Kummer rank', class list display (in E^*/E^{*2})"
+    },
+    {
+      "kind": "construction",
+      "name": "Mod-2 valuation matrix and expected divisor families",
+      "statement": "Construct the mod-2 valuation matrix of these classes on the relevant prime divisors. The expected divisor families are:\n\n- pullbacks of the signed axial-contact / `u_i = 0` divisors;\n- pullbacks of the entropy-branching / `gamma_i = 0` divisors;\n- the mass-fibre discriminant strata, which give the base `S_5` braid data;\n- their intersections and exceptional loci, treated separately rather than silently discarded.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 3.1"
+    },
+    {
+      "kind": "proposition",
+      "name": "Rank criterion via odd valuations",
+      "statement": "An odd valuation on a divisor that is absent from the other columns certifies a new square class. A full-rank matrix proves `r = 10`. A rank defect produces the relation that must be built into the group statement.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec. 3.1, closing paragraph"
+    },
+    {
+      "kind": "definition",
+      "name": "Inertia/generation divisor-type table",
+      "statement": "| Divisor type | Local question | Global role |\n|---|---|---|\n| signed axial contact | Which square root flips? | Kummer kernel generator |\n| entropy branching | Which entropy radical flips? | Kummer kernel generator |\n| mass-sheet collision | Which roots exchange? | Base `S_5` branch cycle |\n| critical-sheet component | What local cycle occurs off chamber? | Additional global discriminant data |",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 3.2, 'Determine inertia and generation' table"
+    },
+    {
+      "kind": "proposition",
+      "name": "Physical strict chamber as distinguished real section",
+      "statement": "The physical strict chamber is unramified and selects the least positive real root. It should be treated as a distinguished real section of this global cover, not as evidence that the global monodromy is small.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec. 3.2, paragraph following the table"
+    },
+    {
+      "kind": "proposition",
+      "name": "Good-specialization certificate route",
+      "statement": "A carefully chosen good rational specialization can provide an independent route. If a specialized closure group reaches the full permitted upper bound, then—after recording good-specialization hypotheses—it forces generic maximality. This is useful as a certificate, but it does not replace the generic divisor/Kummer explanation.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec. 3.3, 'Alternative certificate route'"
+    },
+    {
+      "kind": "notation",
+      "name": "Normalized rotating entropies y_J, z_J",
+      "statement": "y_J = (S_+ + S_-)/pi,\nz_J = (S_+ - S_-)/pi.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 4, opening definitions"
+    },
+    {
+      "kind": "formula",
+      "name": "J-independence of entropy sum: y_J^2 = gamma",
+      "statement": "The four-charge rotating entropy formula gives an entropy sum independent of `J`, hence\n\ny_J^2 = gamma.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 4, after y_J, z_J definitions"
+    },
+    {
+      "kind": "formula",
+      "name": "Universal rotating area product",
+      "statement": "S_+ S_- = pi^2 (P + 4 J^2),\nwhere `P = N_1 N_2 N_3 N_4` in the program's normalisation.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 4, 'The universal area product is'"
+    },
+    {
+      "kind": "formula",
+      "name": "Definition of delta_J",
+      "statement": "z_J^2 = gamma - 4P - 16J^2 =: delta_J.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 4, following the universal area product display"
+    },
+    {
+      "kind": "construction",
+      "name": "Rotating ordered-horizon field H_J",
+      "statement": "This suggests the rotating ordered-horizon field\n\nH_J = K(J)(sqrt(gamma), sqrt(delta_J)).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 4, field definition preceding the candidate theorem"
+    },
+    {
+      "kind": "construction",
+      "name": "Required hypotheses/proof checks for the rotating Kummer-rank lemma",
+      "statement": "- Fix the exact rotating observable field and normalisation once.\n- Prove the displayed entropy identities directly from the Cvetic–Youm parametrization.\n- State the generic exclusions: characteristic not two, nonzero area product, nondegenerate horizon pair, and the existing static square-class gate.\n- Separate the entropy-only field from the combined seed-plus-entropy field.\n- Do not infer rotating total reality or a rotating least-root spectral rule from this algebraic theorem.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec. 4, 'Required proof checks'"
+    },
+    {
+      "kind": "definition",
+      "name": "Split of R13 into R13a/R13b",
+      "statement": "| Front | Question | Status / role |\n|---|---|---|\n| R13a | Rotating Kummer field, rank jump, and closure group | Ripe algebraic theorem target |\n| R13b | Rotating physical selection and indefinite spectral geometry | High-risk extension; defer until R13a is closed |",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec. 4, 'Research consequence' table"
+    },
+    {
+      "kind": "prediction",
+      "name": "Rotating closure group containment (C_2^3) wr S_5",
+      "statement": "The rotating closure of the combined field would then naturally sit inside\n\n(C_2^3) wr S_5,\n\nwith a Kummer-rank comparison between the static and rotating towers. This is a credible route from one four-charge example to a deformation theory of horizon covers.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec. 4, closing paragraph"
+    },
+    {
+      "kind": "formula",
+      "name": "Degree law value at k=5",
+      "statement": "d_k = deg_u N_k.\n\nThe known degree law gives `d_5 = 16`.",
+      "tag_from_source": "known",
+      "reuse_shelf": true,
+      "loc": "Sec. 5, 'Higher-charge programme: use k = 5 as a discriminator'"
+    },
+    {
+      "kind": "prediction",
+      "name": "k=5 Galois-group outcome classification",
+      "statement": "| Outcome at k = 5 | What it means | Next programme |\n|---|---|---|\n| Full `S_16` | Strong evidence for a generic symmetric-group family | Formulate and prove an all-`k` monodromy theorem |\n| Proper structured subgroup | Hidden sign/pencil symmetry survives elimination | Classify the resulting family; this may be the more interesting outcome |\n| Degenerate specialization | Poor test point | Replace it; do not generalize from it |",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec. 5, outcome table"
+    },
+    {
+      "kind": "prediction",
+      "name": "DBP local-to-global falsifiable question",
+      "statement": "local recharting-orbit or valuation normal form\n        -> local ramification index / inertia conjugacy class\n        -> branch-cycle generator\n        -> global closure monodromy.\n\nThe falsifiable question is:\n\n> Does the active-recharting orbit of a generic discriminant germ determine the local inertia conjugacy class?",
+      "tag_from_source": "falsifiable question",
+      "reuse_shelf": false,
+      "loc": "Sec. 8, 'DBP / active recharting'"
+    }
+  ],
+  "dispositions": [
+    "Sec. 1 (Executive decision) | non-result | narrative/policy framing, no statement",
+    "Sec. 2 opening definitions (F, K, E, Gal(E/F)=S_5, ten conjugates u_i, gamma_i) | already-captured | matches already-captured item 1",
+    "Sec. 2 H~_0 display | unit-1",
+    "Sec. 2 exact-sequence display (1 -> (C_2)^r -> Gal(H~_0/F) -> S_5 -> 1) | unit-2",
+    "Sec. 2 wreath-embedding display | unit-3",
+    "Sec. 2 'headline open theorem' paragraph and r=10/relations discussion | unit-4",
+    "Sec. 2 'Why this is the programme's natural unifier' pipeline diagram | non-result | organisational diagram, not a stated mathematical fact",
+    "Sec. 3.1 ten-classes display | unit-5",
+    "Sec. 3.1 valuation-matrix construction and divisor-family bullets | unit-6",
+    "Sec. 3.1 rank-criterion paragraph | unit-7",
+    "Sec. 3.2 divisor-type table | unit-8",
+    "Sec. 3.2 physical-chamber paragraph | unit-9",
+    "Sec. 3.3 alternative certificate route | unit-10",
+    "Sec. 3.4 non-negotiable stop rule | non-result | methodological caution, no new statement",
+    "Sec. 4 y_J, z_J definitions | unit-11",
+    "Sec. 4 y_J^2 = gamma display | unit-12",
+    "Sec. 4 universal area product display | unit-13",
+    "Sec. 4 delta_J definition display | unit-14",
+    "Sec. 4 H_J construction display | unit-15",
+    "Sec. 4 'Candidate theorem: Kummer-rank jump under generic rotation' heading through the [K(J)(...):K(J)]=8 / [H_J:K(J)]=4 / [H_J:F(J)]=20 degree displays and the static/rotating rank-drop summary | already-captured | matches already-captured item 2 (candidate theorem, delta_J)",
+    "Sec. 4 'Required proof checks' list | unit-16",
+    "Sec. 4 'Research consequence' R13a/R13b table | unit-17",
+    "Sec. 4 closing paragraph on (C_2^3) wr S_5 | unit-18",
+    "Sec. 5 degree law d_5=16 | unit-19",
+    "Sec. 5 k=5 outcome table | unit-20",
+    "Sec. 5 closing paragraph 'Do not begin with an all-k proof...' | non-result | methodological guidance",
+    "Sec. 6 priority-order table | non-result | project planning/prioritisation, no mathematical statement",
+    "Sec. 7 paper architecture (Papers I-III, computational companion) | continuation | recaps already-listed results and open items as manuscript scope, no new statement",
+    "Sec. 8 DBP falsifiable-question block | unit-21",
+    "Sec. 8 Cella certificate-layer bullet list | non-result | role/task description",
+    "Sec. 9 'Keep CAND-001 at S2' | non-result | governance decision",
+    "Sec. 9 'Do not over-import generic k-ellipse singularity results' | non-result | scope caution",
+    "Sec. 9 'Do not let the self-glue draft supply unverified fullness' | non-result | methodological caution",
+    "Sec. 9 'Do not claim a new autonomous field yet' | non-result | policy statement",
+    "Sec. 10 Immediate sequence (steps 1-5) | non-result | action plan",
+    "Sec. 11 External anchors and scope ceilings | non-result | bibliographic references",
+    "Sec. 12 Bottom line | non-result | summary restating programme goals"
+  ],
+  "counts": {
+    "units": 21,
+    "by_kind": {
+      "definition": 3,
+      "formula": 5,
+      "construction": 4,
+      "prediction": 4,
+      "notation": 2,
+      "proposition": 3
+    },
+    "dispositioned": 37
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "file": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+  "units": [
+    {
+      "kind": "construction",
+      "name": "Coupling-structural invariant kernel 𝔎_r(τ)",
+      "statement": "\\mathfrak K_r(\\tau)\n=\n\\operatorname{Orb}_{S_3}\\big(j^r(\\oplus)_\\tau\\big)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Core repair"
+    },
+    {
+      "kind": "construction",
+      "name": "Value-inclusive invariant kernel 𝔎_r^+(τ)",
+      "statement": "\\mathfrak K_r^+(\\tau)\n=\n\\operatorname{Orb}_{S_3}\\big(D,S,P, j^r(\\oplus)_\\tau\\big).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Core repair"
+    },
+    {
+      "kind": "corollary",
+      "name": "Rationality closure of role transposition",
+      "statement": "If `a,b ∈ ℚ` and `ab ≠ 0`, every role-transposed first derivative is again in `ℚ`. Role transposition itself is an exact rational operation.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§2 (Cella consequence)"
+    },
+    {
+      "kind": "definition",
+      "name": "Local chart P=f(D,S) with a=f_D, b=f_S; well-posedness ab≠0",
+      "statement": "P=f(D,S), with a=f_D, \\qquad b=f_S. Full role well-posedness requires \\[ a\\neq 0, \\qquad b\\neq 0, \\] because solving for `D` and solving for `S` both use inverse-function denominators.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2 Exact role-transposition"
+    },
+    {
+      "kind": "definition",
+      "name": "Projective normal coordinates (u,v,w)",
+      "statement": "g=(F_D,F_S,F_P)=(-a,-b,1). Let (u,v,w)=(-a,-b,1).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3 First-jet projective kernel"
+    },
+    {
+      "kind": "formula",
+      "name": "Elementary symmetric coordinates e1,e2,e3",
+      "statement": "e_1=u+v+w=1-a-b, \\qquad e_2=uv+uw+vw=ab-a-b, \\qquad e_3=uvw=ab.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "First scale-free jet invariant I_1",
+      "statement": "I_1={e_1e_2\\over e_3}\n={ (1-a-b)(ab-a-b)\\over ab},",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Second scale-free jet invariant I_2",
+      "statement": "I_2={e_1^3\\over e_3}\n={ (1-a-b)^3\\over ab}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "First-jet normal discriminant Δ_n",
+      "statement": "\\Delta_n=(u-v)^2(u-w)^2(v-w)^2\n=(a-b)^2(a+1)^2(b+1)^2. `Δ_n=0` detects a nontrivial role stabilizer: equal input elasticities/sensitivities, or a derivative equal to the inverse-role boundary `−1`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Second-order input-swap action s(a,b,A,B,C)",
+      "statement": "s(a,b,A,B,C)=(b,a,C,B,A).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4 Second-order jet action"
+    },
+    {
+      "kind": "proposition",
+      "name": "Second-order S_3 group relations",
+      "statement": "These formulas satisfy \\[ t^2=e, \\qquad s^2=e, \\qquad (st)^3=e. \\] So the order-2 role action is again an exact rational `S_3` representation.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§4"
+    },
+    {
+      "kind": "construction",
+      "name": "role_transpose_jet2 primitive",
+      "statement": "role_transpose_jet2(a,b,A,B,C, sigma) -> exact Fraction tuple",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4 (Immediate native operation)"
+    },
+    {
+      "kind": "notation",
+      "name": "Third derivative labels E,F,G,H",
+      "statement": "E=f_{DDD},\n\\qquad\nF=f_{DDS},\n\\qquad\nG=f_{DSS},\n\\qquad\nH=f_{SSS}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5 Third-order jet action"
+    },
+    {
+      "kind": "formula",
+      "name": "q_PPP third-order role-jet formula",
+      "statement": "q_{PPP}={3A^2-aE\\over a^5},",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5"
+    },
+    {
+      "kind": "formula",
+      "name": "q_PPS third-order role-jet formula",
+      "statement": "q_{PPS}={-3A^2b+3aAB+abE-a^2F\\over a^5},",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5"
+    },
+    {
+      "kind": "formula",
+      "name": "q_PSS third-order role-jet formula",
+      "statement": "q_{PSS}={\n3A^2b^2-6aABb+a^2AC+2a^2B^2-ab^2E+2a^2bF-a^3G\n\\over a^5},",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5"
+    },
+    {
+      "kind": "formula",
+      "name": "q_SSS third-order role-jet formula",
+      "statement": "q_{SSS}={\n-3A^2b^3+9aABb^2-3a^2ACb-6a^2B^2b+3a^3BC+ab^3E-3a^2b^2F+3a^3bG-a^4H\n\\over a^5}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Denominator power pattern across jet orders",
+      "statement": "Thus the role-transposition tower continues rationally. The denominator pattern is the multivariate inverse-function pattern: third order lands over `a^5`; second order over `a^3`; first order over `a`.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "construction",
+      "name": "RoleJet_r exact rational endomorphism",
+      "statement": "\\mathsf{RoleJet}_r:\n\\mathbb Q[j^r f][a^{-1},b^{-1}]\n\\longrightarrow\n\\mathbb Q[j^r f][a^{-1},b^{-1}].",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5 (Cella consequence)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Universal property of the orbit quotient map",
+      "statement": "The quotient map \\[ \\pi:X\\to X/G \\] has the universal property that a function `φ:X→Y` is constant on `G`-orbits iff there exists `ψ:X/G→Y` such that \\[ \\phi=\\psi\\circ\\pi. \\] Here `X` is the local jet space, or the value-plus-jet space. The orbit kernel is exactly the quotient datum. No informal dichotomy is needed.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§6 Proof sketch"
+    },
+    {
+      "kind": "proposition",
+      "name": "Necessity of value-plus-jet orbit for coupling-structural invariants (M_{1,1} counter-pressure)",
+      "statement": "If the original `K` excludes values, then `M_{1,1}` is a coupling-structural DBP invariant that does **not** factor through `K`. Therefore the theorem is safest only when either: 1. `K` includes the value-plus-jet orbit, or 2. the allowed invariant class excludes all value-jet contractions.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§7 Mixed value-coupling invariants"
+    },
+    {
+      "kind": "construction",
+      "name": "Role Reynolds operator R[m]",
+      "statement": "\\mathcal R[m]={1\\over 6}\\sum_{\\sigma\\in S_3} m(\\mathcal T_\\sigma\\tau). Then `R[m]` is automatically DBP-invariant.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8 Reynolds and anti-Reynolds operations"
+    },
+    {
+      "kind": "construction",
+      "name": "Alternating (anti-Reynolds) projection A[m]",
+      "statement": "\\mathcal A[m]={1\\over 6}\\sum_{\\sigma\\in S_3}\\operatorname{sgn}(\\sigma)m(\\mathcal T_\\sigma\\tau). `A[m]` is a signed role detector. Squaring it gives an invariant.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8"
+    },
+    {
+      "kind": "formula",
+      "name": "Value Vandermonde discriminant Δ_x",
+      "statement": "\\Delta_x=(D-S)^2(D-P)^2(S-P)^2.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8"
+    },
+    {
+      "kind": "definition",
+      "name": "Exponent normal ℓ for power-law coupling P=D^mS^n",
+      "statement": "P=D^mS^n, pass to log coordinates: \\log P=m\\log D+n\\log S. The exponent normal is \\ell=(-m,-n,1).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9 Power-law reach"
+    },
+    {
+      "kind": "construction",
+      "name": "Exponent-pair orbit ℰ(m,n)",
+      "statement": "\\mathcal E(m,n)=\n\\left\\{\n(m,n),\n(n,m),\n\\left({1\\over m},-{n\\over m}\\right),\n\\left(-{n\\over m},{1\\over m}\\right),\n\\left(-{m\\over n},{1\\over n}\\right),\n\\left({1\\over n},-{m\\over n}\\right)\n\\right\\}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9"
+    },
+    {
+      "kind": "construction",
+      "name": "Role-degree spectrum DegSpec(m,n)",
+      "statement": "\\operatorname{DegSpec}(m,n)=\n\\left\\{\n m+n,\n m+n,\n {1-n\\over m},\n {1-n\\over m},\n {1-m\\over n},\n {1-m\\over n}\n\\right\\}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9"
+    },
+    {
+      "kind": "example",
+      "name": "DegSpec for multiplication P=DS",
+      "statement": "For `P=DS`, `(m,n)=(1,1)`, \\operatorname{DegSpec}(1,1)=\\{2,2,0,0,0,0\\}. The forward chart is degree `2`; inverse charts such as `D=P/S` are degree `0`.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§9 Examples: Multiplication"
+    },
+    {
+      "kind": "example",
+      "name": "DegSpec for cubic mixed power P=D^2S",
+      "statement": "For `P=D^2S`, `(m,n)=(2,1)`, \\operatorname{DegSpec}(2,1)=\\{3,3,0,0,-1,-1\\}. This distinguishes it sharply from ordinary multiplication despite both being purely monomial.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§9 Examples: Cubic mixed power"
+    },
+    {
+      "kind": "formula",
+      "name": "Projective exponent invariants I_1^ℓ, I_2^ℓ",
+      "statement": "I_1^\\ell={e_1^\\ell e_2^\\ell\\over e_3^\\ell}\n={ (1-m-n)(mn-m-n)\\over mn}, and I_2^\\ell={ (e_1^\\ell)^3\\over e_3^\\ell}\n={ (1-m-n)^3\\over mn}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9 Projective exponent invariants"
+    },
+    {
+      "kind": "formula",
+      "name": "Exponent discriminant Δ_ℓ",
+      "statement": "\\Delta_\\ell=(m-n)^2(m+1)^2(n+1)^2. This detects exponent-role degeneracy.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9"
+    },
+    {
+      "kind": "construction",
+      "name": "PowJet_r role-transposed power derivative tower",
+      "statement": "\\mathsf{PowJet}_{r}(m,n;D,S,P)\n=\n\\left\\{\n\\alpha_\\sigma^{\\underline i}\\beta_\\sigma^{\\underline j}\n{z_\\sigma\\over x_\\sigma^iy_\\sigma^j}\n:\n1\\le i+j\\le r,\n\\sigma\\in S_3\n\\right\\}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§10 Power derivative tower"
+    },
+    {
+      "kind": "definition",
+      "name": "Euler tensor contractions E1,E2,E3",
+      "statement": "\\mathcal E_1=z-xf_x-yf_y, \\mathcal E_2=-\\left(x^2f_{xx}+2xyf_{xy}+y^2f_{yy}\\right), \\mathcal E_3=-\\left(x^3f_{xxx}+3x^2yf_{xxy}+3xy^2f_{xyy}+y^3f_{yyy}\\right).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§11 Euler tower"
+    },
+    {
+      "kind": "proposition",
+      "name": "Homogeneous-degree Euler identities for E1,E2,E3",
+      "statement": "If `f` is homogeneous of degree `r`, then on the graph `z=f(x,y)`: \\[ \\mathcal E_1=(1-r)z, \\] \\[ \\mathcal E_2=-r(r-1)z, \\] \\[ \\mathcal E_3=-r(r-1)(r-2)z. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§11"
+    },
+    {
+      "kind": "corollary",
+      "name": "Local degree recovery r=E2/E1",
+      "statement": "If `r\\neq 1`, then the degree is locally recoverable by \\[ r={\\mathcal E_2\\over \\mathcal E_1}. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§11"
+    },
+    {
+      "kind": "corollary",
+      "name": "Third-order Euler consistency gate identity",
+      "statement": "The third-order consistency gate is \\[ \\mathcal E_3\\mathcal E_1=\\mathcal E_2^2-2\\mathcal E_1\\mathcal E_2. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§11"
+    },
+    {
+      "kind": "formula",
+      "name": "General Euler contraction E_k formula",
+      "statement": "More generally, \\[ \\mathcal E_k=-r^{\\underline k}z\n\\quad (k\\ge 2). \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§11"
+    },
+    {
+      "kind": "construction",
+      "name": "RoleEulerTower_r",
+      "statement": "RoleEulerTower_r = multiset over all role charts of (E1,E2,...,Er)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§11"
+    },
+    {
+      "kind": "definition",
+      "name": "Finite rectangle holonomy Δ_{h,k}f",
+      "statement": "\\Delta_{h,k}f\n=f(x+h,y+k)-f(x+h,y)-f(x,y+k)+f(x,y).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§12 Holonomy tower"
+    },
+    {
+      "kind": "formula",
+      "name": "Holonomy Taylor tower",
+      "statement": "\\Delta_{h,k}f\n=\n\\sum_{i,j\\ge 1}{h^ik^j\\over i!j!}\\partial_x^i\\partial_y^jf.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§12"
+    },
+    {
+      "kind": "construction",
+      "name": "Role-holonomy tower HolSpec_r(τ)",
+      "statement": "\\operatorname{HolSpec}_r(\\tau)=\n\\left\\{\n\\partial_x^i\\partial_y^jf_\\sigma:\n i,j\\ge 1,\n i+j\\le r,\n \\sigma\\in S_3\n\\right\\}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§12"
+    },
+    {
+      "kind": "corollary",
+      "name": "Vanishing mixed holonomy terms for separable charts",
+      "statement": "For separable charts, all mixed terms vanish.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§12"
+    },
+    {
+      "kind": "proposition",
+      "name": "Gradient/Hessian transformation under role permutation",
+      "statement": "Under pure coordinate role permutation, \\[ g\\mapsto P_\\sigma g, \\qquad H\\mapsto P_\\sigma H P_\\sigma^T. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§13 Relation to three-channel curvature"
+    },
+    {
+      "kind": "construction",
+      "name": "CurvRoleSpec(F) role-orbit curvature spectrum",
+      "statement": "\\operatorname{CurvRoleSpec}(F)=\n\\left\\{\n\\operatorname{ChannelSpectrum}(P_\\sigma g,P_\\sigma HP_\\sigma^T):\n\\sigma\\in S_3\n\\right\\}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§13"
+    },
+    {
+      "kind": "notation",
+      "name": "Three-channel spectrum and general elementary curvature channel spectrum",
+      "statement": "For `n=3`, the channel spectrum is \\[ (K_G,\\kappa_c,\\kappa_s,\\kappa_{int}). \\] For higher dimension, replace it by the full elementary curvature channel spectrum \\[ \\{\\sigma_{r;p,q}\\}. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§13"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gate A — first-order group law test",
+      "statement": "For random exact rational `(a,b)` with `ab ≠ 0`, verify: \\[ s^2=t^2=e, \\qquad (st)^3=e. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§14 Gate A"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gate B — second-order group law test",
+      "statement": "For random exact rational `(a,b,A,B,C)` with `ab ≠ 0`, verify the same identities using the second-order formulas.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§14 Gate B"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gate C — third-order group law test",
+      "statement": "For random exact rational third jets, verify the third-order formulas also satisfy the `S_3` relations.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§14 Gate C"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gate D — power orbit pins",
+      "statement": "For `P=D^mS^n`, pin: \\[ \\mathcal E(m,n)=\n\\left\\{\n(m,n),(n,m),(1/m,-n/m),(-n/m,1/m),(-m/n,1/n),(1/n,-m/n)\n\\right\\}. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§14 Gate D"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gate E — Euler tower pins",
+      "statement": "For `P=D^mS^n`, verify in the forward chart: \\[ \\mathcal E_2/\\mathcal E_1=m+n \\] when `m+n≠1`, and verify the third-order identity \\[ \\mathcal E_3\\mathcal E_1=\\mathcal E_2^2-2\\mathcal E_1\\mathcal E_2. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§14 Gate E"
+    },
+    {
+      "kind": "definition",
+      "name": "Gate F — exact invariance criterion",
+      "statement": "For a candidate scalar `φ`, compute \\[ \\{\\phi(\\mathcal T_\\sigma\\tau):\\sigma\\in S_3\\}. \\] Then: DBP invariant iff the six exact values are equal. No tolerance. No numerics. Exact fractions only.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§14 Gate F"
+    },
+    {
+      "kind": "construction",
+      "name": "Exact-ℚ probe implementation for first/second-order role maps and projective invariants",
+      "statement": "Python module defining s1 (first-order input swap), t1 (role swap D<->P for chart D=q(P,S), raising ZeroDivisionError when a=0), s2 and t2 (second-order analogues), compose, assert_s3_jet2 (checks s2∘s2=id, t2∘t2=id, (s2∘t2)^3=id), and first_projective_invariants(a,b) returning I1, I2, Delta computed via e1=1-a-b, e2=ab-a-b, e3=ab with a ZeroDivisionError guard when e3=0.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "compressed": true,
+      "loc": "§15 Minimal exact-ℚ probe sketch"
+    },
+    {
+      "kind": "notation",
+      "name": "role_orbit_fingerprint named operation",
+      "statement": "`role_orbit_fingerprint` — canonical exact hash of a coupling point.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§16 Strongest revised summary, item 2"
+    }
+  ],
+  "dispositions": [
+    {"loc": "lines 1-6 (title, Object/Aim/Verdict)", "status": "non-result"},
+    {"loc": "§1 lines 11-16 (recap of TeX K=(K_spec,K_hol,κ) definition)", "status": "non-result"},
+    {"loc": "§1 lines 17-21 (discussion: raw Jacobian not literally invariant)", "status": "non-result"},
+    {"loc": "§1 boxed 𝔎_r(τ)", "status": "unit-1"},
+    {"loc": "§1 boxed 𝔎_r^+(τ)", "status": "unit-2"},
+    {"loc": "§1 boxed iff-statement 'φ is a local order-r DBP invariant iff φ factors through 𝔎_r^+'", "status": "already-captured (item 2)"},
+    {"loc": "§1 lines 58-60 closing remarks", "status": "non-result"},
+    {"loc": "§2 lines 66-88 chart P=f(D,S), a=f_D, b=f_S, well-posedness", "status": "unit-4"},
+    {"loc": "§2 boxed O_1(a,b) six-tuple orbit", "status": "already-captured (item 1)"},
+    {"loc": "§2 generating involutions s(a,b), t(a,b), relations s^2=t^2=e,(st)^3=e", "status": "already-captured (item 1) / continuation"},
+    {"loc": "§2 line 126 'exact birational representation' remark", "status": "non-result"},
+    {"loc": "§2 Cella consequence (rationality closure)", "status": "unit-3"},
+    {"loc": "§3 lines 134-150 g, (u,v,w) definition", "status": "unit-5"},
+    {"loc": "§3 e1,e2,e3", "status": "unit-6"},
+    {"loc": "§3 boxed I_1", "status": "unit-7"},
+    {"loc": "§3 boxed I_2", "status": "unit-8"},
+    {"loc": "§3 boxed Δ_n plus stabilizer remark", "status": "unit-9"},
+    {"loc": "§4 A,B,C definitions", "status": "continuation (notation setup, no new claim)"},
+    {"loc": "§4 boxed s(a,b,A,B,C)", "status": "unit-10"},
+    {"loc": "§4 q_P, q_S restated", "status": "continuation of already-captured item 1/3"},
+    {"loc": "§4 boxed q_PP, q_PS, q_SS", "status": "already-captured (item 3)"},
+    {"loc": "§4 boxed full t(a,b,A,B,C) tuple", "status": "continuation (already-captured item 3, bundled)"},
+    {"loc": "§4 group relations t^2=e,s^2=e,(st)^3=e for order-2", "status": "unit-11"},
+    {"loc": "§4 role_transpose_jet2 code stub", "status": "unit-12"},
+    {"loc": "§5 E,F,G,H definitions", "status": "unit-13"},
+    {"loc": "§5 boxed q_PPP", "status": "unit-14"},
+    {"loc": "§5 boxed q_PPS", "status": "unit-15"},
+    {"loc": "§5 boxed q_PSS", "status": "unit-16"},
+    {"loc": "§5 boxed q_SSS", "status": "unit-17"},
+    {"loc": "§5 denominator pattern remark", "status": "unit-18"},
+    {"loc": "§5 boxed RoleJet_r", "status": "unit-19"},
+    {"loc": "§6 J_r(τ), 𝔎_r(τ)=G·J_r(τ), 𝔎_r^+(τ)=G·(D,S,P,J_r(τ)) restated with G=S_3", "status": "continuation of units 1-2 / already-captured item 2"},
+    {"loc": "§6 Theorem 8.1′ boxed statement", "status": "already-captured (item 2)"},
+    {"loc": "§6 Proof sketch (universal property of π:X→X/G)", "status": "unit-20"},
+    {"loc": "§7 opening remark on mixed invariants as third distinction", "status": "non-result"},
+    {"loc": "§7 boxed M_{1,1}=x·g", "status": "already-captured (item 4)"},
+    {"loc": "§7 necessity-of-value-orbit argument (numbered 1/2 conclusion)", "status": "unit-21"},
+    {"loc": "§7 boxed general M_{r,s}", "status": "already-captured (item 4)"},
+    {"loc": "§7 closing remark on diagonal-S_3 invariants", "status": "continuation"},
+    {"loc": "§8 boxed Reynolds operator R[m]", "status": "unit-22"},
+    {"loc": "§8 boxed alternating projection A[m]", "status": "unit-23"},
+    {"loc": "§8 boxed Δ_x Vandermonde discriminant", "status": "unit-24"},
+    {"loc": "§8 boxed Δ_n restated for first-jet normal coords", "status": "continuation (duplicate of §3 unit-9)"},
+    {"loc": "§8 closing remark on exact ℚ operations", "status": "non-result"},
+    {"loc": "§9 log-coordinate setup, ℓ=(-m,-n,1)", "status": "unit-25"},
+    {"loc": "§9 boxed ℰ(m,n) exponent orbit", "status": "unit-26"},
+    {"loc": "§9 boxed DegSpec(m,n)", "status": "unit-27"},
+    {"loc": "§9 Example: Multiplication DegSpec(1,1)", "status": "unit-28"},
+    {"loc": "§9 Example: Cubic mixed power DegSpec(2,1)", "status": "unit-29"},
+    {"loc": "§9 e1^ℓ,e2^ℓ,e3^ℓ definitions", "status": "continuation (setup for units 30)"},
+    {"loc": "§9 boxed I_1^ℓ, I_2^ℓ", "status": "unit-30"},
+    {"loc": "§9 boxed Δ_ℓ", "status": "unit-31"},
+    {"loc": "§10 boxed ∂_x^i∂_y^j z power-law derivative formula", "status": "already-captured (item 5)"},
+    {"loc": "§10 falling-factorial notation α^{underline i}", "status": "continuation (already-captured item 5)"},
+    {"loc": "§10 boxed PowJet_r(m,n;D,S,P) tower", "status": "unit-32"},
+    {"loc": "§10 closing remark on scope-of-powers extension", "status": "non-result"},
+    {"loc": "§11 chart/F setup", "status": "continuation (setup)"},
+    {"loc": "§11 E1,E2,E3 definitions", "status": "unit-33"},
+    {"loc": "§11 boxed homogeneous-degree identities E1=(1-r)z, E2=-r(r-1)z, E3=-r(r-1)(r-2)z", "status": "unit-34"},
+    {"loc": "§11 boxed r=E2/E1", "status": "unit-35"},
+    {"loc": "§11 boxed third-order consistency gate", "status": "unit-36"},
+    {"loc": "§11 boxed general E_k=-r^{underline k}z", "status": "unit-37"},
+    {"loc": "§11 RoleEulerTower_r construction", "status": "unit-38"},
+    {"loc": "§12 Δ_{h,k}f definition", "status": "unit-39"},
+    {"loc": "§12 Taylor tower formula", "status": "unit-40"},
+    {"loc": "§12 boxed HolSpec_r(τ)", "status": "unit-41"},
+    {"loc": "§12 separable-chart vanishing remark", "status": "unit-42"},
+    {"loc": "§12 boxed power-chart mixed derivative repeated (∂_x^i∂_y^j f_σ)", "status": "continuation (duplicate of §10/item 5)"},
+    {"loc": "§12 closing remark on bridge", "status": "non-result"},
+    {"loc": "§13 F(D,S,P)=0 setup", "status": "non-result"},
+    {"loc": "§13 g↦P_σ g, H↦P_σ H P_σ^T", "status": "unit-43"},
+    {"loc": "§13 boxed CurvRoleSpec(F)", "status": "unit-44"},
+    {"loc": "§13 channel spectrum (K_G,κ_c,κ_s,κ_int) and {σ_{r;p,q}}", "status": "unit-45"},
+    {"loc": "§13 closing remark", "status": "non-result"},
+    {"loc": "§14 Gate A", "status": "unit-46"},
+    {"loc": "§14 Gate B", "status": "unit-47"},
+    {"loc": "§14 Gate C", "status": "unit-48"},
+    {"loc": "§14 Gate D", "status": "unit-49"},
+    {"loc": "§14 Gate E", "status": "unit-50"},
+    {"loc": "§14 Gate F", "status": "unit-51"},
+    {"loc": "§15 code block (s1,t1,s2,t2,compose,assert_s3_jet2,first_projective_invariants)", "status": "unit-52"},
+    {"loc": "§16 upgrade-summary text block", "status": "non-result (recap of already-captured Theorem 8.1′ framing)"},
+    {"loc": "§16 numbered list item 1 role_transpose_jet_r", "status": "continuation (already-captured item 3 / units 12,19)"},
+    {"loc": "§16 numbered list item 2 role_orbit_fingerprint", "status": "unit-53"},
+    {"loc": "§16 numbered list item 3 first_projective_kernel", "status": "continuation (units 7,8,9)"},
+    {"loc": "§16 numbered list item 4 reynolds_invariant(expr)", "status": "continuation (unit 22)"},
+    {"loc": "§16 numbered list item 5 anti_reynolds(expr)^2", "status": "continuation (unit 23)"},
+    {"loc": "§16 numbered list item 6 PowJet_r", "status": "continuation (unit 32)"},
+    {"loc": "§16 numbered list item 7 DegSpec", "status": "continuation (unit 27)"},
+    {"loc": "§16 numbered list item 8 HolSpec_r", "status": "continuation (unit 41)"},
+    {"loc": "§16 numbered list item 9 CurvRoleSpec", "status": "continuation (unit 44)"},
+    {"loc": "§16 final closing sentence", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 53,
+    "by_kind": {
+      "construction": 13,
+      "corollary": 4,
+      "definition": 6,
+      "formula": 14,
+      "proposition": 4,
+      "notation": 3,
+      "worked-result": 1,
+      "lemma": 1,
+      "example": 2,
+      "prediction": 5
+    },
+    "dispositioned": 92
+  }
+}

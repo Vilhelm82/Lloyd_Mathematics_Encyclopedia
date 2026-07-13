@@ -1,0 +1,675 @@
+{
+  "file": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+  "units": [
+    {
+      "kind": "formula",
+      "name": "Central physical family (multi-charge mass relation)",
+      "statement": "4M = sum_{i=1}^k sqrt(m^2 + N_i^2),\nN_i = 4Q_i,\nu = m^2.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "header, lines 8-12"
+    },
+    {
+      "kind": "notation",
+      "name": "Status vocabulary tiers",
+      "statement": "IMPORTED / ESTABLISHED / PROOF SUPPLIED / PROOF-READY / PREDICTED / EXPLORATORY status tiers with meanings, plus the rule: \"The program should promote claims only in that order. Numerical agreement is evidence, not promotion by enthusiasm.\"",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1, lines 95-104",
+      "compressed": true
+    },
+    {
+      "kind": "definition",
+      "name": "Bridge points and axial distance",
+      "statement": "P = (m,0),\nF_i = (0,N_i),\nd(P,F_i) = sqrt(m^2 + N_i^2).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2, lines 110-114"
+    },
+    {
+      "kind": "definition",
+      "name": "Algebraic k-ellipse E_k(4M)",
+      "statement": "E_k(4M)\n = { (x,y) : sum_i sqrt(x^2 + (y-N_i)^2) = 4M }",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2, lines 118-121"
+    },
+    {
+      "kind": "definition",
+      "name": "Signed-radical norm p_k and axial restriction N_k",
+      "statement": "p_k(x,y)\n = product_{eps in {+1,-1}^k}\n   [4M - sum_i eps_i sqrt(x^2 + (y-N_i)^2)],\n\np_k(m,0) = N_k(m^2).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2, lines 132-138"
+    },
+    {
+      "kind": "proposition",
+      "name": "Descent pathway established end-to-end",
+      "statement": "The descent pathway through this identification is ESTABLISHED end-to-end (entry v2: Lemma 0 → Lemma 1 → Thm 2 → Lemma 3 → Thm 4 → Thm 5; audited and counter-audited 07-10, promoted on GO), stated for general k under the standing hypotheses N_i != 0, N_i^2 != N_j^2.",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "§2, line 142"
+    },
+    {
+      "kind": "formula",
+      "name": "NPS planar degree law D_k",
+      "statement": "D_k = 2^k                              if k is odd,\nD_k = 2^k - binom(k,k/2)               if k is even.",
+      "tag_from_source": "imported (Nie-Parrilo-Sturmfels)",
+      "reuse_shelf": true,
+      "loc": "§3.1, lines 171-174"
+    },
+    {
+      "kind": "formula",
+      "name": "Axial mass-norm degree deg_u N_k",
+      "statement": "deg_u N_k\n = 2^(k-1)                             if k is odd,\n = 2^(k-1) - (1/2)binom(k,k/2)         if k is even.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3.1, lines 179-182"
+    },
+    {
+      "kind": "formula",
+      "name": "Pencil-rank cross-check of degree counts",
+      "statement": "Both counts now carry an independent pencil re-derivation: `deg_m Phi_k = rank Z = D_k` and `deg_u N_k = rank C = D_k/2` (entry R5 v2, R5a/R5b) — consistency cross-checks, flagged as such.",
+      "tag_from_source": "[v1.4]",
+      "reuse_shelf": true,
+      "loc": "§3.1, line 190"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Degree table k=1..6",
+      "statement": "| k | Planar/m degree D_k | u=m^2 norm degree | Status |\n|1|2|1|IMPORTED + ESTABLISHED|\n|2|2|1|IMPORTED + ESTABLISHED|\n|3|8|4|IMPORTED + ESTABLISHED|\n|4|10|5|IMPORTED + ESTABLISHED|\n|5|32|16|ESTABLISHED norm degree; generic minimal/physical degree ESTABLISHED [v1.3, GO 07-10] (Thm 4b); specialized instances OPEN|\n|6|44|22|ESTABLISHED norm degree; generic minimal/physical degree ESTABLISHED [v1.3, GO 07-10] (Thm 4b); specialized instances OPEN|",
+      "tag_from_source": "IMPORTED + ESTABLISHED / ESTABLISHED",
+      "reuse_shelf": true,
+      "loc": "§3.1, lines 192-199",
+      "compressed": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Generic irreducibility of the axial specialization (Thm 4b)",
+      "statement": "Generic irreducibility of the axial specialization is ESTABLISHED for every k with distinct nonzero N_i^2 (entry v2, Thm 4b: Phi_k irreducible over F via the field isomorphism, hence N_k irreducible over F; audited, promoted on GO).",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "§3.1, line 209"
+    },
+    {
+      "kind": "formula",
+      "name": "Leading-coefficient law lc(N_k)",
+      "statement": "lc(N_k) = (-1)^(2^(k-1) - b_k) * (16 M^2)^(b_k) * product_{s_eps > 0} s_eps^2.",
+      "tag_from_source": "ESTABLISHED 07-10",
+      "reuse_shelf": true,
+      "loc": "§3.1b, lines 213-217"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Odd/even-k leading coefficient values",
+      "statement": "Odd k: sign +, M-free, and a PERFECT SQUARE of the hyperoctahedral product prod_{s_eps>0} s_eps (k=3: lc = 9; k=5: lc = 1215^2 = 1476225 — both certified with symbolic M). Even k: reproduces the certified k=4 value -2^24 M^6 (the M-weight of the leading coefficient lives entirely in the balanced (k/2,k/2) pair-decay classes).",
+      "tag_from_source": "certified",
+      "reuse_shelf": true,
+      "loc": "§3.1b, lines 219-223"
+    },
+    {
+      "kind": "corollary",
+      "name": "Alternation law reproduces leading-coefficient sign",
+      "statement": "Triple duty: on the strict chamber the alternation law (-1)^r c_r > 0 (entry R5 v2, R5b) reproduces the lc sign — k = 4: n = 5 gives c_5 < 0, matching -2^24 M^6.",
+      "tag_from_source": "[v1.4]",
+      "reuse_shelf": false,
+      "loc": "§3.1b, lines 229-232"
+    },
+    {
+      "kind": "corollary",
+      "name": "Odd-k wall identity",
+      "statement": "prod(branches) = 4^(2k) * product_{2^k walls} (M ± Q_1 ± ... ± Q_k) / lc,\n\nwith a CONSTANT denominator at odd k (k=5: 1215^2), versus M^6 at k=4.",
+      "tag_from_source": "certified at k=5",
+      "reuse_shelf": true,
+      "loc": "§3.1b, lines 237-241"
+    },
+    {
+      "kind": "definition",
+      "name": "Four-charge Galois core",
+      "statement": "F = Q(M,Q_1,Q_2,Q_3,Q_4),\nK = F(u),\n[K:F] = 5,\nGal(K^gal/F) = S_5.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3.2, lines 251-255"
+    },
+    {
+      "kind": "corollary",
+      "name": "Certified consequences of the Galois core",
+      "statement": "u = m^2 is not expressible in radicals over F;\nthe generic four-charge boost parametrization is radical-one-way;\nthe static squared entropy sum generates the same quintic field;\nthe entropy sum and the individual horizons are not radical functions of F.",
+      "tag_from_source": "already certified",
+      "reuse_shelf": false,
+      "loc": "§3.2, lines 259-264"
+    },
+    {
+      "kind": "proposition",
+      "name": "Geometric interpretation of the nonsolvable mass inversion",
+      "statement": "The first nonsolvable black-hole mass inversion is the reflection quotient of the first axial k-ellipse whose quotient degree exceeds four.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§3.2, lines 269-271"
+    },
+    {
+      "kind": "theorem",
+      "name": "Reflection-quotient reading (W^tau = K)",
+      "statement": "The reflection-quotient reading is ESTABLISHED: W^tau = K (entry v2, Thm 5), with the deck transformation's finite fixed divisor equal to the signed axial-contact divisor u = 0, whose all-plus physical component is the static BPS/extremal contact locus (corrected remark; R18). The degree statements [K:F] = 5, [K(m):F] = 10 carry an independent generic re-derivation via Phi_4 (Thm 4a–b); point-B certificates retained as cross-checks.",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "§3.2, lines 273-279"
+    },
+    {
+      "kind": "construction",
+      "name": "Canonical cover tower (static four-charge)",
+      "statement": "w_i^2 = u + N_i^2,\nsum_i w_i = 4M,\nP = product_i N_i,\n\nalpha = e_4(w) + u e_2(w) + u^2,\nbeta  = e_3(w) + u e_1(w),\n\nA = alpha + m beta = product_i(w_i+m),\nB = alpha - m beta = product_i(w_i-m),\nAB = P^2.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4, lines 291-302"
+    },
+    {
+      "kind": "formula",
+      "name": "Entropy variable normalization",
+      "statement": "y = (S_+ + S_-)/pi,\nz = (S_+ - S_-)/pi.\n\ny^2 = 2(alpha+P) =: gamma,\nz^2 = 2(alpha-P),\ny*z = 2m beta,\n\nS_+/pi = (y+z)/2,\nS_-/pi = (y-z)/2.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4, lines 306-320"
+    },
+    {
+      "kind": "construction",
+      "name": "Field architecture tower diagram",
+      "statement": "F: physical observables --(degree 5)--> K = F(u) = F(gamma); K --(m²=u)--> K(m): axial cover; K --(y²=gamma)--> K(y): entropy-sum cover; K(m) and K(y) --> H = K(m,y): ordered horizons.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4, lines 324-331",
+      "paraphrased": true
+    },
+    {
+      "kind": "theorem",
+      "name": "K = F(u) = F(gamma), degree 5",
+      "statement": "K=F(u)=F(gamma), degree over F = 5: ESTABLISHED; [v1.3] independent generic re-derivation via Phi_4 irreducibility (Thm 4b) ESTABLISHED; point-B route retained.",
+      "tag_from_source": "ESTABLISHED",
+      "reuse_shelf": false,
+      "loc": "§4 table, line 337"
+    },
+    {
+      "kind": "theorem",
+      "name": "K(m), degree 10",
+      "statement": "K(m), degree over F = 10: ESTABLISHED 07-10: E_u = Res(N, Y^2-u) irreducible deg 10 at B; plus prose proof (wall norm has 16 distinct linear factors at odd exponent, 256/M^6 a square); [v1.3] generic proof via F[m]/(Phi_4) ≅ W (Thm 4) ESTABLISHED; both routes retained.",
+      "tag_from_source": "ESTABLISHED",
+      "reuse_shelf": false,
+      "loc": "§4 table, line 338"
+    },
+    {
+      "kind": "theorem",
+      "name": "K(y), degree 10",
+      "statement": "K(y), degree over F = 10: ESTABLISHED by irreducible degree-10 entropy-sum polynomial; [v1.3] generic definedness of gamma ∈ K ESTABLISHED (C2 unconditional part).",
+      "tag_from_source": "ESTABLISHED",
+      "reuse_shelf": false,
+      "loc": "§4 table, line 339"
+    },
+    {
+      "kind": "theorem",
+      "name": "K(m,y), degree 20 (V_4 lift, degree-20 test)",
+      "statement": "K(m,y), degree over F = 20: ESTABLISHED at B: E_{u*gamma} irreducible deg 10 at B ⇒ [u],[gamma] independent in K*/K*^2 ⇒ Gal(K(m,y)/K) = V_4 ... The decisive degree-20 test — u*gamma not a square in K — was run and passed on 2026-07-10 (RESEARCH_LOG Entry 4): u, gamma, u*gamma all non-squares at point B, hence [u] and [gamma] independent in K^*/K^{*2}, hence [K(m,y):K] = 4, [K(m,y):F] = 20, Gal(K(m,y)/K) = V_4 [ESTABLISHED at B; generic by specialization].",
+      "tag_from_source": "ESTABLISHED at B",
+      "reuse_shelf": false,
+      "loc": "§4, lines 340, 342-351",
+      "compressed": true
+    },
+    {
+      "kind": "prediction",
+      "name": "Open closure group of K(m,y) over F (register R9)",
+      "statement": "Still open (do not conflate): the Galois group of the CLOSURE of K(m,y) over F — the full monodromy of the ordered-horizon cover (a subgroup of a degree-20-compatible extension of S_5 by 2-groups). That is register R9.",
+      "tag_from_source": "OPEN",
+      "reuse_shelf": false,
+      "loc": "§4, lines 362-364"
+    },
+    {
+      "kind": "theorem",
+      "name": "Birational normalization of the signed-distance incidence curve (Thm 2v)",
+      "statement": "ESTABLISHED — strengthened. Entry v2, Thm 2(v): phi : C -> X is birational, and under (H1)/(H2) C is smooth, hence normal, hence the affine normalization of X (smooth + finite-birational proof; the v1 draft's false affine one-liner deleted, counterexample A^1 vs A^1 \\ {0}).",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "Branch A, lines 397-402"
+    },
+    {
+      "kind": "corollary",
+      "name": "Signed radicals live in F(m) (Thm 4c)",
+      "statement": "Payoff: supplies the generic function-field home for every signed radical w_i. [v1.3] Delivered by Thm 4(c): w_i ∈ F(m) — ESTABLISHED.",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "Branch A, line 404"
+    },
+    {
+      "kind": "definition",
+      "name": "Axial involution tau",
+      "statement": "tau(m) = -m,\ntau(u) = u,\ntau(w_i) = w_i.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch B, lines 413-416"
+    },
+    {
+      "kind": "formula",
+      "name": "Reflection quotient F(m)/<tau> = F(u)",
+      "statement": "F(m) / <tau> = F(m^2) = F(u).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch B, lines 421-422"
+    },
+    {
+      "kind": "definition",
+      "name": "Static entropy tau actions",
+      "statement": "tau(A) = B,\ntau(B) = A,\ntau(S_+) = S_-,\ntau(S_-) = S_+.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch B, lines 427-431"
+    },
+    {
+      "kind": "theorem",
+      "name": "Horizon deck transformation is the axial reflection",
+      "statement": "Core new statement: the horizon deck transformation is the axial reflection of the multifocal mass geometry. [v1.3] ESTABLISHED (Thm 5: existence of tau on W, W^tau = K; promoted on GO).",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "Branch B, line 433"
+    },
+    {
+      "kind": "construction",
+      "name": "Matricial avatar of the deck involution",
+      "statement": "Matricial avatar — ESTABLISHED (entry R5 v2, Remark A / R5b): tau acts on the axial NPS pencil as conjugation by the total spin flip X_all = σ_x^{⊗k}; the pencil's Ad(X_all)-even part is L_0 and its odd part is m·Z. The invariant/anti-invariant split of this branch is the parity grading of the spectral problem, and the mass fiber is the singular-value spectrum of the odd block in the even metric.",
+      "tag_from_source": "ESTABLISHED [v1.4]",
+      "reuse_shelf": true,
+      "loc": "Branch B, lines 435-440"
+    },
+    {
+      "kind": "prediction",
+      "name": "Open: full involution group on K(m,y)",
+      "statement": "Determine the complete involution group on K(m,y). OPEN (R9-adjacent).",
+      "tag_from_source": "OPEN",
+      "reuse_shelf": false,
+      "loc": "Branch B, line 445"
+    },
+    {
+      "kind": "prediction",
+      "name": "Open: separate horizon swap / entropy-sign / charge-sign actions",
+      "statement": "Separate horizon swap, simultaneous entropy-sign reversal, and charge-sign actions. OPEN; [v1.4] the matricial avatar supplies the concrete arena (spin-flip vs slot-wise sign actions on the pencil).",
+      "tag_from_source": "OPEN",
+      "reuse_shelf": false,
+      "loc": "Branch B, line 446"
+    },
+    {
+      "kind": "prediction",
+      "name": "Known/predicted Galois-monodromy ladder",
+      "statement": "k=1: rational\nk=2: rational\nk=3: quartic, solvable\nk=4: quintic with generic S_5, nonsolvable\nk=5: degree-16 norm, group unknown\nk=6: degree-22 norm, group unknown",
+      "tag_from_source": "known and predicted",
+      "reuse_shelf": false,
+      "loc": "Branch C, lines 455-461"
+    },
+    {
+      "kind": "theorem",
+      "name": "Generic irreducibility (minimality) of the degree-16 and degree-22 norms (C4)",
+      "statement": "The degree-16 and degree-22 norms are generically irreducible (minimal) — ESTABLISHED (C4, k-uniform; GO 07-10). The generic degree-16 and degree-22 fields therefore exist as fields. Groups remain unknown; the census experiment below is unchanged and still requires specialized witnesses.",
+      "tag_from_source": "ESTABLISHED [v1.3]",
+      "reuse_shelf": false,
+      "loc": "Branch C, lines 464-467"
+    },
+    {
+      "kind": "theorem",
+      "name": "NPS determinantal representation and spectrahedron",
+      "statement": "p_k(x,y) = det L_k(x,y),\n\nE_k = { (x,y) : L_k(x,y) >= 0 }.",
+      "tag_from_source": "imported (Nie-Parrilo-Sturmfels)",
+      "reuse_shelf": true,
+      "loc": "Branch D, lines 489-492"
+    },
+    {
+      "kind": "proposition",
+      "name": "Physical root existence and uniqueness on the axis",
+      "statement": "f(m) = sum_i sqrt(m^2+N_i^2),\nf(0) = sum_i |N_i|,\nf'(m) > 0 for m>0.\n\nHence a physical root exists exactly when 4M >= sum_i |N_i| and is unique for m>=0.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Branch D, lines 501-513"
+    },
+    {
+      "kind": "proposition",
+      "name": "Rigid-convexity consequence on the strict chamber",
+      "statement": "Rigid-convexity consequence: in the strict chamber 4M > sum_i |N_i|, the origin lies inside the k-ellipse and the axis passes through its interior. The determinantal polynomial restricted to that line is real-rooted.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Branch D, lines 515-521"
+    },
+    {
+      "kind": "formula",
+      "name": "Four-charge wall norm",
+      "statement": "Norm_{K/F}(u)\n = 256/M^6\n   product_{eps in {+1,-1}^4}\n   (M + eps_1 Q_1 + eps_2 Q_2 + eps_3 Q_3 + eps_4 Q_4).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch E, lines 570-574"
+    },
+    {
+      "kind": "notation",
+      "name": "Wall-arrangement interpretation dictionary",
+      "statement": "signed focal sheets -> signed BPS walls,\nphysical sign chamber -> physical BPS inequality,\nwall union -> zero locus of the Galois norm,\nwall intersections -> higher degeneracy strata.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch E, lines 578-583"
+    },
+    {
+      "kind": "theorem",
+      "name": "Physical-sheet isolation theorem",
+      "statement": "Physical-sheet isolation theorem [ESTABLISHED, prose proof; write-up owed]: two sign branches eps, eps' share a root only where sum_i (eps_i - eps'_i) w_i = 0; against the all-plus branch this is a sum of strictly positive w_i — never zero. The physical sheet participates in NO collision, for every k, everywhere on the real domain. Collisions are confined to the shadow sector.",
+      "tag_from_source": "ESTABLISHED, prose proof",
+      "reuse_shelf": false,
+      "loc": "Branch E, lines 597-602"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Collision classification and certified strata",
+      "statement": "the sheet-collision components of the discriminant are the signed sub-balance varieties sum_{i in D} sigma_i w_i = 0 ... Among the real sheets of the physical chamber these reduce to focal coincidences N_i^2 = N_j^2; certified factorizations: all-equal charges ⇒ (simple physical)(quadruple shadow) — pattern (1,4); one pair equal ⇒ multiplicities (1,2)+(irreducible cubic). Complex sub-balance loci (e.g. w_1 = w_2 + w_3) exist off the real chamber and are the braid generators for the monodromy campaign (R9/Q1). Degeneration lattice = partition lattice of the focus set, with the physical sheet always outside it.",
+      "tag_from_source": "strata ESTABLISHED by run; v1.3 SCOPE CORRECTION",
+      "reuse_shelf": false,
+      "loc": "Branch E, lines 604-614",
+      "compressed": true
+    },
+    {
+      "kind": "example",
+      "name": "Exact (1,4) degeneracy certificate at (2,1,1,1,1)",
+      "statement": "At (M,N) = (2,1,1,1,1) (strict chamber; (H2) maximally violated):\n\nN_4(u) = 2^30 · (3 - u) · (15 - u)^4,     u_phys = 3,   u_shadow = 15 (×4)\n\n— independently re-verified in the R5 counter-audit. First fully explicit instance of the all-equal stratum; also the live demonstration of R5d's contrapositive (four (H2)-violations ⇒ fourfold shadow collision).",
+      "tag_from_source": "banked; independently re-verified",
+      "reuse_shelf": true,
+      "loc": "Branch E, lines 617-625"
+    },
+    {
+      "kind": "construction",
+      "name": "R6/R7 hypothesis ↔ failure-locus dictionary",
+      "statement": "Table mapping (H1) d_i squarefree fails at N_i=0 (degenerate channel, k->k-1 reduction); (H2) d_i pairwise coprime fails at N_i^2=N_j^2 (focal coincidence, certified strata (1,4), (1,2)+cubic); Lemma 1 under specialization fails at sub-balance varieties = sheet-collision components of Disc_u N_k; m=0 fiber = finite ramification divisor of W/K (signed axial-contact divisor), all-plus component = static BPS/extremal contact.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch E, lines 635-640",
+      "paraphrased": true
+    },
+    {
+      "kind": "proposition",
+      "name": "Two discriminant mechanisms",
+      "statement": "1. Sheet collision:  s_eps = s_eps'   <=>  a signed sub-balance vanishes;\n2. Critical sheet:   d/du [4M - s_eps(u)] = 0   <=>   sum_i eps_i / w_i = 0\n                     — a double root WITHIN one signed sheet.",
+      "tag_from_source": "[v1.3] audit §6",
+      "reuse_shelf": false,
+      "loc": "Branch E, lines 645-649"
+    },
+    {
+      "kind": "theorem",
+      "name": "Isolation upgrade: physical sheet free of both discriminant mechanisms",
+      "statement": "Isolation upgrade — ESTABLISHED (prose). On the real physical chamber the all-plus sheet has sum_i 1/w_i > 0 strictly, so the physical sheet contains no critical point. Combined with the collision-free theorem above, the physical sheet is free of both discriminant mechanisms. Folds into the R17 write-up.",
+      "tag_from_source": "ESTABLISHED (prose) [v1.3]",
+      "reuse_shelf": false,
+      "loc": "Branch E, lines 657-661"
+    },
+    {
+      "kind": "definition",
+      "name": "Odd covariant Theta = S*T",
+      "statement": "Theta := S*T,\n\nTheta_+ =  sqrt(Delta)/(2M),\nTheta_- = -sqrt(Delta)/(2M).\n\nsigma(Theta) = -Theta,\nTheta^2 = Delta/(4M^2).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch F, lines 681-691"
+    },
+    {
+      "kind": "definition",
+      "name": "Temperature even/odd decomposition",
+      "statement": "T_even = (T_+ + T_-)/2,\nT_odd  = (T_+ - T_-)/2.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch F, lines 697-698"
+    },
+    {
+      "kind": "proposition",
+      "name": "Organizing principle for horizon parity",
+      "statement": "Horizon-even objects descend through the reflection quotient.\nHorizon-odd objects are covariants of the axial reflection.\nMixed thermodynamic quantities are ratios or combinations of the two.",
+      "tag_from_source": "new organizing principle",
+      "reuse_shelf": false,
+      "loc": "Branch F, lines 703-707"
+    },
+    {
+      "kind": "theorem",
+      "name": "Precise deck action on the entropy fields",
+      "statement": "tau(m) = -m,   tau(y) = y,   tau(z) = -z,\ntau(Shat_+) = Shat_-,        tau(Shat_-) = Shat_+,\ntau(T_+) = T_-               (temperature is MIXED, not anti-invariant),\ntau(Theta) = -Theta,         Theta = S*T   (the pure odd covariant).",
+      "tag_from_source": "[v1.3] audit §9",
+      "reuse_shelf": true,
+      "loc": "Branch F, lines 713-717"
+    },
+    {
+      "kind": "formula",
+      "name": "Generic tower relations alpha, beta, gamma in K",
+      "statement": "alpha,beta,gamma in K,\nalpha^2 - u beta^2 = P^2,\ny^2 = gamma,\nz = 2m beta/y.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch G, lines 759-762"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Primitive-element proof K = F(gamma)",
+      "statement": "Primitive-element proof K=F(gamma) — DONE (resolvent irreducible, S_5 witnesses p=17,19,23; generic by specialization).",
+      "tag_from_source": "DONE",
+      "reuse_shelf": false,
+      "loc": "Branch G, lines 768-769"
+    },
+    {
+      "kind": "proposition",
+      "name": "Division-of-labor theorem for the ordered-horizon field",
+      "statement": "The static ordered-horizon field is a degree-20 biquadratic lift of a non-Galois quintic whose Galois closure is S_5.",
+      "tag_from_source": "the theorem (division of labor, v1.3)",
+      "reuse_shelf": false,
+      "loc": "Branch G, lines 778-780"
+    },
+    {
+      "kind": "definition",
+      "name": "Six degeneracy loci",
+      "statement": "1. BPS/axis contact:            m = 0;\n2. horizon extremality:         S_+ = S_-;\n3. mass-fiber discriminant:     Disc_u N_k = 0;\n4. coincident foci:             N_i^2 = N_j^2;\n5. entropy square branching:    gamma = 0;\n6. ordered-horizon branching:   gamma - 4P = 0.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Branch H, lines 808-814"
+    },
+    {
+      "kind": "proposition",
+      "name": "Loci identifications (locus 6 = locus 2; static locus 2 = locus 1)",
+      "statement": "Locus 6 IS locus 2, identically: z^2 = 2(alpha - P) = gamma - 4P, so gamma - 4P = 0  <=>  z = 0  <=>  S_+ = S_-. Not two loci. STATICALLY, locus 2 (= 6) coincides with locus 1: A, B > 0 on the physical branch and AM–GM gives 2 alpha = A + B >= 2 sqrt(AB) = 2P, i.e. alpha >= P, with equality iff A = B iff m*beta = 0 iff m = 0 (since beta = e_3(w) + 4Mu > 0). Static extremality = BPS contact. The loci separate only once rotation enters (extremality at a -> m, m != 0).",
+      "tag_from_source": "Corrections (proven)",
+      "reuse_shelf": false,
+      "loc": "Branch H, lines 817-823"
+    },
+    {
+      "kind": "construction",
+      "name": "Rank-drop dictionary for the LMI pencil",
+      "statement": "Rank-drop dictionary started: locus 3 on the axis = repeated singular value of T; boundary of Cham = λ_min(L_0) = 0; m = 0 fiber = the even/odd block split itself.",
+      "tag_from_source": "[v1.4]",
+      "reuse_shelf": true,
+      "loc": "Branch H, lines 835-837"
+    },
+    {
+      "kind": "proposition",
+      "name": "Totally real S_5 quintic arithmetic conditioned on per-point certification",
+      "statement": "every strict-chamber specialization of N_4 has five positive real roots counted with multiplicity (R5b); at any rational or algebraic chamber specialization for which N_4 is additionally certified irreducible with Galois group S_5, the resulting quintic field is totally real. Generic S_5 does not transfer pointwise (Hilbert irreducibility is almost-all; guardrail 15).",
+      "tag_from_source": "[v1.4, corrected wording per audit R2]",
+      "reuse_shelf": false,
+      "loc": "Branch I, lines 845-850"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Exact interval isolation at (3,1,2,3,4): five simple positive roots",
+      "statement": "exact Sturm/interval isolation at (3,1,2,3,4): five simple positive roots (replaces the invalid all-equal witness);",
+      "tag_from_source": "queued [v1.4]",
+      "reuse_shelf": false,
+      "loc": "Branch I, item f, lines 899-900"
+    },
+    {
+      "kind": "construction",
+      "name": "DBP-structure correspondence table",
+      "statement": "Role-labelled channels <-> Focus-labelled charge distances (STRUCTURAL LINK); Passive S_k relabelling <-> Permutation of foci/charges (EXACT SYMMETRY); Active role recharting <-> Solving/eliminating through a chosen charge/focus branch (EXPLORATORY); Sign/gauge transport <-> Signed-distance sheet changes (EXPLORATORY); Collapsing divisors <-> BPS, discriminant, and entropy branch divisors (DIRECT TEST TARGET); Inverse-channel local curvature <-> Local geometry near wall/discriminant strata (EXPLORATORY); Canonical invariant reduction <-> Passage to symmetric functions and reflection quotient (STRONG STRUCTURAL LINK).",
+      "tag_from_source": "STRUCTURAL LINK / EXACT SYMMETRY / EXPLORATORY / DIRECT TEST TARGET / STRONG STRUCTURAL LINK",
+      "reuse_shelf": false,
+      "loc": "Branch K, lines 938-946",
+      "paraphrased": true
+    },
+    {
+      "kind": "prediction",
+      "name": "Register R13 — rotating entropy obstruction",
+      "statement": "R13 | Rotating entropy obstruction | OPEN | Extend alpha,beta tower with J | High",
+      "tag_from_source": "OPEN",
+      "reuse_shelf": false,
+      "loc": "§8 register, line 1095"
+    },
+    {
+      "kind": "prediction",
+      "name": "Register R14 — weighted multifocal black holes",
+      "statement": "R14 | Weighted multifocal black holes | EXPLORATORY | Derive one physical weighted relation | Potentially high",
+      "tag_from_source": "EXPLORATORY",
+      "reuse_shelf": false,
+      "loc": "§8 register, line 1096"
+    },
+    {
+      "kind": "prediction",
+      "name": "Register R15 — DBP curvature of cover divisors",
+      "statement": "R15 | DBP curvature of cover divisors | EXPLORATORY | One exact local-curvature case | Cross-program",
+      "tag_from_source": "EXPLORATORY",
+      "reuse_shelf": false,
+      "loc": "§8 register, line 1097"
+    },
+    {
+      "kind": "proposition",
+      "name": "The program's current strongest statement (trunk)",
+      "statement": "The static four-charge black-hole mass fiber is the reflection quotient of an axial algebraic 4-ellipse. Its quotient coordinate u=m^2 generates a generic S_5 quintic field over the physical observables. The horizon swap is the axial reflection m -> -m; symmetric thermodynamic data descends through the quotient, while odd covariants retain the sheet orientation. The seed and static horizon entropies are therefore not radical functions of the observables, even though their universal product and the norm of the mass fiber descend to rational charge data. At m=0 that norm splits into the sixteen signed BPS-type walls. The full static ordered-horizon field is a degree-20 biquadratic (V_4) lift of the S_5 quintic core; the physical sheet is Galois-isolated — it never participates in a sheet collision — while the shadow sector degenerates along the partition lattice of the charges.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§10, lines 1152-1165"
+    }
+  ],
+  "dispositions": [
+    {"loc": "lines 1-12 (title, header, central formula)", "disposition": "unit-1"},
+    {"loc": "§0 Changelog v1.3→v1.4 (lines 16-59): R5 package narrative", "disposition": "already-captured"},
+    {"loc": "§0 Changelog v1.2→v1.3 (lines 61-74)", "disposition": "continuation (restates Branch A/B/E/F/§8 results captured below)"},
+    {"loc": "§0 Changelog v1.1→v1.2 (lines 76-91)", "disposition": "continuation (restates §3.1/§5 results captured below)"},
+    {"loc": "§1 Status vocabulary table + note (lines 95-104)", "disposition": "unit-2"},
+    {"loc": "§2 bridge points (lines 108-114)", "disposition": "unit-3"},
+    {"loc": "§2 k-ellipse definition (lines 116-128)", "disposition": "unit-4"},
+    {"loc": "§2 signed-radical norm (lines 130-140)", "disposition": "unit-5"},
+    {"loc": "§2 descent pathway ESTABLISHED (line 142)", "disposition": "unit-6"},
+    {"loc": "§2 convex/LMI pathway ESTABLISHED via R5 (lines 144-150)", "disposition": "already-captured"},
+    {"loc": "§2 mermaid flowchart (lines 152-163)", "disposition": "non-result (visual summary of already-listed items)"},
+    {"loc": "§3.1 degree law D_k (lines 169-174)", "disposition": "unit-7"},
+    {"loc": "§3.1 deg_u N_k (lines 176-190)", "disposition": "unit-8, unit-9"},
+    {"loc": "§3.1 degree table (lines 192-199)", "disposition": "unit-10"},
+    {"loc": "§3.1 important-distinction remark (lines 201-207)", "disposition": "non-result (scope caveat, no new claim)"},
+    {"loc": "§3.1 generic irreducibility Thm 4b (line 209)", "disposition": "unit-11"},
+    {"loc": "§3.1b leading-coefficient law (lines 211-217)", "disposition": "unit-12"},
+    {"loc": "§3.1b odd/even-k values (lines 219-223)", "disposition": "unit-13"},
+    {"loc": "§3.1b unit-leading-coefficient remark (lines 225-227)", "disposition": "continuation (restates R6/R7 Thm 4 dependency)"},
+    {"loc": "§3.1b alternation corollary (lines 229-233)", "disposition": "unit-14"},
+    {"loc": "§3.1b odd-k wall identity corollary (lines 235-244)", "disposition": "unit-15"},
+    {"loc": "§3.2 Galois core definitions (lines 248-255)", "disposition": "unit-16"},
+    {"loc": "§3.2 certified consequences (lines 257-264)", "disposition": "unit-17"},
+    {"loc": "§3.2 geometric interpretation (lines 266-271)", "disposition": "unit-18"},
+    {"loc": "§3.2 reflection-quotient reading (lines 273-279)", "disposition": "unit-19"},
+    {"loc": "§3.2 strict-chamber quintic roots (lines 281-285)", "disposition": "already-captured (R5b–R5d applied to k=4)"},
+    {"loc": "§4 canonical cover tower (lines 289-302)", "disposition": "unit-20"},
+    {"loc": "§4 entropy normalization (lines 304-320)", "disposition": "unit-21"},
+    {"loc": "§4 field architecture diagram (lines 322-331)", "disposition": "unit-22"},
+    {"loc": "§4 degree ledger table rows (lines 335-340)", "disposition": "unit-23, unit-24, unit-25, unit-26"},
+    {"loc": "§4 decisive degree-20 test result (lines 342-351)", "disposition": "unit-26 (continuation)"},
+    {"loc": "§4 v1.3 narrowing / good-specialization gate (lines 353-360)", "disposition": "non-result (procedural gating condition, restates Branch I item d)"},
+    {"loc": "§4 still-open closure group R9 (lines 362-364)", "disposition": "unit-27"},
+    {"loc": "Branch A imported mathematics / translation / theorem target (lines 368-395)", "disposition": "non-result (setup/target statement, superseded by result below)"},
+    {"loc": "Branch A ESTABLISHED strengthened (lines 397-403)", "disposition": "unit-28"},
+    {"loc": "Branch A payoff w_i in F(m) (line 404)", "disposition": "unit-29"},
+    {"loc": "Branch B axial involution + quotient + entropy tau actions (lines 410-431)", "disposition": "unit-30, unit-31, unit-32"},
+    {"loc": "Branch B core new statement (line 433)", "disposition": "unit-33"},
+    {"loc": "Branch B matricial avatar (lines 435-440)", "disposition": "unit-34"},
+    {"loc": "Branch B next results 1 (line 444)", "disposition": "continuation (restates unit-33/Thm 5)"},
+    {"loc": "Branch B next results 2 (line 445)", "disposition": "unit-35"},
+    {"loc": "Branch B next results 3 (line 446)", "disposition": "unit-36"},
+    {"loc": "Branch C known/predicted sequence (lines 452-461)", "disposition": "unit-37"},
+    {"loc": "Branch C degree-16/22 irreducibility (lines 463-467)", "disposition": "unit-38"},
+    {"loc": "Branch C do-not-assume + research questions + next experiment (lines 469-481)", "disposition": "non-result (guidance/open questions, no new stated fact)"},
+    {"loc": "Branch D NPS determinantal rep + spectrahedron (lines 487-495)", "disposition": "unit-39"},
+    {"loc": "Branch D sign-conjugate pencil remark (line 495)", "disposition": "already-captured (R5 pencil setup)"},
+    {"loc": "Branch D scope note (line 497)", "disposition": "non-result"},
+    {"loc": "Branch D physical root existence (lines 499-513)", "disposition": "unit-40"},
+    {"loc": "Branch D rigid-convexity consequence (lines 515-521)", "disposition": "unit-41"},
+    {"loc": "Branch D R5a-R5e box (lines 523-544)", "disposition": "already-captured"},
+    {"loc": "Branch D payoff realized (lines 546-549)", "disposition": "already-captured (continuation of R5)"},
+    {"loc": "Branch E axial collapse setup (lines 555-565)", "disposition": "non-result (restates §2 axial restriction)"},
+    {"loc": "Branch E four-charge wall norm (lines 569-574)", "disposition": "unit-42"},
+    {"loc": "Branch E interpretation dictionary (lines 576-583)", "disposition": "unit-43"},
+    {"loc": "Branch E research directions 1-5 (lines 585-593)", "disposition": "non-result (open directions)"},
+    {"loc": "Branch E physical-sheet isolation theorem (lines 595-602)", "disposition": "unit-44"},
+    {"loc": "Branch E collision classification + strata (lines 604-614)", "disposition": "unit-45"},
+    {"loc": "Branch E exact (1,4) certificate (lines 616-625)", "disposition": "unit-46"},
+    {"loc": "Branch E genericity-control remark (lines 627-633)", "disposition": "non-result (framing remark)"},
+    {"loc": "Branch E ingredient/failure-locus table (lines 635-640)", "disposition": "unit-47"},
+    {"loc": "Branch E two discriminant mechanisms (lines 642-655)", "disposition": "unit-48"},
+    {"loc": "Branch E isolation upgrade (lines 657-661)", "disposition": "unit-49"},
+    {"loc": "Branch E saturation upgrade (lines 663-672)", "disposition": "already-captured (R5c-0)"},
+    {"loc": "Branch F Theta covariant + sigma/Theta^2 (lines 678-692)", "disposition": "unit-50"},
+    {"loc": "Branch F temperature decomposition (lines 694-699)", "disposition": "unit-51"},
+    {"loc": "Branch F organizing principle (lines 701-707)", "disposition": "unit-52"},
+    {"loc": "Branch F precise deck action (lines 709-719)", "disposition": "unit-53"},
+    {"loc": "Branch F matrix model restatement (lines 721-723)", "disposition": "continuation (duplicate of unit-34)"},
+    {"loc": "Branch F next targets 1-4 (lines 725-730)", "disposition": "non-result (open targets)"},
+    {"loc": "Branch G pointwise-certificate hypothesis + proof route (lines 736-753)", "disposition": "non-result (superseded conceptual narrative; the actual proofs are unit-6/28/33)"},
+    {"loc": "Branch G alpha,beta,gamma relations (lines 756-762)", "disposition": "unit-54"},
+    {"loc": "Branch G proof package items 1-2,5 (lines 766-767, 772-774)", "disposition": "continuation (duplicate of unit-28, unit-33, unit-26/27)"},
+    {"loc": "Branch G proof package item 3: primitive-element proof (line 768-769)", "disposition": "unit-55"},
+    {"loc": "Branch G proof package item 4: square-class independence (lines 770-771)", "disposition": "continuation (duplicate of unit-26)"},
+    {"loc": "Branch G the theorem / division of labor (lines 776-798)", "disposition": "unit-56"},
+    {"loc": "Branch H six degeneracy loci (lines 804-814)", "disposition": "unit-57"},
+    {"loc": "Branch H loci corrections (lines 816-823)", "disposition": "unit-58"},
+    {"loc": "Branch H locus-3 refinement on strict chamber (lines 825-831)", "disposition": "already-captured (saturation R5c-0 application)"},
+    {"loc": "Branch H program/rank-drop dictionary (lines 833-837)", "disposition": "unit-59"},
+    {"loc": "Branch I opening paragraph (lines 843-850)", "disposition": "unit-60"},
+    {"loc": "Branch I open directions list (lines 852-859)", "disposition": "non-result (open-directions list)"},
+    {"loc": "Branch I Cella role list (lines 861-877)", "disposition": "non-result (tooling/process description; formulas already captured as R5 selection formula/alternation gate)"},
+    {"loc": "Branch I queued certificates a-e,g (lines 881-898, 901-903)", "disposition": "non-result / already-captured (procedural queue items; item g duplicates unit-46)"},
+    {"loc": "Branch I queued certificate f (lines 899-900)", "disposition": "unit-61"},
+    {"loc": "Branch J weighted/higher-dim translations + guardrail + targets (lines 907-930)", "disposition": "non-result (exploratory analogies, explicitly flagged as such)"},
+    {"loc": "Branch K DBP correspondence table (lines 936-946)", "disposition": "unit-62"},
+    {"loc": "Branch K test-target remark (line 947)", "disposition": "already-captured (saturation application)"},
+    {"loc": "§6 dependency-map mermaid diagrams (lines 951-963, 987-993)", "disposition": "non-result (visual restatement of already-captured items)"},
+    {"loc": "§6 critical-path text (lines 965-982)", "disposition": "continuation (restates unit-28/33/27 status)"},
+    {"loc": "§7 Stage 1-6 campaign sequence (lines 997-1072)", "disposition": "non-result (process/planning language; all cited facts already captured above)"},
+    {"loc": "§8 register R1 (line 1078)", "disposition": "continuation (duplicate of units 3-5)"},
+    {"loc": "§8 register R2 (line 1079)", "disposition": "continuation (duplicate of unit-7/8/9)"},
+    {"loc": "§8 register R3 (line 1080)", "disposition": "continuation (duplicate of unit-16)"},
+    {"loc": "§8 register R4 (line 1081)", "disposition": "continuation (duplicate of unit-42)"},
+    {"loc": "§8 register R5 (line 1082)", "disposition": "already-captured"},
+    {"loc": "§8 register R6 (line 1083)", "disposition": "continuation (duplicate of unit-28)"},
+    {"loc": "§8 register R7 (line 1084)", "disposition": "continuation (duplicate of unit-29/33)"},
+    {"loc": "§8 register R8 (line 1085)", "disposition": "continuation (duplicate of unit-26)"},
+    {"loc": "§8 register R16 (line 1086)", "disposition": "continuation (duplicate of unit-12/13/14/15)"},
+    {"loc": "§8 register R17 (line 1087)", "disposition": "continuation (duplicate of unit-44/45/46/49; saturation part already-captured)"},
+    {"loc": "§8 register R18 (line 1088)", "disposition": "continuation (duplicate of unit-19)"},
+    {"loc": "§8 register R19 (line 1089)", "disposition": "continuation (duplicate of unit-56)"},
+    {"loc": "§8 register R20 (line 1090)", "disposition": "already-captured"},
+    {"loc": "§8 register R9 (line 1091)", "disposition": "continuation (duplicate of unit-27)"},
+    {"loc": "§8 register R10 (line 1092)", "disposition": "continuation (duplicate of unit-38)"},
+    {"loc": "§8 register R11 (line 1093)", "disposition": "continuation (duplicate of unit-38)"},
+    {"loc": "§8 register R12 (line 1094)", "disposition": "continuation (duplicate of unit-48)"},
+    {"loc": "§8 register R13 (line 1095)", "disposition": "unit-63"},
+    {"loc": "§8 register R14 (line 1096)", "disposition": "unit-64"},
+    {"loc": "§8 register R15 (line 1097)", "disposition": "unit-65"},
+    {"loc": "§9 guardrails 1-15 (lines 1101-1148)", "disposition": "non-result (anti-claim/scope guardrails, restate already-captured caveats)"},
+    {"loc": "§10 main trunk statement (lines 1152-1165)", "disposition": "unit-66"},
+    {"loc": "§10 v1.3 promoted addition (lines 1167-1180)", "disposition": "continuation (duplicate of units 19, 44, 56)"},
+    {"loc": "§10 v1.4 promoted addition (lines 1182-1197)", "disposition": "already-captured"},
+    {"loc": "§11 external anchors bibliography (lines 1201-1209)", "disposition": "non-result (citation list, imported literature references)"},
+    {"loc": "§11 internal artifacts list (lines 1211-1221)", "disposition": "non-result (provenance/process bookkeeping)"}
+  ],
+  "counts": {
+    "units": 66,
+    "by_kind": {
+      "formula": 9,
+      "definition": 9,
+      "theorem": 13,
+      "proposition": 10,
+      "corollary": 4,
+      "construction": 6,
+      "notation": 2,
+      "worked-result": 5,
+      "example": 1,
+      "prediction": 7
+    },
+    "dispositioned": 117
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "file": "cella:docs/files/ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Axial family setup: E, sigma, N_k(u;M), delta_k",
+      "statement": "E = F_0(u)(w_1, ..., w_k),   w_i^2 = u + N_i^2,\nsigma = w_1 + ... + w_k in E,\nN_k(u; M) = prod over eta in {+-1}^k of (4M - sum_i eta_i w_i)\n          = Norm_{E / F_0(u)} (4M - sigma),\ndelta_k = 2^(k-1)                        (k odd)\n        = 2^(k-1) - (1/2) binom(k, k/2)  (k even).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, setup display"
+    },
+    {
+      "kind": "definition",
+      "name": "Base field F_0 hypotheses",
+      "statement": "Fix k >= 3 and a base field `F_0` of characteristic zero containing `N_1, ..., N_k` with `N_i != 0`, `N_i^2` pairwise distinct, and (for even k) `sum_i eta_i N_i^2 != 0` for every balanced sign vector `eta` (`sum eta_i = 0`). The two cases used below are `F_0 = C(N)` (geometry, N generic) and `F_0 = Q(N)` (arithmetic).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, opening paragraph"
+    },
+    {
+      "kind": "lemma",
+      "name": "(I1) Galois group of E over F_0(u)",
+      "statement": "(I1) `[E : F_0(u)] = 2^k` with Galois group `H = (C_2)^k`, because the square classes of the `u + N_i^2` (distinct monic linear polynomials in `u`, hence squarefree and coprime) are independent.",
+      "tag_from_source": "Imported facts (the generic normalization–reflection chain; banked)",
+      "reuse_shelf": true,
+      "loc": "Section 1, Imported facts"
+    },
+    {
+      "kind": "lemma",
+      "name": "(I2) Trivial H-stabilizer of sigma",
+      "statement": "(I2) The `H`-stabilizer of `sigma` is trivial: a nontrivial sign flip on a set `D` changes `sigma` by `-2 sum_{i in D} w_i`, which is nonzero because at a place over `u = -N_i^2` (any `i in D`) the term `w_i` has odd valuation while the others are units. Hence `E = F_0(u)(sigma)`.",
+      "tag_from_source": "Imported facts (the generic normalization–reflection chain; banked)",
+      "reuse_shelf": true,
+      "loc": "Section 1, Imported facts"
+    },
+    {
+      "kind": "lemma",
+      "name": "(I3) Irreducibility of N_k",
+      "statement": "(I3) `N_k` is irreducible over `F_0(M)` of `u`-degree `delta_k`.",
+      "tag_from_source": "Imported facts (the generic normalization–reflection chain; banked)",
+      "reuse_shelf": true,
+      "loc": "Section 1, Imported facts"
+    },
+    {
+      "kind": "proposition",
+      "name": "Proposition 1.1 (normalization identification)",
+      "statement": "**Proposition 1.1 (normalization identification).** The normalization of the plane curve `{N_k(u, M) = 0}` over `C(N)` is `X`, via the pair of functions `(u, sigma/4)`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "corollary",
+      "name": "Gal(N_k / C(N)(M)) as monodromy group",
+      "statement": "Gal(N_k / C(N)(M)) = monodromy group of the map  sigma/4 : X -> P^1.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, consequence of Proposition 1.1"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 2.1 (places over u = infinity)",
+      "statement": "**Lemma 2.1 (places over u = infinity).** The completion of `E` at `u = infinity` is a product of `2^(k-1)` copies of `C(N)((t))`, `t = u^(-1/2)`, indexed by sign classes `{eta, -eta}`. At the place of class `eta`,\n\nsigma = a_eta t^(-1) + (B_eta / 2) t + O(t^3),\na_eta = sum_i eta_i,      B_eta = sum_i eta_i N_i^2.\n\nIf `a_eta != 0` (unbalanced class): `sigma` has a simple pole, so the map `sigma : X -> P^1` is **unramified** there and the place maps to `M = infinity` with local degree one. If `a_eta = 0` (balanced class, even k): by the standing hypothesis `B_eta != 0`, `sigma` has a simple zero, so the map is **unramified** there as well.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 2.2 (degree law = pole count)",
+      "statement": "**Corollary 2.2 (degree law = pole count).** `deg(sigma : X -> P^1) = #{unbalanced classes} = delta_k.` This re-derives the NPS degree law (R2) as the pole divisor of `sigma` and identifies the even-k binomial correction as the count of balanced places, where `sigma` is finite.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 2.3 (contact places)",
+      "statement": "**Lemma 2.3 (contact places).** At each of the `2^(k-1)` places over `u = -N_i^2`, with uniformizer `tau = w_i` (so `u = tau^2 - N_i^2`),\n\nsigma = eta_i tau + sum_{j != i} eta_j w_j(tau^2 - N_i^2),\nd sigma / d tau = eta_i + O(tau) != 0.\n\nThe map `sigma` is **unramified** at every contact place.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 2.4 (finite non-contact places)",
+      "statement": "**Lemma 2.4 (finite non-contact places).** At every other place of `X`, `u` is a local uniformizer and\n\nd sigma / d u = (1/2) sum_i eta_i / w_i .\n\nThe map `sigma` ramifies exactly where this vanishes.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "example",
+      "name": "Remark: the banked two-mechanism decomposition, explained",
+      "statement": "**Remark (the banked two-mechanism decomposition, explained).** The corpus's discriminant decomposition — sheet-collision plus critical-sheet — acquires its monodromic content: the collisions are monodromically inert; the critical sheets generate everything. This also explains structurally why the k = 5 computation destroyed the affine (C_2)^4 torsor labeling: a fold exchanges two roots of a single local analytic branch, an operation with no relation to the sign-class labels, so no label structure can be monodromy-invariant once folds exist.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 3, Remark following Theorem A"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem B (fold criterion)",
+      "statement": "**Theorem B.** (GS)(k, N) at a single point N implies `Gal(N_k / Q(M, N_1..N_k)) = S_{delta_k}` for generic N at that k.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Theorem B proof: transposition-graph connectivity argument",
+      "statement": "Under (GS), each branch point of `sigma` lies under exactly one simple fold; the fiber degenerates by exactly one quadratic merge, so the local monodromy is a single transposition. The monodromy group `G` is generated by these transpositions (Theorem A(1)) and is transitive (I3). The orbits of the subgroup generated by all transpositions in `G` are the connected components of the transposition graph; since that subgroup is `G` itself, transitivity makes the graph connected; a connected transposition graph on `delta_k` vertices generates `S_{delta_k}`. Hence the geometric group is full; the arithmetic group, squeezed between it and `S_{delta_k}`, is full. (GS) is a Zariski-open condition on N (simplicity and distinctness of critical values are open), so one witness point gives the generic statement.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 4, proof of Theorem B"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Genus derivation checks (g=0 at k=2, g=1 at k=3, values at k=4,5,6)",
+      "statement": "Checks: `g = 0` at `k = 2` — the curve is rational, which **is** the two-charge closed form (the wall-product seed); `g = 1` at `k = 3` — the solvable quartic rides an elliptic curve; `g = 5, 17, 49` at `k = 4, 5, 6`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5, Genus"
+    },
+    {
+      "kind": "formula",
+      "name": "Caustic count (ramification divisor degree of sigma)",
+      "statement": "**Caustic count.** Riemann–Hurwitz for `sigma : X -> P^1` of degree `delta_k`:\n\ndeg(ramification divisor) = 2g - 2 + 2 delta_k\n                          = 2^(k-1) (k-3) + 2 delta_k,\n\nsupported entirely on the critical-sheet locus (Theorem A). Under (GS) this is exactly the number of folds. Values: 8 (k=3), 18 (k=4), 64 (k=5), 140 (k=6). Unconditionally this counts the solutions of `sum_i eta_i / w_i = 0` on `X` with multiplicity — a closed-form census of the critical-sheet mechanism.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5, Caustic count"
+    },
+    {
+      "kind": "proposition",
+      "name": "Symmetry of the caustic",
+      "statement": "**Symmetry of the caustic.** The global sign flip `w_i -> -w_i` (all i) is an automorphism of `X` carrying `sigma` to `-sigma`; critical points pair off with opposite critical values. Branch points of the M-cover therefore come in pairs `4M = +-c`. No further deck symmetry preserves `sigma`, so no symmetry forces critical-value coincidences: there is no structural obstruction to (GS).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5, Symmetry of the caustic"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem C (verified range k=3,4,5,6)",
+      "statement": "k = 3, degree 4  (point 4M=32,  N=(4,8,16)):\n  p=17 irreducible [4] (transitive + odd); p=7 type [1,3] (3-cycle:\n  among transitive quartic groups only A4, S4 contain 3-torsion);\n  p=11 type [1,1,2] (odd)  =>  S_4.\n  Primitive lc = 9 = 1^(2*3) * 3^2: the odd-k pole formula\n  lc = prod over sign-pair classes of (imbalance)^2, confirmed.\n\nk = 4, degree 5:  banked S_5 certificate (points A, B, C).\n\nk = 5, degree 16 (point 4M=128, N=(4,8,16,32,64)):\n  p=73 irreducible [16]; p=37 type [1,4,11] (11-cycle => primitive +\n  Jordan); p=23 type [1,3,12] (odd)  =>  S_16.\n\nk = 6, degree 22 (point 4M=256, N=(4,8,16,32,64,128)):\n  p=199 irreducible [22]; p=43 type [1,8,13] (sigma^8 is a pure 13-cycle,\n  13 > 22/2 kills both block shapes 2x11 and 11x2; Jordan with\n  13 <= 19 = n-3 gives A_22; parity of [1,8,13] is odd)  =>  S_22.",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 6, Theorem C display"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Uniform primitivity mechanism (large-prime-cycle argument)",
+      "statement": "The primitivity mechanism, uniform in n: a p-cycle with prime `p > n/2` acts trivially on any block system (p exceeds the block count, so each block is preserved; then its cycle would have to fit inside a block of size < p). Combined with Jordan (`p <= n-3`) this forces `A_n <= G`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6, paragraph after Theorem C display"
+    },
+    {
+      "kind": "example",
+      "name": "First even case beyond k=4 behaves like odd cases",
+      "statement": "The first even case beyond k = 4 behaves identically to the odd cases: the balanced classes are zeros of `sigma`, unramified and monodromically invisible (Lemma 2.1), exactly as the fold principle predicts.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 6, closing remark"
+    },
+    {
+      "kind": "conjecture",
+      "name": "Lemma (GS), open for general k",
+      "statement": "**Lemma (GS), open for general k.** For each k >= 7 there exists N with all critical points of `sigma` nondegenerate and all critical values distinct.",
+      "tag_from_source": "open",
+      "reuse_shelf": true,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Routes to proving Lemma (GS)",
+      "statement": "1. Per fixed k, (GS) is a finite computation (a resultant discriminant check on the caustic), and the Dedekind certificate is a cheaper substitute; the verified range can be extended indefinitely one k at a time.\n2. For all k uniformly, two candidate proofs: (a) hierarchical charges `N_i ~ t^i, t -> 0`, localizing each critical point into an effective three-charge cell where the k = 3 caustic (8 points on an elliptic curve) is explicit; (b) the real fold sequence along the chamber boundary, using the real sheet arrangement already controlled by the saturation theorem.\n3. No symmetry obstruction exists (Section 5, caustic symmetry).",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 7, Status and routes"
+    },
+    {
+      "kind": "example",
+      "name": "Guardrail: banked degenerate special-charge example",
+      "statement": "Generic is not universal: special charge vectors degenerate (the banked `2^30 (3-u)(15-u)^4` example); physical instances need per-point certificates, unchanged.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 8, Guardrails item 1"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/header", "status": "non-result"},
+    {"loc": "Section 0, Summary of results box", "status": "continuation (restates Theorem A/B/C, corollaries, conjecture treated individually below/already-captured)"},
+    {"loc": "Section 1, opening paragraph (base field hypotheses)", "status": "unit-2 (Definition: Base field F_0 hypotheses)"},
+    {"loc": "Section 1, setup display (E, sigma, N_k, delta_k)", "status": "unit-1 (notation)"},
+    {"loc": "Section 1, Imported facts intro sentence", "status": "non-result"},
+    {"loc": "Section 1, (I1)", "status": "unit-3"},
+    {"loc": "Section 1, (I2)", "status": "unit-4"},
+    {"loc": "Section 1, (I3)", "status": "unit-5"},
+    {"loc": "Section 1, X definition sentence", "status": "non-result (restates already-captured X/sigma cover)"},
+    {"loc": "Section 1, Proposition 1.1 and proof", "status": "unit-6"},
+    {"loc": "Section 1, consequence display (Gal = monodromy group)", "status": "unit-7"},
+    {"loc": "Section 1, closing paragraph on transitivity/spreading-out", "status": "non-result (already-captured symmetric group / transitivity context)"},
+    {"loc": "Section 2, intro paragraph", "status": "non-result"},
+    {"loc": "Section 2, Lemma 2.1 + proof", "status": "unit-8"},
+    {"loc": "Section 2, Corollary 2.2", "status": "unit-9"},
+    {"loc": "Section 2, Lemma 2.3 + proof", "status": "unit-10"},
+    {"loc": "Section 2, Lemma 2.4 + proof", "status": "unit-11"},
+    {"loc": "Section 3, Theorem A statement and proof", "status": "already-captured (item 1)"},
+    {"loc": "Section 3, Remark (banked two-mechanism decomposition)", "status": "unit-12"},
+    {"loc": "Section 4, Condition (GS) definition", "status": "already-captured (item 4)"},
+    {"loc": "Section 4, Theorem B statement", "status": "unit-13"},
+    {"loc": "Section 4, Theorem B proof", "status": "unit-14"},
+    {"loc": "Section 5, Genus paragraph + Riemann-Hurwitz display + genus formula", "status": "already-captured (item 2) for the formula itself"},
+    {"loc": "Section 5, Genus checks sentence", "status": "unit-15"},
+    {"loc": "Section 5, Caustic count paragraph", "status": "unit-16"},
+    {"loc": "Section 5, Symmetry of the caustic paragraph", "status": "unit-17"},
+    {"loc": "Section 6, intro sentence", "status": "non-result"},
+    {"loc": "Section 6, Theorem C certificate display", "status": "unit-18"},
+    {"loc": "Section 6, primitivity mechanism paragraph", "status": "unit-19"},
+    {"loc": "Section 6, closing remark on even case", "status": "unit-20"},
+    {"loc": "Section 7, Lemma (GS) statement", "status": "unit-21"},
+    {"loc": "Section 7, Status and routes list", "status": "unit-22"},
+    {"loc": "Section 8, Guardrail 1", "status": "unit-23"},
+    {"loc": "Section 8, Guardrail 2", "status": "non-result (process/scope note re: R9)"},
+    {"loc": "Section 8, Guardrail 3", "status": "non-result (scope caveat, restates genericity of Theorem A already-captured)"},
+    {"loc": "Section 8, Guardrail 4", "status": "non-result (restates open status of GS, already covered by unit-21)"},
+    {"loc": "Section 9, Program consequences box (R10, R11, NEW items, Paper III note)", "status": "continuation (restates results captured above / already-captured; program bookkeeping)"},
+    {"loc": "Section 10, Reproducibility", "status": "non-result (process/reproducibility metadata)"},
+    {"loc": "Section 11, Bottom line", "status": "non-result (summary restating captured results)"}
+  ],
+  "counts": {
+    "units": 23,
+    "by_kind": {
+      "notation": 1,
+      "definition": 1,
+      "lemma": 4,
+      "proposition": 2,
+      "corollary": 2,
+      "theorem": 2,
+      "worked-result": 4,
+      "formula": 1,
+      "example": 3,
+      "conjecture": 1,
+      "construction": 0,
+      "prediction": 0
+    },
+    "dispositioned": 39
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "file": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Coupling form Δ_c^(n)(h)",
+      "statement": "q = g·g, P = I − ggᵀ/q, M = H_c (symmetric, zero diagonal), pair module coordinates h = (h_e)_{e={i,j}} with M_ij = h_e. The coupling form (PREREG_v2 DF-B2, certified successor of Strong-Spec §4 Δ_c):\n```\nΔ_c^(n)(h) := −q · e_2(P M P) ,   e_2(A) = (tr(A)² − tr(A²))/2\n```",
+      "tag_from_source": "certified successor of Strong-Spec §4 Δ_c",
+      "reuse_shelf": true,
+      "loc": "Setup"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone numeric check for Lemma 1",
+      "statement": "(Keystone check: q=14, h=(1,0,0), Mg=(1,3,0): 14·1 − 10 = 4 = Δ_c. ✓)",
+      "tag_from_source": "✓ (verified)",
+      "reuse_shelf": false,
+      "loc": "Lemma 1, closing parenthetical"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 2 (Gram form / entry table)",
+      "statement": "Let u_e := g_j·δ_i + g_i·δ_j ∈ ℚⁿ for e = {i,j}. Then Mg = Σ_e h_e·u_e, so\n```\nΔ_c^(n)(h) = q·|h|² − |Σ_e h_e u_e|²  ,   Q_raw = q·I − Gram(u_e)\nQ_raw[e][e] = q − (g_i²+g_j²) = Σ_{k∉e} g_k²\nQ_raw[e][f] = −⟨u_e,u_f⟩ = −g_j·g_k   if e={i,j}, f={i,k} share vertex i\nQ_raw[e][f] = 0                        if e ∩ f = ∅\n```\nProof. (Mg)_i = Σ_{j≠i} h_{ij} g_j is linear in h with coefficient vectors u_e; the Gram entries are immediate. Disjoint pairs: u_e ⊥ u_f. ∎",
+      "tag_from_source": "proof given (not separately status-tagged)",
+      "reuse_shelf": true,
+      "loc": "Lemma 2"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Sanity check n=3 for Lemma 3",
+      "statement": "(Sanity n=3: one S, T_S = empty product = 1, Q_ν = 2I−J = I.3a. ✓)",
+      "tag_from_source": "✓ (verified)",
+      "reuse_shelf": false,
+      "loc": "Lemma 3, closing parenthetical"
+    },
+    {
+      "kind": "notation",
+      "name": "Triangle weight T_S",
+      "statement": "T_S := 1/∏_{m∉S} g_m² for each 3-subset S ⊆ [n]",
+      "tag_from_source": "n/a (definition)",
+      "reuse_shelf": true,
+      "loc": "Lemma 3, introductory clause"
+    },
+    {
+      "kind": "theorem",
+      "name": "THEOREM (shadow law + scalar, all n ≥ 3)",
+      "statement": "```\nshadow(Q_ν) = s(g)·[(n−2)·I − A₁] ,  s(g) = (Σ_{|S|=3} T_S)/C(n,3)\n            = e_3(g²)/(C(n,3)·e_n(g²))\n```\nProof. Linearity of shadow over Lemma 3, then Lemma 4; and Σ_S T_S = Σ_S ∏_{m∈S} g_m²/e_n(g²) = e_3(g²)/e_n(g²). ∎",
+      "tag_from_source": "PROVEN (derivation below) + CERTIFIED (machine verification)",
+      "reuse_shelf": true,
+      "loc": "THEOREM (shadow law + scalar, all n ≥ 3)"
+    },
+    {
+      "kind": "formula",
+      "name": "Spectrum of (n−2)I − A₁",
+      "statement": "Spectrum of (n−2)I − A₁ on (triv, std, shape) = (−(n−2), 2, n) — the direction certified at Stage B′; at n=3, s ≡ 1 and (n−2)I−A₁ = 2I−J: I.3a is the n=3 member. The Stage-B′ certificates are instances of this theorem.",
+      "tag_from_source": "certified at Stage B′",
+      "reuse_shelf": true,
+      "loc": "THEOREM (shadow law + scalar), remark following proof"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 2 (tt-block vanishing)",
+      "statement": "tt-block vanishing (measured 15/15 at B′): shadow removal zeroes all three orbit means, hence 1ᵀR1 = 0 and diag-mean 0 ⟹ P_triv R P_triv = 0 identically. PROVEN.",
+      "tag_from_source": "measured 15/15 at B′; PROVEN",
+      "reuse_shelf": true,
+      "loc": "Corollaries, item 2"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 3 (n=4 block sparsity)",
+      "statement": "n=4 block sparsity (measured): at n=4 the weights T_S are indexed by 3-subsets ↔ their complement vertices, a 4-dim permutation module (triv⊕std); fluctuations live in std of the label space — a selection rule consistent with the measured vanishing of shape-shape and triv↔shape blocks at n=4. [STRUCTURAL — stated as mechanism, exact selection-rule lemma not written out; at n≥5 the 3-subset module gains shape and all non-tt blocks activate, as measured.]",
+      "tag_from_source": "measured; STRUCTURAL — stated as mechanism, exact selection-rule lemma not written out",
+      "reuse_shelf": false,
+      "loc": "Corollaries, item 3"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 4 (CL-F5 in revised, stronger form)",
+      "statement": "CL-F5 in revised, stronger form: the general-n bridge identity is `Δ_c^(n)(ν) = Σ_S T_S·Δ_c^(3)[S](ν|_S)` — the coupling channel is a g-weighted sum of keystone triangle channels; its isotypic (invariant) content is exactly s(g)·[(n−2)I − A₁]. The originally staked fixed-g three-moment expansion is false (Stage B, K-B1) BECAUSE the fluctuation term is generically nonzero — now proven, not just measured.",
+      "tag_from_source": "now proven, not just measured",
+      "reuse_shelf": true,
+      "loc": "Corollaries, item 4"
+    },
+    {
+      "kind": "construction",
+      "name": "Machine verification protocol (shadow_law_verify.py)",
+      "statement": "`shadow_law_verify.py`: (V1) SYMBOLIC n=4: Q_ν == Σ_S T_S(2I−J)_S with symbolic g (sympy, exact); (V2) exact-Fraction identity check at all 15 banked fixtures (n=4,5,6; Stage-B + B′ g's); (V3) shadow + scalar recomputed from the decomposition and matched against the B′ certified values; (V4) Lemma-1 closed form vs direct e_2 evaluation, symbolic n=4. Records ×2 byte-stable beside this file.",
+      "tag_from_source": "CERTIFIED ×2",
+      "reuse_shelf": false,
+      "loc": "Machine verification section"
+    }
+  ],
+  "dispositions": [
+    { "loc": "Title/status header (lines 1-6)", "disposition": "non-result" },
+    { "loc": "Setup (lines 8-14)", "disposition": "unit-1" },
+    { "loc": "Lemma 1 (lines 16-25)", "disposition": "already-captured" },
+    { "loc": "Lemma 1 keystone check (line 26)", "disposition": "unit-2" },
+    { "loc": "Lemma 2 (lines 28-37)", "disposition": "unit-3" },
+    { "loc": "Lemma 3 master identity (lines 39-54)", "disposition": "already-captured" },
+    { "loc": "Lemma 3 T_S definition clause (line 41)", "disposition": "unit-5" },
+    { "loc": "Lemma 3 sanity check (line 55)", "disposition": "unit-4" },
+    { "loc": "Lemma 4 (lines 57-66)", "disposition": "already-captured" },
+    { "loc": "THEOREM statement + proof (lines 68-74)", "disposition": "unit-6" },
+    { "loc": "THEOREM spectrum remark (lines 75-77)", "disposition": "unit-7" },
+    { "loc": "Corollary 1 (residual structure, lines 80-86)", "disposition": "already-captured" },
+    { "loc": "Corollary 2 (tt-block vanishing, lines 87-89)", "disposition": "unit-8" },
+    { "loc": "Corollary 3 (n=4 block sparsity, lines 90-96)", "disposition": "unit-9" },
+    { "loc": "Corollary 4 (CL-F5 revised, lines 97-102)", "disposition": "unit-10" },
+    { "loc": "Machine verification section (lines 104-110)", "disposition": "unit-11" },
+    { "loc": "Prior-art posture paragraph (lines 112-117)", "disposition": "non-result" }
+  ],
+  "counts": {
+    "units": 11,
+    "by_kind": {
+      "definition": 1,
+      "worked-result": 2,
+      "lemma": 1,
+      "notation": 1,
+      "theorem": 1,
+      "formula": 1,
+      "corollary": 3,
+      "construction": 1
+    },
+    "dispositioned": 17
+  }
+}

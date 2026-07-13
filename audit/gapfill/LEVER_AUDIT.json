@@ -1,0 +1,236 @@
+{
+  "file": "cella:archive/pre-canon/LEVER_AUDIT.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Scoring axes",
+      "statement": "**Proof** — status of the load-bearing statement: PROVEN / CERTIFIED (exact, finite) / EMPIRICAL / OPEN. **Transfer** — distance from theorem to running sensor: 0 (is the sensor) → 3 (research programme away). **Blindness stmt** — does the lever ship a provable can't-see set? (Required for the credibility story.) **Invariance** — does it ship a provable can't-move-it group? **Prior-art** — proximity of adjacent literature: CLEAR / ADJACENT (named) / SWEEP OWED. **Reuse** — how many engine layers consume it.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "## Scoring axes, lines 6-17"
+    },
+    {
+      "kind": "formula",
+      "name": "ROI formula",
+      "statement": "ROI = novelty potential + proof accessibility + structural depth + reuse − ambiguity.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "## Scoring axes, line 18"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Gauge carrier O + transport law",
+      "statement": "Gauge carrier O + transport law | PROVEN | 0 | yes (channels ≠ invariants) | yes (complete at order 2) | ADJACENT (gauge theory as concept; as diagnostic feature theory, fresh) | L0–L3 | The canonical representation. Admission A-002/A-007.",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": false,
+      "loc": "Tier 1 table, line 24"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Dimension threshold + shape moment",
+      "statement": "Dimension threshold + shape moment | PROVEN + certified witness | 1 | **yes — about competitors' whole method class** | yes | SWEEP OWED at claim boundary | L1, L3, audit | The own-category theorem. Feeds the deficit loop.",
+      "tag_from_source": "PROVEN + certified witness",
+      "reuse_shelf": false,
+      "loc": "Tier 1 table, line 25"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Fault semantics (numerator tower) + triangle localization",
+      "statement": "Fault semantics (numerator tower) + triangle localization | PROVEN (blindness, scale, support) / DEMONSTRATED (sensitivity, generic) | 0–1 | yes (exact self-fault blindness) | yes (scale outright) | ADJACENT (structured residuals — sweep owed) | L1, L3 | Replaces the refuted ratio law; localization is the new output class.",
+      "tag_from_source": "PROVEN (blindness, scale, support) / DEMONSTRATED (sensitivity, generic)",
+      "reuse_shelf": false,
+      "loc": "Tier 1 table, line 26"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Two-species residue account (M + R)",
+      "statement": "Two-species residue account (M + R) | transport PROVEN; single-account composition = DESIGN CONJECTURE | 0 | n/a (is the substrate) | yes by construction | ADJACENT (EFT/validated numerics — arithmetic KNOWN, account discipline candidate-new) | L0 (everything) | Gate G0.2 certifies or refutes. Highest structural stake in Layer 0.",
+      "tag_from_source": "transport PROVEN; single-account composition = DESIGN CONJECTURE",
+      "reuse_shelf": false,
+      "loc": "Tier 1 table, line 27"
+    },
+    {
+      "kind": "formula",
+      "name": "Fingerprint Jacobian closed form (RoleChSpec)",
+      "statement": "fingerprint Jacobian in closed form, det = `8·Λ_P·Λ_D·Λ_S / q0^6` — rank 3 exactly off the channel-isotropy loci `Λ_ρ = 0` (sharper corollary from the 2026-06-28 foundational paper; the r=1 minor stands as the characteristic-aware complement).",
+      "tag_from_source": "Witness re-based 2026-07-06 (A-008, RC-4 `3d7ed1bf`)",
+      "reuse_shelf": true,
+      "loc": "Tier 1 table, line 28 (fingerprint identity row, closed-form witness clause)"
+    },
+    {
+      "kind": "construction",
+      "name": "Degeneration strata typing for RoleChSpec fingerprint",
+      "statement": "Degeneration strata now two, both witnessed: `ROLE_CHART_UNAVAILABLE` (a=0 / b=0) and `CHANNEL_ISOTROPIC` (Λ_ρ=0, rank drop).",
+      "tag_from_source": "witnessed",
+      "reuse_shelf": true,
+      "loc": "Tier 1 table, line 28 (fingerprint identity row, degeneration strata clause)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Codim ≥ 2 constraint systems",
+      "statement": "Codim ≥ 2 constraint systems | OPEN (gaps mapped by the weld survey) | 2 | Real sensor networks are systems, not one hypersurface. The single biggest applied unlock; nothing currently covers it. **Portfolio priority #1.** | L1/L2 core",
+      "tag_from_source": "OPEN (gaps mapped by the weld survey)",
+      "reuse_shelf": false,
+      "loc": "Tier 2 table, line 34"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Global completeness of the low-degree invariant set",
+      "statement": "Global completeness of the low-degree invariant set | local tier CERTIFIED; global OPEN | 2 | Converts the sensor set from locally-certified to a completeness theorem — the spine of the credibility document. **Priority #2.** | L1, positioning",
+      "tag_from_source": "local tier CERTIFIED; global OPEN",
+      "reuse_shelf": false,
+      "loc": "Tier 2 table, line 35"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Deficit audit rows (coupled-system spectra; thermodynamic-geometry summaries)",
+      "statement": "Deficit audit rows (coupled-system spectra; thermodynamic-geometry summaries) | pattern CERTIFIED once (shape moment); rows OPEN | 2 | Each row matures the category-making meta-layer; the GTD row is the physics-novelty channel. **Priority #3.** | audit layer, discovery loop",
+      "tag_from_source": "pattern CERTIFIED once (shape moment); rows OPEN",
+      "reuse_shelf": false,
+      "loc": "Tier 2 table, line 36"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Stratum typing of degeneracies",
+      "statement": "Stratum typing of degeneracies | leads flagged; typing OPEN | 1 | Cheap, exact, feeds the refusal vocabulary directly (A-004). Filler-grade work, permanent value. | L0 refusals, L2",
+      "tag_from_source": "leads flagged; typing OPEN",
+      "reuse_shelf": false,
+      "loc": "Tier 2 table, line 37"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Parity law / exact number tower",
+      "statement": "Parity law / exact number tower | PROVEN | 0 | Modest as standalone novelty (a normalization fact); load-bearing as enabler — certificates over ℚ, and the derived defence to the isometric-bending attack. | L0 (A-003), L3 adversarial stage",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": false,
+      "loc": "Tier 2 table, line 38"
+    },
+    {
+      "kind": "definition",
+      "name": "Phased vs. scrambled ambiguity typing (monodromy wreath dichotomy, L0)",
+      "statement": "**(1) L0 now** — ambiguity typing for solves: *phased* (cyclic; one U(1) datum resolves the branch) vs *scrambled* (symmetric; branch identity unrecoverable for m ≥ 5) enters the refusal/certificate vocabulary",
+      "tag_from_source": "core laws PROVEN",
+      "reuse_shelf": true,
+      "loc": "Tier 3 table, line 44 (monodromy wreath dichotomy row, entry point 1)"
+    },
+    {
+      "kind": "construction",
+      "name": "Branch-typed inversion with certified-permutation continuation gates (L1)",
+      "statement": "**(2) L1** — branch-typed inversion with certified-permutation continuation gates (census machinery = existing design; admission candidate when solves land)",
+      "tag_from_source": "core laws PROVEN",
+      "reuse_shelf": true,
+      "loc": "Tier 3 table, line 44 (monodromy wreath dichotomy row, entry point 2)"
+    },
+    {
+      "kind": "prediction",
+      "name": "Cascade recovery asymmetry on fitted staged surfaces",
+      "statement": "**(3) L2/L3, TRANSFER CONJECTURE [interpretation]** — cascade hardness: staged plants are self-glue compositions, and the recovery asymmetry `(m_D/m_P)^n` would give root-cause inversion a *derived hardness type per stage*; exact-cover theorem, untested on fitted surfaces — **named discovery-loop candidate: \"cascade recovery asymmetry on fitted staged surfaces\"**.",
+      "tag_from_source": "TRANSFER CONJECTURE [interpretation]",
+      "reuse_shelf": false,
+      "loc": "Tier 3 table, line 44 (monodromy wreath dichotomy row, entry point 3)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Role S3 ≠ branch S3 guard rail",
+      "statement": "Guard rail baked into design docs: role S₃ ≠ branch S₃ (no canonical comparison map) — never identify a role swap with a branch swap. Long view: this is the corpus's only *global* mathematics; any future \"same local fingerprint, different global system\" claim grounds here.",
+      "tag_from_source": "core laws PROVEN",
+      "reuse_shelf": true,
+      "loc": "Tier 3 table, line 44 (monodromy wreath dichotomy row, guard-rail clause)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Wreath laws for all m (Lemma A / Lemma B / gcd interpolation)",
+      "statement": "**Re-scored 2026-07-06 (papers of 2026-06-28):** wreath laws now PROVEN for all m (pure power ⇒ C_m, Lemma A; trinomial ⇒ S_m, Lemma B/B′; gcd interpolation C_gcd(m,k) ≀ S_{m/gcd} — the phased/scrambled ambiguity type is *graded* by d = gcd(m,k), one U(1) datum per cyclic layer)",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "Tier 3 table, line 44 (monodromy wreath dichotomy row, re-scored clause)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Same-S3 independence (commuting S3×S3 pair)",
+      "statement": "guard rail upgraded: same-S₃ PROVEN independent (commuting S₃×S₃ pair on the 3×3 bigraded array, disjoint degeneration loci over ℚ, falsification-protocol controls) — no longer merely \"no canonical map\".",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "Tier 3 table, line 44 (monodromy wreath dichotomy row, re-scored clause continued)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Norm-law / swap-correspondence line",
+      "statement": "Norm-law / swap-correspondence line | STRUCTURAL, proof target open | Low for the engine; high as arithmetic | Pure-math track — do not let its momentum set engine priorities",
+      "tag_from_source": "STRUCTURAL, proof target open",
+      "reuse_shelf": false,
+      "loc": "Tier 3 table, line 46"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Transcendence landscape (period integrals, CM ladder, aliasing triple)",
+      "statement": "Transcendence landscape (period integrals, CM ladder, aliasing triple) | PROVEN / computer-verified | Near zero | Paper track; credibility by publication, not by product",
+      "tag_from_source": "PROVEN / computer-verified",
+      "reuse_shelf": false,
+      "loc": "Tier 3 table, line 47"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Char-2 / phantom-gauge boundary",
+      "statement": "Char-2 / phantom-gauge boundary | PROVEN | Low direct; sharpens the carrier's field-of-definition story | Documentation-grade",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": false,
+      "loc": "Tier 3 table, line 48"
+    },
+    {
+      "kind": "definition",
+      "name": "Standing selection rule (high-lever criterion)",
+      "statement": "The tell for a high lever is **derived impossibility + constructive completion** in one object. Score candidates against that pattern first; levers with only elegance and no blindness statement are presumption, not product. Re-rank at every proof-status change; an OPEN → PROVEN move in Tier 2 usually outranks polishing anything in Tier 1.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "## Standing selection rule, lines 52-55"
+    }
+  ],
+  "dispositions": [
+    {"loc": "lines 1-4 (title, status line)", "status": "non-result"},
+    {"loc": "## Scoring axes, lines 6-17", "status": "unit-1"},
+    {"loc": "## Scoring axes, line 18 (ROI formula)", "status": "unit-2"},
+    {"loc": "Tier 1 header, line 20", "status": "non-result"},
+    {"loc": "Tier 1 table header, lines 22-23", "status": "non-result"},
+    {"loc": "Tier 1 row: Gauge carrier O + transport law, line 24", "status": "unit-3"},
+    {"loc": "Tier 1 row: Dimension threshold + shape moment, line 25", "status": "unit-4"},
+    {"loc": "Tier 1 row: Fault semantics + triangle localization, line 26", "status": "unit-5"},
+    {"loc": "Tier 1 row: Two-species residue account, line 27", "status": "unit-6"},
+    {"loc": "Tier 1 row: Certified fingerprint identity (RoleChSpec faithfulness), main claim, line 28", "status": "already-captured"},
+    {"loc": "Tier 1 row: fingerprint Jacobian closed-form witness clause, line 28", "status": "unit-7"},
+    {"loc": "Tier 1 row: degeneration strata typing clause, line 28", "status": "unit-8"},
+    {"loc": "Tier 2 header, line 30", "status": "non-result"},
+    {"loc": "Tier 2 table header, lines 32-33", "status": "non-result"},
+    {"loc": "Tier 2 row: Codim ≥ 2 constraint systems, line 34", "status": "unit-9"},
+    {"loc": "Tier 2 row: Global completeness of the low-degree invariant set, line 35", "status": "unit-10"},
+    {"loc": "Tier 2 row: Deficit audit rows, line 36", "status": "unit-11"},
+    {"loc": "Tier 2 row: Stratum typing of degeneracies, line 37", "status": "unit-12"},
+    {"loc": "Tier 2 row: Parity law / exact number tower, line 38", "status": "unit-13"},
+    {"loc": "Tier 3 header, line 40", "status": "non-result"},
+    {"loc": "Tier 3 table header, lines 42-43", "status": "non-result"},
+    {"loc": "Tier 3 row: monodromy wreath dichotomy, entry point 1 (L0 phased/scrambled typing), line 44", "status": "unit-14"},
+    {"loc": "Tier 3 row: monodromy wreath dichotomy, entry point 2 (L1 branch-typed inversion), line 44", "status": "unit-15"},
+    {"loc": "Tier 3 row: monodromy wreath dichotomy, entry point 3 (cascade recovery asymmetry conjecture), line 44", "status": "unit-16"},
+    {"loc": "Tier 3 row: monodromy wreath dichotomy, guard-rail clause (role S3 ≠ branch S3), line 44", "status": "unit-17"},
+    {"loc": "Tier 3 row: monodromy wreath dichotomy, re-scored clause (wreath laws Lemma A/B/gcd interpolation), line 44", "status": "unit-18"},
+    {"loc": "Tier 3 row: monodromy wreath dichotomy, re-scored clause (same-S3 independence), line 44", "status": "unit-19"},
+    {"loc": "Tier 3 row: Depth theorem on the (r,n)-plane, line 45", "status": "already-captured"},
+    {"loc": "Tier 3 row: Norm-law / swap-correspondence line, line 46", "status": "unit-20"},
+    {"loc": "Tier 3 row: Transcendence landscape, line 47", "status": "unit-21"},
+    {"loc": "Tier 3 row: Char-2 / phantom-gauge boundary, line 48", "status": "unit-22"},
+    {"loc": "## Standing selection rule, lines 52-55", "status": "unit-23"}
+  ],
+  "counts": {
+    "units": 23,
+    "by_kind": {
+      "definition": 3,
+      "formula": 2,
+      "worked-result": 12,
+      "construction": 2,
+      "prediction": 1,
+      "proposition": 2,
+      "theorem": 1
+    },
+    "dispositioned": 32
+  }
+}

@@ -1,0 +1,650 @@
+{
+  "file": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+  "units": [
+    {
+      "kind": "formula",
+      "name": "Master decomposition of omega_epsilon (0.1)",
+      "statement": "\\omega_\\epsilon = \\frac12\\phi_\\epsilon^* \\left(\\iota_\\epsilon^{-1}\\Theta\\right) + \\frac12R_\\epsilon\\,d\\log f_\\epsilon.",
+      "tag_from_source": "corrected result",
+      "reuse_shelf": true,
+      "loc": "Sec 0, eq (0.1)"
+    },
+    {
+      "kind": "definition",
+      "name": "DBP parameters m_epsilon, n_epsilon, A_epsilon, B_epsilon",
+      "statement": "m_\\epsilon=\\frac{2-\\epsilon s}{4}, \\qquad n_\\epsilon=\\frac{4-3\\epsilon s}{8}, \\tag{1.1} ... A_\\epsilon=3+2\\epsilon s, \\qquad B_\\epsilon=2+2\\epsilon s. \\tag{1.2}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eqs (1.1)-(1.2)",
+      "compressed": true
+    },
+    {
+      "kind": "formula",
+      "name": "Exact parameter relations",
+      "statement": "m_++m_-=1, \\qquad m_+m_-=\\frac18, \\qquad n_++n_-=1, \\tag{1.3}",
+      "tag_from_source": "exact",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.3)"
+    },
+    {
+      "kind": "formula",
+      "name": "n_epsilon in terms of m_epsilon and sign statement",
+      "statement": "n_\\epsilon = -\\frac{m_\\epsilon^2}{1-2m_\\epsilon}. \\tag{1.4} In particular, n_+<0, \\qquad n_->1.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.4)"
+    },
+    {
+      "kind": "definition",
+      "name": "Complete elliptic integrals K(m) and Pi(n;m)",
+      "statement": "K(m)= \\int_0^1 \\frac{dr}{\\sqrt{(1-r^2)(1-mr^2)}}, \\qquad \\Pi(n;m)= \\int_0^1 \\frac{dr} {(1-nr^2)\\sqrt{(1-r^2)(1-mr^2)}}. \\tag{1.5}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.5)"
+    },
+    {
+      "kind": "definition",
+      "name": "DBP complete-integral values I_epsilon",
+      "statement": "I_\\epsilon = -t^7 \\left[ A_\\epsilon\\Pi(n_\\epsilon;m_\\epsilon) -B_\\epsilon K(m_\\epsilon) \\right], \\tag{1.6} with I_- interpreted as a Cauchy principal value on the real path.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.6)"
+    },
+    {
+      "kind": "definition",
+      "name": "Genus-1 curve C_epsilon",
+      "statement": "C_\\epsilon: \\qquad y^2=x(x-1)(x-m_\\epsilon). \\tag{1.7}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.7)"
+    },
+    {
+      "kind": "formula",
+      "name": "Parametrization of C_epsilon by r",
+      "statement": "x=m_\\epsilon r^2, \\qquad y=m_\\epsilon r \\sqrt{(1-r^2)(1-m_\\epsilon r^2)}, \\tag{1.8}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.8)"
+    },
+    {
+      "kind": "definition",
+      "name": "Function F_epsilon(x)",
+      "statement": "F_\\epsilon(x) = A_\\epsilon \\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon x} -B_\\epsilon, \\tag{1.9}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.9)"
+    },
+    {
+      "kind": "formula",
+      "name": "Path integral of omega_epsilon equals I_epsilon",
+      "statement": "If \\gamma_\\epsilon is the upper real path x:0\\to m_\\epsilon, then \\int_{\\gamma_\\epsilon}\\omega_\\epsilon=I_\\epsilon. \\tag{1.11}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1, eq (1.11)"
+    },
+    {
+      "kind": "definition",
+      "name": "Weierstrass-model coordinates u, a_epsilon, b",
+      "statement": "u=x-m_\\epsilon, \\qquad a_\\epsilon=2m_\\epsilon-1=-\\frac{\\epsilon s}{2}, \\qquad b=m_\\epsilon(m_\\epsilon-1)=-\\frac18. \\tag{2.1}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.1)"
+    },
+    {
+      "kind": "formula",
+      "name": "Weierstrass form of C_epsilon",
+      "statement": "C_\\epsilon: \\qquad y^2=u^3+a_\\epsilon u^2+bu. \\tag{2.2}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.2)"
+    },
+    {
+      "kind": "construction",
+      "name": "Order-two point T_epsilon and translation formula",
+      "statement": "The point T_\\epsilon=(0,0) has order two, and translation by it is T_\\epsilon(u,y) = \\left( \\frac bu, -\\frac{b}{u^2}y \\right). \\tag{2.3}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.3)"
+    },
+    {
+      "kind": "definition",
+      "name": "Isogenous coordinates z, v",
+      "statement": "z=u+a_\\epsilon+\\frac bu, \\qquad v=y\\left(1-\\frac b{u^2}\\right). \\tag{2.4}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.4)"
+    },
+    {
+      "kind": "formula",
+      "name": "Transformed curve equation for v,z",
+      "statement": "v^2=z^3+\\epsilon s z^2+z. \\tag{2.5}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.5)"
+    },
+    {
+      "kind": "definition",
+      "name": "Sign choice iota_epsilon",
+      "statement": "\\iota_\\epsilon^2=\\epsilon, \\qquad \\iota_+=1, \\qquad \\iota_-=i. \\tag{2.6}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.6)"
+    },
+    {
+      "kind": "formula",
+      "name": "Map to E_128 coordinates and target curve",
+      "statement": "X=1+\\epsilon sz, \\qquad Y=\\iota_\\epsilon t^3v \\tag{2.7} maps the quotient to E_{128}: \\qquad Y^2=X^3-X^2+X-1. \\tag{2.8}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eqs (2.7)-(2.8)"
+    },
+    {
+      "kind": "construction",
+      "name": "Explicit composite degree-two isogeny phi_epsilon",
+      "statement": "\\phi_\\epsilon(u,y) = \\left( 1+\\epsilon s \\left(u+a_\\epsilon+\\frac bu\\right), \\ \\iota_\\epsilon t^3y \\left(1-\\frac b{u^2}\\right) \\right). \\tag{2.9}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.9)"
+    },
+    {
+      "kind": "formula",
+      "name": "j-invariants and modular polynomial vanishing",
+      "statement": "j(C_\\epsilon)=10976, \\qquad j(E_{128})=128, \\qquad \\Phi_2(128,10976)=0. \\tag{2.10}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2, eq (2.10)"
+    },
+    {
+      "kind": "definition",
+      "name": "Trace differential Theta on E_128",
+      "statement": "\\Theta = 8\\frac{X-3}{X+7}\\frac{dX}{Y}. \\tag{3.1}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3, eq (3.1)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Explicit specialized trace pushforwards",
+      "statement": "(\\phi_+)_*\\omega_+=\\Theta, \\qquad (\\phi_-)_*\\omega_-=-i\\Theta. \\tag{3.4}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3, eq (3.4)"
+    },
+    {
+      "kind": "formula",
+      "name": "Differential relation dX/Y under the isogeny",
+      "statement": "\\frac{dX}{Y} = \\frac{\\iota_\\epsilon}{t}\\frac{du}{y}. \\tag{3.5}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3, proof, eq (3.5)"
+    },
+    {
+      "kind": "definition",
+      "name": "Constant d_epsilon and F_epsilon in u-coordinate",
+      "statement": "d_\\epsilon=m_\\epsilon(1-n_\\epsilon) = \\frac{1+\\epsilon s}{16}. In the u-coordinate, F_\\epsilon(u) = A_\\epsilon \\frac{m_\\epsilon}{d_\\epsilon-n_\\epsilon u} -B_\\epsilon. \\tag{3.6}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3, proof, eq (3.6)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Exact rational trace identity",
+      "statement": "F_\\epsilon(u)+F_\\epsilon(b/u) = -4+\\frac{40}{X+7} = -4\\frac{X-3}{X+7}. \\tag{3.7}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3, proof, eq (3.7)"
+    },
+    {
+      "kind": "formula",
+      "name": "Exact anti-invariant rational coefficient",
+      "statement": "F_\\epsilon(u)-F_\\epsilon(b/u) = A_\\epsilon m_\\epsilon n_\\epsilon \\frac{u-b/u} {(d_\\epsilon-n_\\epsilon u) (d_\\epsilon-n_\\epsilon b/u)}. \\tag{4.2}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4, eq (4.2)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Anti-invariance and vanishing trace of alpha_epsilon",
+      "statement": "T_\\epsilon^*\\alpha_\\epsilon=-\\alpha_\\epsilon \\tag{4.3} and (\\phi_\\epsilon)_*\\alpha_\\epsilon=0. \\tag{4.4} Thus \\alpha_\\epsilon does not descend as an ordinary meromorphic differential on the quotient.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4, eqs (4.3)-(4.4)"
+    },
+    {
+      "kind": "definition",
+      "name": "Complementary-interval quantities bar m_epsilon, c_epsilon and identity",
+      "statement": "\\bar m_\\epsilon=1-m_\\epsilon, \\qquad c_\\epsilon=\\frac{m_\\epsilon}{m_\\epsilon-n_\\epsilon}. \\tag{4.5} For the DBP parameters, \\frac{d_\\epsilon}{m_\\epsilon-n_\\epsilon} = \\bar m_\\epsilon. \\tag{4.6}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.1, eqs (4.5)-(4.6)"
+    },
+    {
+      "kind": "formula",
+      "name": "F_epsilon(b/u) under the complementary substitution",
+      "statement": "Under u=m_\\epsilon(r^2-1), F_\\epsilon(b/u) = A_\\epsilon c_\\epsilon \\frac{1-r^2}{1-\\bar m_\\epsilon r^2} -B_\\epsilon. \\tag{4.7}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.1, eq (4.7)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Complete-interval K/Pi reduction of the anti-period",
+      "statement": "I_\\epsilon-I_\\epsilon^T = -t^7A_\\epsilon \\Bigg[ \\Pi(n_\\epsilon;m_\\epsilon) -\\frac{c_\\epsilon}{\\bar m_\\epsilon}K(m_\\epsilon) + \\frac{c_\\epsilon m_\\epsilon}{\\bar m_\\epsilon} \\Pi(\\bar m_\\epsilon;m_\\epsilon) \\Bigg]. \\tag{4.8} There is no incomplete amplitude. Equation (4.8) is already a complete-period reduction.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.1, eq (4.8)"
+    },
+    {
+      "kind": "definition",
+      "name": "Auxiliary roots u0, u1 and value z0",
+      "statement": "u_{0,\\epsilon}=\\frac{d_\\epsilon}{n_\\epsilon}, \\qquad u_{1,\\epsilon}=\\frac b{u_{0,\\epsilon}}. \\tag{5.1} z_{0,\\epsilon} = u_{0,\\epsilon}+a_\\epsilon+\\frac b{u_{0,\\epsilon}} = -4\\epsilon s. \\tag{5.2}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, eqs (5.1)-(5.2)"
+    },
+    {
+      "kind": "definition",
+      "name": "Constants ell_epsilon and R_epsilon with channel values",
+      "statement": "\\ell_\\epsilon = -\\frac{2it}{\\iota_\\epsilon}, \\qquad R_\\epsilon = \\frac{4i}{\\iota_\\epsilon}. \\tag{5.3} Thus \\ell_+=-2it, \\qquad R_+=4i, \\tag{5.4} \\ell_-=-2t, \\qquad R_-=4. \\tag{5.5}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, eqs (5.3)-(5.5)"
+    },
+    {
+      "kind": "formula",
+      "name": "Exact identities for ell_epsilon and R_epsilon",
+      "statement": "\\ell_\\epsilon^2=z_{0,\\epsilon}, \\qquad R_\\epsilon\\ell_\\epsilon = \\frac{t^7A_\\epsilon m_\\epsilon}{2d_\\epsilon} \\tag{5.6} are exact.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, eq (5.6)"
+    },
+    {
+      "kind": "definition",
+      "name": "Rational function f_epsilon",
+      "statement": "f_\\epsilon = \\frac{y-\\ell_\\epsilon u} {y+\\ell_\\epsilon u}. \\tag{5.7}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, eq (5.7)"
+    },
+    {
+      "kind": "formula",
+      "name": "Alternate closed form of the anti-invariant coefficient",
+      "statement": "F_\\epsilon(u)-F_\\epsilon(b/u) = -\\frac{A_\\epsilon m_\\epsilon}{d_\\epsilon} \\frac{u^2-b} {(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})}. \\tag{5.9}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, proof, eq (5.9)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Algebraic identity uG'-2G for the curve",
+      "statement": "uG_\\epsilon'(u)-2G_\\epsilon(u) = u(u^2-b). \\tag{5.10}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, proof, eq (5.10)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Factorization of G_epsilon minus ell_epsilon^2 u^2",
+      "statement": "G_\\epsilon(u)-\\ell_\\epsilon^2u^2 = u(u-u_{0,\\epsilon})(u-u_{1,\\epsilon}). \\tag{5.11}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, proof, eq (5.11)"
+    },
+    {
+      "kind": "formula",
+      "name": "Explicit d log f_epsilon differential",
+      "statement": "d\\log f_\\epsilon = \\ell_\\epsilon \\frac{u^2-b} {y(u-u_{0,\\epsilon})(u-u_{1,\\epsilon})} \\,du. \\tag{5.12}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, proof, eq (5.12)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Principal anti pole divisor",
+      "statement": "Corollary 5.2 -- Principal anti pole divisor. The pole-residue divisor of \\alpha_\\epsilon is the divisor of f_\\epsilon. Hence it is principal. This is why non-torsion of the descended pole P=(-7,20i) does not obstruct reduction of the anti differential: the trace and anti sectors are different. Indeed, the trace of \\alpha_\\epsilon is zero.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5, Corollary 5.2"
+    },
+    {
+      "kind": "formula",
+      "name": "Endpoint values of f_epsilon on the upper path",
+      "statement": "f_\\epsilon(-m_\\epsilon,0)=-1, \\qquad \\lim_{u\\to0^-}f_\\epsilon(u,y)=1. \\tag{6.1}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 6, eq (6.1)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Standing numerical pin for I_primary^T",
+      "statement": "With the standing numerical pin, I_{\\rm primary}^T \\approx 7.55587991169875418480055237259123388873168274077882. \\tag{6.4}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 6, eq (6.4)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 6.2 -- Dual anti-period",
+      "statement": "In the dual channel, f_- = \\frac{y+2tu}{y-2tu}. The real path crosses the simple zero corresponding to the third-kind pole. The real principal value is the endpoint difference of \\log|f_-|: \\log|1|-\\log|-1|=0. Hence \\operatorname{CPV} \\left( I_{\\rm dual}-I_{\\rm dual}^T \\right) = 0. \\tag{6.5} Equivalently, I_{\\rm dual}^{T,\\rm CPV} = I_{\\rm dual,CPV}. \\tag{6.6}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 6, Theorem 6.2, eqs (6.5)-(6.6)"
+    },
+    {
+      "kind": "formula",
+      "name": "Two one-sided logarithmic continuations of the dual anti-period",
+      "statement": "I_{\\rm dual}-I_{\\rm dual}^T \\in \\{-4\\pi i,+4\\pi i\\}. \\tag{6.7} Their difference has magnitude 8\\pi i.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 6, eq (6.7)"
+    },
+    {
+      "kind": "definition",
+      "name": "Trace-image paths Gamma_epsilon and their directions",
+      "statement": "\\Gamma_\\epsilon=\\phi_\\epsilon(\\gamma_\\epsilon). Then \\Gamma_+: \\quad X=1\\longrightarrow+\\infty, \\Gamma_-: \\quad X=1\\longrightarrow-\\infty. \\tag{7.1}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7, eq (7.1)"
+    },
+    {
+      "kind": "formula",
+      "name": "Trace theorem restated as a path-integral identity",
+      "statement": "I_\\epsilon+I_\\epsilon^T = \\iota_\\epsilon^{-1} \\int_{\\Gamma_\\epsilon}\\Theta, \\tag{7.2} with CPV in the dual channel.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7, eq (7.2)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Completed primary channel period formula",
+      "statement": "\\int_{\\Gamma_+}\\Theta = 2I_{\\rm primary}+4\\pi. \\tag{7.3} Equivalently, I_{\\rm primary} = \\frac12\\int_{\\Gamma_+}\\Theta-2\\pi. \\tag{7.4}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7, eqs (7.3)-(7.4)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Completed dual CPV channel period formula",
+      "statement": "-i\\, \\operatorname{CPV} \\int_{\\Gamma_-}\\Theta = 2I_{\\rm dual,CPV}. \\tag{7.5} Equivalently, I_{\\rm dual,CPV} = -\\frac i2 \\operatorname{CPV} \\int_{\\Gamma_-}\\Theta. \\tag{7.6} Equations (7.4) and (7.6) are the completed DBP Landen--Trace reductions.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7, eqs (7.5)-(7.6)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Reduction orders of the trace pole and non-torsion argument",
+      "statement": "Exact good reductions give: \\operatorname{ord}_{\\mathbb F_{13}}(\\bar P)=4, \\qquad \\operatorname{ord}_{\\mathbb F_{29}}(\\bar P)=6. If P had finite order N, good reduction would force both N=4\\cdot13^a \\qquad\\text{and}\\qquad N=6\\cdot29^b, which is impossible. Therefore the pole divisor of \\Theta is non-torsion.",
+      "tag_from_source": "exact",
+      "reuse_shelf": true,
+      "loc": "Sec 8"
+    }
+  ],
+  "dispositions": [
+    {
+      "loc": "Sec 0, eq (0.1)",
+      "status": "unit-1"
+    },
+    {
+      "loc": "Sec 0, list items 1-6 and lead-in text",
+      "status": "non-result (summary of contents)"
+    },
+    {
+      "loc": "Sec 1, eqs (1.1)-(1.2)",
+      "status": "unit-2"
+    },
+    {
+      "loc": "Sec 1, eq (1.3)",
+      "status": "unit-3"
+    },
+    {
+      "loc": "Sec 1, eq (1.4)",
+      "status": "unit-4"
+    },
+    {
+      "loc": "Sec 1, eq (1.5)",
+      "status": "unit-5"
+    },
+    {
+      "loc": "Sec 1, eq (1.6)",
+      "status": "unit-6"
+    },
+    {
+      "loc": "Sec 1, eq (1.7)",
+      "status": "unit-7"
+    },
+    {
+      "loc": "Sec 1, eq (1.8)",
+      "status": "unit-8"
+    },
+    {
+      "loc": "Sec 1, eq (1.9)",
+      "status": "unit-9"
+    },
+    {
+      "loc": "Sec 1, eq (1.10)",
+      "status": "already-captured (item 1: the two complementary DBP complete-integral differentials omega_epsilon)"
+    },
+    {
+      "loc": "Sec 1, eq (1.11)",
+      "status": "unit-10"
+    },
+    {
+      "loc": "Sec 2, eq (2.1)",
+      "status": "unit-11"
+    },
+    {
+      "loc": "Sec 2, eq (2.2)",
+      "status": "unit-12"
+    },
+    {
+      "loc": "Sec 2, eq (2.3) and T_epsilon order-two statement",
+      "status": "unit-13"
+    },
+    {
+      "loc": "Sec 2, eq (2.4)",
+      "status": "unit-14"
+    },
+    {
+      "loc": "Sec 2, eq (2.5)",
+      "status": "unit-15"
+    },
+    {
+      "loc": "Sec 2, eq (2.6)",
+      "status": "unit-16"
+    },
+    {
+      "loc": "Sec 2, eqs (2.7)-(2.8)",
+      "status": "unit-17"
+    },
+    {
+      "loc": "Sec 2, eq (2.9)",
+      "status": "unit-18"
+    },
+    {
+      "loc": "Sec 2, eq (2.10)",
+      "status": "unit-19"
+    },
+    {
+      "loc": "Sec 3, eq (3.1)",
+      "status": "unit-20"
+    },
+    {
+      "loc": "Sec 3, Theorem 3.1, eq (3.2)",
+      "status": "already-captured (item 2: common trace differential under translation by order-two p)"
+    },
+    {
+      "loc": "Sec 3, eq (3.3)",
+      "status": "continuation (equivalent restatement of Theorem 3.1)"
+    },
+    {
+      "loc": "Sec 3, eq (3.4)",
+      "status": "unit-21"
+    },
+    {
+      "loc": "Sec 3, proof text and eq (3.5)",
+      "status": "unit-22"
+    },
+    {
+      "loc": "Sec 3, proof, eq (3.6)",
+      "status": "unit-23"
+    },
+    {
+      "loc": "Sec 3, proof, eq (3.7)",
+      "status": "unit-24"
+    },
+    {
+      "loc": "Sec 3, proof closing sentence",
+      "status": "continuation (proof completion of Theorem 3.1)"
+    },
+    {
+      "loc": "Sec 4, eq (4.1)",
+      "status": "already-captured (item 3: anti-translation differential alpha_epsilon=omega_epsilon-T_epsilon^*omega_epsilon)"
+    },
+    {
+      "loc": "Sec 4, eq (4.2)",
+      "status": "unit-25"
+    },
+    {
+      "loc": "Sec 4, eqs (4.3)-(4.4) and descent remark",
+      "status": "unit-26"
+    },
+    {
+      "loc": "Sec 4.1, eqs (4.5)-(4.6)",
+      "status": "unit-27"
+    },
+    {
+      "loc": "Sec 4.1, eq (4.7)",
+      "status": "unit-28"
+    },
+    {
+      "loc": "Sec 4.1, eq (4.8) and closing remark",
+      "status": "unit-29"
+    },
+    {
+      "loc": "Sec 5, eqs (5.1)-(5.2)",
+      "status": "unit-30"
+    },
+    {
+      "loc": "Sec 5, eqs (5.3)-(5.5)",
+      "status": "unit-31"
+    },
+    {
+      "loc": "Sec 5, eq (5.6)",
+      "status": "unit-32"
+    },
+    {
+      "loc": "Sec 5, eq (5.7)",
+      "status": "unit-33"
+    },
+    {
+      "loc": "Sec 5, Theorem 5.1, eq (5.8)",
+      "status": "already-captured (item 3: anti-translation differential is exactly logarithmic)"
+    },
+    {
+      "loc": "Sec 5, proof, G_epsilon(u) definition",
+      "status": "continuation (restates curve equation from (2.2))"
+    },
+    {
+      "loc": "Sec 5, proof, eq (5.9)",
+      "status": "unit-34"
+    },
+    {
+      "loc": "Sec 5, proof, eq (5.10)",
+      "status": "unit-35"
+    },
+    {
+      "loc": "Sec 5, proof, eq (5.11)",
+      "status": "unit-36"
+    },
+    {
+      "loc": "Sec 5, proof, eq (5.12)",
+      "status": "unit-37"
+    },
+    {
+      "loc": "Sec 5, proof closing sentence",
+      "status": "continuation (proof completion of Theorem 5.1)"
+    },
+    {
+      "loc": "Sec 5, Corollary 5.2",
+      "status": "unit-38"
+    },
+    {
+      "loc": "Sec 6, eq (6.1)",
+      "status": "unit-39"
+    },
+    {
+      "loc": "Sec 6, Theorem 6.1, eqs (6.2)-(6.3)",
+      "status": "already-captured (item 4: primary-channel anti-period is exactly I_primary - I_primary^T = -4*pi)"
+    },
+    {
+      "loc": "Sec 6, f_+ formula and argument statement (proof of Theorem 6.1)",
+      "status": "continuation (proof detail of Theorem 6.1)"
+    },
+    {
+      "loc": "Sec 6, eq (6.4)",
+      "status": "unit-40"
+    },
+    {
+      "loc": "Sec 6, Theorem 6.2, eqs (6.5)-(6.6)",
+      "status": "unit-41"
+    },
+    {
+      "loc": "Sec 6, eq (6.7)",
+      "status": "unit-42"
+    },
+    {
+      "loc": "Sec 7, eq (7.1)",
+      "status": "unit-43"
+    },
+    {
+      "loc": "Sec 7, eq (7.2)",
+      "status": "unit-44"
+    },
+    {
+      "loc": "Sec 7, eqs (7.3)-(7.4)",
+      "status": "unit-45"
+    },
+    {
+      "loc": "Sec 7, eqs (7.5)-(7.6)",
+      "status": "unit-46"
+    },
+    {
+      "loc": "Sec 8, eqs (8.1)-(8.3)",
+      "status": "already-captured (item 5: pole of the trace differential Theta transports to X=-7 on E_128 with residue 4i / 4)"
+    },
+    {
+      "loc": "Sec 8, reduction-order and non-torsion argument",
+      "status": "unit-47"
+    },
+    {
+      "loc": "Sec 8, closing remark on trace vs anti sectors",
+      "status": "continuation (cross-reference remark)"
+    },
+    {
+      "loc": "Sec 9, Closed list (items 1-11)",
+      "status": "non-result (recap/summary of already-covered results)"
+    },
+    {
+      "loc": "Sec 9, Not claimed",
+      "status": "already-captured (item 6: the theorem explicitly does not claim a scalar algebraic relation between the two path-dependent special values)"
+    },
+    {
+      "loc": "Sec 10, Verification",
+      "status": "non-result (procedural/verification description)"
+    }
+  ],
+  "counts": {
+    "units": 47,
+    "by_kind": {
+      "formula": 18,
+      "definition": 15,
+      "construction": 2,
+      "corollary": 5,
+      "lemma": 3,
+      "proposition": 1,
+      "worked-result": 2,
+      "theorem": 1
+    },
+    "dispositioned": 63
+  }
+}

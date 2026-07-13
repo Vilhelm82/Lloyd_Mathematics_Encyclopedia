@@ -1,0 +1,207 @@
+{
+  "file": "cella:docs/files/AUDIT_REPORT_R6_R7_GENERIC_DESCENT.md",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Hypotheses H1, H2",
+      "statement": "H1: N_i != 0,\nH2: N_i^2 != N_j^2 for i != j,",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Executive conclusion"
+    },
+    {
+      "kind": "formula",
+      "name": "Generic minimal degree formula D_k / delta_k for all k",
+      "statement": "deg_F(m) = D_k,\ndeg_F(u) = delta_k = D_k/2,\n\nD_k = 2^k                              for k odd,\nD_k = 2^k - binom(k,k/2)               for k even.",
+      "tag_from_source": "Generic minimal degrees for all k | PASS | Clarify generic versus fully specialized",
+      "reuse_shelf": true,
+      "loc": "§1 Executive conclusion"
+    },
+    {
+      "kind": "corollary",
+      "name": "k=5, k=6 generic degrees",
+      "statement": "k=5: [F(u):F] = 16,\nk=6: [F(u):F] = 22",
+      "tag_from_source": "generically",
+      "reuse_shelf": true,
+      "loc": "§1 Executive conclusion"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 0 — square-class independence",
+      "statement": "The UFD proof in `F0[m]` is correct. Under `H1` and `H2`,\n\n```text\nd_i = m^2 + N_i^2\n```\n\nare individually squarefree and pairwise coprime. Every nonempty product\n\n```text\nprod_{i in S} d_i\n```\n\ntherefore has an irreducible factor of odd valuation and is not a square in\n\n```text\nL = F0(m).\n```\n\nThus\n\n```text\n[W:L] = 2^k,\nGal(W/L) = (Z/2)^k.\n```",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§3.1 Lemma 0 — square-class independence",
+      "compressed": true
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 1 — sub-balance nonvanishing",
+      "statement": "This is correct. If\n\n```text\nt = sum_{i in S} eps_i w_i = 0,\n```\n\nthen flipping one radical in the nonempty support gives\n\n```text\nsigma_j(t) - t = -2 eps_j w_j = 0,\n```\n\ncontradicting\n\n```text\nw_j^2 = d_j != 0.\n```",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§3.2 Lemma 1 — sub-balance nonvanishing"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 2(i–iv) — primitivity and irreducibility",
+      "statement": "The proof that\n\n```text\ns = sum_i w_i\n```\n\nis primitive is correct. Its `2^k` signed sums are pairwise distinct, so\n\n```text\n[L(s):L] = 2^k,\nL(s) = W.\n```\n\nThe norm\n\n```text\nPhi_k(m,M)\n = product_{eps in {+1,-1}^k}\n   (4M - sum_i eps_i w_i)\n```\n\nis therefore the minimal polynomial of `s/4` over `L`, up to a nonzero scalar. It is irreducible in\n\n```text\nL[M]\n```\n\nand, by Gauss's lemma, in\n\n```text\nF0[m,M].\n```\n\nThe evenness in `m` is valid. State it directly through\n\n```text\nm -> -m,\nw_i -> w_i,\n```\n\nwhich fixes `Phi_k`.",
+      "tag_from_source": "PASS | Minor wording improvement only",
+      "reuse_shelf": true,
+      "loc": "§3.3 Theorem 2(i–iv) — primitivity and irreducibility"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 3 — transcendence of s over F0",
+      "statement": "The derivation proof is valid:\n\n```text\nD(s) = m sum_i 1/w_i\n     = m e_{k-1}(w)/e_k(w).\n```\n\nThe sign-flip argument correctly proves\n\n```text\ne_{k-1}(w) != 0.\n```\n\nHence `D(s)!=0`, while every element algebraic over `F0` is killed by the extended derivation. Therefore `s` is transcendental over `F0`.",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§3.4 Lemma 3 — transcendence"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 4 — observable-field identification",
+      "statement": "This is the key successful proof move. Under\n\n```text\nM -> s/4,\nm -> m,\n```\n\nthe kernel is exactly\n\n```text\n(Phi_k).\n```\n\nAfter localization at\n\n```text\nF = F0(M),\n```\n\nthe source is a finite-dimensional field over `F`. Its image contains `m` and `s`, hence is all of\n\n```text\nF0(m,s) = L(s) = W.\n```\n\nThus\n\n```text\nF[m]/(Phi_k) ~= W,\nW = F(m),\n[W:F] = D_k.\n```\n\nSince\n\n```text\nPhi_k(m,M) = N_k(m^2),\n```\n\na factorization of `N_k(u)` would factor `Phi_k(m,M)`.",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§3.5 Theorem 4 — observable-field identification"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 5 — reflection descent",
+      "statement": "The reflection\n\n```text\ntau(m) = -m,\ntau(w_i) = w_i\n```\n\nis a valid automorphism of `W`. It fixes `s`, `M=s/4`, `u=m^2`, `F`, and `K=F(u)`. Because\n\n```text\n[W:K] = D_k/delta_k = 2,\n```\n\nit generates the full relative Galois group:\n\n```text\nGal(W/K) = <tau>,\nW^tau = K.\n```\n\nConsequently\n\n```text\nw_i in K.\n```\n\nThis is the generic reflection-descent theorem required by R7.",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§3.6 Theorem 5 — reflection descent"
+    },
+    {
+      "kind": "proposition",
+      "name": "Smoothness of curve C via Jacobian rank argument (R6 normalization repair)",
+      "statement": "Under (H1) and (H2), C is smooth.\n\nThe Jacobian rows of\n\n    w_i^2 - m^2 - N_i^2 = 0\n\nare\n\n    (-2m, 0,...,2w_i,...,0).\n\nA rank failure can occur only if some w_i=0. By (H2), at most one\nw_i can vanish. By (H1), w_i=0 implies m^2=-N_i^2 and hence m!=0.\nThe m-column then prevents a nontrivial linear dependence among the\nJacobian rows. Thus C is smooth, hence normal.\n\nThe coordinate ring A_C is finite over A_X because each w_i is integral\nover F0[m] and F0[m] is contained in A_X. The map C -> X is finite and\nbirational, with the same function field. Since C is normal, C is the\naffine normalization of X.",
+      "tag_from_source": "Required replacement proof",
+      "reuse_shelf": true,
+      "loc": "§4 Required repair — normalization in Theorem 2(v)"
+    },
+    {
+      "kind": "proposition",
+      "name": "Physical qualifier on the signed axial-contact divisor",
+      "statement": "The divisor\n\n```text\nu = 0\n```\n\ncontains all signed axial-contact wall components. Only its all-plus component in the physical chamber is the physical BPS/extremal contact locus.\n\nUse:\n\n```text\nThe finite fixed divisor is the signed axial-contact divisor u=0;\nits all-plus physical component is the static BPS/extremal locus.\n```",
+      "tag_from_source": "Required physical qualifier",
+      "reuse_shelf": true,
+      "loc": "§5 Required repair — ramification and physical interpretation"
+    },
+    {
+      "kind": "definition",
+      "name": "Good-specialization statement (point B transfer conditions)",
+      "statement": "If nonsquareness is transferred from point B, record that B is a good specialization:\n\n```text\nthe quintic is separable;\nleading coefficients remain nonzero;\nu, gamma and u*gamma are regular and nonzero;\nthe specialization avoids all denominator and ramification loci.\n```",
+      "tag_from_source": "Required good-specialization statement",
+      "reuse_shelf": true,
+      "loc": "§7 Conditional degree-20 theorem"
+    },
+    {
+      "kind": "corollary",
+      "name": "Full-degree corollary for either ordered horizon",
+      "statement": "Once square-class independence holds, this gives\n\n```text\n[F(S_+):F] = [F(S_-):F] = 20.\n```\n\nIndeed\n\n```text\nS_+ S_- in F,\nS_- = (S_+S_-)/S_+,\n```\n\nso either individual horizon generates the full ordered-horizon field.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8 Required theorem — identify the ordered-horizon field"
+    },
+    {
+      "kind": "formula",
+      "name": "Pure anti-invariant covariant Theta = S*T",
+      "statement": "The pure anti-invariant covariant is\n\n```text\nTheta = S*T,\ntau(Theta) = -Theta.\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9 Temperature parity remains a separate paper correction"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Four-charge specialization: [K:F]=5",
+      "statement": "For four charges:\n\n```text\n[K:F] = 5,\n[W:K] = 2,\nW^tau = K,\nw_i in K.\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§12 Final audit judgment"
+    },
+    {
+      "kind": "construction",
+      "name": "C1: polynomial representatives g_i(u)",
+      "statement": "C1: polynomial representatives `g_i(u)`",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§2 Claim-by-claim audit (table row C1)",
+      "paraphrased": true
+    },
+    {
+      "kind": "formula",
+      "name": "C3: AB = P^2",
+      "statement": "C3: `AB=P^2`",
+      "tag_from_source": "PASS | None",
+      "reuse_shelf": true,
+      "loc": "§2 Claim-by-claim audit (table row C3)",
+      "paraphrased": true
+    }
+  ],
+  "dispositions": [
+    {"loc": "§1 Executive conclusion — generic chain diagram (L(s)=W -> ... -> w_i in K)", "status": "already-captured"},
+    {"loc": "§1 Executive conclusion — H1/H2 hypotheses", "status": "unit-1"},
+    {"loc": "§1 Executive conclusion — degree formula D_k/delta_k", "status": "unit-2"},
+    {"loc": "§1 Executive conclusion — k=5,k=6 degrees", "status": "unit-3"},
+    {"loc": "§2 Claim-by-claim audit table (overview)", "status": "non-result"},
+    {"loc": "§2 table row: Lemma 0", "status": "unit-4 (detailed in §3.1)"},
+    {"loc": "§2 table row: Lemma 1", "status": "unit-5 (detailed in §3.2)"},
+    {"loc": "§2 table row: Theorem 2(i-iv)", "status": "unit-6 (detailed in §3.3)"},
+    {"loc": "§2 table row: Theorem 2(v)", "status": "already-captured / continuation (repaired in §4, see unit-10)"},
+    {"loc": "§2 table row: Lemma 3", "status": "unit-7 (detailed in §3.4)"},
+    {"loc": "§2 table row: Theorem 4", "status": "unit-8 (detailed in §3.5); also already-captured (generic irreducibility of N_k)"},
+    {"loc": "§2 table row: Generic irreducibility of N_k(u)", "status": "already-captured"},
+    {"loc": "§2 table row: Generic minimal degrees for all k", "status": "unit-2/unit-3"},
+    {"loc": "§2 table row: Theorem 5", "status": "unit-9 (detailed in §3.6)"},
+    {"loc": "§2 table row: C1", "status": "unit-16"},
+    {"loc": "§2 table row: C2 degree-20 biquadratic compositum", "status": "already-captured (degree-20 crown result)"},
+    {"loc": "§2 table row: C3", "status": "unit-17"},
+    {"loc": "§2 table row: C4 higher-k generic minimality", "status": "unit-2/unit-3 (continuation)"},
+    {"loc": "§2 table row: Ramification remark", "status": "already-captured"},
+    {"loc": "§2 table row: Discriminant description in §9", "status": "already-captured"},
+    {"loc": "§2 table row: R9 normal-closure group", "status": "non-result (open problem, no claim)"},
+    {"loc": "§3.1 Lemma 0", "status": "unit-4"},
+    {"loc": "§3.2 Lemma 1", "status": "unit-5"},
+    {"loc": "§3.3 Theorem 2(i-iv)", "status": "unit-6"},
+    {"loc": "§3.4 Lemma 3", "status": "unit-7"},
+    {"loc": "§3.5 Theorem 4", "status": "unit-8"},
+    {"loc": "§3.6 Theorem 5", "status": "unit-9"},
+    {"loc": "§4 Problem statement (false normalization claim)", "status": "non-result (identified error, not a result)"},
+    {"loc": "§4 Required replacement proof (smoothness)", "status": "unit-10"},
+    {"loc": "§4 exact R6 statement (C is affine normalization of X)", "status": "already-captured"},
+    {"loc": "§5 Problem statement (overbroad ramification remark)", "status": "non-result"},
+    {"loc": "§5 Correct statement (ord_v(u) odd)", "status": "already-captured"},
+    {"loc": "§5 Required physical qualifier", "status": "unit-11"},
+    {"loc": "§6 Problem statement (discriminant)", "status": "non-result"},
+    {"loc": "§6 Correct decomposition (sheet collision / critical point)", "status": "already-captured"},
+    {"loc": "§7 What this entry proves by itself", "status": "continuation (restates already-captured w_i in K etc.)"},
+    {"loc": "§7 What still depends on Entry 4 (conditional degree-20)", "status": "already-captured (degree-20 crown result)"},
+    {"loc": "§7 Required good-specialization statement", "status": "unit-12"},
+    {"loc": "§8 Proposition (ordered-horizon field)", "status": "already-captured"},
+    {"loc": "§8 Full-degree corollary [F(S_+):F]=[F(S_-):F]=20", "status": "unit-13"},
+    {"loc": "§9 tau action on m,y,z,S_+,S_-; tau(T_+)=T_-", "status": "already-captured"},
+    {"loc": "§9 Theta = S*T anti-invariant covariant", "status": "unit-14"},
+    {"loc": "§10 Correct promotion status table", "status": "non-result (process/status metadata)"},
+    {"loc": "§11 Apply checklist", "status": "non-result (task list)"},
+    {"loc": "§12 Final audit judgment — summary paragraph", "status": "continuation (paraphrase of already-captured results)"},
+    {"loc": "§12 Four-charge specialization [K:F]=5", "status": "unit-15"}
+  ],
+  "counts": {
+    "units": 17,
+    "by_kind": {
+      "notation": 1,
+      "formula": 3,
+      "corollary": 3,
+      "lemma": 3,
+      "theorem": 3,
+      "proposition": 2,
+      "definition": 1,
+      "worked-result": 1,
+      "construction": 1
+    },
+    "dispositioned": 46
+  }
+}

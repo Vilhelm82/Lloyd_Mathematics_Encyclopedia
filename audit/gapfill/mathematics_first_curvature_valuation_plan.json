@@ -1,0 +1,248 @@
+{
+  "file": "cella:docs/files/mathematics_first_curvature_valuation_plan.md",
+  "units": [
+    {
+      "kind": "prediction",
+      "name": "Core objective (central mathematical claim)",
+      "statement": "$$\n\\boxed{\n\\text{Scalar-curvature singularities of inverse-channel diagonal metrics can be read from local divisor data.}\n}\n$$",
+      "tag_from_source": "central mathematical claim to develop",
+      "reuse_shelf": false,
+      "loc": "## Core objective"
+    },
+    {
+      "kind": "prediction",
+      "name": "Mathematics-first north star (engine statement)",
+      "statement": "$$\n\\boxed{\n\\text{derive the Kerr--Newman }3/4/\\text{corner law from a local Lam\\'e valuation machine, not from the full }R.\n}\n$$",
+      "tag_from_source": "one engine",
+      "reuse_shelf": false,
+      "loc": "## Mathematics-first north star"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 1 — Diagonal scalar-curvature formula",
+      "statement": "Prove the Lamé scalar-curvature formula for diagonal metrics.\n\nThis is the computational source for all valuation statements.",
+      "tag_from_source": "Prove",
+      "reuse_shelf": true,
+      "loc": "## Main theorem ladder > Lemma 1"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 1 — Parity-fixed inverse-channel face",
+      "statement": "For the parity-fixed inverse-channel face,\n\n$$\na=2,\n\\qquad\nb_\\alpha=-2\n\\quad\n\\text{for all }\\alpha.\n$$\n\nThen\n\n$$\n\\sum_\\alpha b_\\alpha=-2m,\n\\qquad\n\\sum_\\alpha b_\\alpha^2=4m,\n$$\n\nso Theorem 1 gives\n\n$$\nR\n=\n-\\frac{m(m+5)}{B}x^{-4}\n+\n\\cdots .\n$$\n\nThus\n\n$$\n\\boxed{\nR\n=\n-\\frac{m(m+5)}{B}x^{-4}\n+\nO(x^{-2}).\n}\n$$\n\nFor \\(m=2\\),\n\n$$\nR=-\\frac{14}{B}x^{-4}+O(x^{-2}),\n$$\n\nwhich is the structural source of the Kerr--Newman reflection-face coefficient.",
+      "tag_from_source": "structural source of the Kerr--Newman reflection-face coefficient",
+      "reuse_shelf": true,
+      "loc": "## Main theorem ladder > Corollary 1"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 2 — Generic extremal collapse is a cancellation case",
+      "statement": "For generic extremal collapse,\n\n$$\na=2,\n\\qquad\nb_\\alpha=0.\n$$\n\nThen the \\(x^{-4}\\) coefficient in Theorem 1 vanishes. The generic face therefore drops to the next term.\n\nAssume\n\n$$\ng_x=A x^2+O(x^3),\n$$\n\nand\n\n$$\ng_{y_\\alpha}=P_{\\alpha0}+P_{\\alpha1}x+O(x^2).\n$$\n\nThen\n\n$$\n\\boxed{\nR\n=\n\\frac{1}{A}\n\\sum_{\\alpha=1}^{m}\n\\frac{P_{\\alpha1}}{P_{\\alpha0}}\nx^{-3}\n+\nO(x^{-2}).\n}\n$$\n\nConceptual message:\n\n$$\n\\boxed{\n\\text{Generic quadratic collapse detects transverse first drift.}\n}\n$$\n\nThis explains why the Kerr--Newman extremal face has an order-3 pole and why its coefficient is governed by transverse monotonicity.",
+      "tag_from_source": "explains why the Kerr--Newman extremal face has an order-3 pole",
+      "reuse_shelf": true,
+      "loc": "## Main theorem ladder > Corollary 2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 2 — Finite-jet principle",
+      "statement": "The correct statement is:\n\n$$\n\\boxed{\n\\text{The curvature pole is determined by exponent data plus a finite leading-unit jet.}\n}\n$$\n\nMore precisely:\n\n- For parity-fixed inverse-channel faces, the zeroth leading units determine the \\(x^{-4}\\) coefficient.\n- For generic quadratic collapse, the \\(x^{-4}\\) term cancels and the \\(x^{-3}\\) coefficient depends on the first transverse unit drift.\n- For corners, the surviving Newton face coefficients are required.\n\nThis distinction is not a nuisance. It is the calculus.",
+      "tag_from_source": "Do **not** claim that exponent data alone determines the pole in all cases",
+      "reuse_shelf": false,
+      "loc": "## Main theorem ladder > Theorem 2 — Finite-jet principle"
+    },
+    {
+      "kind": "definition",
+      "name": "Diagonal divisor-monomial metric germ",
+      "statement": "Near a normal-crossing divisor\n\n$$\nD=\\{x_1\\cdots x_k=0\\},\n$$\n\nconsider a diagonal metric\n\n$$\ng=\\operatorname{diag}(g_0,\\ldots,g_m)\n$$\n\nwhere each coefficient has a monomial-unit expansion\n\n$$\ng_i\n=\nh_i(x,y)\nx_1^{p_{i1}}\\cdots x_k^{p_{ik}},\n\\qquad\nh_i(0,y)\\neq 0.\n$$\n\nCall this a **diagonal divisor-monomial metric germ**.",
+      "tag_from_source": "Call this a diagonal divisor-monomial metric germ",
+      "reuse_shelf": true,
+      "loc": "## Definitions to build cleanly > Diagonal divisor-monomial metric germ"
+    },
+    {
+      "kind": "notation",
+      "name": "Useful notions for divisor-monomial germs",
+      "statement": "Useful notions:\n\n- collapsing coordinate;\n- transverse channel;\n- metric valuation;\n- parity-fixed germ;\n- curvature valuation;\n- boundary defining function;\n- canonical channel coordinate.",
+      "tag_from_source": "Useful notions",
+      "reuse_shelf": true,
+      "loc": "## Definitions to build cleanly > Diagonal divisor-monomial metric germ"
+    },
+    {
+      "kind": "notation",
+      "name": "Curvature valuation object val_D(R[g])",
+      "statement": "The key scalar object is\n\n$$\n\\operatorname{val}_D(R[g]),\n$$\n\nthe pole order of scalar curvature along the divisor \\(D\\).",
+      "tag_from_source": "the key scalar object",
+      "reuse_shelf": true,
+      "loc": "## Definitions to build cleanly > Diagonal divisor-monomial metric germ"
+    },
+    {
+      "kind": "construction",
+      "name": "Inverse-channel subclass",
+      "statement": "At a parity-fixed face, the characteristic pattern is\n\n$$\ng_x\\sim Bx^2,\n\\qquad\ng_{y_\\alpha}\\sim A_\\alpha x^{-2}.\n$$\n\nMore generally, inverse-channel assemblies should arise from channel functions \\(\\Lambda_\\rho\\) through entries of the form\n\n$$\ng_{ii}\n\\sim\n\\sum_\\rho\n\\Lambda_\\rho^{-2}\n\\times\n\\text{unit}.\n$$\n\nThis distinguishes the project from arbitrary diagonal metric asymptotics.",
+      "tag_from_source": "should not be merely motivational. It should impose extra structure",
+      "reuse_shelf": true,
+      "loc": "## Definitions to build cleanly > Inverse-channel subclass"
+    },
+    {
+      "kind": "formula",
+      "name": "Pole-order invariance under boundary-adapted coordinate change",
+      "statement": "Under a boundary-adapted coordinate change\n\n$$\nx'=c(y)x+O(x^2),\n\\qquad\nc(y)>0,\n$$\n\nthe functions \\(x\\) and \\(x'\\) generate the same divisor filtration.\n\nTherefore the scalar pole order of \\(R[g]\\) is invariant.\n\nIf\n\n$$\nR\\sim C(y)x^{-r},\n$$\n\nthen in the new defining function,\n\n$$\nR\\sim C(y)c(y)^r(x')^{-r}.\n$$\n\nSo:\n\n$$\n\\boxed{\n\\text{pole order is invariant, while the coefficient depends on the defining function.}\n}\n$$\n\nThe coefficient becomes meaningful only after choosing a canonical defining function, such as a channel coordinate \\(x=\\Lambda\\) or a role divisor coordinate \\(J,Q,U_S\\).",
+      "tag_from_source": "should be proved as a valuation statement",
+      "reuse_shelf": true,
+      "loc": "## Coordinate robustness"
+    },
+    {
+      "kind": "formula",
+      "name": "Diagonal normal form as computational gauge (invariance boxed statement)",
+      "statement": "Boundary-adapted coordinate changes can introduce off-diagonal metric terms. The theorem should not claim diagonality is preserved. The correct statement is:\n\n$$\n\\boxed{\n\\text{the diagonal normal form is a computational gauge; the scalar valuation is coordinate-invariant.}\n}\n$$",
+      "tag_from_source": "Important warning",
+      "reuse_shelf": true,
+      "loc": "## Coordinate robustness"
+    },
+    {
+      "kind": "construction",
+      "name": "Corner calculus candidate vertices V_x, V_y, V_s",
+      "statement": "Let\n\n$$\nD=\\{xy=0\\}.\n$$\n\nStart with monomial data\n\n$$\ng_i=h_i(s)x^{p_i}y^{q_i}.\n$$\n\nFor pure monomial diagonal data, the curvature support should be controlled by candidate vertices of the form\n\n$$\nV_x=(-(p_x+2),-q_x),\n$$\n\n$$\nV_y=(-p_y,-(q_y+2)),\n$$\n\nand, for a spectator coordinate \\(s\\),\n\n$$\nV_s=(-p_s,-q_s).\n$$",
+      "tag_from_source": "the curvature support should be controlled by candidate vertices",
+      "reuse_shelf": true,
+      "loc": "## Corner calculus"
+    },
+    {
+      "kind": "formula",
+      "name": "General curvature Newton support generated by Lamé curvature terms",
+      "statement": "More generally, the scalar curvature should have a finite curvature Newton support generated by the Lamé curvature terms:\n\n$$\n\\frac{\\partial_i\\beta_{ij}}{H_iH_j},\n\\qquad\n\\frac{\\partial_j\\beta_{ji}}{H_iH_j},\n\\qquad\n\\frac{\\beta_{ki}\\beta_{kj}}{H_iH_j}.\n$$",
+      "tag_from_source": "should have a finite curvature Newton support",
+      "reuse_shelf": true,
+      "loc": "## Corner calculus"
+    },
+    {
+      "kind": "lemma",
+      "name": "Cancellation / deletion (vertex survival) rule",
+      "statement": "Write the leading expansion along a weighted approach as\n\n$$\nR\n=\n\\sum_v\nC_v(\\rho,s)\\varepsilon^{\\langle w,v\\rangle}\n+\n\\text{higher weighted order}.\n$$\n\nA candidate vertex survives if\n\n$$\nC_v(\\rho,s)\\not\\equiv 0\n$$\n\non the relevant slope chamber.\n\nEquivalently,\n\n$$\nv\\in\\mathcal V_R^{\\mathrm{surv}}\n\\quad\\Longleftrightarrow\\quad\nC_v(\\rho,s)\\not\\equiv 0.\n$$\n\nThis is where the real mathematics lives: structural cancellations, surviving mixed-channel terms, and corner transitions.",
+      "tag_from_source": "Cancellation / deletion rule",
+      "reuse_shelf": true,
+      "loc": "## Corner calculus > Cancellation / deletion rule"
+    },
+    {
+      "kind": "example",
+      "name": "Balanced-corner slope-dependent leading coefficient",
+      "statement": "The balanced corner has slope-dependent leading coefficients, for example terms depending on\n\n$$\n(s+8\\pi\\rho^2)^2.\n$$\n\nThat is not captured by a single monomial unit in \\(J,Q\\). It is a Newton/blow-up leading form.",
+      "tag_from_source": "probably too rich for the smallest monomial-unit class",
+      "reuse_shelf": false,
+      "loc": "## Beyond monomial-unit germs"
+    },
+    {
+      "kind": "definition",
+      "name": "Rational Newton-admissible metric germs",
+      "statement": "So the mature class should allow rational Newton-admissible germs:\n\n$$\ng_i\n=\nx^{p_i}y^{q_i}\n\\frac{F_i(x,y,s)}{G_i(x,y,s)},\n$$\n\nwhere \\(F_i,G_i\\) have finite Newton leading support and positive nonvanishing face polynomials on the relevant blown-up quadrant.",
+      "tag_from_source": "the mature class should allow rational Newton-admissible germs",
+      "reuse_shelf": true,
+      "loc": "## Beyond monomial-unit germs"
+    },
+    {
+      "kind": "notation",
+      "name": "Weighted Newton valuation ν_{a,b}(F)",
+      "statement": "For a weighted approach\n\n$$\nx=\\rho\\varepsilon^a,\n\\qquad\ny=\\varepsilon^b,\n$$\n\ndefine\n\n$$\n\\nu_{a,b}(F)\n=\n\\min_{(\\mu,\\nu)\\in \\operatorname{supp}(F)}\n(a\\mu+b\\nu).\n$$",
+      "tag_from_source": "define",
+      "reuse_shelf": true,
+      "loc": "## Beyond monomial-unit germs"
+    },
+    {
+      "kind": "formula",
+      "name": "Rational-germ valuation additivity",
+      "statement": "For rational germs,\n\n$$\n\\nu_{a,b}\\!\\left(\\frac{F}{G}\\right)\n=\n\\nu_{a,b}(F)-\\nu_{a,b}(G),\n$$\n\nprovided the leading face polynomial does not vanish at the slope.",
+      "tag_from_source": "For rational germs",
+      "reuse_shelf": true,
+      "loc": "## Beyond monomial-unit germs"
+    },
+    {
+      "kind": "prediction",
+      "name": "Conjectural codimension-k curvature Newton support",
+      "statement": "For\n\n$$\nD=\\{x_1\\cdots x_k=0\\},\n$$\n\nand\n\n$$\ng_i=h_i x_1^{p_{i1}}\\cdots x_k^{p_{ik}},\n$$\n\nseek a finite set of curvature exponent vectors\n\n$$\n\\mathcal V(g)\\subset \\mathbb Z^k\n$$\n\nsuch that along\n\n$$\nx_j=\\varepsilon^{a_j},\n$$\n\nthe curvature pole order is\n\n$$\nm(a)\n=\n\\max_{v\\in\\mathcal V(g)}\n-\\langle a,v\\rangle.\n$$",
+      "tag_from_source": "State it as a conjecture or partial theorem after codimension two is solid",
+      "reuse_shelf": false,
+      "loc": "## Generalization to codimension k"
+    },
+    {
+      "kind": "prediction",
+      "name": "Tropical/Newton-polytope asymptotics (mature-theory boxed statement)",
+      "statement": "This would be the mature form of the theory:\n\n$$\n\\boxed{\n\\text{scalar-curvature asymptotics become tropical/Newton-polytope data.}\n}\n$$",
+      "tag_from_source": "mature form of the theory",
+      "reuse_shelf": false,
+      "loc": "## Generalization to codimension k"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Kerr–Newman divisor table",
+      "statement": "The current Kerr--Newman divisor table is:\n\n| Divisor | Local type | Pole order |\n|---|---:|---:|\n| \\(T=0\\) | generic quadratic collapse | \\(3\\) |\n| \\(\\Omega=0\\), equivalently \\(J=0\\) | parity-fixed inverse-channel face | \\(4\\) |\n| \\(\\Phi_e=0\\), equivalently \\(Q=0\\) | parity-fixed inverse-channel face | \\(4\\) |\n| \\(J=Q=0\\) | codimension-two corner | Newton polygon / approach-dependent |",
+      "tag_from_source": "The current Kerr--Newman divisor table",
+      "reuse_shelf": true,
+      "loc": "## Kerr--Newman as flagship application"
+    },
+    {
+      "kind": "prediction",
+      "name": "Overclaim warning: exponent data alone is insufficient",
+      "statement": "Do not claim:\n\n$$\n\\text{exponent data alone determines the curvature pole.}\n$$\n\nIt does not.\n\nThe generic collapse coefficient depends on\n\n$$\n\\sum_\\alpha \\frac{P_{\\alpha1}}{P_{\\alpha0}}.\n$$\n\nSo two metrics can have the same valuation vector and different leading curvature behaviour if this sum cancels.",
+      "tag_from_source": "Do not claim",
+      "reuse_shelf": false,
+      "loc": "## What not to overclaim"
+    },
+    {
+      "kind": "formula",
+      "name": "Boxed restatement of the finite-jet principle",
+      "statement": "The correct claim is:\n\n$$\n\\boxed{\n\\text{the pole is determined by exponent data plus a finite leading-unit jet.}\n}\n$$",
+      "tag_from_source": "The correct claim is",
+      "reuse_shelf": true,
+      "loc": "## What not to overclaim"
+    },
+    {
+      "kind": "prediction",
+      "name": "Bottom-line research-direction statement",
+      "statement": "The research direction is:\n\n$$\n\\boxed{\n\\text{develop a local divisor-valued scalar-curvature calculus for diagonal inverse-channel metrics.}\n}\n$$",
+      "tag_from_source": "The research direction is",
+      "reuse_shelf": false,
+      "loc": "## Bottom line"
+    }
+  ],
+  "dispositions": [
+    {"loc": "## Core objective", "note": "unit-1 (boxed core claim); 'compute the full curvature scalar' / 'compute the curvature valuation' replacement text is non-result (programmatic directive)"},
+    {"loc": "## Mathematics-first north star", "note": "unit-2 (boxed engine statement)"},
+    {"loc": "## Master local curvature formula", "note": "already-captured (item 1)"},
+    {"loc": "## Main theorem ladder > Lemma 1", "note": "unit-3"},
+    {"loc": "## Main theorem ladder > Theorem 1", "note": "already-captured (item 2)"},
+    {"loc": "## Main theorem ladder > Corollary 1", "note": "unit-4"},
+    {"loc": "## Main theorem ladder > Corollary 2", "note": "unit-5"},
+    {"loc": "## Main theorem ladder > Theorem 2", "note": "unit-6"},
+    {"loc": "## Definitions to build cleanly > Diagonal divisor-monomial metric germ", "note": "unit-7 (germ definition), unit-8 (useful notions list), unit-9 (val_D notation)"},
+    {"loc": "## Definitions to build cleanly > Inverse-channel subclass", "note": "unit-10"},
+    {"loc": "## Coordinate robustness", "note": "already-captured (item 4) for the general framing statement; unit-11 (invariance formula/transform) and unit-12 (diagonal normal form as gauge, boxed) are distinct sub-results captured separately"},
+    {"loc": "## Corner calculus (intro + vertices)", "note": "unit-13 (candidate vertices V_x,V_y,V_s), unit-14 (general Newton support via Lamé terms)"},
+    {"loc": "## Corner calculus > Theorem 3", "note": "already-captured (item 3)"},
+    {"loc": "## Corner calculus > Cancellation / deletion rule", "note": "unit-15"},
+    {"loc": "## Beyond monomial-unit germs", "note": "unit-16 (balanced corner example), unit-17 (rational Newton-admissible germs def), unit-18 (nu_{a,b}(F) notation), unit-19 (rational valuation additivity formula)"},
+    {"loc": "## Generalization to codimension k", "note": "unit-20 (conjecture), unit-21 (tropical/Newton-polytope boxed prediction)"},
+    {"loc": "## Kerr--Newman as flagship application (structure diagram)", "note": "non-result: rhetorical structure diagram (local theorem => KN classification => no need to print fraction), not itself a math claim"},
+    {"loc": "## Kerr--Newman as flagship application (divisor table)", "note": "unit-22"},
+    {"loc": "## Minimal example set", "note": "non-result: bare list of example names/titles, no statements of fact"},
+    {"loc": "## Reproducibility layer", "note": "non-result: methodology/process checklist"},
+    {"loc": "## Immediate work order", "note": "non-result: table-of-contents-style list referencing theorems captured elsewhere"},
+    {"loc": "## What not to overclaim", "note": "unit-23 (overclaim warning), unit-24 (boxed finite-jet restatement); 'Do not lead with black-hole physics...' etc. and 'a local geometric theorem about curvature poles' boxed line are non-result presentation advice, not math content"},
+    {"loc": "## Possible paper architecture", "note": "non-result: outline of planned papers"},
+    {"loc": "## Highest-value next step", "note": "non-result: todo list referencing theorems captured elsewhere"},
+    {"loc": "## Bottom line", "note": "unit-25"}
+  ],
+  "counts": {
+    "units": 25,
+    "by_kind": {
+      "prediction": 6,
+      "lemma": 2,
+      "corollary": 2,
+      "theorem": 1,
+      "definition": 2,
+      "notation": 3,
+      "construction": 2,
+      "formula": 5,
+      "example": 1,
+      "worked-result": 1
+    },
+    "dispositioned": 25
+  }
+}

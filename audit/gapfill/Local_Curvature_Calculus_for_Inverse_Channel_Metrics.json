@@ -1,0 +1,225 @@
+{
+  "file": "cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Diagonal divisor-monomial metric germ",
+      "statement": "g=\\operatorname{diag}(g_0,\\ldots,g_m) near a normal-crossing divisor D={x_1\\cdots x_k=0}, where each coefficient has a monomial-unit expansion g_i = h_i(x,y) x_1^{p_{i1}}\\cdots x_k^{p_{ik}}, \\qquad h_i(0,y)\\neq 0. Call this a diagonal divisor-monomial metric germ.",
+      "tag_from_source": "possible definition",
+      "reuse_shelf": true,
+      "loc": "Stage 1, lines 27-50"
+    },
+    {
+      "kind": "definition",
+      "name": "Inverse-channel subclass (parity-fixed collapse pattern)",
+      "statement": "Then define the inverse-channel subclass by imposing the collapse pattern you care about, for example: g_x\\sim Bx^2, \\qquad g_{y_\\alpha}\\sim A_\\alpha x^{-2} at a parity-fixed face.",
+      "tag_from_source": "possible definition",
+      "reuse_shelf": true,
+      "loc": "Stage 1, lines 52-60"
+    },
+    {
+      "kind": "notation",
+      "name": "Core definitional vocabulary for the local calculus",
+      "statement": "The first deliverable should be a definition section with these notions: \\text{collapsing coordinate}, \\quad \\text{transverse channel}, \\quad \\text{metric valuation}, \\quad \\text{parity-fixed germ}, \\quad \\text{curvature valuation}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 1, lines 62-74"
+    },
+    {
+      "kind": "notation",
+      "name": "Curvature valuation val_D(R[g])",
+      "statement": "The key mathematical object is: \\operatorname{val}_D(R[g]), the pole order of scalar curvature along (D).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 1, lines 76-82"
+    },
+    {
+      "kind": "prediction",
+      "name": "Conceptual message of Theorem A",
+      "statement": "\\boxed{\\text{Generic collapse detects transverse first drift.}}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Stage 2, lines 116-122 (following Theorem A)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Exact parity-fixed model metric and curvature",
+      "statement": "This is already in my note as the pure parity-fixed normal form, with the exact model ds^2=Bx^2dx^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha dy_\\alpha^2 giving R=-\\frac{m(m+5)}{B}x^{-4}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 2, lines 145-155 (following Theorem B)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Kerr-Newman m=2 curvature coefficient",
+      "statement": "For (m=2), this gives the Kerr–Newman coefficient -\\frac{14}{B}. That is one of my strongest clean results.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 2, lines 157-163"
+    },
+    {
+      "kind": "theorem",
+      "name": "Stage 3 target theorem: pole determined by valuation vector and leading units",
+      "statement": "For a diagonal monomial-unit metric germ, the leading scalar-curvature pole is determined by the metric valuation vector ((p_i)), the leading units (h_i|_D), and finitely many derivatives of those units. Full expansion of (R) is unnecessary.",
+      "tag_from_source": "target theorem",
+      "reuse_shelf": true,
+      "loc": "Stage 3, lines 189-193"
+    },
+    {
+      "kind": "construction",
+      "name": "Log-conformal-factor substitution for diagonal metrics",
+      "statement": "For g_i=e^{2u_i}, write scalar curvature in terms of (u_i), (\\partial u_i), and (\\partial^2u_i). Then plug in u_i = \\frac12 \\left( p_i\\log x+\\log h_i \\right).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 3, lines 169-186"
+    },
+    {
+      "kind": "theorem",
+      "name": "Stage 4 target theorem: boundary-coordinate robustness of pole order",
+      "statement": "The curvature pole order (\\operatorname{ord}_D(R)) is invariant under boundary-adapted coordinate changes preserving the divisor filtration. In the parity-fixed case, the order-4 law is invariant under parity-preserving boundary changes.",
+      "tag_from_source": "target theorem",
+      "reuse_shelf": true,
+      "loc": "Stage 4, lines 208-210"
+    },
+    {
+      "kind": "definition",
+      "name": "Three-level separation: pole order, leading coefficient, normal-form coefficient",
+      "statement": "I should separate three levels: \\text{pole order} \\quad \\text{leading coefficient} \\quad \\text{normal-form coefficient}. The pole order should be invariant. The coefficient may transform unless normalized by a canonical defining function.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 4, lines 216-226"
+    },
+    {
+      "kind": "formula",
+      "name": "Newton-polygon vertices for codimension-two corner",
+      "statement": "The current note states that the polar support of (R) is controlled by vertices V_1=(-(p_1+2),-q_1), V_2=(-p_2,-(q_2+2)), V_0=(-p_0,-q_0), with explicit cancellation conditions.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 5, lines 244-258"
+    },
+    {
+      "kind": "formula",
+      "name": "Approach-direction order function m(a,b) as Newton-polygon support function",
+      "statement": "Then define approach directions: x=\\rho\\epsilon^a, \\qquad y=\\epsilon^b. The order becomes m(a,b)=\\max_v -\\langle (a,b),v\\rangle.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Stage 5, lines 266-282"
+    },
+    {
+      "kind": "prediction",
+      "name": "Codimension-k generalization conjecture",
+      "statement": "For D={x_1\\cdots x_k=0}, and g_i=h_i x_1^{p_{i1}}\\cdots x_k^{p_{ik}}, you want a finite set of curvature exponent vectors \\mathcal V(g)\\subset \\mathbb Z^k such that along x_j=\\epsilon^{a_j}, the curvature pole order is m(a)=\\max_{v\\in\\mathcal V(g)} -\\langle a,v\\rangle.",
+      "tag_from_source": "conjecture or partial theorem",
+      "reuse_shelf": true,
+      "loc": "Stage 6, lines 289-322"
+    },
+    {
+      "kind": "prediction",
+      "name": "Tropical/Newton-polytope character of scalar-curvature asymptotics",
+      "statement": "\\boxed{\\text{scalar-curvature asymptotics become tropical / Newton-polytope data.}}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Stage 6, lines 325-329"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 1: diagonal scalar-curvature formula",
+      "statement": "\\boxed{\\text{Lemma 1: diagonal scalar-curvature formula}}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Core theorem sequence, lines 486-489"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 2: valuation behavior of log-derivatives",
+      "statement": "\\boxed{\\text{Lemma 2: valuation behavior of log-derivatives}}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Core theorem sequence, lines 492-495"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 3: smooth-unit perturbations preserve leading pole",
+      "statement": "\\boxed{\\text{Theorem 3: smooth-unit perturbations preserve leading pole}}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Core theorem sequence, lines 509-513"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 6: cancellation classification",
+      "statement": "\\boxed{\\text{Theorem 6: cancellation classification}}",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Core theorem sequence, lines 528-531"
+    }
+  ],
+  "dispositions": [
+    {"loc": "lines 1-4", "status": "already-captured", "note": "matches already-captured item 1"},
+    {"loc": "lines 7-17", "status": "non-result", "note": "programmatic goal restatement"},
+    {"loc": "line 19", "status": "already-captured", "note": "summary of already-captured items 2,3,4 (orders 3,4, Newton-polytope corner rule)"},
+    {"loc": "Stage 1 header, lines 21-25", "status": "non-result"},
+    {"loc": "lines 27-50", "status": "unit-1"},
+    {"loc": "lines 52-60", "status": "unit-2"},
+    {"loc": "lines 62-74", "status": "unit-3"},
+    {"loc": "lines 76-82", "status": "unit-4"},
+    {"loc": "Stage 2 header, lines 84-88", "status": "non-result"},
+    {"loc": "lines 90-114 (Theorem A)", "status": "already-captured", "note": "matches already-captured item 2"},
+    {"loc": "lines 116-122", "status": "unit-5"},
+    {"loc": "lines 124-144 (Theorem B)", "status": "already-captured", "note": "matches already-captured item 3"},
+    {"loc": "lines 145-155", "status": "unit-6"},
+    {"loc": "lines 157-163", "status": "unit-7"},
+    {"loc": "Stage 3, lines 165-187", "status": "continuation", "note": "setup text for units 8 and 9"},
+    {"loc": "lines 169-186", "status": "unit-9"},
+    {"loc": "lines 189-193", "status": "unit-8"},
+    {"loc": "Stage 4, lines 195-207", "status": "non-result", "note": "programmatic framing of robustness goal"},
+    {"loc": "lines 208-210", "status": "unit-10"},
+    {"loc": "lines 212-214", "status": "non-result"},
+    {"loc": "lines 216-226", "status": "unit-11"},
+    {"loc": "Stage 5 header, lines 228-243", "status": "non-result"},
+    {"loc": "lines 244-258", "status": "unit-12"},
+    {"loc": "lines 260-264 (central corner theorem)", "status": "already-captured", "note": "matches already-captured item 4"},
+    {"loc": "lines 266-282", "status": "unit-13"},
+    {"loc": "line 283", "status": "non-result"},
+    {"loc": "Stage 6, lines 285-288", "status": "non-result"},
+    {"loc": "lines 289-322", "status": "unit-14"},
+    {"loc": "lines 325-329", "status": "unit-15"},
+    {"loc": "lines 331-335", "status": "non-result", "note": "literature citation (Graev)"},
+    {"loc": "Stage 7, lines 337-352", "status": "non-result", "note": "programmatic framing"},
+    {"loc": "lines 353-366 (KN table)", "status": "already-captured", "note": "matches already-captured item 5"},
+    {"loc": "Stage 8, lines 368-390", "status": "non-result"},
+    {"loc": "Stage 9, lines 392-415", "status": "non-result"},
+    {"loc": "Stage 10, lines 417-479", "status": "non-result", "note": "paper architecture planning"},
+    {"loc": "Core theorem sequence header, lines 481-485", "status": "non-result"},
+    {"loc": "lines 486-489 (Lemma 1)", "status": "unit-16"},
+    {"loc": "lines 492-495 (Lemma 2)", "status": "unit-17"},
+    {"loc": "lines 498-501 (Theorem 1)", "status": "already-captured", "note": "duplicate restatement of already-captured item 2"},
+    {"loc": "lines 504-507 (Theorem 2)", "status": "already-captured", "note": "duplicate restatement of already-captured item 3"},
+    {"loc": "lines 509-513 (Theorem 3)", "status": "unit-18"},
+    {"loc": "lines 516-519 (Theorem 4)", "status": "continuation", "note": "duplicate restatement of unit-10"},
+    {"loc": "lines 522-525 (Theorem 5)", "status": "already-captured", "note": "duplicate restatement of already-captured item 4"},
+    {"loc": "lines 528-531 (Theorem 6)", "status": "unit-19"},
+    {"loc": "lines 534-537 (Application)", "status": "already-captured", "note": "duplicate restatement of already-captured item 5"},
+    {"loc": "What to avoid, lines 539-551", "status": "non-result"},
+    {"loc": "lines 552-555", "status": "continuation", "note": "restates unit-4/already-captured framing"},
+    {"loc": "line 557", "status": "non-result"},
+    {"loc": "Nearby literatures section, lines 559-581", "status": "non-result", "note": "citations only"},
+    {"loc": "Highest-value next step, lines 583-600", "status": "non-result"},
+    {"loc": "Bottom line, lines 602-612", "status": "already-captured", "note": "duplicate restatement of already-captured item 1"}
+  ],
+  "counts": {
+    "units": 19,
+    "by_kind": {
+      "definition": 3,
+      "notation": 2,
+      "prediction": 3,
+      "worked-result": 1,
+      "corollary": 1,
+      "theorem": 4,
+      "construction": 1,
+      "formula": 2,
+      "lemma": 2
+    },
+    "dispositioned": 47
+  }
+}

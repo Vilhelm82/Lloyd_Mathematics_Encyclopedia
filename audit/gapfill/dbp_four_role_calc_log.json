@@ -1,0 +1,374 @@
+{
+  "file": "cella:archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+  "units": [
+    {
+      "kind": "worked-result",
+      "name": "CALC-01 keystone channel reduction retrodiction",
+      "statement": "κ_c (t²) = −1/49\nκ_int (t·u) = −3/49\nκ_s (u²) = +1/49\nK_G = κ_c + κ_int + κ_s = −3/49",
+      "tag_from_source": "[computer-verified]. Validates the §6 machinery.",
+      "reuse_shelf": false,
+      "loc": "CALC-01"
+    },
+    {
+      "kind": "worked-result",
+      "name": "CALC-02 A_c retrodiction (THE GATE)",
+      "statement": "κ_c^(P) = −25/196\nκ_c^(D) = −1/441\nκ_c^(S) = −1/49\nA_c = (κ_P−κ_D)² + (κ_D−κ_S)² + (κ_S−κ_P)² = 42793/1555848  ← target hit exactly.",
+      "tag_from_source": "[computer-verified]. GATE PASS.",
+      "reuse_shelf": false,
+      "loc": "CALC-02"
+    },
+    {
+      "kind": "proposition",
+      "name": "n=4 ordered-pair carrier S4-representation decomposition",
+      "statement": "ordered-pairs permutation character χ = (12, 2, 0, 0, 0) over classes (e, (12), (12)(34), (123), (1234)).\n12-dim module = trivial ⊕ 2·standard ⊕ (standard⊗sign) ⊕ (2,2) — multiplicities (1, 0, 2, 1, 1) for (triv, sign, std, std⊗sgn, 2dim). Dim check = 12.\nanisotropy (non-trivial) dimension = 11.\nn=3 comparison: 3-component module = triv ⊕ std(2-dim of S₃), exactly one nontrivial irrep → A_c is the lone anisotropy invariant. The collapse to a single invariant is special to n=3.",
+      "tag_from_source": "[proven] (representation theory; character orthogonality, hand- and code-verified).",
+      "reuse_shelf": false,
+      "loc": "CALC-03"
+    },
+    {
+      "kind": "worked-result",
+      "name": "n=4 concrete carrier components and isotypic populations",
+      "statement": "12 carrier components (exact-ℚ), indexed (output, excluded):\n(0,1) -8836/12006225   (0,2) -361/592900     (0,3) -6241/12006225\n(1,0) -529/893025      (1,2) -361/893025     (1,3) -5041/14288400\n(2,0) -27889/67076100  (2,1) -5776/16769025  (2,3) -4489/16769025\n(3,0) -6241/19448100   (3,1) -5329/19448100  (3,2) -529/2160900\nIsotypic norms ‖P_V v‖²: trivial, standard, std⊗sgn, twodim all nonzero; sign zero. Parseval: isotypic norms sum to ‖v‖² ✓.",
+      "tag_from_source": "[computer-verified, one surface].",
+      "reuse_shelf": false,
+      "loc": "CALC-04"
+    },
+    {
+      "kind": "formula",
+      "name": "n=3 faithfulness Jacobian determinant identity",
+      "statement": "det ∂O/∂(A,B,C) = 8 Λ_P Λ_D Λ_S / q₀⁶ with Λ_P=B, Λ_D=(Ab−aB)/a, Λ_S=(Ca−bB)/b, q₀=1+a²+b² — symbolic match True.\nrank 3 at generic jet (a,b,A,B,C)=(2,3,1,5,7) = dim(second jet) → faithful at n=3.",
+      "tag_from_source": "[computer-verified]. Validates the Jacobian setup used for the n=4 clinch.",
+      "reuse_shelf": true,
+      "loc": "CALC-05"
+    },
+    {
+      "kind": "proposition",
+      "name": "n=4 faithfulness clinch: carrier (A) vs (C)",
+      "statement": "dim(second jet) = 6.\ncarrier (A): R⁶ → R¹², rank 6 → FAITHFUL.\ncarrier (C): R⁶ → R⁴, rank 4 → NOT FAITHFUL. Codomain dim 4 < 6 ⇒ rank ≤ 4 everywhere ⇒ (C) is faithful nowhere (not merely on a degeneracy locus).\nker(J_C) is 2-dimensional; both kernel directions are visible to (A) (J_A · dir nonzero in 11/12 components each). The information (C) discards is exactly what (A) retains.",
+      "tag_from_source": "[computer-verified] (ranks, exact) / [proven] (dimensional argument for (C)). Carrier (A) is forced by the completeness criterion.",
+      "reuse_shelf": false,
+      "loc": "CALC-06"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Finite two-jet witness attempt (negative)",
+      "statement": "along the single kernel line tried, the only common return root of (C)(s) − C₀ is s = 0. The §7.3 criterion is the local-diffeomorphism / Jacobian test, so the infinitesimal kernel (CALC-06) already establishes the failure rigorously. A genuine finite pair requires solving the 2-dim fiber (C)(H) = (C)(H₀) (4 eqns, 6 unknowns) rather than a straight kernel line — deferred.",
+      "tag_from_source": "[noted].",
+      "reuse_shelf": false,
+      "loc": "CALC-07"
+    },
+    {
+      "kind": "formula",
+      "name": "Per-chart magnitude identity (C)_k",
+      "statement": "(C)_k = −(1/q²) Σ_pairs Λ² = per-chart sum of squares of the coupling numerators → (C) keeps each chart's coupling magnitude, discards within-chart shape. Verified.",
+      "tag_from_source": "Verified.",
+      "reuse_shelf": true,
+      "loc": "CALC-08"
+    },
+    {
+      "kind": "definition",
+      "name": "(2,2) irrep factors through S4/V4 quotient",
+      "statement": "The (2,2) irrep factors through S₄/V₄ ≅ S₃: the lost shape coordinate is governed by the S₃ quotient of S₄.",
+      "tag_from_source": "[computer-verified]",
+      "reuse_shelf": true,
+      "loc": "CALC-08"
+    },
+    {
+      "kind": "corollary",
+      "name": "Minimal faithful carrier construction",
+      "statement": "augmented Jacobian rank 6 → FAITHFUL. So the minimal faithful carrier = 4 magnitudes + 2 shape (the (2,2) doublet) = 6 = dim(second jet); the full 12 components of (A) are redundant.",
+      "tag_from_source": "[computer-verified].",
+      "reuse_shelf": false,
+      "loc": "CALC-09"
+    },
+    {
+      "kind": "corollary",
+      "name": "Realizable numerators occupy only triv⊕std⊕(2,2); std⊗sgn is a quadratic shadow",
+      "statement": "the abstract 12-component module has room for 2·std ⊕ std⊗sgn ⊕ 2dim, but the realizable numerators occupy only triv ⊕ std ⊕ (2,2). So the genuinely independent new content beyond the magnitudes is the single (2,2) doublet; the std⊗sgn seen in CALC-04 is a quadratic shadow of the (2,2)+magnitude data, not an independent invariant.",
+      "tag_from_source": "(refinement of earlier claim, CALC-03/04)",
+      "reuse_shelf": false,
+      "loc": "CALC-09"
+    },
+    {
+      "kind": "construction",
+      "name": "V4 as kernel of S4 action on the three 2+2 partitions",
+      "statement": "V₄ = {e, (01)(23), (02)(13), (03)(12)} is exactly ker(S₄ → Sym(3 partitions)), quotient order 6 = |S₃|, surjective onto Sym(3 partitions).",
+      "tag_from_source": "[computer-verified]",
+      "reuse_shelf": true,
+      "loc": "CALC-10"
+    },
+    {
+      "kind": "formula",
+      "name": "Permutation character on the three 2+2 partitions",
+      "statement": "Permutation rep on the three 2+2 partitions: character (3,1,3,0,1) = triv ⊕ (2,2). So the (2,2) shape doublet is the standard rep of the resolvent S₃ on the partitions, V₄ its kernel.",
+      "tag_from_source": "[computer-verified]",
+      "reuse_shelf": true,
+      "loc": "CALC-10"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Galois/monodromy bridge for resolvent cubic",
+      "statement": "x⁴ − x − 1 (Gal S₄) → resolvent cubic y³ + 4y − 1, irreducible, discriminant −283 (non-square) → Gal = S₃ = S₄/V₄. The resolvent S₃ is realised as the monodromy of the resolvent cubic — but that monodromy is again S₄/V₄.",
+      "tag_from_source": "[computer-verified]",
+      "reuse_shelf": false,
+      "loc": "CALC-10"
+    },
+    {
+      "kind": "worked-result",
+      "name": "n=5 carrier decomposition and faithful loss",
+      "statement": "rank L = 10 (injective), all Q_k = 5. rank J_A = 10 → (A) faithful at n=5. rank J_C = 5 → loss = 5-dim.\nIm(L) (realizable numerators, 10-dim) = triv(5) ⊕ std(4,1) ⊕ (3,2). dim check 10.\n(C) resolves triv ⊕ std(4,1) (the 5 per-chart magnitudes).\nLOSS = (3,2), a single 5-dimensional FAITHFUL irrep — all 5 dims faithful, 0 quotient. Prediction (≥4 of 5 faithful) CONFIRMED, in fact all 5.",
+      "tag_from_source": "[computer-verified] (n=5 carrier + derived series, exact)",
+      "reuse_shelf": false,
+      "loc": "CALC-11"
+    },
+    {
+      "kind": "formula",
+      "name": "Structural law: loss = S^(n-2,2) and dimension formula",
+      "statement": "n=3: (n−2,2) = (1,2) is not a valid partition → no shape; (C)=(A), no loss, A_c is the faithful whole story.\nn=4: (2,2), the exceptional quotient irrep (factors through S₄/V₄) → shape = quotient doublet (CALC-08/10).\nn≥5: faithful → shape = faithful irrep ((3,2) at n=5).\nLoss dim = dim S^{(n−2,2)} = n(n−3)/2 [confirmed n=4→2, n=5→5], and 1 + (n−1) + n(n−3)/2 = n(n−1)/2 = dim(2nd jet) for all n.",
+      "tag_from_source": "[computer-verified at n=3,4,5; the all-n law is conjecture]",
+      "reuse_shelf": true,
+      "loc": "CALC-11"
+    },
+    {
+      "kind": "proposition",
+      "name": "Least-faithful element for the loss stabilizes to a transposition for n>=7",
+      "statement": "The least-faithful element settles to a single transposition for n≥7 (χ_shape = (n−3)(n−4)/2, giving margin 2(n−3)).",
+      "tag_from_source": "[proven] rep-theory fact about S^(n−2,2)",
+      "reuse_shelf": false,
+      "loc": "CALC-13"
+    },
+    {
+      "kind": "formula",
+      "name": "Loss character formula χ_shape(g)",
+      "statement": "the loss S^(n−2,2) has character χ_shape(g) = C(fix,2) + #2cycles − fix (= χ_pair − χ_triv − χ_std), an exact rep-theory identity.",
+      "tag_from_source": "exact rep-theory identity",
+      "reuse_shelf": true,
+      "loc": "CALC-13"
+    },
+    {
+      "kind": "worked-result",
+      "name": "n=6 Specht law confirmation via Murnaghan-Nakayama",
+      "statement": "The S₆ character table is built from scratch via Murnaghan–Nakayama and verified (dims {1,1,5,5,9,9,10,10,5,5,16}, sign character, all 11 norms = 1) before use — no transcribed table.\nrank L = 15 (injective), all Q_k = 6. rank J_A = 15 → (A) faithful. rank J_C = 6 → loss = 9 = n(n−3)/2.\nIm(L) = triv(6) ⊕ std(5,1) ⊕ (4,2). dim 15.\nLOSS = S^(4,2), single irrep, dim 9, FAITHFUL — exactly predicted. Second faithful data point after (3,2) at n=5.\nS₆ derived series [720, 360] stalls at A₆ → non-solvable (wall persists).",
+      "tag_from_source": "[computer-verified n=3,4,5,6] (MN table independently verified) / [conjecture] (all-n)",
+      "reuse_shelf": false,
+      "loc": "CALC-12"
+    },
+    {
+      "kind": "proposition",
+      "name": "Role-pair permutation module identification (clean form of the law)",
+      "statement": "Across n=4,5,6, Im(L) = triv ⊕ std(n−1,1) ⊕ S^(n−2,2), which is exactly the decomposition of the permutation module of S_n on the C(n,2) role-pairs, M^(n−2,2) = ℂ[role-pairs]. So the realizable coupling carrier is the role-pair permutation module (dim C(n,2)); the n−2 chart-views of each pair are redundant (n·C(n−1,2) carrier components collapse to C(n,2) realizable).",
+      "tag_from_source": "[computer-verified n=3,4,5,6] / [conjecture] (all-n)",
+      "reuse_shelf": false,
+      "loc": "CALC-12"
+    },
+    {
+      "kind": "lemma",
+      "name": "ker L is the defining-function gauge freedom",
+      "statement": "ker L = G = {v⊗g + g⊗v} = the defining-function rescaling freedom F → φF (which shifts H by ∇φ⊗g + g⊗∇φ). Proven by explicit construction v_a = H_{a0} − ½H_{00}. So rank L = dim Sym²(ℝ^n) − n = C(n,2). (verified n=4..7: rank L = C(n,2), ker dim = n, gauge generators independent and span ker)",
+      "tag_from_source": "[proven] (general proof; load-bearing steps computer-verified n=4..9)",
+      "reuse_shelf": false,
+      "loc": "CALC-14, Step 1"
+    },
+    {
+      "kind": "lemma",
+      "name": "Im(L) is the quotient Sym²(std)",
+      "statement": "Im(L) ≅ Sym²(ℝ^n)/G ≅ Sym²(std), since Sym²(ℝ^n) = triv ⊕ std ⊕ Sym²(std) and G is exactly the g-involving part Sym²(triv) ⊕ (triv⊗std).",
+      "tag_from_source": "[proven]",
+      "reuse_shelf": false,
+      "loc": "CALC-14, Step 2"
+    },
+    {
+      "kind": "formula",
+      "name": "Character identity for Sym²(std) equals the role-pair character",
+      "statement": "χ_{Sym²std}(g) = ½(χ_std(g)² + χ_std(g²)) = C(fix,2) + #2cycles = role-pair character. (verified n=4..9) So Sym²(std) ≅ M^(n−2,2).",
+      "tag_from_source": "[proven]; verified n=4..9",
+      "reuse_shelf": true,
+      "loc": "CALC-14, Step 3"
+    },
+    {
+      "kind": "corollary",
+      "name": "Standing conclusion 1: n=4 carrier forced to the 12-component pair-resolved object",
+      "statement": "The n=4 coupling carrier is forced to be the 12-component pair-resolved object (faithfulness, CALC-06).",
+      "tag_from_source": "[proven]",
+      "reuse_shelf": false,
+      "loc": "Standing conclusions, item 1"
+    },
+    {
+      "kind": "corollary",
+      "name": "Standing conclusion 2: A_c is the n=3 shadow / S3 unique collapse",
+      "statement": "A_c is the n=3 shadow: S₃ is the unique role count whose carrier collapses to a single nontrivial irrep.",
+      "tag_from_source": "[proven]",
+      "reuse_shelf": false,
+      "loc": "Standing conclusions, item 2"
+    },
+    {
+      "kind": "corollary",
+      "name": "Standing conclusion 4: minimal faithful carrier = 6 components",
+      "statement": "Minimal faithful carrier = 4 magnitudes + (2,2) shape doublet = 6 components.",
+      "tag_from_source": "[computer-verified]",
+      "reuse_shelf": false,
+      "loc": "Standing conclusions, item 4"
+    },
+    {
+      "kind": "example",
+      "name": "Worked example: Abel-Ruffini is blind to the n=3->4 transition",
+      "statement": "Abel–Ruffini \"explains\" the n=4→5 boundary as the solvable/non-solvable line — but it is structurally blind to the n=3→4 transition (none → quotient shape), which is the carrier's most important move and sits entirely inside the solvable region (S₃, S₄ both solvable). So solvability is the wrong reading of our transition; the honest object underneath is the normal-subgroup lattice, of which solvability is just one lossy projection. We then measured the wall ourselves — the derived series stalling at A₅ (CALC-11) — instead of citing the theorem.",
+      "tag_from_source": "(load-bearing worked example; no separate tier tag given)",
+      "reuse_shelf": false,
+      "loc": "Methodology section (2), 'Imported math is a suspect'"
+    },
+    {
+      "kind": "prediction",
+      "name": "Lattice frame: normal-subgroup lattice as common source of both transitions",
+      "statement": "Both transitions we can actually see are readings of the role group's normal-subgroup lattice: S₃ has only {1, A₃, S₃}; S₄ gains the normal V₄ (and A₄) — exactly the V₄ whose quotient S₄/V₄ ≅ S₃ carries the (2,2) shape doublet (CALC-10); S₅ collapses it (nothing proper but the simple A₅). So n=3→4 = lattice gains V₄ → carrier gains the shape doublet, solvability unchanged; n=4→5 = lattice collapses → resolvent mechanism lost and solvability fails, simultaneously.",
+      "tag_from_source": "[both transitions verified — CALC-03/08/10 + solvability of S₃,S₄; lattice-as-common-source is a working frame on 2 data points]",
+      "reuse_shelf": false,
+      "loc": "Frontier map, Lattice frame"
+    },
+    {
+      "kind": "worked-result",
+      "name": "F5: abelianization and solvability of Sym(m) wr Sym(m)",
+      "statement": "Independent solvability cliff: Sym(m) ≀ Sym(m) contains A_m, non-solvable for m ≥ 5; the cubic's S₃ ≀ S₃ is solvable; the \"backward/expensive non-abelian part\" is qualitatively different above m=4, only measured at m ≤ 3. The abelianization was pinned ((Z/2)² always) — but abelianization is blind to solvability; we read the one invariant that doesn't see the cliff.",
+      "tag_from_source": "[m ≤ 3 measured; full derived series + m ≥ 5 + non-separable unmapped]",
+      "reuse_shelf": false,
+      "loc": "Frontier map, F5"
+    },
+    {
+      "kind": "proposition",
+      "name": "F6: the ambient curvature obstruction is a proven bounded wall",
+      "statement": "R^T doesn't channelize (not bilinear in the shape operator) — a proven, bounded wall.",
+      "tag_from_source": "[wall proven; its length / possible gates unmapped]",
+      "reuse_shelf": false,
+      "loc": "Frontier map, F6"
+    }
+  ],
+  "dispositions": [
+    {
+      "section": "Cold Open / Methodology (1)-(2)",
+      "status": "non-result (framing, register, methodology) except worked example flagged"
+    },
+    {
+      "section": "BOTTOM LINE (current)",
+      "status": "continuation / restates already-captured CALC-14 theorem and loss law"
+    },
+    {
+      "section": "CALC-01",
+      "status": "unit-1 (worked-result)"
+    },
+    {
+      "section": "CALC-02",
+      "status": "unit-2 (worked-result)"
+    },
+    {
+      "section": "CALC-03",
+      "status": "unit-3 (proposition)"
+    },
+    {
+      "section": "CALC-04",
+      "status": "unit-4 (worked-result/example)"
+    },
+    {
+      "section": "CALC-05",
+      "status": "unit-5 (formula)"
+    },
+    {
+      "section": "CALC-06",
+      "status": "unit-6 (proposition)"
+    },
+    {
+      "section": "CALC-07",
+      "status": "unit-7 (worked-result, negative)"
+    },
+    {
+      "section": "CALC-08",
+      "status": "unit-8, unit-9 (formula, definition); core loss=(2,2) result already-captured (item 2)"
+    },
+    {
+      "section": "CALC-09",
+      "status": "unit-10, unit-11 (corollary, corollary)"
+    },
+    {
+      "section": "CALC-10",
+      "status": "unit-12, unit-13, unit-14 (construction, formula, worked-result); resolvent=S4/V4 identification already-captured (item 5)"
+    },
+    {
+      "section": "CALC-11",
+      "status": "unit-15, unit-16 (worked-result, formula); derived series stall at A5 already-captured (item 3)"
+    },
+    {
+      "section": "CALC-12",
+      "status": "unit-17, unit-18 (worked-result, proposition)"
+    },
+    {
+      "section": "CALC-13",
+      "status": "unit-19, unit-20 (proposition, formula); faithfulness margin 2(n-3) already-captured (item 4)"
+    },
+    {
+      "section": "CALC-14",
+      "status": "unit-21, unit-22, unit-23 (lemma, lemma, formula); main theorem already-captured (item 1)"
+    },
+    {
+      "section": "Standing conclusions 1-8",
+      "status": "units 24-26 for items 1,2,4; items 3,5,6,7,8 already-captured or restate already-captured results"
+    },
+    {
+      "section": "Open / next",
+      "status": "non-result (open questions list, not yet computed)"
+    },
+    {
+      "section": "Frontier map meta-shape",
+      "status": "non-result (framing)"
+    },
+    {
+      "section": "Import-audit principle",
+      "status": "non-result (methodology statement)"
+    },
+    {
+      "section": "Lattice frame",
+      "status": "unit-28 (prediction)"
+    },
+    {
+      "section": "F1",
+      "status": "non-result (open/unmapped territory, no established fact)"
+    },
+    {
+      "section": "F2",
+      "status": "non-result (discussion); discharge references already-captured CALC-11 result"
+    },
+    {
+      "section": "F3",
+      "status": "non-result (open/unmapped)"
+    },
+    {
+      "section": "F4",
+      "status": "non-result (named open problem, never computed)"
+    },
+    {
+      "section": "F5",
+      "status": "unit-29 (worked-result)"
+    },
+    {
+      "section": "F6",
+      "status": "unit-30 (proposition)"
+    },
+    {
+      "section": "F7",
+      "status": "non-result (open/unmapped)"
+    }
+  ],
+  "counts": {
+    "units": 30,
+    "by_kind": {
+      "worked-result": 8,
+      "proposition": 5,
+      "formula": 6,
+      "definition": 1,
+      "corollary": 5,
+      "construction": 1,
+      "lemma": 2,
+      "example": 1,
+      "prediction": 1
+    },
+    "dispositioned": 28
+  }
+}

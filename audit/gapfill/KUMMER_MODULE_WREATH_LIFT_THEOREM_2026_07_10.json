@@ -1,0 +1,177 @@
+{
+  "file": "cella:docs/files/KUMMER_MODULE_WREATH_LIFT_THEOREM_2026-07-10.md",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Wreath-product notation C_2^s wreath_I G",
+      "statement": "Throughout, `C_2^s` means the elementary abelian group `(C_2)^s`, and\n`C_2^s wreath_I G` denotes the permutational wreath product for the action\nof `G` on `I`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, Setup"
+    },
+    {
+      "kind": "proposition",
+      "name": "Transitive faithful action of G on I=Hom_F(K,E)",
+      "statement": "Let\n\n```text\nI = Hom_F(K,E).\n```\n\nThen `|I|=d`, and `G` acts transitively and faithfully on `I`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, Setup"
+    },
+    {
+      "kind": "definition",
+      "name": "Decorated sheet field H",
+      "statement": "Define the decorated sheet field\n\n```text\nH = K(sqrt(r_1),...,sqrt(r_s))                (1.2)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, eq. (1.2)"
+    },
+    {
+      "kind": "definition",
+      "name": "Conjugate radical composite L",
+      "statement": "and the conjugate radical composite\n\n```text\nL = E(\n      sqrt(r_{alpha,i}) :\n      1<=alpha<=s, i in I\n    ).                                         (1.3)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, eq. (1.3)"
+    },
+    {
+      "kind": "definition",
+      "name": "Conjugate square-class module V",
+      "statement": "Let\n\n```text\nV = F_2^s tensor_F2 F_2[I].                   (2.1)\n```\n\nIt has basis vectors `e_{alpha,i}` indexed by the `sd` conjugate radicands. There is a natural `F_2[G]`-module map\n\n```text\ntheta: V -> E^*/E^{*2},\ntheta(e_{alpha,i}) = [r_{alpha,i}].            (2.2)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2, eqs. (2.1)-(2.2)"
+    },
+    {
+      "kind": "definition",
+      "name": "Relation module R, conjugate Kummer module W, and rho",
+      "statement": "Define\n\n```text\nR = ker(theta),\nW = im(theta) = V/R.                          (2.3)\n```\n\nThus:\n\n```text\nR = the module of multiplicative square relations among all conjugate\n    radicands;\n\nW = the conjugate Kummer module;\n\nrho = dim_F2 W = sd-dim_F2 R.                 (2.4)\n```\n\nBoth `R` and `W` are `G`-stable.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 2, eqs. (2.3)-(2.4)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 3.1 (Normal-closure theorem)",
+      "statement": "The field `L` in (1.3) is the normal closure of `H/F`. Moreover,\n\n```text\nGal(L/E) ~= Hom_F2(W,F_2) ~= (C_2)^rho,        (3.1)\n```\n\nand restriction gives an exact sequence\n\n```text\n1 -> W^vee -> Gal(L/F) -> G -> 1.             (3.2)\n```",
+      "tag_from_source": "proof complete",
+      "reuse_shelf": true,
+      "loc": "Section 3, Theorem 3.1"
+    },
+    {
+      "kind": "definition",
+      "name": "Valuation functional lambda_v and parity matrix A",
+      "statement": "Every discrete valuation `v` of `E` defines an `F_2`-linear functional\n\n```text\nlambda_v: W -> F_2,\nlambda_v([x]) = v(x) mod 2.                   (4.1)\n```\n\nThis is well-defined because every square has even valuation.\n\nChoose discrete valuations\n\n```text\nv_1,...,v_m\n```\n\nof `E`. Their parity matrix on the conjugate radicands is\n\n```text\nA = ( v_q(r_{alpha,i}) mod 2 )\n```\n\nwith `m` rows and `sd` columns.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4, eq. (4.1) and surrounding text"
+    },
+    {
+      "kind": "construction",
+      "name": "Geometric verification route for orbit valuation rows",
+      "statement": "In applications, the valuations in (5.1) often arise from prime divisors on the observable parameter space. A sufficient verification package is:\n\n1. the base divisor is not a component of the discriminant of the degree-`d` cover;\n2. hence it is unramified in `E/F` at its generic point;\n3. exactly one conjugate sheet has the required odd valuation;\n4. all off-sheet radicands have even valuation; and\n5. the relevant radicands are regular on a normal localized model.\n\nThe `G`-orbit of one prolongation then supplies the `d` rows associated with that divisor type.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5, Geometric verification route"
+    },
+    {
+      "kind": "construction",
+      "name": "Signed-permutation representation of Gal(L/F)",
+      "statement": "Choose square roots\n\n```text\nx_{alpha,i}=sqrt(r_{alpha,i}).\n```\n\nEvery element `tau in Gal(L/F)` restricts to some `g in G` and acts by\n\n```text\ntau(x_{alpha,i})\n  = epsilon_{alpha,i}(tau) x_{alpha,g(i)},\n\nepsilon_{alpha,i}(tau) in {+1,-1}.            (6.1)\n```\n\nThus, after the choices of square roots, there is a faithful signed-permutation representation\n\n```text\nGal(L/F) -> (C_2^s)^I semidirect G.           (6.2)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6, eqs. (6.1)-(6.2)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 6.2 (Symmetric-base form)",
+      "statement": "If the base monodromy is fully symmetric,\n\n```text\nG=S_d,\n```\n\nand the valuation criterion proves maximality, then\n\n```text\nGal(L/F) ~= C_2^s wreath S_d.                 (6.5)\n```\n\nThis is the form activated by the all-`k` symmetric-monodromy theorem.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6, Corollary 6.2"
+    },
+    {
+      "kind": "proposition",
+      "name": "Inertia interpretation of the valuation functional",
+      "statement": "Assume a discrete valuation `v` of `E` has residue characteristic different from two, and pass to the henselization at `v`. Under the Kummer pairing\n\n```text\nGal(L/E) x W -> F_2,\n```\n\nthe valuation functional `lambda_v` in (4.1), viewed as an element of\n`W^vee=Gal(L/E)`, is the nontrivial tame-inertia element at `v` whenever\n`lambda_v` is nonzero.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 7, Inertia interpretation"
+    },
+    {
+      "kind": "formula",
+      "name": "Local inertia sign action (7.1) and dual meaning of valuation rows",
+      "statement": "More explicitly, write locally\n\n```text\nr_{alpha,i}\n  = pi^{m_{alpha,i}} unit_{alpha,i}.\n```\n\nThen:\n\n```text\nall m_{alpha,i} even\n  => the Kummer extension is unramified at v;\n\nsome m_{alpha,i} odd\n  => the inertia subgroup has order two,\n     and its nontrivial element sends\n\n     sqrt(r_{alpha,i})\n       -> (-1)^{m_{alpha,i}} sqrt(r_{alpha,i}). (7.1)\n```\n\nThus each row of the valuation matrix has two simultaneous meanings:\n\n```text\nlinear-algebra meaning: it detects square-class relations;\ngeometric meaning:      it records the local inertia sign pattern.\n```\n\nThe inertia stratification and the Kummer-module calculation are therefore the same data viewed dually.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 7, eq. (7.1) and following text"
+    },
+    {
+      "kind": "prediction",
+      "name": "Rotating three-channel template",
+      "statement": "For the augmented rotating cover, the anticipated three families are\n\n```text\nr_1=u,\nr_2=gamma,\nr_3=delta_J=gamma-4P-16J^2.\n```\n\nThe valuation types are expected to have the matrix\n\n```text\nB_rot = [1 0 0]     even signed contact\n        [1 1 0]     odd signed contact\n        [0 0 1]     private delta_J prime.     (10.1)\n```\n\nIts determinant is one. Once the private primes are checked to be distinct across conjugate sheets, Theorem 5.1 gives rank `3d`. For the four-charge base `d=5`, this predicts\n\n```text\nGal(L_rot/F(J)) ~= C_2^3 wreath S_5.           (10.2)\n```\n\nEquation (10.2) is an application target, not promoted by the present abstract theorem alone.",
+      "tag_from_source": "anticipated; application target, not promoted by the present abstract theorem alone",
+      "reuse_shelf": false,
+      "loc": "Section 10, Rotating three-channel template"
+    },
+    {
+      "kind": "corollary",
+      "name": "All-k interface closure group",
+      "statement": "The all-`k` monodromy theorem supplies\n\n```text\nG=S_{delta_k}\n```\n\nfor every `k>=3`. Therefore any `s`-channel decorated realization above the axial mass cover that supplies an invertible sheet-level valuation matrix has closure group\n\n```text\nC_2^s wreath S_{delta_k}.                     (11.1)\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 11, All-k interface, eq. (11.1)"
+    },
+    {
+      "kind": "construction",
+      "name": "Proof-use checklist for the wreath-lift theorem",
+      "statement": "Before applying the theorem to a new decorated family, verify:\n\n```text\n[ ] K/F finite separable of degree d.\n[ ] E is the normal closure and G is known on the d embeddings.\n[ ] Every radicand r_alpha is nonzero in K.\n[ ] Conjugate radicands are regular at the chosen divisors.\n[ ] Chosen base divisors survive in the normal model.\n[ ] Ramification indices do not erase the required odd valuations.\n[ ] Off-sheet valuations are even.\n[ ] The sheet-level parity matrix B is invertible.\n```\n\nOnly after these checks may the maximal wreath conclusion be promoted.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 12, Proof-use checklist"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/header block", "status": "non-result"},
+    {"loc": "Section 1, opening paragraph (F, K/F, E, G=Gal(E/F))", "status": "continuation (premises of already-captured item 1)"},
+    {"loc": "Section 1, wreath notation", "status": "unit-1"},
+    {"loc": "Section 1, I=Hom_F(K,E) transitivity/faithfulness", "status": "unit-2"},
+    {"loc": "Section 1, eq. (1.2) H", "status": "unit-3"},
+    {"loc": "Section 1, eq. (1.3) L", "status": "unit-4"},
+    {"loc": "Section 2, eqs. (2.1)-(2.2)", "status": "unit-5"},
+    {"loc": "Section 2, eqs. (2.3)-(2.4)", "status": "unit-6"},
+    {"loc": "Section 3, Theorem 3.1 statement", "status": "unit-7"},
+    {"loc": "Section 3, proof of Theorem 3.1", "status": "continuation (proof, not re-derived)"},
+    {"loc": "Section 4, lambda_v definition and matrix A", "status": "unit-8"},
+    {"loc": "Section 4, Theorem 4.1 statement and proof", "status": "already-captured (item 2)"},
+    {"loc": "Section 4, closing remark on one-directional criterion", "status": "non-result"},
+    {"loc": "Section 5, opening remark and eq. (5.1)-(5.2)", "status": "continuation (already-captured item 2)"},
+    {"loc": "Section 5, Theorem 5.1 statement and proof", "status": "already-captured (item 2)"},
+    {"loc": "Section 5, Geometric verification route", "status": "unit-9"},
+    {"loc": "Section 6, eqs. (6.1)-(6.2)", "status": "unit-10"},
+    {"loc": "Section 6, Theorem 6.1 statement and proof", "status": "already-captured (item 1)"},
+    {"loc": "Section 6, Corollary 6.2", "status": "unit-11"},
+    {"loc": "Section 7, inertia interpretation main claim", "status": "unit-12"},
+    {"loc": "Section 7, eq. (7.1) and dual-meaning remarks", "status": "unit-13"},
+    {"loc": "Section 8, relation module / nonmaximal lift discussion (8.1)", "status": "already-captured (item 4)"},
+    {"loc": "Section 9, static four-charge crown, eqs. (9.1)-(9.2)", "status": "already-captured (item 3)"},
+    {"loc": "Section 10, Rotating three-channel template, eqs. (10.1)-(10.2)", "status": "unit-14"},
+    {"loc": "Section 11, All-k interface, eq. (11.1)", "status": "unit-15"},
+    {"loc": "Section 11, closing remark on base group", "status": "non-result"},
+    {"loc": "Section 12, Proof-use checklist", "status": "unit-16"},
+    {"loc": "Section 13, Bottom line", "status": "non-result (restatement of already-captured theorem)"}
+  ],
+  "counts": {
+    "units": 16,
+    "by_kind": {
+      "notation": 1,
+      "proposition": 2,
+      "definition": 5,
+      "theorem": 1,
+      "construction": 3,
+      "corollary": 2,
+      "formula": 1,
+      "prediction": 1
+    },
+    "dispositioned": 28
+  }
+}

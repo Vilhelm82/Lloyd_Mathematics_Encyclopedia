@@ -1,0 +1,305 @@
+{
+  "file": "cella:docs/files/LOG_ENTRY_R5_total_reality_v2.md",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Pointwise setup notation (w_i, s_eps, a_eps, Phi_k, D_k)",
+      "statement": "w_i(u) = sqrt(u + N_i^2)        (real branch, u >= -min_i N_i^2),\ns_eps(u) = sum_i eps_i w_i(u),   a_eps = sum_i eps_i            (imbalance),\nPhi_k(m, M) = product_{eps} (4M - s_eps(m^2)) = N_k(m^2),\nD_k = 2^k (k odd),  2^k - binom(k, k/2) (k even);  deg_u N_k = D_k/2.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions"
+    },
+    {
+      "kind": "definition",
+      "name": "Strict physical chamber Cham",
+      "statement": "**Strict physical chamber** `Cham = { 4M > sum_i |N_i| }`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions"
+    },
+    {
+      "kind": "corollary",
+      "name": "M > 0 automatic on Cham",
+      "statement": "On `Cham`, `M > 0` automatically (`4M > Σ|N_i| >= 0`) **[v2, audit 4.8.2 — (H1) not needed for this]**.",
+      "tag_from_source": "[v2, audit 4.8.2]",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions"
+    },
+    {
+      "kind": "definition",
+      "name": "Physical root u_phys (monotone-selection definition)",
+      "statement": "The **physical root** `u_phys > 0` is the unique solution of `g(u) := s_{(+,...,+)}(u) = 4M` on `u >= 0` (strict monotonicity of `g`; audit 4.1 PASS).",
+      "tag_from_source": "audit 4.1 PASS",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions"
+    },
+    {
+      "kind": "notation",
+      "name": "Hypotheses (H1), (H2)",
+      "statement": "Hypotheses **(H1)** `N_i != 0`, **(H2)** `N_i^2 != N_j^2` are invoked only where flagged.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions"
+    },
+    {
+      "kind": "proposition",
+      "name": "Pencil attribution — sign-conjugate NPS pencil",
+      "statement": "**[v2, R1] Attribution.** This is the **sign-conjugate NPS pencil**: it is orthogonally equivalent to the sign convention displayed by Nie–Parrilo–Sturmfels (simultaneously flipping the signs of the slot Pauli matrices is an orthogonal conjugation), hence has the same determinant and the same positive-semidefinite region. All spectral statements below are convention-independent.",
+      "tag_from_source": "[v2, R1]",
+      "reuse_shelf": false,
+      "loc": "§1.1 The axial pencil"
+    },
+    {
+      "kind": "proposition",
+      "name": "Spectral fact for A(x,y) and det L(m,0)",
+      "statement": "**Spectral fact** (commuting slots; audit 4.2 PASS): `spec A(x,y) = { s_eps : eps ∈ {±1}^k }` and\n\ndet L(m, 0) = Phi_k(m, M) = N_k(m^2)        (identically; no normalization).",
+      "tag_from_source": "audit 4.2 PASS",
+      "reuse_shelf": true,
+      "loc": "§1.1 The axial pencil"
+    },
+    {
+      "kind": "formula",
+      "name": "(B-2) Leading-coefficient law",
+      "statement": "**(B-2)** Leading-coefficient law §3.1b [ESTABLISHED] — `lc(N_k) != 0` whenever `M != 0`; used in R5e and Remark C′.",
+      "tag_from_source": "ESTABLISHED",
+      "reuse_shelf": true,
+      "loc": "§2 Imported and banked inputs"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma A — strict chamber is the definiteness locus",
+      "statement": "**Lemma A.** `λ_min(L_0) = 4M - Σ_i |N_i|`. Hence `L_0 ≻ 0 ⟺ (M,N) ∈ Cham` and `L_0 ⪰ 0 ⟺ 4M >= Σ_i |N_i|`. *(Audit 4.3: PASS exactly — \"a genuine exact bridge.\")*\n\n*Proof.* `spec A(0,0) = { -Σ_i eps_i N_i } = { Σ_i eps_i |N_i| }` as a set; maximum `Σ_i |N_i|`. ∎",
+      "tag_from_source": "Audit 4.3: PASS exactly",
+      "reuse_shelf": true,
+      "loc": "§3 Lemma A"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma B — definite symmetric pencils are real-rooted along lines",
+      "statement": "**Lemma B (classical).** `L_0 ≻ 0`, `Z` symmetric, `q(t) = det(L_0 - tZ)`. Then with `S = L_0^{-1/2} Z L_0^{-1/2}` (symmetric, real spectrum `μ_j`):\n\nq(t) = det(L_0) · product_j (1 - t·μ_j);\ndeg q = rank Z,  lc(q) != 0;  all roots real, roots = 1/μ_j (μ_j != 0),\nroot multiplicity = eigenvalue multiplicity;\ninertia: #positive (negative) roots, with multiplicity,\n         = #positive (negative) eigenvalues of Z    (Sylvester).\n\n*(Audit 4.4: PASS exactly.)* HV's converse is nowhere used.",
+      "tag_from_source": "Audit 4.4: PASS exactly; classical",
+      "reuse_shelf": true,
+      "loc": "§4 Lemma B"
+    },
+    {
+      "kind": "theorem",
+      "name": "R5a — Definite-pencil theorem (chamber, reality, degree, inertia)",
+      "statement": "(1) L_0 ≻ 0, and Cham is exactly the region where this holds (Lemma A).\n(2) q(m) = det(L_0 - mZ) = N_k(m^2) has deg_m q = rank Z = D_k, lc != 0,\n    and EVERY root of q is real. q is even (X_all-conjugation, §7 Rem. A).\n(3) Inertia: exactly #{eps : a_eps > 0} = D_k/2 positive m-roots, counted\n    with multiplicity.\n\n*(Audit 4.5: PASS. The `Z`-spectrum is `{a_eps}`; zero eigenspace has dimension `binom(k,k/2)` for even `k`, zero for odd.)*",
+      "tag_from_source": "Audit 4.5: PASS",
+      "reuse_shelf": true,
+      "loc": "§5 R5a"
+    },
+    {
+      "kind": "formula",
+      "name": "R5b — spectral factorization formula of N_k(u) via singular values of T",
+      "statement": "N_k(u) = det(L_0) · product_{j=1}^{D_k/2} ( 1 - u·σ_j(T)^2 ),\n\nthe product over the **nonzero singular values of `T`, with multiplicity**.",
+      "tag_from_source": "Audit 6.1, 6.5; counter-audited",
+      "reuse_shelf": true,
+      "loc": "§5 R5b"
+    },
+    {
+      "kind": "corollary",
+      "name": "R5b(2) — root multiplicity equals singular-value multiplicity",
+      "statement": "(2) Root multiplicity = singular-value multiplicity.",
+      "tag_from_source": "Audit 6.1, 6.5; counter-audited",
+      "reuse_shelf": true,
+      "loc": "§5 R5b"
+    },
+    {
+      "kind": "theorem",
+      "name": "R5b(3) — strict coefficient-sign alternation",
+      "statement": "(3) Strict coefficient-sign alternation: writing\n    N_k(u) = c_0 + c_1 u + ... + c_n u^n, n = D_k/2, we have\n    (-1)^r c_r > 0 for every r — a free exact falsification gate for any\n    symbolic expansion of N_k on the chamber.\n\n*Proof.* Block Schur:\ndet(L_0 - mZ) = det(A)·det(B - m^2 C^T A^{-1} C)\n = det(L_0)·det(I - u·T^T T) with u = m^2; T^T T ⪰ 0 has eigenvalues\nσ_j(T)^2. Rank: deg_u N_k = rank(T^T T) = rank C = D_k/2. Alternation:\nc_r = det(L_0)·(-1)^r e_r(σ_1^2, ..., σ_n^2) with all σ_j^2 > 0. ∎\n\n*(Audit 6.1, 6.5; counter-audited. Cross-check: at `k = 4`, `n = 5`, the law gives `c_5 < 0`, matching `lc(N_4) = -2^{24} M^6` from §3.1b. The direct complex-square-root argument of v1 (audit 4.6 PASS) is retained as a second proof of positivity.)*",
+      "tag_from_source": "Audit 6.1, 6.5; counter-audited",
+      "reuse_shelf": true,
+      "loc": "§5 R5b"
+    },
+    {
+      "kind": "theorem",
+      "name": "R5c-0 — Sheet saturation",
+      "statement": "**R5c-0 (Saturation).** On `Cham`:\n\nEvery positive-imbalance sheet (a_eps > 0) crosses the level 4M at exactly\none u > 0, and that crossing is transverse (order 1). Sheets with\na_eps <= 0 have NO crossing. Consequently:\n  - every multiple root of N_k on Cham is a COLLISION of crossings from\n    distinct positive-imbalance sheets;\n  - the critical-sheet mechanism (sum_i eps_i / w_i = 0 tangency) produces\n    NO axial discriminant point inside the strict chamber — for ANY sheet,\n    not only the physical one.\n\n*Proof.* By R5a+R5b every root of `N_k` is real and `> 0`, so the total\nroot multiplicity in `(0, ∞)` equals `deg N_k = D_k/2` — the **budget**.\n(The saturation theorem is thus a corollary of total reality, not\nindependent of it.) Each sheet with `a_eps > 0` satisfies\n`s_eps(0) <= Σ|N_i| < 4M` and `s_eps(u) = a_eps·sqrt(u) + O(u^{-1/2}) → ∞`,\nhence crosses at least once (IVT). Near any root `u_0 > 0` all `w_i` are\nanalytic and positive, so `ord_{u_0} N_k = Σ_eps ord_{u_0}(4M - s_eps)`.\nThe `D_k/2` positive-imbalance sheets therefore contribute at least\n`D_k/2` to the budget; equality forces each to contribute exactly `1`\n(one crossing, transverse — a tangency would cost `>= 2`) and all other\nsheets to contribute `0`. ∎",
+      "compressed": true,
+      "tag_from_source": "Audit 6.2; counter-audited",
+      "reuse_shelf": false,
+      "loc": "§5 R5c (R5c-0)"
+    },
+    {
+      "kind": "theorem",
+      "name": "R5c-1 — Unique least root",
+      "statement": "**R5c-1 (Unique least root).** `u_phys` is the **unique least** root of\n`N_k` at every point of `Cham`, and it is simple (order 1) without (H1) or\n(H2).\n\n*Proof.* Simplicity is R5c-0 applied to the all-plus sheet (equivalently,\nthe v1 argument — audit 4.7 PASS). Leastness: at a shadow crossing `u` of\nsheet `eps` with `I_- = {i : eps_i = -1} != ∅`,\n\n4M = s_eps(u) = g(u) - 2·Σ_{i ∈ I_-} w_i(u)   ⇒   g(u) > 4M = g(u_phys),\n\nand `g` strictly increasing gives `u > u_phys`. ∎ *(Audit 6.3.)*",
+      "tag_from_source": "Audit 6.3",
+      "reuse_shelf": true,
+      "loc": "§5 R5c (R5c-1)"
+    },
+    {
+      "kind": "formula",
+      "name": "R5c-3 — Sensitivity / condition-number formulas",
+      "statement": "**R5c-3 (Sensitivity / condition numbers).** Implicit differentiation of\n`g(u_phys) = 4M`:\n\n∂u_phys/∂M   =  8 / Σ_i (1/w_i(u_phys))  >  0,\n∂u_phys/∂N_j = -2 N_j / [ w_j(u_phys) · Σ_i (1/w_i(u_phys)) ].\n\nThe selected mass-square root increases strictly in `M` and decreases as a\nfixed-sign charge magnitude grows; these are the condition numbers for\ncertified numerical continuation. *(Audit 6.7; verified.)*",
+      "tag_from_source": "Audit 6.7; verified",
+      "reuse_shelf": true,
+      "loc": "§5 R5c (R5c-3)"
+    },
+    {
+      "kind": "corollary",
+      "name": "R5d(2) — shadow-root ordering by charge magnitude",
+      "statement": "(2) the four shadow roots are canonically and strictly ordered by charge\n    magnitude: |N_i| > |N_j|  ⇒  u_shadow(i) > u_shadow(j).\n\n*Proof.* ... Ordering: `|N_i| > |N_j| ⇒ w_i(u) > w_j(u)` for all `u >= 0`, so\n`h_i := g - 2w_i < h_j` pointwise; at `u_j` (crossing of `j`),\n`h_i(u_j) < h_j(u_j) = 4M`; since `h_i` has a single transverse crossing\nand `h_i → +∞`, the set `{h_i > 4M}` is `(u_i, ∞)`, forcing `u_j < u_i`. ∎\n*(Audit 6.6; counter-audited, ordering step completed via saturation.)*",
+      "tag_from_source": "Audit 6.6; counter-audited",
+      "reuse_shelf": true,
+      "loc": "§5 R5d"
+    },
+    {
+      "kind": "theorem",
+      "name": "R5e — Generic simplicity for all k (corrected wording)",
+      "statement": "Assume (H1), (H2). For a degree-`n` polynomial `f`,\n\nDisc(f) = (-1)^{n(n-1)/2} · Res(f, f') / lc(f),\n\na polynomial in the coefficients of `f`. Thm 4b (B-1) gives `N_k`\nirreducible over `F`, hence separable (char 0), hence\n`Res_u(N_k, dN_k/du) != 0` in `F`; with `lc(N_k) != 0` on `M > 0` (B-2) —\nand `M > 0` holds on all of `Cham` — `Disc_u N_k` is a **nonzero\npolynomial** in `(M, N)`. Its real zero set meets `Cham` in a proper\nrelatively-closed real-algebraic subset `Sigma`; on `Cham \\ Sigma` all\n`D_k/2` roots of `N_k` are simple. On all of `Cham`, by R5c-0, every\nmultiple root is an inter-sheet **collision** among positive-imbalance\nsheets — never a tangency.\n\n**Scope (audit 4.8.3, guardrail-grade):** generic irreducibility proves\nthe discriminant *polynomial* is nonzero. It does **not** prove\nirreducibility, separability, or `S_5` at every real point satisfying\n(H1)/(H2): specialized instances require per-point certification.",
+      "tag_from_source": "audit 4.8.3, guardrail-grade",
+      "reuse_shelf": true,
+      "loc": "§5 R5e"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Exact degeneracy witness (2,1,1,1,1) — factorization pattern (1,4)",
+      "statement": "**Exact degeneracy witness (retained, repurposed).** The point\n`(M, N) = (2, 1, 1, 1, 1)` lies in `Cham` but violates (H2). Grouping the\nsixteen sheets by imbalance (`a ∈ {±4, ±2, 0}` with multiplicities\n`(1,1,4,4,6)`) gives the **exact** factorization\n\nN_4(u) = 2^30 · (3 - u) · (15 - u)^4,\nu_phys = 3 (simple),     u_shadow = 15 (multiplicity 4),\n\nindependently re-verified symbolically in the counter-audit. This is an\nexact certificate of Branch E's all-equal stratum pattern **(1, 4)** — the\nfirst fully explicit instance — and a live demonstration of R5d's\ncontrapositive (four (H2)-violations ⇒ fourfold shadow collision). It\ncannot certify simplicity; it certifies the degeneracy lattice.",
+      "tag_from_source": "independently re-verified symbolically in the counter-audit",
+      "reuse_shelf": false,
+      "loc": "§6 Degeneracy and distinct-charge witnesses"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Distinct-charge witness (3,1,2,3,4)",
+      "statement": "**Distinct-charge witness (replacement).** `(M, N) = (3, 1, 2, 3, 4)`:\n`4M = 12 > 10 = Σ|N_i|`, (H1)/(H2) hold. Queued Cella certificate: exact\nSturm-sequence or rational-interval isolation of the five roots (a\nfloating-point pre-read shows five separated positive roots; per the\naperture doctrine the float is the scout, and only the exact certificate\nwill be banked).",
+      "tag_from_source": "floating-point pre-read (not yet exact-certified)",
+      "reuse_shelf": false,
+      "loc": "§6 Degeneracy and distinct-charge witnesses"
+    },
+    {
+      "kind": "definition",
+      "name": "Remark A — matricial deck avatar (parity grading of the spectral problem)",
+      "statement": "**Remark A (matricial deck avatar — now load-bearing).** `X_all = σ_x^{⊗k}`\nrealizes `τ : m → -m` by conjugation; the pencil's `Ad(X_all)`-even part is\n`L_0`, odd part `m·Z`. In v1 this was decoration; in v2 it is the engine of\nR5b: **the deck involution is the parity grading of the spectral problem**,\nand the mass fiber is the singular-value spectrum of the odd block in the\neven metric. Feeds Branch B item 3 and Branch F.",
+      "tag_from_source": "now load-bearing",
+      "reuse_shelf": false,
+      "loc": "§7 Remark A"
+    },
+    {
+      "kind": "proposition",
+      "name": "Remark B — closed-chamber limit (qualified)",
+      "statement": "**Remark B (closed-chamber limit — qualified) [v2, R5-corr].** On the\nnontrivial closed chamber (`M > 0`), real-rootedness and nonnegativity pass\nto the boundary `4M = Σ|N_i|` at fixed degree (lc nonvanishing, B-2), and\nthe physical branch reaches `u = 0` — the all-plus component of the signed\naxial-contact divisor (R18). If all charges are nonzero it is the **unique**\nsigned sheet at that contact; **zero-charge channels permit additional\nshadow sheets to meet the same point** (flipping signs in zero channels\ndoes not move `s_eps(0)`). The degenerate origin `(M, N) = (0, 0)` is\nexcluded from any fixed-degree continuity statement (even-`k` lc collapse).\nRemark-grade.",
+      "tag_from_source": "[v2, R5-corr]; Remark-grade",
+      "reuse_shelf": false,
+      "loc": "§7 Remark B"
+    },
+    {
+      "kind": "corollary",
+      "name": "Remark C′ — root count, now a theorem",
+      "statement": "**Remark C′ (root count — now a theorem) [v2, R6].** \"One root per\npositive-imbalance sheet\" is R5c-0 verbatim; with multiplicity it is R5a(3)\nby inertia. The equal-charge witness (§6) shows why \"with multiplicity\"\nmattered: four sheets, one `u`-value.",
+      "tag_from_source": "[v2, R6]",
+      "reuse_shelf": false,
+      "loc": "§7 Remark C′"
+    },
+    {
+      "kind": "proposition",
+      "name": "Remark D — arithmetic specializations (corrected)",
+      "statement": "**Remark D (arithmetic specializations — corrected) [v2, R2].** Every\nstrict-chamber specialization of `N_4` has five positive real roots counted\nwith multiplicity (R5b). At any rational or algebraic chamber\nspecialization for which `N_4` is *additionally certified* irreducible with\nGalois group `S_5`, the resulting quintic field is totally real. **Generic\n`S_5` does not imply `S_5` at every chamber point** (Hilbert irreducibility\nis an almost-all statement, I-3); arithmetic instances must be certified\nper point. Branch I inherits this wording.",
+      "tag_from_source": "[v2, R2]",
+      "reuse_shelf": false,
+      "loc": "§7 Remark D"
+    },
+    {
+      "kind": "corollary",
+      "name": "Remark E — what strictness buys",
+      "statement": "**Remark E (what strictness buys).** Unchanged from v1: definiteness of\n`L_0`; `N_k(0) > 0`; `u_phys > 0`. The boundary costs exactly strictness,\nper Remark B.",
+      "tag_from_source": "Unchanged from v1",
+      "reuse_shelf": false,
+      "loc": "§7 Remark E"
+    },
+    {
+      "kind": "prediction",
+      "name": "THM-005a classification — translated/proved",
+      "statement": "THM-005a  (definite pencil over the strict chamber ⇒ real axial fiber;\n           parity involution ⇒ positive quotient fiber; first-exit\n           eigenvalue formula)\n           = TRANSLATED / PROVED in this realization. Native count: NO.",
+      "tag_from_source": "TRANSLATED / PROVED in this realization. Native count: NO.",
+      "reuse_shelf": false,
+      "loc": "§8 Absorption test — Verdict"
+    },
+    {
+      "kind": "prediction",
+      "name": "THM-005b classification — candidate-native bridge",
+      "statement": "THM-005b  (the physically selected branch = the first spectrahedral exit\n           = the distinguished BPS wall component, compatibly with cover\n           covariants and wall data)\n           = CANDIDATE-NATIVE BRIDGE; PROVED in the founding realization;\n           abstract candidate-language form remains LEAD.\n           Native count: NOT YET.",
+      "tag_from_source": "CANDIDATE-NATIVE BRIDGE; PROVED in the founding realization; Native count: NOT YET.",
+      "reuse_shelf": false,
+      "loc": "§8 Absorption test — Verdict"
+    },
+    {
+      "kind": "proposition",
+      "name": "Finding 2 — spectrahedral first-exit is canonically distinguished",
+      "statement": "**Finding 2 (honest, strengthened by the audit): the absorption is LARGER\nthan v1 claimed.** v1 asserted \"hyperbolicity theory has no distinguished\nroot.\" That is too strong: given a definite base point and an **oriented\nray**, spectrahedral theory canonically distinguishes the first boundary\nexit, `m_first = 1/λ_max(S)` — and in this realization `m_first = m_phys`\n(R5c-2). Equivariant definite-pencil theory therefore absorbs:\n\n- bare total reality;\n- positivity after the even quotient (parity grading + definiteness);\n- root multiplicity as spectral (singular-value) multiplicity;\n- first-exit / least-root SELECTION — the mechanism itself.",
+      "tag_from_source": "honest, strengthened by the audit",
+      "reuse_shelf": false,
+      "loc": "§8 Absorption test — Finding 2"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Changelog v1→v2 list (items 1–10)", "status": "non-result"},
+    {"loc": "§0 Purpose and placement, mermaid flowchart", "status": "non-result"},
+    {"loc": "§1 Setup and conventions notation", "status": "unit-1"},
+    {"loc": "§1 Strict physical chamber Cham", "status": "unit-2"},
+    {"loc": "§1 M>0 automatic on Cham", "status": "unit-3"},
+    {"loc": "§1 physical root u_phys definition", "status": "unit-4"},
+    {"loc": "§1 Hypotheses H1,H2", "status": "unit-5"},
+    {"loc": "§1.1 axial pencil definition (A,L,L(m,0),L_0,Z)", "status": "already-captured (#1)"},
+    {"loc": "§1.1 Attribution remark", "status": "unit-6"},
+    {"loc": "§1.1 Spectral fact", "status": "unit-7"},
+    {"loc": "§2 (I-1) NPS spectral/determinantal representation", "status": "non-result (citation)"},
+    {"loc": "§2 (I-2) Definite-pencil lemma citation", "status": "non-result (citation)"},
+    {"loc": "§2 (I-3) Hilbert irreducibility citation", "status": "non-result (citation)"},
+    {"loc": "§2 (B-1) Thm 4b generic irreducibility citation", "status": "non-result (citation)"},
+    {"loc": "§2 (B-2) Leading-coefficient law", "status": "unit-8"},
+    {"loc": "§2 (B-3) Isolation arguments citation", "status": "non-result (citation)"},
+    {"loc": "§3 Lemma A", "status": "unit-9"},
+    {"loc": "§4 Lemma B", "status": "unit-10"},
+    {"loc": "§5 intro paragraph", "status": "non-result"},
+    {"loc": "§5 R5a", "status": "unit-11"},
+    {"loc": "§5 R5b block decomposition (L_0=diag(A,B), Z=[[0,C],[C^T,0]])", "status": "already-captured (#3)"},
+    {"loc": "§5 R5b spectral factorization formula", "status": "unit-12"},
+    {"loc": "§5 R5b(1) every root real strictly positive", "status": "already-captured (#2)"},
+    {"loc": "§5 R5b(2) root multiplicity", "status": "unit-13"},
+    {"loc": "§5 R5b(3) sign alternation", "status": "unit-14"},
+    {"loc": "§5 R5c-0 Saturation", "status": "unit-15"},
+    {"loc": "§5 R5c-1 Unique least root", "status": "unit-16"},
+    {"loc": "§5 R5c-2 exact selection formula (u_phys = λ_max(S)^-2)", "status": "already-captured (#4)"},
+    {"loc": "§5 R5c-3 Sensitivity formulas", "status": "unit-17"},
+    {"loc": "§5 R5d(1) all five roots simple under H2 alone", "status": "already-captured (#5)"},
+    {"loc": "§5 R5d(2) shadow-root ordering", "status": "unit-18"},
+    {"loc": "§5 R5e Generic simplicity + Disc identity", "status": "unit-19"},
+    {"loc": "§6 Exact degeneracy witness (2,1,1,1,1)", "status": "unit-20"},
+    {"loc": "§6 Distinct-charge witness (3,1,2,3,4)", "status": "unit-21"},
+    {"loc": "§7 Remark A", "status": "unit-22"},
+    {"loc": "§7 Remark B", "status": "unit-23"},
+    {"loc": "§7 Remark C′", "status": "unit-24"},
+    {"loc": "§7 Remark D", "status": "unit-25"},
+    {"loc": "§7 Remark E", "status": "unit-26"},
+    {"loc": "§8 Registered question", "status": "non-result"},
+    {"loc": "§8 Finding 1 (literal NO)", "status": "non-result"},
+    {"loc": "§8 Finding 2", "status": "unit-27"},
+    {"loc": "§8 Finding 3 (the residue)", "status": "non-result"},
+    {"loc": "§8 Verdict SPLIT prose", "status": "non-result"},
+    {"loc": "§8 THM-005a classification", "status": "unit-28"},
+    {"loc": "§8 THM-005b classification", "status": "unit-29"},
+    {"loc": "§8 closing thesis note paragraph", "status": "non-result"},
+    {"loc": "§9 What this entry does NOT prove (items 1–6)", "status": "non-result (gap ledger)"},
+    {"loc": "§10 Register, map, and ledger deltas", "status": "non-result (bookkeeping)"},
+    {"loc": "§11 Verification record and remaining queue", "status": "non-result (bookkeeping)"}
+  ],
+  "counts": {
+    "units": 29,
+    "by_kind": {
+      "notation": 2,
+      "definition": 3,
+      "corollary": 5,
+      "proposition": 5,
+      "lemma": 2,
+      "theorem": 5,
+      "formula": 3,
+      "worked-result": 2,
+      "prediction": 2
+    },
+    "dispositioned": 50
+  }
+}

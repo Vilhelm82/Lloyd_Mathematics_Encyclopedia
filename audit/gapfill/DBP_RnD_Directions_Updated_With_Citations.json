@@ -1,0 +1,254 @@
+{
+  "file": "cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+  "units": [
+    {
+      "kind": "proposition",
+      "name": "Single-scalar aliasing at every n",
+      "statement": "a single scalar such as `j`, `K_G`, or one channel aliases shape at every `n`",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Executive assessment, line 68 (footnote SR-dim)"
+    },
+    {
+      "kind": "definition",
+      "name": "Retired scalar-blindness thesis, corrected form",
+      "statement": "full sigma_r spectrum resolves shape iff n <= 4\nsingle scalar aliases shape at every n\nn >= 5 requires carrier-level structure by dimension",
+      "tag_from_source": "corrected",
+      "reuse_shelf": true,
+      "loc": "§1 'What is now settled or retired', lines 85-91"
+    },
+    {
+      "kind": "theorem",
+      "name": "Carrier theorem (role-pair module)",
+      "statement": "Im(L) ≅ M^(n−2,2)\n     = C[role-pairs]\n     = triv ⊕ std(n−1,1) ⊕ S^(n−2,2)",
+      "tag_from_source": "proven for all `n`, with load-bearing steps computer-verified for `n = 4..9`",
+      "reuse_shelf": true,
+      "loc": "§2 'The carrier theorem is done, not a direction', lines 99-107"
+    },
+    {
+      "kind": "definition",
+      "name": "Gauge-normal carrier O and Lambda",
+      "statement": "O_ij = H_ij - g_i H_jj/(2g_j) - g_j H_ii/(2g_i)\nLambda_{k,{j,l}} = O_jk + O_kl - O_jl",
+      "tag_from_source": "standing",
+      "reuse_shelf": true,
+      "loc": "§2, lines 111-116"
+    },
+    {
+      "kind": "theorem",
+      "name": "Pure-coupling depth theorem",
+      "statement": "For all r >= 2 and n >= 2r,\nκ_{r;r,0} realizes S^(n−r,r).",
+      "tag_from_source": "proven, complete, and with no gaps",
+      "reuse_shelf": true,
+      "loc": "§3 'The pure-coupling depth theorem is done', lines 126-131"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Exact n=4 two-state carrier witness",
+      "statement": "the standing exact witness at `n = 4`, where two different Hessians have identical magnitude vector `(C) = (6, 33, 33, 54)` but different carrier data, with isotypic norms recorded",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§4 'The two-state scalar-loss demonstration is no longer a theorem target', line 148"
+    },
+    {
+      "kind": "proposition",
+      "name": "Role S3 vs monodromy S3 non-identification",
+      "statement": "role S3 != monodromy S3\nverdict: no_canonical_comparison_map",
+      "tag_from_source": "closed",
+      "reuse_shelf": false,
+      "loc": "§5 'The same-S3 question is closed', lines 158-163"
+    },
+    {
+      "kind": "theorem",
+      "name": "Cyclic wreath product-cover law",
+      "statement": "product cover = C_mP wr C_mP\norder = m_P^(m_P+1)",
+      "tag_from_source": "corrects the original `Sym(m_P) wr Sym(m_P)` version",
+      "reuse_shelf": true,
+      "loc": "§6 'The symmetric-wreath claim is corrected', lines 173-178"
+    },
+    {
+      "kind": "prediction",
+      "name": "Arithmetic track j=128 non-CM result summary",
+      "statement": "j = 128 exactly\nnon-CM elliptic period\nthree independent numerical routes to 60 digits\nclosed form in elliptic integrals\nj(s) monotone coupling landscape",
+      "tag_from_source": "`j = 128` is rational, non-CM, not a class-number-1 CM value, and not reducible to the usual clean `π`, `Γ(1/3)`, or `Γ(1/4)` forms",
+      "reuse_shelf": false,
+      "loc": "§7 'The arithmetic track is more mature than the old brief implied', lines 188-196"
+    },
+    {
+      "kind": "definition",
+      "name": "n=2 DBP channel-inverse metric",
+      "statement": "g_DBP = -h^(-1)\nh = Σ_i κ_{c,i} dE_i ⊗ dE_i",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "'Highest-value live directions' §1, lines 265-268"
+    },
+    {
+      "kind": "proposition",
+      "name": "Metric positivity and singularity report (n=2)",
+      "statement": "this metric is positive-definite on the Kerr wedge, singular on the role boundaries, and that its curvature detects boundaries where conventional GTD-II is blind",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "'Highest-value live directions' §1, line 270 (footnote GTD-metric)"
+    },
+    {
+      "kind": "proposition",
+      "name": "GTD-DBP complementarity law (n=2)",
+      "statement": "The complementarity law is already verified across Kerr, Reissner-Nordström, and van der Waals: GTD-II carries an order-2 pole on the instability/transition locus, while DBP carries order-3 poles on generic role boundaries and order-4 poles where a boundary is reflection-fixed.",
+      "tag_from_source": "verified",
+      "reuse_shelf": false,
+      "loc": "'Highest-value live directions' §1, line 272 (footnote GTD-complement)"
+    },
+    {
+      "kind": "definition",
+      "name": "Canonicity criteria for candidate n=3 channel form h_3",
+      "statement": "1. reduce exactly to the n = 2 channel-inverse construction\n2. be S3-symmetric on the three charge roles\n3. factor through O or directional normal-curvature objects, not raw H\n4. have controlled sign / definiteness on the physical Kerr-Newman wedge\n5. degenerate or blow up on the physical role-boundary divisors:\n   T = 0, Ω = 0, Φ_e = 0\n6. be testable against the n = 3 Davies surface D3",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "'Highest-value live directions' §1, lines 288-298"
+    },
+    {
+      "kind": "notation",
+      "name": "Channel coupling-graph topology classes",
+      "statement": "no edge\nsingle edge\nchain\ntriangle\nstar\nbipartite\ncomplete",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "'Highest-value live directions' §2, lines 352-359"
+    },
+    {
+      "kind": "notation",
+      "name": "Mixed bidegree grid mapped edges",
+      "statement": "pure-coupling column: depth theorem, all r, n >= 2r\nr = 2 row: triangle / shadow law\nnormalization boundary: parity law",
+      "tag_from_source": "mapped",
+      "reuse_shelf": false,
+      "loc": "'Highest-value live directions' §3, lines 400-404"
+    },
+    {
+      "kind": "notation",
+      "name": "Refusal tokens for role-chart failure",
+      "statement": "Tokens such as `ROLE_CHART_UNAVAILABLE` and `CHANNEL_ISOTROPIC` are named and witnessed",
+      "tag_from_source": "named and witnessed",
+      "reuse_shelf": true,
+      "loc": "'Highest-value live directions' §4, line 438"
+    },
+    {
+      "kind": "notation",
+      "name": "Role singular stratum types",
+      "statement": "a = 0 / b = 0\nΔ_n = 0\ndet S = 0\nκ_i = κ_j\ntangent contact\ncone apex",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "'Highest-value live directions' §4, lines 443-449"
+    },
+    {
+      "kind": "construction",
+      "name": "QSqrt odd-sector engine implementation",
+      "statement": "LEADS says `QSqrt` is now implemented and gate-certified, so odd-order invariants are exactly computable in the engine.",
+      "tag_from_source": "implemented and gate-certified",
+      "reuse_shelf": false,
+      "loc": "'Highest-value live directions' §7, line 536"
+    },
+    {
+      "kind": "formula",
+      "name": "Total DBP curvature non-CM elliptic period value",
+      "statement": "∫∫ K_G dA = -5.010490702660418...",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "'Highest-value live directions' §6 'Arithmetic track write-up', line 505"
+    },
+    {
+      "kind": "worked-result",
+      "name": "j=128 aliasing triple resolved by branch configuration",
+      "statement": "j = 128 aliasing triple resolved by branch configuration",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "'Highest-value live directions' §6, line 511"
+    },
+    {
+      "kind": "proposition",
+      "name": "Holonomy is not literally A_c",
+      "statement": "the earlier conjecture `holonomy = A_c` cannot hold literally because `A_c` is continuous while monodromy is discrete; the honest bridge would relate `A_c`’s residue near a boundary to monodromy cycle type",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§12 'Global monodromy / cycle-type reserve', line 661 (footnote GTD-n3-open)"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/Date/Purpose/Status header, lines 1-6", "status": "non-result"},
+    {"loc": "'Source discipline' section, source-of-truth order block, lines 9-19", "status": "non-result"},
+    {"loc": "Citation keys block, lines 21-30", "status": "non-result"},
+    {"loc": "'Executive assessment' framing blocks, lines 34-66", "status": "non-result"},
+    {"loc": "Dimension threshold restatement, line 68", "status": "already-captured (settled dimension threshold, full sigma_r spectrum)"},
+    {"loc": "Dimension threshold sub-clause: single-scalar aliasing, line 68", "status": "unit-1"},
+    {"loc": "Headline research move block, lines 70-75", "status": "non-result"},
+    {"loc": "§1 corrected scalar-blindness statement, lines 81-91", "status": "unit-2"},
+    {"loc": "§1 'Updated use' note, line 93", "status": "non-result"},
+    {"loc": "§2 carrier theorem statement, lines 97-107", "status": "unit-3"},
+    {"loc": "§2 gauge-normal form, lines 109-116", "status": "unit-4"},
+    {"loc": "§2 'Updated use' note, line 118", "status": "non-result"},
+    {"loc": "§3 depth theorem, lines 122-131", "status": "unit-5"},
+    {"loc": "§3 'Updated use' open-problem list, lines 133-140", "status": "non-result"},
+    {"loc": "§4 two-state demonstration description, line 146", "status": "non-result (narrative restatement of GTD paper example, no new numeric content)"},
+    {"loc": "§4 exact n=4 witness, line 148", "status": "unit-6"},
+    {"loc": "§4 'Updated use' note, line 150", "status": "non-result"},
+    {"loc": "§5 same-S3 closure, lines 156-163", "status": "unit-7"},
+    {"loc": "§5 'Updated use' note, line 165", "status": "non-result"},
+    {"loc": "§6 cyclic wreath law, lines 171-178", "status": "unit-8"},
+    {"loc": "§6 'Updated use' note, line 180", "status": "non-result"},
+    {"loc": "§7 arithmetic track summary, lines 186-196", "status": "unit-9"},
+    {"loc": "§7 'Updated use' note, line 198", "status": "non-result"},
+    {"loc": "§8 D_static status note, lines 202-206", "status": "non-result (open/reverted status, no new claim)"},
+    {"loc": "'Updated core thesis' framing and status board, lines 210-251", "status": "non-result"},
+    {"loc": "'Highest-value live directions' §1 header/status/why, lines 257-262", "status": "non-result"},
+    {"loc": "n=2 DBP metric definition, lines 263-268", "status": "unit-10"},
+    {"loc": "metric positivity/singularity report, line 270", "status": "unit-11"},
+    {"loc": "complementarity law, line 272", "status": "unit-12"},
+    {"loc": "n=3 open generalization remark, line 274", "status": "non-result (states obstruction/open problem, not an established result)"},
+    {"loc": "'Is this a matrix extension...' discussion, lines 276-286", "status": "non-result (commentary, restates gauge-normal carrier already unit-4)"},
+    {"loc": "canonicity criteria list for h_3, lines 288-298", "status": "unit-13"},
+    {"loc": "campaign N3_COMPLEMENTARITY_I stages A-D, lines 300-339", "status": "non-result"},
+    {"loc": "'Channel topology' §2 header/status/why, lines 343-348", "status": "non-result"},
+    {"loc": "graph topology classes list, lines 351-359", "status": "unit-14"},
+    {"loc": "triangle decomposition remark, line 361", "status": "non-result"},
+    {"loc": "goal/theorem-shape block, lines 363-375", "status": "non-result (candidate future theorem forms, not stated results)"},
+    {"loc": "campaign TOPOLOGY_I, lines 377-386", "status": "non-result"},
+    {"loc": "'Mixed bidegree grid' §3 header/status/why, lines 392-396", "status": "non-result"},
+    {"loc": "mapped edges list, lines 398-404", "status": "unit-15"},
+    {"loc": "candidate theorem shapes list, lines 408-414", "status": "non-result"},
+    {"loc": "campaign GRID_I, lines 418-426", "status": "non-result"},
+    {"loc": "'Role singularity atlas' §4 header/status/why, lines 432-436", "status": "non-result"},
+    {"loc": "refusal tokens, line 438", "status": "unit-16"},
+    {"loc": "singular stratum types list, lines 440-449", "status": "unit-17"},
+    {"loc": "campaign SINGULARITY_I plus theorem-shape aspiration, lines 453-469", "status": "non-result"},
+    {"loc": "'Symbolic RN/vdW coefficients' §5 header/status/why + campaign, lines 475-490", "status": "non-result"},
+    {"loc": "'Arithmetic track write-up' §6 header/status/why, lines 496-500", "status": "non-result"},
+    {"loc": "arithmetic results list incl. total curvature value, lines 502-513", "status": "unit-18 (total curvature value) + unit-19 (aliasing triple)"},
+    {"loc": "strategic distinction / suggested output block, lines 514-526", "status": "non-result"},
+    {"loc": "'Odd sector' §7 header/status/why, lines 530-534", "status": "non-result"},
+    {"loc": "QSqrt implementation statement, line 536", "status": "unit-20"},
+    {"loc": "campaign ODD_I plus theorem-shape aspiration, lines 538-552", "status": "non-result"},
+    {"loc": "'Order-3 transport' §8 header/status/why + campaign TRANSPORT_III, lines 556-571", "status": "non-result"},
+    {"loc": "'Codimension >= 2' §9 header/status/why + campaign CODIM2_I, lines 575-594", "status": "non-result"},
+    {"loc": "'Global completeness' §10 header/status/why + target theorem statement, lines 598-614", "status": "non-result (aspirational target theorem, not yet proved)"},
+    {"loc": "'D_static re-derived' §11 header/status/why + campaign DSTATIC_REDERIVE_I, lines 618-636", "status": "non-result"},
+    {"loc": "'Global monodromy' §12 header/status/why + retired list, lines 640-659", "status": "non-result / continuation (restates units 7 and 8)"},
+    {"loc": "holonomy != A_c statement, line 661", "status": "unit-21"},
+    {"loc": "'Updated use' closing note, line 663", "status": "non-result"},
+    {"loc": "'Revised priority board' full section, lines 667-721", "status": "non-result"},
+    {"loc": "'Retired / do-not-reopen list' items 1-7, lines 724-747", "status": "continuation (restates units 2,6,7,8,5,3, and D_static status already dispositioned as non-result)"},
+    {"loc": "'Near-term campaign slate' all campaigns, lines 753-832", "status": "non-result"},
+    {"loc": "'Closing synthesis' section, lines 836-856", "status": "non-result"},
+    {"loc": "'Source notes' footnotes block, lines 860-909", "status": "non-result (citation locators, content already reflected in units above)"}
+  ],
+  "counts": {
+    "units": 21,
+    "by_kind": {
+      "proposition": 5,
+      "definition": 4,
+      "theorem": 3,
+      "worked-result": 2,
+      "prediction": 1,
+      "notation": 4,
+      "construction": 1,
+      "formula": 1
+    },
+    "dispositioned": 63
+  }
+}

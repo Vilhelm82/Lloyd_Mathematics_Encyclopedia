@@ -1,0 +1,215 @@
+{
+  "file": "cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Physical seed field K",
+      "statement": "Physical seed field, once irreducibility is in hand (Theorem 4):\n\n```text\nK = F[u]/(N_k(u)),           u = m^2.\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions (general k)"
+    },
+    {
+      "kind": "definition",
+      "name": "Standing genericity hypotheses (H1),(H2)",
+      "statement": "**Standing genericity hypotheses.**\n\n```text\n(H1)  N_i != 0            for all i;\n(H2)  N_i^2 != N_j^2      for all i != j.\n```\n\nBoth hold automatically for independent transcendentals. They are listed\nbecause their failure strata are exactly the Branch E/H degeneracies (§9).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions (general k)"
+    },
+    {
+      "kind": "notation",
+      "name": "Convention: axial k-ellipse polynomial Phi_k(m,M) and resultant identity",
+      "statement": "**Convention.** Display polynomial `Phi_k(m, M)` denotes the axial `k`-ellipse\npolynomial with the radius `4M` promoted to a coordinate:\n\n```text\nPhi_k(m, M) = product_{eps in {+1,-1}^k} ( 4M - sum_i eps_i w_i ).\n```\n\nEquivalently `Phi_k = ± Res_u(N_k(u), m^2 - u)` up to unit, matching the ledger's `E_u` construction.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and conventions (general k)"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma 1 — sub-balance nonvanishing (function-field level)",
+      "statement": "**Lemma 1.** Assume (H1), (H2). For every nonempty `S ⊆ {1, ..., k}` and every\nchoice of signs `sigma_i ∈ {+1, -1}` (`i ∈ S`),\n\n```text\nt := sum_{i in S} sigma_i w_i  !=  0     in W.\n```",
+      "tag_from_source": "unconditional",
+      "reuse_shelf": false,
+      "loc": "§3 Lemma 1 — sub-balance nonvanishing"
+    },
+    {
+      "kind": "corollary",
+      "name": "Remark (Branch E shadow) — specialization failure locus of Lemma 1",
+      "statement": "**Remark (Branch E shadow).** Lemma 1 is unconditional at the function-field\nlevel. Under **specialization** of the parameters, its conclusion fails\nexactly on the signed sub-balance varieties `sum_{i in D} sigma_i w_i = 0`\n— the certified discriminant components of Branch E. See §9.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§3 Lemma 1 — sub-balance nonvanishing"
+    },
+    {
+      "kind": "proposition",
+      "name": "Theorem 2(i)–(ii) — full Galois orbit and trivial stabilizer of s",
+      "statement": "(i)    The 2^k conjugates s_eps are pairwise distinct in W, and they form\n       the full Gal(W/L)-orbit of s.\n\n(ii)   L(s) = W.    (The stabilizer of s is trivial.)",
+      "tag_from_source": "ESTABLISHED",
+      "reuse_shelf": false,
+      "loc": "§4 Theorem 2 (R6) — primitivity and birationality"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 2(v) — birational geometric form; C is the affine normalization of X",
+      "statement": "(v)   Geometric form [v2, strengthened]: let\n       C = Spec F0[m, w_1..w_k]/(w_i^2 - d_i) and let\n       X = V(Phi_k) ⊂ A^2_(m,M) be the axial curve. Then\n       phi : C -> X, (m, w) |-> (m, s/4), is birational; moreover, under\n       (H1) and (H2), C is smooth, hence normal, and\n\n           C is the affine normalization of X\n\n       — the precise content of \"incidence normalization\" (Stage 2, item 2),\n       now at scheme level rather than function-field level only.",
+      "tag_from_source": "ESTABLISHED",
+      "reuse_shelf": false,
+      "loc": "§4 Theorem 2 (R6) — primitivity and birationality"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 4 — identification with the physical field; generic minimality for all k",
+      "statement": "Theorem 4. Assume (H1), (H2). Let psi : F0[M, m] -> W be the F0-algebra map M |-> s/4, m |-> m. (0) ker psi = (Phi_k), and psi induces an isomorphism of fields over F: F[m]/(Phi_k) ≅ W, M |-> s/4. Consequences: (a) Phi_k is irreducible over F; [W:F] = deg_m Phi_k = D_k. (b) N_k(u) is irreducible over F; [K:F] = delta_k. The physical seed has minimal degree delta_k GENERICALLY, for every k; this settles the §3.1 \"important distinction\" clause at the generic level: k=5 minimal degree 16; k=6 minimal degree 22. (c) Under the isomorphism, W = F(m) is the ledger field K(m), generically; in particular each signed radical satisfies w_i ∈ F(m). (d) (a)-(b) re-derive, generically and independently, the DEGREE content of the point-B certificates (E_u irreducible degree 10 at k=4; the prose wall-norm proof). Both routes are retained. Group statements (S_5, closure groups) are NOT touched by this theorem.",
+      "compressed": true,
+      "tag_from_source": "PASS",
+      "reuse_shelf": false,
+      "loc": "§6 Theorem 4"
+    },
+    {
+      "kind": "corollary",
+      "name": "Remark (legitimacy of the identification)",
+      "statement": "**Remark (legitimacy of the identification).** The observable field `F` is\nby construction purely transcendental over `F0` — the model's observables\ncarry no relations. Lemma 3 shows the incidence curve realizes exactly such\nan `F` via `M = s/4`, with the `k`-channel mass relation holding\ntautologically on `C`. The identification is the unique `F0`-embedding\nsending the abstract mass observable to the curve's mass function;\nphysically, \"`4M` is the sum of channel distances\" is the definition of the\nmodel.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§6 Theorem 4"
+    },
+    {
+      "kind": "proposition",
+      "name": "Remark (ramification, corrected) — ord_v(u)-odd criterion",
+      "statement": "**Remark (ramification, corrected) [v2].** For the quadratic `W = K(m)`,\n`m^2 = u`, in characteristic 0, a place `v` of `K` ramifies precisely when\n\n```text\nord_v(u) is odd.\n```\n\nGenerically the finite ramification is supported exactly on the zero divisor\n`u = 0` (the constant term `N_k(0)` is the wall product, nonzero at generic\ncharges, so the zeros of `u` are simple — odd). The places above infinity\nrequire a separate valuation computation — **unswept**.",
+      "tag_from_source": "ESTABLISHED (finite part, corrected form)",
+      "reuse_shelf": true,
+      "loc": "§7 Theorem 5 (R7) — reflection descent"
+    },
+    {
+      "kind": "corollary",
+      "name": "Physical qualifier (guardrail 12) — signed axial-contact divisor vs. physical extremal locus",
+      "statement": "**Physical qualifier (guardrail 12).** The divisor `u = 0` lies over the full\nzero locus of `N_k(0)` — the entire signed wall arrangement. As the fixed\ndivisor of `tau` it is the **signed axial-contact divisor**; only its\nall-plus component inside the physical chamber is the static BPS/extremal\ncontact locus (Branch H, locus 1 = 2 = 6, statically). Do not identify the\nwhole signed algebraic divisor with the physical extremal locus. The trunk\nclause (R18) is promoted in this corrected form.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§7 Theorem 5 (R7) — reflection descent"
+    },
+    {
+      "kind": "corollary",
+      "name": "C1 — generic radical collapse",
+      "statement": "**C1 (generic radical collapse — Stage 2, item 4).** For each `i` there is\n`g_i ∈ F[u]`, `deg g_i <= delta_k - 1`, with\n\n```text\nw_i = g_i(u)      in K = F[u]/(N_k).\n```\n\nThis is the generic form of the pointwise radical-collapse certificates\n(Branch G). For `k = 4`: `deg g_i <= 4`, matching the certified shapes.",
+      "tag_from_source": "COMPLETE",
+      "reuse_shelf": true,
+      "loc": "§8 Corollaries — C1"
+    },
+    {
+      "kind": "corollary",
+      "name": "C2 — k=4 degree-20 tower: unconditional entropy tower and conditional degree-20 count",
+      "statement": "C2 (k=4: the degree-20 tower). Unconditional (generic): w_i ∈ K ⟹ e_j(w) ∈ K ⟹ alpha, beta ∈ K, gamma = 2(alpha+P) ∈ K, so the entropy tower K ⊂ K(m), K(y) ⊂ K(m,y) is generically defined, with [W:K]=2 and deck tau. Conditional layer (Entry 4 gate): the degree-20 count needs [u],[gamma],[u*gamma] all nontrivial in K*/K*^2 (independence). The correct transfer route from point B is eliminant irreducibility: E_u and E_{u*gamma} irreducible of degree 10 at B implies irreducible generically, implies nonsquare generically. A naive \"nonsquareness lifts\" argument is NOT valid on its own — a hypothetical square root has an unknown denominator locus that a single point could a priori inhabit. The transfer is licensed only with a recorded good-specialization statement for B (the quintic is separable at B; leading coefficients remain nonzero at B; u, gamma, u*gamma are regular and nonzero at B; B avoids all denominator and ramification loci of the data involved). Upon closure of the gate: [K(m,y):K]=4, Gal(K(m,y)/K)=V_4, [K(m,y):F]=20 generically, and by Proposition P6, K(m,y)=F(Shat_+,Shat_-) is THE ordered-horizon field, with [F(Shat_+):F]=20.",
+      "compressed": true,
+      "tag_from_source": "CONDITIONAL",
+      "reuse_shelf": false,
+      "loc": "§8 Corollaries — C2"
+    },
+    {
+      "kind": "worked-result",
+      "name": "C3 — one-line reproof of AB = P^2",
+      "statement": "**C3 (one-line reproof of `AB = P^2`).** With `A = prod(w_i + m)`,\n`B = prod(w_i - m)`:\n\n```text\nAB = prod_i (w_i^2 - m^2) = prod_i N_i^2 = P^2.\n```",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8 Corollaries — C3"
+    },
+    {
+      "kind": "corollary",
+      "name": "C4 — generic minimality of the physical seed for higher k",
+      "statement": "**C4 (generic minimality, higher k).** Theorem 4(b) is `k`-uniform: the\ngeneric physical seed has minimal degree `delta_k` for **every** `k`\nsatisfying (H1), (H2). In particular the \"(irreducibility open)\" clauses in\ntable §3.1 close at the generic level for `k = 5` (degree 16) and `k = 6`\n(degree 22), and the generic half of R10 is supplied. **Not supplied:**\nirreducibility at specialized rational charges (Hilbert/Dedekind — Branch I),\nwhich the census (Stage 6) still requires for group witnesses.",
+      "tag_from_source": "ESTABLISHED (generic)",
+      "reuse_shelf": false,
+      "loc": "§8 Corollaries — C4"
+    },
+    {
+      "kind": "formula",
+      "name": "P6 area-product pivot — single normalized horizon entropy generates the ordered-horizon field",
+      "statement": "*Area-product pivot.* `y^2 - z^2 = 2(alpha + P) - 2(alpha - P) = 4P`, so\n\n```text\nShat_+ * Shat_- = P = prod_i N_i ∈ F        (exactly — no pi^2 residue),\n```\n\nhence `Shat_- = P / Shat_+` and\n\n```text\nF(Shat_+) = F(Shat_+, Shat_-) = K(m, y):\n```\n\n**either normalized horizon entropy alone generates the full ordered-horizon\nfield**, pivoting on the universal area product. The degree consequence\n`[F(Shat_+) : F] = 20` is CONDITIONAL on the C2 gate (Entry 4\nre-verification). The proposition itself is unconditional. Register: R19.",
+      "tag_from_source": "unconditional",
+      "reuse_shelf": true,
+      "loc": "§8 Corollaries — P6, area-product pivot"
+    },
+    {
+      "kind": "formula",
+      "name": "Discriminant mechanisms — sheet collision and critical sheet",
+      "statement": "```text\n1. Sheet collision:   s_eps(u) = s_eps'(u), eps != eps'\n                      <=> a signed sub-balance vanishes\n                      (D = the disagreement set);\n\n2. Critical sheet:    d/du [ 4M - s_eps(u) ] = 0\n                      <=> sum_i eps_i / w_i = 0\n                      (since ds_eps/du = sum_i eps_i/(2 w_i)) —\n                      a double root WITHIN one signed sheet.\n```\n\nSigned sub-balance varieties contribute the **sheet-collision** components; critical-sheet components must be stratified separately (feeds R12).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9 Failure loci — [v2] Discriminant mechanisms"
+    },
+    {
+      "kind": "corollary",
+      "name": "Boundary footnote — even-k leading-coefficient M-weight degeneration at M=0",
+      "statement": "*Boundary footnote (counter-audit):* at even `k` the leading coefficient\ncarries `M`-weight (`-2^24 M^6` at `k = 4`); on `M = 0` the `u`-degree drops\nand the discriminant's degree bookkeeping changes. This is a boundary-grade\ndegeneration off the physical chamber (`M > 0`) — recorded to prevent\nmisreading, **not** claimed as a discriminant component.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§9 Failure loci — boundary footnote"
+    },
+    {
+      "kind": "proposition",
+      "name": "Isolation upgrade — physical sheet free of both discriminant mechanisms",
+      "statement": "**[v2] Isolation upgrade.** On the real physical chamber the all-plus sheet\nhas\n\n```text\nsum_i 1/w_i > 0    strictly    (all w_i > 0),\n```\n\nso the physical sheet contains **no critical point**; combined with the\ncollision-free theorem (Branch E), the physical sheet is free of **both**\ndiscriminant mechanisms. Status: ESTABLISHED (prose); folds into the R17\nwrite-up.",
+      "tag_from_source": "ESTABLISHED (prose)",
+      "reuse_shelf": false,
+      "loc": "§9 Failure loci — isolation upgrade"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Header/Changelog v1->v2 block (lines 1-18)", "disposition": "non-result"},
+    {"loc": "§0 Purpose and placement, incl. flowchart", "disposition": "non-result"},
+    {"loc": "§1 field definitions F0, L, F, W, s, d_i (basic notation)", "disposition": "non-result"},
+    {"loc": "§1 K = F[u]/(N_k(u))", "disposition": "unit-1"},
+    {"loc": "§1 Standing genericity hypotheses (H1),(H2)", "disposition": "unit-2"},
+    {"loc": "§1 Convention: Phi_k(m,M) and resultant identity", "disposition": "unit-3"},
+    {"loc": "§2 Lemma 0 — square-class independence", "disposition": "already-captured (item 1)"},
+    {"loc": "§2 Failure loci remark (H1)/(H2)", "disposition": "non-result"},
+    {"loc": "§3 Lemma 1 — sub-balance nonvanishing", "disposition": "unit-4"},
+    {"loc": "§3 proof of Lemma 1", "disposition": "continuation"},
+    {"loc": "§3 Remark (Branch E shadow)", "disposition": "unit-5"},
+    {"loc": "§4 Theorem 2(i)-(ii)", "disposition": "unit-6"},
+    {"loc": "§4 Theorem 2(iii)", "disposition": "already-captured (item 2)"},
+    {"loc": "§4 Theorem 2(iv)", "disposition": "already-captured (item 2)"},
+    {"loc": "§4 Theorem 2(v)", "disposition": "unit-7"},
+    {"loc": "§4 proof of Theorem 2 (i)-(v)", "disposition": "continuation"},
+    {"loc": "§4 Scope guardrail [v2, updated]", "disposition": "non-result"},
+    {"loc": "§5 Lemma 3 — mass function transcendental", "disposition": "already-captured (item 3)"},
+    {"loc": "§6 Theorem 4 (0)-(d)", "disposition": "unit-8"},
+    {"loc": "§6 proof of Theorem 4", "disposition": "continuation"},
+    {"loc": "§6 Remark (legitimacy of the identification)", "disposition": "unit-9"},
+    {"loc": "§7 Theorem 5 core statement (tau, W^tau = K, w_i in K)", "disposition": "already-captured (item 4)"},
+    {"loc": "§7 proof of Theorem 5", "disposition": "continuation"},
+    {"loc": "§7 Remark (ramification, corrected)", "disposition": "unit-10"},
+    {"loc": "§7 Physical qualifier (guardrail 12)", "disposition": "unit-11"},
+    {"loc": "§8 C1", "disposition": "unit-12"},
+    {"loc": "§8 C2", "disposition": "unit-13"},
+    {"loc": "§8 C3", "disposition": "unit-14"},
+    {"loc": "§8 C4", "disposition": "unit-15"},
+    {"loc": "§8 C5 (recap, no new claim)", "disposition": "non-result"},
+    {"loc": "§8 P6 core statement F(Shat_+,Shat_-)=K(m,y)", "disposition": "already-captured (item 5)"},
+    {"loc": "§8 P6 proof and discharge of beta != 0", "disposition": "continuation"},
+    {"loc": "§8 P6 area-product pivot", "disposition": "unit-16"},
+    {"loc": "§9 failure loci table", "disposition": "non-result"},
+    {"loc": "§9 [v2] Discriminant mechanisms", "disposition": "unit-17"},
+    {"loc": "§9 boundary footnote", "disposition": "unit-18"},
+    {"loc": "§9 [v2] Isolation upgrade", "disposition": "unit-19"},
+    {"loc": "§10 What this entry does NOT prove", "disposition": "non-result"},
+    {"loc": "§11 Register and map updates table", "disposition": "non-result"},
+    {"loc": "§12 Verification record and remaining queue", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 19,
+    "by_kind": {
+      "definition": 2,
+      "notation": 1,
+      "lemma": 1,
+      "corollary": 7,
+      "proposition": 3,
+      "theorem": 2,
+      "worked-result": 1,
+      "formula": 2
+    },
+    "dispositioned": 38
+  }
+}

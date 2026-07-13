@@ -1,0 +1,274 @@
+{
+  "file": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
+  "units": [
+    {
+      "kind": "lemma",
+      "name": "Setup and physical root (§4.1)",
+      "statement": "g(u) = sum_i sqrt(u + N_i^2), Cham = {4M > sum_i |N_i|}, `g` is continuous and strictly increasing on `u >= 0`, with `g(0) < 4M` and `g(u) -> infinity`. Therefore there is exactly one `u_phys > 0` satisfying `g(u_phys) = 4M`. This remains valid with zero or repeated charges.",
+      "tag_from_source": "PASS",
+      "reuse_shelf": true,
+      "loc": "§4.1 Setup and physical root"
+    },
+    {
+      "kind": "formula",
+      "name": "Slot-operator eigenvalue spectrum (§4.2)",
+      "statement": "each slot operator has eigenvalues ```text ±sqrt(x^2 + (y-N_i)^2). ```",
+      "tag_from_source": "PASS, with citation/sign-convention repair",
+      "reuse_shelf": true,
+      "loc": "§4.2 NPS tensor pencil"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma A — chamber equals definiteness locus",
+      "statement": "The least eigenvalue of `L_0` is ```text lambda_min(L_0) = 4M - sum_i |N_i|. ``` Hence ```text L_0 > 0  iff  4M > sum_i |N_i|, L_0 >= 0 iff  4M >= sum_i |N_i|. ``` This is a genuine exact bridge: the strict BPS chamber and the interior definiteness region coincide.",
+      "tag_from_source": "PASS exactly",
+      "reuse_shelf": true,
+      "loc": "§4.3 Lemma A"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lemma B — definite symmetric pencils",
+      "statement": "With ```text S = L_0^(-1/2) Z L_0^(-1/2), ``` one has ```text det(L_0-mZ) = det(L_0) product_j (1-m mu_j), ``` where the `mu_j` are real. Rank, degree, reality, multiplicity, and inertia statements all follow. Congruence preserves both rank and inertia.",
+      "tag_from_source": "PASS exactly",
+      "reuse_shelf": true,
+      "loc": "§4.4 Lemma B"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem R5(i) and (ii)",
+      "statement": "The spectrum of `Z` is `sum_i eps_i`. Its zero eigenspace has dimension `binom(k,k/2)` for even `k` and dimension zero for odd `k`, giving exactly ```text rank Z = D_k. ``` The deck/spin-flip conjugation proves evenness independently.",
+      "tag_from_source": "PASS",
+      "reuse_shelf": true,
+      "loc": "§4.5 Theorem R5(i) and (ii)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem R5(iii) — strict positivity of every u-root",
+      "statement": "If `N_k(u_0)=0`, choose any complex `m_0` satisfying `m_0^2=u_0`. Then `q(m_0)=0`; real-rootedness of `q` forces `m_0` real and therefore `u_0 >= 0`. Since ```text N_k(0)=det(L_0)>0, ``` zero is excluded. Thus every `u`-root is strictly positive. The proof handles both square roots: once one chosen square root is a root of `q`, Lemma B forces that chosen value itself to be real.",
+      "tag_from_source": "PASS",
+      "reuse_shelf": true,
+      "loc": "§4.6 Theorem R5(iii)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem R5(iv) — unconditional physical-root simplicity",
+      "statement": "At `u_phys`, every radical is strictly positive, including channels with `N_i=0`. Every shadow factor differs from the all-plus factor by a nonempty positive sum, so no shadow factor vanishes there. The derivative of the all-plus factor is ```text -(1/2) sum_i 1/w_i(u_phys) < 0. ``` Therefore the physical root has multiplicity one without (H1) or (H2).",
+      "tag_from_source": "PASS",
+      "reuse_shelf": true,
+      "loc": "§4.7 Theorem R5(iv)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem R5(v) — generic simplicity",
+      "statement": "The banked generic irreducibility of `N_k` in characteristic zero implies generic separability and a nonzero generic resultant/discriminant. After clearing any parameter denominators, its zero locus is a proper real-algebraic subset. Off that set, all roots are simple.",
+      "tag_from_source": "PASS in substance; rewrite required",
+      "reuse_shelf": true,
+      "loc": "§4.8 Theorem R5(v)"
+    },
+    {
+      "kind": "formula",
+      "name": "Exact discriminant/resultant identity (correction to R5(v))",
+      "statement": "For a degree-`n` polynomial `f`, write the exact identity ```text Disc(f) = (-1)^(n(n-1)/2) Res(f,f') / lc(f). ``` The discriminant is itself polynomial in the coefficients; it need not be described as an unspecified rational function divided by `lc^(...)`.",
+      "tag_from_source": "required wording repair",
+      "reuse_shelf": true,
+      "loc": "§4.8, item 1"
+    },
+    {
+      "kind": "definition",
+      "name": "Sign-conjugate NPS pencil (R1 repair)",
+      "statement": "We use the sign-conjugate NPS pencil. It is orthogonally equivalent to the sign convention displayed by NPS and therefore has the same determinant and spectrahedral region.",
+      "tag_from_source": "suggested replacement text; attribution repair",
+      "reuse_shelf": true,
+      "loc": "§5 R1"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Equal-charge degeneracy witness (R3)",
+      "statement": "The optional witness ```text (M,N_1,N_2,N_3,N_4) = (2,1,1,1,1) ``` lies in the strict chamber but violates H2. Exact grouping by the number of plus signs gives ```text N_4(u) = 2^30 (3-u)(15-u)^4. ``` Therefore: ```text u_phys = 3       simple, u_shadow = 15    multiplicity four. ``` This is an excellent degeneracy witness and should be retained for that purpose. It cannot certify generic simplicity.",
+      "tag_from_source": "excellent degeneracy witness; cannot certify generic simplicity",
+      "reuse_shelf": true,
+      "loc": "§5 R3"
+    },
+    {
+      "kind": "proposition",
+      "name": "First-exit / spectrahedral selection formula (R4)",
+      "statement": "Once a definite base point and an oriented ray are supplied, spectrahedral theory canonically distinguishes the first boundary exit: ```text m_first = sup {m >= 0 : L_0-mZ >= 0}         = 1/lambda_max(L_0^(-1/2) Z L_0^(-1/2)). ``` In this realization, `m_first=sqrt(u_phys)`. Thus the selection mechanism is visible in the pencil.",
+      "tag_from_source": "the sentence “hyperbolicity theory has no distinguished root” is too strong; corrected result",
+      "reuse_shelf": true,
+      "loc": "§5 R4"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Absorption classification box (R4)",
+      "statement": "```text Absorbed by equivariant definite-pencil theory:   - bare total reality;   - positivity after the even quotient;   - multiplicity as spectral multiplicity;   - first-exit / least-root selection.  Not supplied by that parent theory alone:   - why this chamber and oriented ray are physically selected;   - the horizon/thermodynamic meaning of the selected branch;   - the BPS meaning of the relevant norm-wall component;   - coupling to the wider cover/covariant/reconstruction package. ```",
+      "tag_from_source": "honest absorption conclusion",
+      "reuse_shelf": false,
+      "loc": "§5 R4"
+    },
+    {
+      "kind": "proposition",
+      "name": "Zero-charge boundary qualification of Remark B (R5)",
+      "statement": "On the nontrivial closed chamber (`M>0`), real-rootedness and nonnegativity pass to the boundary at fixed degree. The physical branch reaches `u=0`. If all charges are nonzero, it is the unique signed sheet at that contact; zero-charge channels permit additional shadow sheets to meet the same point.",
+      "tag_from_source": "suggested replacement (correction of Remark B)",
+      "reuse_shelf": true,
+      "loc": "§5 R5"
+    },
+    {
+      "kind": "corollary",
+      "name": "Parity-block/singular-value factorization consequences (§6.1)",
+      "statement": "```text Every root is u_j = sigma_j(T)^(-2). Root multiplicity = singular-value multiplicity. The degree D_k/2 is rank C. Strict positivity is immediate. ```",
+      "tag_from_source": "consequences of the parity-block factorization; cleanest spectral form of R5",
+      "reuse_shelf": true,
+      "loc": "§6.1 Parity-block and singular-value factorization"
+    },
+    {
+      "kind": "corollary",
+      "name": "Consequences of sheet-saturation (§6.2)",
+      "statement": "- The phrase “one per unbalanced sign-pair” becomes a theorem: choose the positive-imbalance representative of each pair. - A single signed sheet cannot be tangent at its crossing. - The critical-sheet condition `sum_i eps_i/w_i=0` cannot cause an axial discriminant point inside the strict chamber. - Every multiple root inside the strict chamber is a collision of crossings from distinct positive-imbalance sheets.",
+      "tag_from_source": "several strong consequences of sheet-saturation",
+      "reuse_shelf": true,
+      "loc": "§6.2 Sheet-saturation theorem, consequences"
+    },
+    {
+      "kind": "theorem",
+      "name": "Physical root is the unique least root (§6.3)",
+      "statement": "Let `u` be the crossing of a shadow sheet and let `I_-={i:eps_i=-1}`. At that root, ```text 4M = s_eps(u)     = g(u) - 2 sum_{i in I_-} w_i(u), ``` so ```text g(u) = 4M + 2 sum_{i in I_-} w_i(u) > 4M = g(u_phys). ``` Since `g` is strictly increasing, ```text u > u_phys. ``` Hence: `u_phys` is the unique least root of `N_k(u)` at every strict-chamber point.",
+      "tag_from_source": "substantially stronger than simplicity; should be added to Theorem R5 or as its first corollary",
+      "reuse_shelf": true,
+      "loc": "§6.3 Physical root is the unique least root"
+    },
+    {
+      "kind": "formula",
+      "name": "Generalized-eigenvalue / Rayleigh-quotient formula for u_phys (§6.4)",
+      "statement": "Set ```text S = L_0^(-1/2) Z L_0^(-1/2). ``` The positive `m`-roots are reciprocals of the positive eigenvalues of `S`. Since the physical root is the least positive root, ```text m_phys = 1/lambda_max(S), u_phys = 1/lambda_max(S)^2. ``` Equivalently, ```text lambda_max(S)   = max_{v != 0} (v^T Z v)/(v^T L_0 v),  u_phys   = [max_{v != 0} (v^T Z v)/(v^T L_0 v)]^(-2). ```",
+      "tag_from_source": "exact certified-selection route requested in the R5 queue",
+      "reuse_shelf": true,
+      "loc": "§6.4 Exact generalized-eigenvalue and variational formula"
+    },
+    {
+      "kind": "proposition",
+      "name": "Strict coefficient-sign alternation (§6.5)",
+      "statement": "From the singular-value factorization, if ```text N_k(u) = c_0 + c_1 u + ... + c_n u^n, n = D_k/2, ``` then throughout the strict chamber ```text (-1)^r c_r > 0,   r=0,...,n. ``` In particular, the determinant normalization fixes a strict alternating coefficient pattern. This is a cheap exact falsification check for symbolic expansions and a new family of coefficient inequalities.",
+      "tag_from_source": "new family of coefficient inequalities",
+      "reuse_shelf": true,
+      "loc": "§6.5 Strict coefficient-sign alternation"
+    },
+    {
+      "kind": "corollary",
+      "name": "k=4 canonical shadow-root ordering (§6.6)",
+      "statement": "There is also a canonical ordering. If `|N_i|>|N_j|`, then `w_i(u)>w_j(u)` for every `u>=0`, so the `i`-minus sheet lies below the `j`-minus sheet and crosses later. Thus larger charge magnitude corresponds to the larger associated shadow root.",
+      "tag_from_source": "canonical ordering, part of §6.6",
+      "reuse_shelf": true,
+      "loc": "§6.6 Strong k=4 specialization theorem, ordering corollary"
+    },
+    {
+      "kind": "formula",
+      "name": "Physical-root sensitivity formulas (§6.7)",
+      "statement": "Implicit differentiation of ```text sum_i sqrt(u_phys+N_i^2)=4M ``` gives ```text partial u_phys / partial M   = 8 / sum_i 1/w_i(u_phys) > 0,  partial u_phys / partial N_j   = -2 N_j / [w_j(u_phys) sum_i 1/w_i(u_phys)]. ``` Thus the selected mass-square root increases strictly with `M` and decreases as a fixed-sign charge magnitude increases. These formulas provide condition numbers for certified numerical continuation.",
+      "tag_from_source": "condition numbers for certified numerical continuation",
+      "reuse_shelf": true,
+      "loc": "§6.7 Physical-root sensitivity formulas"
+    },
+    {
+      "kind": "construction",
+      "name": "Recommended R5a–R5e theorem/corollary/proposition structure",
+      "statement": "```text Theorem R5a — Definite-pencil result   chamber = definiteness;   axial m-polynomial is real-rooted;   degree and inertia.  Corollary R5b — Equivariant spectral quotient   parity-block/singular-value factorization;   all u-roots positive;   alternating coefficient signs.  Theorem R5c — Signed-sheet saturation and physical selection   one transverse crossing per positive-imbalance sheet;   no other crossings;   physical root is unique least root;   generalized-eigenvalue/first-exit formula.  Corollary R5d — Four-channel global simplicity   under H2, all five roots are simple everywhere in the strict chamber;   charge magnitudes canonically order the four shadow roots.  Proposition R5e — Generic higher-k collision locus   generic simplicity from the nonzero discriminant;   every chamber multiple root is an inter-sheet collision;   no critical-sheet tangency occurs on the strict axial slice. ```",
+      "tag_from_source": "strongest paper structure; recommended restructuring",
+      "reuse_shelf": true,
+      "loc": "§7 Recommended restructuring of the R5 paper"
+    },
+    {
+      "kind": "theorem",
+      "name": "THM-005a (recommended ledger split)",
+      "statement": "THM-005a — Definite symmetric pencil over the strict chamber gives a real axial fiber; an anti-commuting parity involution gives a positive quotient fiber and a first-exit eigenvalue formula. Status: TRANSLATED / PROVED in the axial k-ellipse realization. Native count: NO.",
+      "tag_from_source": "TRANSLATED / PROVED in the axial k-ellipse realization; Native count: NO",
+      "reuse_shelf": false,
+      "loc": "§8 Recommended THM-005 split"
+    },
+    {
+      "kind": "theorem",
+      "name": "THM-005b (recommended ledger split)",
+      "statement": "THM-005b — The physically selected branch is identified with the first spectrahedral exit and with the distinguished BPS wall component, compatibly with cover covariants and wall data. Status: CANDIDATE-NATIVE BRIDGE; PROVED in the founding realization, abstract candidate-language form remains LEAD. Native count: NOT YET.",
+      "tag_from_source": "CANDIDATE-NATIVE BRIDGE; PROVED in the founding realization; Native count: NOT YET",
+      "reuse_shelf": false,
+      "loc": "§8 Recommended THM-005 split"
+    },
+    {
+      "kind": "prediction",
+      "name": "PRED-003 status strengthening",
+      "statement": "PRED-003 | OPEN → CONFIRMED | Strengthen “nonnegative” to “strictly positive”",
+      "tag_from_source": "OPEN → CONFIRMED",
+      "reuse_shelf": false,
+      "loc": "§8 Audited ledger deltas table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Promotion ruling summary",
+      "statement": "```text Core theorem R5(i)-(iv):       PASS Generic-simplicity clause (v): PASS AFTER WORDING REPAIR Draft as written:              REVISE E-012 enactment:               GO AFTER REQUIRED REVISIONS PRED-003:                      CONFIRM, strengthened to strict positivity OBJ-004:                       COMPLETE after revision THM-005 native-theorem count:  DO NOT RATIFY FROM R5 ALONE CAND-001 stage:                HOLD AT S2 ```",
+      "tag_from_source": "Promotion ruling",
+      "reuse_shelf": false,
+      "loc": "§1 Executive verdict, Promotion ruling"
+    }
+  ],
+  "dispositions": [
+    {"loc": "§1 Executive verdict, boxed central-result quote (lines 14-18)", "status": "continuation (previews Theorem R5(i)-(iv), fully stated in §4.5-4.8)"},
+    {"loc": "§1 Executive verdict, four surrounding-claim corrections list (lines 20-25)", "status": "continuation (fully stated in §5 R1-R4)"},
+    {"loc": "§1 Executive verdict, six stronger-results list (lines 27-34)", "status": "continuation (fully stated in §6.1-6.6); item 1=unit-16, item 2=already-captured, item 3=unit-18, item 4=unit-20, item 5=already-captured, item 6=unit-19"},
+    {"loc": "§1 Promotion ruling table", "status": "unit-26"},
+    {"loc": "§2 Context baseline adopted from the ledger (table + context rule)", "status": "non-result (administrative ledger bookkeeping)"},
+    {"loc": "§3 Scope and verification basis (table + references)", "status": "non-result (methodology/citations)"},
+    {"loc": "§4.1 Setup and physical root", "status": "unit-1"},
+    {"loc": "§4.2 NPS tensor pencil, slot-operator eigenvalues", "status": "unit-2"},
+    {"loc": "§4.2 NPS tensor pencil, L(m,0)=L_0-mZ / det(L_0-mZ)=N_k(m^2)", "status": "already-captured (item 1)"},
+    {"loc": "§4.3 Lemma A", "status": "unit-3"},
+    {"loc": "§4.4 Lemma B", "status": "unit-4"},
+    {"loc": "§4.5 Theorem R5(i) and (ii)", "status": "unit-5"},
+    {"loc": "§4.6 Theorem R5(iii)", "status": "unit-6"},
+    {"loc": "§4.7 Theorem R5(iv)", "status": "unit-7"},
+    {"loc": "§4.8 Theorem R5(v)", "status": "unit-8"},
+    {"loc": "§4.8 item 1, discriminant/resultant identity", "status": "unit-9"},
+    {"loc": "§4.8 items 2-3, chamber-implies-M>0 and discriminant-nonzero-not-irreducibility notes", "status": "non-result (clarifying remarks, no new formula)"},
+    {"loc": "§5 R1 NPS attribution repair", "status": "unit-10"},
+    {"loc": "§5 R2 Remark D replacement", "status": "already-captured (item 5)"},
+    {"loc": "§5 R3 equal-charge witness", "status": "unit-11"},
+    {"loc": "§5 R4 first-exit formula", "status": "unit-12"},
+    {"loc": "§5 R4 absorption classification box", "status": "unit-13"},
+    {"loc": "§5 R5 boundary qualification", "status": "unit-14"},
+    {"loc": "§5 R6 Remark C multiplicity clarification", "status": "non-result (editorial redirect to §6.2 sheet-saturation theorem, already-captured item 2)"},
+    {"loc": "§6.1 Parity-block/singular-value factorization statement and main formula", "status": "already-captured (item 3)"},
+    {"loc": "§6.1 Consequences list", "status": "unit-15"},
+    {"loc": "§6.2 Sheet-saturation theorem statement", "status": "already-captured (item 2)"},
+    {"loc": "§6.2 Consequences list", "status": "unit-16"},
+    {"loc": "§6.3 Physical root is unique least root", "status": "unit-17"},
+    {"loc": "§6.4 Generalized-eigenvalue/Rayleigh formula", "status": "unit-18"},
+    {"loc": "§6.5 Strict coefficient-sign alternation", "status": "unit-19"},
+    {"loc": "§6.6 Strong k=4 specialization theorem statement", "status": "already-captured (item 4)"},
+    {"loc": "§6.6 canonical shadow-root ordering corollary", "status": "unit-20"},
+    {"loc": "§6.7 Physical-root sensitivity formulas", "status": "unit-21"},
+    {"loc": "§7 Recommended R5a-R5e restructuring", "status": "unit-22"},
+    {"loc": "§7 Required update to §9 (replacement text)", "status": "continuation (restates unit-17 and unit-18 combined)"},
+    {"loc": "§8 Audited ledger deltas table (E-007, E-012, E-013, NS-001, NS-007/E-008, OBJ-004, DEC-003)", "status": "non-result (administrative ledger actions; underlying math already captured as unit-15/16/17/18 and already-captured items)"},
+    {"loc": "§8 PRED-003 status change", "status": "unit-25"},
+    {"loc": "§8 Recommended THM-005 split, THM-005a", "status": "unit-23"},
+    {"loc": "§8 Recommended THM-005 split, THM-005b", "status": "unit-24"},
+    {"loc": "§8 Stage decision (CAND-001 remains at S2)", "status": "non-result (administrative)"},
+    {"loc": "§9 Revision checklist (Must fix / High-value insertions / Ledger enactment)", "status": "non-result (checklist referencing units already captured above)"},
+    {"loc": "§10 Final audit statement, implication chain diagram", "status": "continuation (recaps units 1,3-4,15-18 and already-captured items 1-3)"},
+    {"loc": "§10 Recommended disposition sentence", "status": "non-result (administrative recommendation)"}
+  ],
+  "counts": {
+    "units": 26,
+    "by_kind": {
+      "lemma": 3,
+      "formula": 4,
+      "theorem": 7,
+      "definition": 1,
+      "worked-result": 3,
+      "proposition": 3,
+      "corollary": 3,
+      "construction": 1,
+      "prediction": 1
+    },
+    "dispositioned": 44
+  }
+}

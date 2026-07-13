@@ -1,0 +1,307 @@
+{
+  "file": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Target of the native evaluator",
+      "statement": "Build a certified native integral executor whose floating readings carry exact roundoff accounts, whose mathematical truncation error has an explicit proof, and whose first value bracket is formed only at the terminal cut.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 1, boxed statement"
+    },
+    {
+      "kind": "proposition",
+      "name": "Complementary DBP parameters and involution",
+      "statement": "Complementary DBP parameters and involution | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 1"
+    },
+    {
+      "kind": "proposition",
+      "name": "Degree-two isogenies to E_128",
+      "statement": "Degree-two isogenies to (E_{128}) | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 2"
+    },
+    {
+      "kind": "proposition",
+      "name": "Common trace differential Θ",
+      "statement": "Common trace differential (Θ) | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 3"
+    },
+    {
+      "kind": "proposition",
+      "name": "Anti differential is exact logarithmic",
+      "statement": "Anti differential is exact logarithmic | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 4"
+    },
+    {
+      "kind": "proposition",
+      "name": "Primary anti-period -4π",
+      "statement": "Primary anti-period (-4\\pi) | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 5"
+    },
+    {
+      "kind": "proposition",
+      "name": "Dual CPV anti-period 0, one-sided ±4πi",
+      "statement": "Dual CPV anti-period (0), one-sided (±4\\pi i) | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 6"
+    },
+    {
+      "kind": "proposition",
+      "name": "Source pole and residue for -iΘ",
+      "statement": "Source pole ((-7,20i)), residue (4) for (-i\\Theta) | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 7"
+    },
+    {
+      "kind": "proposition",
+      "name": "Pole point is non-torsion",
+      "statement": "Pole point is non-torsion | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 8"
+    },
+    {
+      "kind": "proposition",
+      "name": "Primary trace path 1 to +infinity",
+      "statement": "Primary trace path (1\\to+∞) | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 9"
+    },
+    {
+      "kind": "proposition",
+      "name": "Dual trace path 1 to -infinity and sheet",
+      "statement": "Dual trace path (1\\to-∞) and sheet | Closed | Landen--Trace v1.1",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 10"
+    },
+    {
+      "kind": "proposition",
+      "name": "Primary compactification to smooth g_+",
+      "statement": "Primary compactification to smooth (g_+) | Closed | Native route theorem v1.0",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 11"
+    },
+    {
+      "kind": "proposition",
+      "name": "Dual exact zero-CPV polar subtraction",
+      "statement": "Dual exact zero-CPV polar subtraction | Closed | Native route theorem v1.0",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 12"
+    },
+    {
+      "kind": "proposition",
+      "name": "Dual cancellation to smooth g_-",
+      "statement": "Dual cancellation to smooth (g_-) | Closed | Native route theorem v1.0",
+      "tag_from_source": "Closed",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 13"
+    },
+    {
+      "kind": "proposition",
+      "name": "Positive radicands and safe denominators",
+      "statement": "Positive radicands and safe denominators | Closed conservatively | Build spec §7",
+      "tag_from_source": "Closed conservatively",
+      "reuse_shelf": true,
+      "loc": "Sec 2, table row 14"
+    },
+    {
+      "kind": "construction",
+      "name": "periods.py: formal Legendre quartic records",
+      "statement": "formal Legendre quartic records",
+      "tag_from_source": "reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, periods.py bullet list, item 1"
+    },
+    {
+      "kind": "construction",
+      "name": "periods.py: exact rational third-kind residue ledgers",
+      "statement": "exact rational third-kind residue ledgers",
+      "tag_from_source": "reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, periods.py bullet list, item 2"
+    },
+    {
+      "kind": "construction",
+      "name": "periods.py: branch-jump records",
+      "statement": "branch-jump records",
+      "tag_from_source": "reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, periods.py bullet list, item 3"
+    },
+    {
+      "kind": "construction",
+      "name": "periods.py: exact K/Π normal forms",
+      "statement": "exact (K/Π) normal forms",
+      "tag_from_source": "reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, periods.py bullet list, item 4"
+    },
+    {
+      "kind": "construction",
+      "name": "periods.py: exact route comparison",
+      "statement": "exact route comparison",
+      "tag_from_source": "reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, periods.py bullet list, item 5"
+    },
+    {
+      "kind": "construction",
+      "name": "periods.py: explicit gap reporting",
+      "statement": "explicit gap reporting",
+      "tag_from_source": "reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, periods.py bullet list, item 6"
+    },
+    {
+      "kind": "construction",
+      "name": "verify_dbp_landen_trace_theorem.py",
+      "statement": "Reusable exact field/rational-function kernel and the v1.0 trace/isogeny gates.",
+      "tag_from_source": "Reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, subsection verify_dbp_landen_trace_theorem.py"
+    },
+    {
+      "kind": "construction",
+      "name": "verify_dbp_landen_trace_theorem_v1_1.py",
+      "statement": "Reusable exact anti-channel extension and endpoint normalization gates.",
+      "tag_from_source": "Reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, subsection verify_dbp_landen_trace_theorem_v1_1.py"
+    },
+    {
+      "kind": "construction",
+      "name": "legendre_native.py and E_ATOM_DERIVATION.md",
+      "statement": "Reusable as a derivation/prototype for the (K,E) connection and bilinear pinning. They are not required by the direct (Θ) execution route and must not be imported by the production evaluator.",
+      "tag_from_source": "Reusable",
+      "reuse_shelf": true,
+      "loc": "Sec 3, subsection legendre_native.py and E_ATOM_DERIVATION.md"
+    },
+    {
+      "kind": "prediction",
+      "name": "Scalar primary--dual relation (open front)",
+      "statement": "Scalar primary--dual relation | not implied by the trace theorem",
+      "tag_from_source": "open, not implied by the trace theorem",
+      "reuse_shelf": false,
+      "loc": "Sec 5, table row 4"
+    },
+    {
+      "kind": "prediction",
+      "name": "Arbitrary rational differential reduction (open front)",
+      "statement": "Arbitrary rational differential reduction | v1 differential is fixed and already reduced",
+      "tag_from_source": "open, v1 differential is fixed and already reduced",
+      "reuse_shelf": false,
+      "loc": "Sec 5, table row 5"
+    },
+    {
+      "kind": "prediction",
+      "name": "General algebraic number fields (open front)",
+      "statement": "General algebraic number fields | v1 needs only (\\mathbb Q(\\sqrt2)) plus (i) in source records",
+      "tag_from_source": "open, v1 needs only Q(sqrt2) plus i in source records",
+      "reuse_shelf": false,
+      "loc": "Sec 5, table row 6"
+    },
+    {
+      "kind": "prediction",
+      "name": "Pathfinder integration (open front)",
+      "statement": "Pathfinder integration | planning can consume this evaluator later",
+      "tag_from_source": "open, planning can consume this evaluator later",
+      "reuse_shelf": false,
+      "loc": "Sec 5, table row 7"
+    },
+    {
+      "kind": "prediction",
+      "name": "General Arb successor claim (open front)",
+      "statement": "General Arb successor claim | requires breadth, not just the two DBP targets",
+      "tag_from_source": "open, requires breadth, not just the two DBP targets",
+      "reuse_shelf": false,
+      "loc": "Sec 5, table row 8"
+    }
+  ],
+  "dispositions": [
+    "Sec 1 title/date/rule header -> non-result",
+    "Sec 1 para 'The DBP-specific route...' -> non-result",
+    "Sec 1 bullet list of closed simplifications -> continuation (summarized by Sec 2 table rows)",
+    "Sec 1 'the remaining gap...' lead-in -> non-result",
+    "Sec 1 boxed executor-goal statement -> unit-1",
+    "Sec 2 intro sentence -> non-result",
+    "Sec 2 table row 1 Complementary DBP parameters and involution -> unit-2",
+    "Sec 2 table row 2 Degree-two isogenies to E_128 -> unit-3",
+    "Sec 2 table row 3 Common trace differential Θ -> unit-4",
+    "Sec 2 table row 4 Anti differential is exact logarithmic -> unit-5",
+    "Sec 2 table row 5 Primary anti-period -4π -> unit-6",
+    "Sec 2 table row 6 Dual CPV anti-period 0, one-sided ±4πi -> unit-7",
+    "Sec 2 table row 7 Source pole and residue for -iΘ -> unit-8",
+    "Sec 2 table row 8 Pole point is non-torsion -> unit-9",
+    "Sec 2 table row 9 Primary trace path 1 to +infinity -> unit-10",
+    "Sec 2 table row 10 Dual trace path 1 to -infinity and sheet -> unit-11",
+    "Sec 2 table row 11 Primary compactification to smooth g_+ -> unit-12",
+    "Sec 2 table row 12 Dual exact zero-CPV polar subtraction -> unit-13",
+    "Sec 2 table row 13 Dual cancellation to smooth g_- -> unit-14",
+    "Sec 2 table row 14 Positive radicands and safe denominators -> unit-15",
+    "Sec 2 closing note on exact scripts / theorem documents -> non-result",
+    "Sec 3 heading periods.py -> non-result",
+    "Sec 3 'Reusable:' lead-in -> non-result",
+    "Sec 3 periods.py bullet 1 formal Legendre quartic records -> unit-16",
+    "Sec 3 periods.py bullet 2 exact rational third-kind residue ledgers -> unit-17",
+    "Sec 3 periods.py bullet 3 branch-jump records -> unit-18",
+    "Sec 3 periods.py bullet 4 exact K/Π normal forms -> unit-19",
+    "Sec 3 periods.py bullet 5 exact route comparison -> unit-20",
+    "Sec 3 periods.py bullet 6 explicit gap reporting -> unit-21",
+    "Sec 3 'Not reusable as the executor' bullet list -> non-result (limitation statement, no new fact)",
+    "Sec 3 'Action: preserve it...' -> non-result",
+    "Sec 3 verify_dbp_landen_trace_theorem.py subsection -> unit-22",
+    "Sec 3 verify_dbp_landen_trace_theorem_v1_1.py subsection -> unit-23",
+    "Sec 3 legendre_native.py and E_ATOM_DERIVATION.md subsection -> unit-24",
+    "Sec 4 heading Required implementation gaps -> non-result",
+    "Sec 4 G-A typed E_128 source records -> non-result (forward-looking implementation gap, not yet built)",
+    "Sec 4 G-B exact route compiler -> non-result (implementation gap)",
+    "Sec 4 G-C exact scalar support -> non-result (implementation gap)",
+    "Sec 4 G-D accounted floating kernel -> non-result (implementation gap)",
+    "Sec 4 G-E restricted composition lemma -> non-result (implementation gap; distinct from already-captured general composition theorem, but itself unproved/unbuilt)",
+    "Sec 4 G-F certified quadrature remainder -> non-result (implementation gap)",
+    "Sec 4 G-G terminal bracket -> non-result (implementation gap)",
+    "Sec 4 G-H certified π dependency -> non-result (implementation gap)",
+    "Sec 4 G-I certificate and replay -> non-result (implementation gap)",
+    "Sec 5 heading and intro -> non-result",
+    "Sec 5 table row 1 General analytic-atom composition theorem -> already-captured",
+    "Sec 5 table row 2 Arbitrary K,E,Π native evaluation -> already-captured",
+    "Sec 5 table row 3 General relative homology/path comparison -> already-captured",
+    "Sec 5 table row 4 Scalar primary--dual relation -> unit-25",
+    "Sec 5 table row 5 Arbitrary rational differential reduction -> unit-26",
+    "Sec 5 table row 6 General algebraic number fields -> unit-27",
+    "Sec 5 table row 7 Pathfinder integration -> unit-28",
+    "Sec 5 table row 8 General Arb successor claim -> unit-29",
+    "Sec 6 heading -> non-result",
+    "Sec 6 'Retired for these DBP targets' bullet list -> non-result (scope/process statement, not a math result)",
+    "Sec 6 'Not retired globally' bullet list -> non-result (scope statement; duplicates artifacts already captured as units 16-24)",
+    "Sec 7 Build order numbered list -> non-result (process/planning)",
+    "Sec 7 closing note 'Do not begin with a general elliptic API...' -> non-result"
+  ],
+  "counts": {
+    "units": 29,
+    "by_kind": {
+      "definition": 1,
+      "proposition": 14,
+      "construction": 9,
+      "prediction": 5
+    },
+    "dispositioned": 55
+  }
+}
