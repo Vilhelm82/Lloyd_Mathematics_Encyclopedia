@@ -1,640 +1,717 @@
 {
-  "edges": [
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "Superseded: `archive/older_versions/DBP STANDING RESULTS.md`."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "Superseded: `archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md`."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "Superseded: `archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md`."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "\u00a713 (per the correction note's own scoping)",
-      "grounding": "Superseded source note: `archive/older_versions/Theorem_8_1_New_Math_Extension.md`."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document (\"Fixes relative to the failing draft\")",
-      "grounding": "Superseded: `archive/older_versions/stage_3_certification_script_v2.py` and"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": null,
-      "missing": true,
-      "relation": "index-mention",
-      "scope": "whole-document",
-      "grounding": "- `papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` - Corrected arithmetic-track formulation of DBP curvature constants and exact elliptic parameters."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- `reference_state/DBP_STANDING_RESULTS_v1.1.md` - Canonical standing-results dashboard that supersedes v1.0 and older dashboard copies."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- `archive/older_versions/DBP STANDING RESULTS.md` - Superseded standing-results dashboard copy, replaced by v1.1."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "- `archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md` - Superseded R&D brief, replaced by the cited updated version."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document (Candidate D failed the Kerr-Newman boundary-curvature test)",
-      "grounding": "- `archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md` - Superseded LEAD-7 Candidate D note, replaced by Candidate F."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "role-curvature use (\u00a713, per the correction note)",
-      "grounding": "- `archive/older_versions/Theorem_8_1_New_Math_Extension.md` - Earlier Theorem 8.1 extension note, superseded for role-curvature use by the correction note."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "- `archive/older_versions/stage_3_certification_script_v2.py` - Superseded Stage 3 v2 certification script."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/README.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "- `archive/older_versions/stage3_report_v2.json` - Superseded Stage 3 v2 report."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/README.md",
-      "target_doc": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/Hierarchy_Validation_Programme.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "Tests 2.4/2.5 invalid per rank(H_c) >= 2 lemma",
-      "grounding": "| `Hierarchy_Validation_Programme.md` | Session 10 April 2026 | HVP v1.0 \u2014 12-phase test programme for hierarchy results. **Needs revision:** Tests 2.4/2.5 invalid per rank(H_c) \u2265 2 lemma |"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Essential_Dimension_Conjecture/Essential Dimension Conjecture.md",
-      "target_doc": "cella:Companion paper v3, Conjecture 1 (\"only if\" direction)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "the \"only if\" direction (K=0 -> essential dim < n), refuted by the cone counterexample D-12; restated with ruled/developable exclusion",
-      "grounding": "For bilinear forms in three variables, essential dimension < 3 is equivalent to factorability. Theorem 5 is the special case of the (corrected) conjecture where ruled surfaces don't arise (bilinear fo"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md",
-      "target_doc": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_DRAFT.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "PB.1: \"\u0394_c^(n) exact quadratic in \u03bd\" claim (definitionally impossible at n>=4)",
-      "grounding": "**Supersedes PREREG_DRAFT.md (v1, retained in repo).** v1\u2192v2 delta, in ink:"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "whole-document (UNRESOLVABLE: not a genuine cross-document declaration; internal proof-burden remark, likely a scan false-positive on the keyword \"false\")",
-      "grounding": "This avoids the false burden of proving that a chosen finite tuple `K_spec, K_hol, \u03ba` is complete unless it has actually been made orbit-complete."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:Build_Docs/Reports/bacl_invariant_audit/closeout.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "'BACL_subnormal frozen as open' (retracted as over-cautious)",
-      "grounding": "| BACL extends to subnormal natively (frozen-open retracted) | PROVEN | Build_Docs/Reports/bacl_subnormal_audit/closeout.md | 2026-05-18 | supersedes bacl_invariant_audit 'BACL_subnormal frozen as ope"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:Build_Docs/Reports/mcg_discovery/SUPERSEDED.md",
-      "missing": true,
-      "relation": "supersedes",
-      "scope": "mcg-discovery (residue-first) campaign",
-      "grounding": "| Substrate-invariant-search nine-phase program (Phases A-I); substrate-derived K_G NOT produced | SUPERSEDED | Build_Docs/Reports/substrate_invariant_search/README.md | 2026-05-23 | supersedes mcg-di"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:scratch/ (>=10 ad-hoc ulp helpers, DRY-003)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": ">=10 ad-hoc ulp helpers in scratch/ (DRY-003); two substrate bugs fixed",
-      "grounding": "| typed_ulp conditioning primitive (GAP-003 / Transplant 1); two substrate bugs fixed | PROVEN | src/lloyd_v4/primitives/typed_ulp.py | 2026-05-27 | supersedes DRY-003 >=10 ad-hoc ulp helpers in scrat"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "| transfer_function_exponent_family_v4.tex paper draft | SUPERSEDED | Build_Docs/paper/transfer_function_exponent_family_v4.tex | 2026-05-14 | superseded-by transfer_function_exponent_family_v6.tex (2"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:two prior unequal forms of W(k) (unnamed)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "two prior unequal forms of the information-loss function W(k)",
-      "grounding": "| W(k) information-loss function \u2014 single corrected form | PARTIAL (eval-layer; analytic) | scratch/Information_Loss_Function_Sterbenz_Node.md | 2026-05-31 | corrects two prior unequal forms | Correct"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:Build_Docs/Reports/mcg_discovery/SUPERSEDED.md",
-      "missing": true,
-      "relation": "supersedes",
-      "scope": "whole-document (residue-first framing, restarted as geometry-first same day)",
-      "grounding": "| mcg_discovery (residue-first) | untested | No test file; campaign SUPERSEDED same day before test infrastructure built | Build_Docs/Reports/mcg_discovery/SUPERSEDED.md |"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
-      "target_doc": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "v4.tex row -> SUPERSEDED (changelog note about the table itself)",
-      "grounding": "- Section 2 (Results status table): 59 rows (+6 paper-revalidation rows, 2026-05-31; v4.tex row \u2192 SUPERSEDED)"
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "\u00a713",
-      "grounding": "**Object corrected:** \u00a713 of `Theorem_8_1_New_Math_Extension.md`."
-    },
-    {
-      "source_doc": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "**Version:** v1.1 **CANONICAL** \u2014 grounded in-session S-2026-07-02 (Will: \"Go\"); supersedes v1.0. (Renamed `10_DBP_STANDING_RESULTS.md` at the 2026-07-02 sweep; stale rename note struck S-2026-07-03) "
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "**Supersedes:** Cella Pathfinder Kernel Architecture v1.2r1"
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "the v1.2r sentence \"every run...\" (rejected at design review)",
-      "grounding": "rejected at design review. This replaces the v1.2r sentence \"every run"
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document (revision after external audit)",
-      "grounding": "**Revision of the v1.2 delta after external audit. Supersedes"
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "v1.2 E1 (Descent: scout-propose / certificate-decide + measure)",
-      "grounding": "| E1 | Descent: scout-propose / certificate-decide + measure | Law 5, \u00a722 | **replaces** v1.2 E1 | U1, R4 |"
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "v1.2 E2 (Fibre transport: per-domain normative, interface cross-domain)",
-      "grounding": "| E2 | Fibre transport: per-domain normative, interface cross-domain | \u00a714, \u00a715, \u00a718 | **replaces** v1.2 E2 | S3, R9 |"
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "v1.2 F1 (Totality vs termination + final states)",
-      "grounding": "| F1 | Totality vs termination + final states | \u00a74 / Law 12 | **replaces** v1.2 F1 | R5 |"
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "\"no cheaper witness than N3\"",
-      "grounding": "The v1.2 claim \"no cheaper witness than N3\" is withdrawn."
-    },
-    {
-      "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
-      "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "\"three readouts of one operator\"",
-      "grounding": "v1.2 sentence \"three readouts of one operator\" is withdrawn."
-    },
-    {
-      "source_doc": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
-      "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R5_total_reality.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "\u00a710 changes in the R5 draft, pending until the corrected R5 text passes the remaining audit/sign-off protocol",
-      "grounding": "The proposed \u00a710 changes in the R5 draft are **pending candidates**, not part of the v0.2 baseline. This distinction should be maintained until the corrected R5 text passes the remaining audit/sign-of"
-    },
-    {
-      "source_doc": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "E-007 entry (LMI/rigid convexity may imply total reality in the physical chamber)",
-      "grounding": "| E-007 | Mark SUPERSEDED by E-012 | The proof route is complete |"
-    },
-    {
-      "source_doc": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "E-007/THM-005 promotion to E-012/E-013 (THM-005 split), OBJ-004 completion, PRED-003 confirmation, CAND-001 retained at S2",
-      "grounding": "**Recommended disposition:** revise, promote the corrected mathematical package as E-012/E-013, complete OBJ-004 with a stronger-absorption verdict, confirm PRED-003, and retain CAND-001 at S2."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "the finite-part place-of-K statement (v1.2 -> v1.3 correction)",
-      "grounding": "**[v1.3, corrected and ESTABLISHED (finite part)]** A place `v` of `K`"
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "R18: fixed divisor = signed axial-contact divisor (finite-part correction)",
-      "grounding": "| R18 | Deck ramification: fixed divisor = signed axial-contact divisor; all-plus component = BPS/extremal | **ESTABLISHED (finite part, corrected) [v1.3, GO]** | Infinite-place valuation sweep; fold "
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "the discharged conflation warning (specialized charges)",
-      "grounding": "6. [v1.3, replaces the discharged conflation warning] Specialized charges"
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "R18 (promoted addition; R19; GO 07-10)",
-      "grounding": "**[v1.3 promoted addition (R18 corrected; R19; GO 07-10):]**"
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md \u2014 superseded by this document; retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md \u2014 superseded by this document; retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- LOG_ENTRY_DRAFT_R6_R7_generic_descent.md (2026-07-10) \u2014 v1 draft; superseded by entry v2; retained."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "wording per audit R2 (generic field statement)",
-      "grounding": "generic field. **[v1.4, corrected wording per audit R2:]** every"
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "R18: fixed divisor = signed axial-contact divisor (finite-part correction, carried from v1.3)",
-      "grounding": "| R18 | Deck ramification: fixed divisor = signed axial-contact divisor; all-plus component = BPS/extremal | **ESTABLISHED (finite part, corrected) [v1.3, GO]** | Infinite-place valuation sweep; fold "
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "the discharged conflation warning (specialized charges), carried from v1.3",
-      "grounding": "6. [v1.3, replaces the discharged conflation warning] Specialized charges"
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "R18 (promoted addition; R19; GO 07-10), carried from v1.3",
-      "grounding": "**[v1.3 promoted addition (R18 corrected; R19; GO 07-10):]**"
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md, _v1_3.md \u2014 superseded by this document; retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
-      "missing": true,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md, _v1_3.md \u2014 superseded by this document; retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md, _v1_3.md \u2014 superseded by this document; retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "- LOG_ENTRY_DRAFT_R6_R7_generic_descent.md (2026-07-10) \u2014 v1 draft; superseded by entry v2; retained."
-    },
-    {
-      "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
-      "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R5_total_reality.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "the two audit-caught defects (per-point S_5 overclaim; (H2)-violating witness)",
-      "grounding": "- LOG_ENTRY_DRAFT_R5_total_reality.md (2026-07-10) \u2014 v1 draft; superseded by entry v2; retained. Contains the two audit-caught defects (per-point `S_5` overclaim; (H2)-violating witness) for the recor"
-    },
-    {
-      "source_doc": "cella:docs/files/LANDEN_TYPE_THEOREM_SOURCE.md",
-      "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "whole-document",
-      "grounding": "| Curves, isogeny, closed forms, residue 4, CPV, gates | `DBP_Curvature_Constants_Corrected_Formulation.md` |"
-    },
-    {
-      "source_doc": "cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md",
-      "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "Theorem 5 remark: ramification criterion (ord_v(u)-odd; u=0 as signed axial-contact divisor)",
-      "grounding": "2. Theorem 5 remark: ramification corrected to the `ord_v(u)`-odd criterion; `u = 0` qualified as the **signed axial-contact divisor**, of which only the all-plus physical-chamber component is the sta"
-    },
-    {
-      "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "**Version:** v0.2 (2026-07-10). v0.1 is the founding draft of the same date \u2014 superseded, retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "**Version:** v0.3 (2026-07-10). v0.1 is the founding draft, v0.2 the first enacted revision, both of the same date \u2014 superseded, retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "whole-document",
-      "grounding": "**Version:** v0.3 (2026-07-10). v0.1 is the founding draft, v0.2 the first enacted revision, both of the same date \u2014 superseded, retained (provenance over purity)."
-    },
-    {
-      "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
-      "missing": false,
-      "relation": "supersedes",
-      "scope": "E-007 entry (LMI/rigid convexity may imply total reality in the physical chamber)",
-      "grounding": "| E-007 | 2026-07-10 | LMI/rigid convexity may imply total reality in the physical chamber | Convex algebraic geometry | **SUPERSEDED [v0.3] \u2192 E-012** | PRED-003 | NPS representation | Proof route com"
-    },
-    {
-      "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
-      "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "THM-005 (native theorem overclaim); split into THM-005a (TRANSLATED, native count NO) / THM-005b (bridge, native count not yet)",
-      "grounding": "| THM-005 | Hyperbolicity plus a physical chamber forces total reality of the restricted cover | \u2014 | **SUPERSEDED [v0.3] \u2014 split into THM-005a / THM-005b per audit** | \u2014 | \u2014 |"
-    },
-    {
-      "source_doc": "cella:docs/files/galois_horizon_cover_v0_2.tex",
-      "target_doc": "cella:docs/files/galois_horizon_cover_v0_1.tex (implied prior version; not present in corpus)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "temperature parity: Theta = S*T is the odd covariant",
-      "grounding": "%  v0.2: temperature parity corrected (Theta = S*T is the odd covariant;"
-    },
-    {
-      "source_doc": "cella:docs/pathfinder/OWNERSHIP_MAP.md",
-      "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "whole-document",
-      "grounding": "| `16-DBP_Curvature_Constants_Corrected_Formulation.md` | `Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` |"
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
-      "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "fabricated stop-condition clause (\"two sessions per stage, hard\"), PREREG `32f2fb3a`",
-      "grounding": "fabricated stop-condition clause VOID, `CORRECTION_2026-07-06_fabricated_stop_condition.md`)."
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
-      "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
-      "missing": false,
-      "relation": "uses",
-      "scope": "whole-document",
-      "grounding": "Will's `DBP_Curvature_Constants_Corrected_Formulation.md` was cross-verified against"
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
-      "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "the \"family tier PARKED\" verdict, based on the fabricated \"two sessions per stage, hard\" stop condition (K-2 identity, modulus proof, refuted naive forms all still stand)",
-      "grounding": "> **SUPERSEDED 2026-07-06 by `STAGE_A_COMPLETE.md`.** This note closed Stage A"
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
-      "target_doc": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
-      "missing": false,
-      "relation": "uses",
-      "scope": "whole-document",
-      "grounding": "(grounded S-2026-07-02, committed 2026-07-05; header states \"supersedes v1.0\"). The"
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
-      "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document (\"STALE; do not cite it\")",
-      "grounding": "copy Will *uploaded* is **v1.0 (2026-07-01) \u2014 STALE**; do not cite it. v1.1 adds,"
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
-      "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "closed Stage A \"keystone-only\" under the now-VOID fabricated stop condition",
-      "grounding": "**Date:** 2026-07-06. **Supersedes** `CLOSE_STAGE_A.md` (which closed Stage A"
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
-      "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "header",
-      "grounding": "- `STAGE_B_VERDICT.md` (corrected header), `OPEN_B1_RESOLVED.md` (surface/density refs)."
-    },
-    {
-      "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
-      "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
-      "missing": false,
-      "relation": "uses",
-      "scope": "surface/density refs",
-      "grounding": "- `STAGE_B_VERDICT.md` (corrected header), `OPEN_B1_RESOLVED.md` (surface/density refs)."
-    },
-    {
-      "source_doc": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
-      "target_doc": "cella:docs/pathfinder/CELLA_PATHFINDER_MODULE_SPEC_v1.1.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "the minimum-duration selector (\"argmin(predicted_duration)\" design; explicitly invalid)",
-      "grounding": "Do not implement the invalid minimum-duration selector currently recorded as Pathfinder v1.1. Do not copy the over-scoped ownership model from Pathfinder v1.0."
-    },
-    {
-      "source_doc": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
-      "target_doc": "cella:docs/pathfinder/CELLA_PATHFINDER_MODULE_SPEC_v1.0.md",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "the over-scoped package-ownership model (general coefficient/Gr\u00f6bner services, final reconstruction, certificate construction/replay, execution scheduling, artifact persistence)",
-      "grounding": "Do not implement the invalid minimum-duration selector currently recorded as Pathfinder v1.1. Do not copy the over-scoped ownership model from Pathfinder v1.0."
-    },
-    {
-      "source_doc": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
-      "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "whole-document",
-      "grounding": "project_sources/16-DBP_Curvature_Constants_Corrected_Formulation.md"
-    },
-    {
-      "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
-      "target_doc": "cella:DBP_LANDEN_TRACE_THEOREM v1.0 (no standalone file on disk; only *_COMPLETE_v1.1 versions are archived)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "wherever v1.0 described the anti-translation period as an unresolved analytic component",
-      "grounding": "**Supersedes mathematically:** v1.0 wherever v1.0 described the anti-translation period as an unresolved analytic component"
-    },
-    {
-      "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
-      "target_doc": "cella:DBP_LANDEN_TRACE_THEOREM v1.0 (no standalone file on disk)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "*End of corrected and completed DBP Landen\u2013Trace Theorem v1.1.*"
-    },
-    {
-      "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_KIT_MANIFEST_v1.0.md",
-      "target_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "whole-document",
-      "grounding": "| `DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` | corrected completed trace and splitting theorem |"
-    },
-    {
-      "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_KIT_MANIFEST_v1.0.md",
-      "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
-      "missing": false,
-      "relation": "index-mention",
-      "scope": "whole-document",
-      "grounding": "| `DBP_Curvature_Constants_Corrected_Formulation.md` | corrected source constants, branch ledger, and independent pins |"
-    },
-    {
-      "source_doc": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
-      "target_doc": "cella:DBP_LANDEN_TRACE_THEOREM v1.0 (no standalone file on disk)",
-      "missing": true,
-      "relation": "corrects",
-      "scope": "whole-document",
-      "grounding": "*End of corrected and completed DBP Landen\u2013Trace Theorem v1.1.*"
-    },
-    {
-      "source_doc": "cella:research/reports/LEAD7_pullback_probe.md",
-      "target_doc": "cella:research/reports/LEAD7_pole_orders.md",
-      "missing": false,
-      "relation": "corrects",
-      "scope": "whole-document (curvature diverges order ~8 on extremal not 3, fails DBP complementarity/pole-order law, misled the first recommendation)",
-      "grounding": "> **SUPERSEDED by the pole-order check (`LEAD7_pole_orders.md`, 2026-07-07).** The"
-    }
-  ],
-  "known_answer_test": {
-    "found": true,
-    "edge_index": 73
+ "edges": [
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "Superseded: `archive/older_versions/DBP STANDING RESULTS.md`."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "Superseded: `archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md`."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "Superseded: `archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md`."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "§13 (per the correction note's own scoping)",
+   "grounding": "Superseded source note: `archive/older_versions/Theorem_8_1_New_Math_Extension.md`."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document (\"Fixes relative to the failing draft\")",
+   "grounding": "Superseded: `archive/older_versions/stage_3_certification_script_v2.py` and"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": null,
+   "missing": true,
+   "relation": "index-mention",
+   "scope": "whole-document",
+   "grounding": "- `papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` - Corrected arithmetic-track formulation of DBP curvature constants and exact elliptic parameters."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- `reference_state/DBP_STANDING_RESULTS_v1.1.md` - Canonical standing-results dashboard that supersedes v1.0 and older dashboard copies."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- `archive/older_versions/DBP STANDING RESULTS.md` - Superseded standing-results dashboard copy, replaced by v1.1."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "- `archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md` - Superseded R&D brief, replaced by the cited updated version."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document (Candidate D failed the Kerr-Newman boundary-curvature test)",
+   "grounding": "- `archive/older_versions/LEAD7_Candidate_D_Output_Channel_Norm_Inverse_Metric.md` - Superseded LEAD-7 Candidate D note, replaced by Candidate F."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "role-curvature use (§13, per the correction note)",
+   "grounding": "- `archive/older_versions/Theorem_8_1_New_Math_Extension.md` - Earlier Theorem 8.1 extension note, superseded for role-curvature use by the correction note."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/stage_3_certification_script_v2.py",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "- `archive/older_versions/stage_3_certification_script_v2.py` - Superseded Stage 3 v2 certification script."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/README.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/stage3_report_v2.json",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "- `archive/older_versions/stage3_report_v2.json` - Superseded Stage 3 v2 report."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/README.md",
+   "target_doc": "cella:archive/Reference_Material/Theorems and Papers Library/Supporting_Documents/Hierarchy_Validation_Programme.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "Tests 2.4/2.5 invalid per rank(H_c) >= 2 lemma",
+   "grounding": "| `Hierarchy_Validation_Programme.md` | Session 10 April 2026 | HVP v1.0 — 12-phase test programme for hierarchy results. **Needs revision:** Tests 2.4/2.5 invalid per rank(H_c) ≥ 2 lemma |"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Essential_Dimension_Conjecture/Essential Dimension Conjecture.md",
+   "target_doc": "cella:Companion paper v3, Conjecture 1 (\"only if\" direction)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "the \"only if\" direction (K=0 -> essential dim < n), refuted by the cone counterexample D-12; restated with ruled/developable exclusion",
+   "grounding": "For bilinear forms in three variables, essential dimension < 3 is equivalent to factorability. Theorem 5 is the special case of the (corrected) conjecture where ruled surfaces don't arise (bilinear fo"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_v2.md",
+   "target_doc": "cella:archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/PREREG_DRAFT.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "PB.1: \"Δ_c^(n) exact quadratic in ν\" claim (definitionally impossible at n>=4)",
+   "grounding": "**Supersedes PREREG_DRAFT.md (v1, retained in repo).** v1→v2 delta, in ink:"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "whole-document (UNRESOLVABLE: not a genuine cross-document declaration; internal proof-burden remark, likely a scan false-positive on the keyword \"false\")",
+   "grounding": "This avoids the false burden of proving that a chosen finite tuple `K_spec, K_hol, κ` is complete unless it has actually been made orbit-complete."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:Build_Docs/Reports/bacl_invariant_audit/closeout.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "'BACL_subnormal frozen as open' (retracted as over-cautious)",
+   "grounding": "| BACL extends to subnormal natively (frozen-open retracted) | PROVEN | Build_Docs/Reports/bacl_subnormal_audit/closeout.md | 2026-05-18 | supersedes bacl_invariant_audit 'BACL_subnormal frozen as ope"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:Build_Docs/Reports/mcg_discovery/SUPERSEDED.md",
+   "missing": true,
+   "relation": "supersedes",
+   "scope": "mcg-discovery (residue-first) campaign",
+   "grounding": "| Substrate-invariant-search nine-phase program (Phases A-I); substrate-derived K_G NOT produced | SUPERSEDED | Build_Docs/Reports/substrate_invariant_search/README.md | 2026-05-23 | supersedes mcg-di"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:scratch/ (>=10 ad-hoc ulp helpers, DRY-003)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": ">=10 ad-hoc ulp helpers in scratch/ (DRY-003); two substrate bugs fixed",
+   "grounding": "| typed_ulp conditioning primitive (GAP-003 / Transplant 1); two substrate bugs fixed | PROVEN | src/lloyd_v4/primitives/typed_ulp.py | 2026-05-27 | supersedes DRY-003 >=10 ad-hoc ulp helpers in scrat"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "| transfer_function_exponent_family_v4.tex paper draft | SUPERSEDED | Build_Docs/paper/transfer_function_exponent_family_v4.tex | 2026-05-14 | superseded-by transfer_function_exponent_family_v6.tex (2"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:two prior unequal forms of W(k) (unnamed)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "two prior unequal forms of the information-loss function W(k)",
+   "grounding": "| W(k) information-loss function — single corrected form | PARTIAL (eval-layer; analytic) | scratch/Information_Loss_Function_Sterbenz_Node.md | 2026-05-31 | corrects two prior unequal forms | Correct"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:Build_Docs/Reports/mcg_discovery/SUPERSEDED.md",
+   "missing": true,
+   "relation": "supersedes",
+   "scope": "whole-document (residue-first framing, restarted as geometry-first same day)",
+   "grounding": "| mcg_discovery (residue-first) | untested | No test file; campaign SUPERSEDED same day before test infrastructure built | Build_Docs/Reports/mcg_discovery/SUPERSEDED.md |"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "target_doc": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "v4.tex row -> SUPERSEDED (changelog note about the table itself)",
+   "grounding": "- Section 2 (Results status table): 59 rows (+6 paper-revalidation rows, 2026-05-31; v4.tex row → SUPERSEDED)"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "§13",
+   "grounding": "**Object corrected:** §13 of `Theorem_8_1_New_Math_Extension.md`."
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "**Version:** v1.1 **CANONICAL** — grounded in-session S-2026-07-02 (Will: \"Go\"); supersedes v1.0. (Renamed `10_DBP_STANDING_RESULTS.md` at the 2026-07-02 sweep; stale rename note struck S-2026-07-03) "
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "**Supersedes:** Cella Pathfinder Kernel Architecture v1.2r1"
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "the v1.2r sentence \"every run...\" (rejected at design review)",
+   "grounding": "rejected at design review. This replaces the v1.2r sentence \"every run"
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document (revision after external audit)",
+   "grounding": "**Revision of the v1.2 delta after external audit. Supersedes"
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "v1.2 E1 (Descent: scout-propose / certificate-decide + measure)",
+   "grounding": "| E1 | Descent: scout-propose / certificate-decide + measure | Law 5, §22 | **replaces** v1.2 E1 | U1, R4 |"
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "v1.2 E2 (Fibre transport: per-domain normative, interface cross-domain)",
+   "grounding": "| E2 | Fibre transport: per-domain normative, interface cross-domain | §14, §15, §18 | **replaces** v1.2 E2 | S3, R9 |"
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "v1.2 F1 (Totality vs termination + final states)",
+   "grounding": "| F1 | Totality vs termination + final states | §4 / Law 12 | **replaces** v1.2 F1 | R5 |"
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "\"no cheaper witness than N3\"",
+   "grounding": "The v1.2 claim \"no cheaper witness than N3\" is withdrawn."
+  },
+  {
+   "source_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "target_doc": "cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "\"three readouts of one operator\"",
+   "grounding": "v1.2 sentence \"three readouts of one operator\" is withdrawn."
+  },
+  {
+   "source_doc": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
+   "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R5_total_reality.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "§10 changes in the R5 draft, pending until the corrected R5 text passes the remaining audit/sign-off protocol",
+   "grounding": "The proposed §10 changes in the R5 draft are **pending candidates**, not part of the v0.2 baseline. This distinction should be maintained until the corrected R5 text passes the remaining audit/sign-of"
+  },
+  {
+   "source_doc": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "E-007 entry (LMI/rigid convexity may imply total reality in the physical chamber)",
+   "grounding": "| E-007 | Mark SUPERSEDED by E-012 | The proof route is complete |"
+  },
+  {
+   "source_doc": "cella:docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "E-007/THM-005 promotion to E-012/E-013 (THM-005 split), OBJ-004 completion, PRED-003 confirmation, CAND-001 retained at S2",
+   "grounding": "**Recommended disposition:** revise, promote the corrected mathematical package as E-012/E-013, complete OBJ-004 with a stronger-absorption verdict, confirm PRED-003, and retain CAND-001 at S2."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "the finite-part place-of-K statement (v1.2 -> v1.3 correction)",
+   "grounding": "**[v1.3, corrected and ESTABLISHED (finite part)]** A place `v` of `K`"
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "R18: fixed divisor = signed axial-contact divisor (finite-part correction)",
+   "grounding": "| R18 | Deck ramification: fixed divisor = signed axial-contact divisor; all-plus component = BPS/extremal | **ESTABLISHED (finite part, corrected) [v1.3, GO]** | Infinite-place valuation sweep; fold "
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "the discharged conflation warning (specialized charges)",
+   "grounding": "6. [v1.3, replaces the discharged conflation warning] Specialized charges"
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "R18 (promoted addition; R19; GO 07-10)",
+   "grounding": "**[v1.3 promoted addition (R18 corrected; R19; GO 07-10):]**"
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md — superseded by this document; retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md — superseded by this document; retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- LOG_ENTRY_DRAFT_R6_R7_generic_descent.md (2026-07-10) — v1 draft; superseded by entry v2; retained."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "wording per audit R2 (generic field statement)",
+   "grounding": "generic field. **[v1.4, corrected wording per audit R2:]** every"
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "R18: fixed divisor = signed axial-contact divisor (finite-part correction, carried from v1.3)",
+   "grounding": "| R18 | Deck ramification: fixed divisor = signed axial-contact divisor; all-plus component = BPS/extremal | **ESTABLISHED (finite part, corrected) [v1.3, GO]** | Infinite-place valuation sweep; fold "
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "the discharged conflation warning (specialized charges), carried from v1.3",
+   "grounding": "6. [v1.3, replaces the discharged conflation warning] Specialized charges"
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "R18 (promoted addition; R19; GO 07-10), carried from v1.3",
+   "grounding": "**[v1.3 promoted addition (R18 corrected; R19; GO 07-10):]**"
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md, _v1_3.md — superseded by this document; retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_2.md",
+   "missing": true,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md, _v1_3.md — superseded by this document; retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_1.md, _v1_2.md, _v1_3.md — superseded by this document; retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "- LOG_ENTRY_DRAFT_R6_R7_generic_descent.md (2026-07-10) — v1 draft; superseded by entry v2; retained."
+  },
+  {
+   "source_doc": "cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R5_total_reality.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "the two audit-caught defects (per-point S_5 overclaim; (H2)-violating witness)",
+   "grounding": "- LOG_ENTRY_DRAFT_R5_total_reality.md (2026-07-10) — v1 draft; superseded by entry v2; retained. Contains the two audit-caught defects (per-point `S_5` overclaim; (H2)-violating witness) for the recor"
+  },
+  {
+   "source_doc": "cella:docs/files/LANDEN_TYPE_THEOREM_SOURCE.md",
+   "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "whole-document",
+   "grounding": "| Curves, isogeny, closed forms, residue 4, CPV, gates | `DBP_Curvature_Constants_Corrected_Formulation.md` |"
+  },
+  {
+   "source_doc": "cella:docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md",
+   "target_doc": "cella:docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "Theorem 5 remark: ramification criterion (ord_v(u)-odd; u=0 as signed axial-contact divisor)",
+   "grounding": "2. Theorem 5 remark: ramification corrected to the `ord_v(u)`-odd criterion; `u = 0` qualified as the **signed axial-contact divisor**, of which only the all-plus physical-chamber component is the sta"
+  },
+  {
+   "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "**Version:** v0.2 (2026-07-10). v0.1 is the founding draft of the same date — superseded, retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "**Version:** v0.3 (2026-07-10). v0.1 is the founding draft, v0.2 the first enacted revision, both of the same date — superseded, retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "whole-document",
+   "grounding": "**Version:** v0.3 (2026-07-10). v0.1 is the founding draft, v0.2 the first enacted revision, both of the same date — superseded, retained (provenance over purity)."
+  },
+  {
+   "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "missing": false,
+   "relation": "supersedes",
+   "scope": "E-007 entry (LMI/rigid convexity may imply total reality in the physical chamber)",
+   "grounding": "| E-007 | 2026-07-10 | LMI/rigid convexity may imply total reality in the physical chamber | Convex algebraic geometry | **SUPERSEDED [v0.3] → E-012** | PRED-003 | NPS representation | Proof route com"
+  },
+  {
+   "source_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "target_doc": "cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "THM-005 (native theorem overclaim); split into THM-005a (TRANSLATED, native count NO) / THM-005b (bridge, native count not yet)",
+   "grounding": "| THM-005 | Hyperbolicity plus a physical chamber forces total reality of the restricted cover | — | **SUPERSEDED [v0.3] — split into THM-005a / THM-005b per audit** | — | — |"
+  },
+  {
+   "source_doc": "cella:docs/files/galois_horizon_cover_v0_2.tex",
+   "target_doc": "cella:docs/files/galois_horizon_cover_v0_1.tex (implied prior version; not present in corpus)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "temperature parity: Theta = S*T is the odd covariant",
+   "grounding": "%  v0.2: temperature parity corrected (Theta = S*T is the odd covariant;"
+  },
+  {
+   "source_doc": "cella:docs/pathfinder/OWNERSHIP_MAP.md",
+   "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "whole-document",
+   "grounding": "| `16-DBP_Curvature_Constants_Corrected_Formulation.md` | `Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` |"
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+   "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/PREREG.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "fabricated stop-condition clause (\"two sessions per stage, hard\"), PREREG `32f2fb3a`",
+   "grounding": "fabricated stop-condition clause VOID, `CORRECTION_2026-07-06_fabricated_stop_condition.md`)."
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE.md",
+   "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "missing": false,
+   "relation": "uses",
+   "scope": "whole-document",
+   "grounding": "Will's `DBP_Curvature_Constants_Corrected_Formulation.md` was cross-verified against"
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
+   "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "the \"family tier PARKED\" verdict, based on the fabricated \"two sessions per stage, hard\" stop condition (K-2 identity, modulus proof, refuted naive forms all still stand)",
+   "grounding": "> **SUPERSEDED 2026-07-06 by `STAGE_A_COMPLETE.md`.** This note closed Stage A"
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
+   "target_doc": "cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "missing": false,
+   "relation": "uses",
+   "scope": "whole-document",
+   "grounding": "(grounded S-2026-07-02, committed 2026-07-05; header states \"supersedes v1.0\"). The"
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
+   "target_doc": "cella:archive/Reference_Material/archive/older_versions/DBP STANDING RESULTS.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document (\"STALE; do not cite it\")",
+   "grounding": "copy Will *uploaded* is **v1.0 (2026-07-01) — STALE**; do not cite it. v1.1 adds,"
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_A_COMPLETE.md",
+   "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/CLOSE_STAGE_A.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "closed Stage A \"keystone-only\" under the now-VOID fabricated stop condition",
+   "grounding": "**Date:** 2026-07-06. **Supersedes** `CLOSE_STAGE_A.md` (which closed Stage A"
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
+   "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "header",
+   "grounding": "- `STAGE_B_VERDICT.md` (corrected header), `OPEN_B1_RESOLVED.md` (surface/density refs)."
+  },
+  {
+   "source_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md",
+   "target_doc": "cella:research/campaigns/ARITH_I_higher_cohn_vossen/OPEN_B1_RESOLVED.md",
+   "missing": false,
+   "relation": "uses",
+   "scope": "surface/density refs",
+   "grounding": "- `STAGE_B_VERDICT.md` (corrected header), `OPEN_B1_RESOLVED.md` (surface/density refs)."
+  },
+  {
+   "source_doc": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
+   "target_doc": "cella:docs/pathfinder/CELLA_PATHFINDER_MODULE_SPEC_v1.1.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "the minimum-duration selector (\"argmin(predicted_duration)\" design; explicitly invalid)",
+   "grounding": "Do not implement the invalid minimum-duration selector currently recorded as Pathfinder v1.1. Do not copy the over-scoped ownership model from Pathfinder v1.0."
+  },
+  {
+   "source_doc": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
+   "target_doc": "cella:docs/pathfinder/CELLA_PATHFINDER_MODULE_SPEC_v1.0.md",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "the over-scoped package-ownership model (general coefficient/Gröbner services, final reconstruction, certificate construction/replay, execution scheduling, artifact persistence)",
+   "grounding": "Do not implement the invalid minimum-duration selector currently recorded as Pathfinder v1.1. Do not copy the over-scoped ownership model from Pathfinder v1.0."
+  },
+  {
+   "source_doc": "cella:research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
+   "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "whole-document",
+   "grounding": "project_sources/16-DBP_Curvature_Constants_Corrected_Formulation.md"
+  },
+  {
+   "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "target_doc": "cella:DBP_LANDEN_TRACE_THEOREM v1.0 (no standalone file on disk; only *_COMPLETE_v1.1 versions are archived)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "wherever v1.0 described the anti-translation period as an unresolved analytic component",
+   "grounding": "**Supersedes mathematically:** v1.0 wherever v1.0 described the anti-translation period as an unresolved analytic component"
+  },
+  {
+   "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "target_doc": "cella:DBP_LANDEN_TRACE_THEOREM v1.0 (no standalone file on disk)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "*End of corrected and completed DBP Landen–Trace Theorem v1.1.*"
+  },
+  {
+   "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_KIT_MANIFEST_v1.0.md",
+   "target_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "whole-document",
+   "grounding": "| `DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` | corrected completed trace and splitting theorem |"
+  },
+  {
+   "source_doc": "cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_KIT_MANIFEST_v1.0.md",
+   "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "missing": false,
+   "relation": "index-mention",
+   "scope": "whole-document",
+   "grounding": "| `DBP_Curvature_Constants_Corrected_Formulation.md` | corrected source constants, branch ledger, and independent pins |"
+  },
+  {
+   "source_doc": "cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "target_doc": "cella:DBP_LANDEN_TRACE_THEOREM v1.0 (no standalone file on disk)",
+   "missing": true,
+   "relation": "corrects",
+   "scope": "whole-document",
+   "grounding": "*End of corrected and completed DBP Landen–Trace Theorem v1.1.*"
+  },
+  {
+   "source_doc": "cella:research/reports/LEAD7_pullback_probe.md",
+   "target_doc": "cella:research/reports/LEAD7_pole_orders.md",
+   "missing": false,
+   "relation": "corrects",
+   "scope": "whole-document (curvature diverges order ~8 on extremal not 3, fails DBP complementarity/pole-order law, misled the first recommendation)",
+   "grounding": "> **SUPERSEDED by the pole-order check (`LEAD7_pole_orders.md`, 2026-07-07).** The"
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex",
+   "relation": "supersedes",
+   "scope": "Foundational local theorem, with faithfulness correction — status: Absorbed",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Active role-jet orbit calculus & Foundational local theorem, with faithfulness correction & Absorbed\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md",
+   "relation": "supersedes",
+   "scope": "Channel polynomial and gauge section — status: Absorbed",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Canonical Invariant Reduction and Gauge Transport & Channel polynomial and gauge section & Absorbed\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md",
+   "relation": "supersedes",
+   "scope": "Passive/active distinction and value-plus-jet guardrail — status: Retired memo",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Theorem 8.1 curvature correction & Passive/active distinction and value-plus-jet guardrail & Retired memo\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md",
+   "relation": "uses",
+   "scope": "Gaussian specialization and verification appendix — status: Absorbed in part",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Three-channel K_G specifications & Gaussian specialization and verification appendix & Absorbed in part\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+   "relation": "uses",
+   "scope": "Selection and complementarity realization — status: Conditional",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Kerr-Newman inverse-channel metric & Selection and complementarity realization & Conditional\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:research/paper/pfc_normal_forms.tex",
+   "relation": "uses",
+   "scope": "Local valuation section — status: Absorbed; corner proof owed",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Parity-fixed normal forms & Local valuation section & Absorbed; corner proof owed\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex",
+   "relation": "uses",
+   "scope": "Global cover module — status: Conditional arithmetic",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Galois horizon cover and R5-R7 entries & Global cover module & Conditional arithmetic\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+   "relation": "uses",
+   "scope": "Global continuation companion — status: Not load-bearing",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Self-glue monodromy & Global continuation companion & Not load-bearing\""
+  },
+  {
+   "source_doc": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "target_doc": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+   "relation": "uses",
+   "scope": "Arithmetic-period companion — status: Not load-bearing",
+   "draft_frame": true,
+   "grounding": "Source absorption map (appendix): \"Corrected curvature constants & Arithmetic-period companion & Not load-bearing\""
   }
+ ],
+ "known_answer_test": {
+  "found": true,
+  "edge_index": 73
+ },
+ "absorption_frame": {
+  "source": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+  "note": "spine is DRAFT v0_1: edges frame consolidation for subject-page authoring (present the spine as the consolidating account of the 8.1 family); they do NOT hard-retire final papers",
+  "rows": 9
+ }
 }
