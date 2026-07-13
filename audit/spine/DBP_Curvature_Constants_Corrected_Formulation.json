@@ -1,0 +1,505 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "E_128 (minimal DBP curve)",
+      "statement": "E_128:\ny^2 = w*(1 - w)*(1 + w^2)\n\nEquivalently, in minimal Weierstrass form:\n\nY^2 = X^3 - X^2 + X - 1",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "formula",
+      "name": "j(E_128) = 128",
+      "statement": "j(E_128) = 128",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "formula",
+      "name": "Delta(E_128)",
+      "statement": "Delta(E_128) = -256 = -2^8",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "definition",
+      "name": "lambda",
+      "statement": "lambda = (2 - sqrt(2)) / 4",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "definition",
+      "name": "lambda_dual",
+      "statement": "lambda_dual = (2 + sqrt(2)) / 4",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "formula",
+      "name": "lambda_dual = 1 - lambda",
+      "statement": "lambda_dual = 1 - lambda",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "formula",
+      "name": "lambda*(1-lambda) = 1/8",
+      "statement": "lambda*(1 - lambda) = 1/8",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 1 / Section 10 Certified / G6"
+    },
+    {
+      "kind": "definition",
+      "name": "E_lambda (Legendre curve)",
+      "statement": "E_lambda:\ny^2 = (1 - x^2)*(1 - lambda*x^2)\n\nor equivalently:\n\nY^2 = X*(1 - X)*(1 - lambda*X)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1"
+    },
+    {
+      "kind": "formula",
+      "name": "j(E_lambda) = 10976",
+      "statement": "j(E_lambda) = 10976",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 1 / Section 10 Certified / G7"
+    },
+    {
+      "kind": "formula",
+      "name": "Phi_2(128, 10976) = 0",
+      "statement": "Phi_2(128, 10976) = 0",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 1 / Section 10 Certified / G8"
+    },
+    {
+      "kind": "proposition",
+      "name": "E_lambda is 2-isogenous to E_128",
+      "statement": "E_lambda is 2-isogenous to E_128.",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 1 / Section 10 Certified"
+    },
+    {
+      "kind": "notation",
+      "name": "Load-bearing correction: E_128 vs E_lambda",
+      "statement": "All period-lattice claims must specify which curve they refer to:\n\n- E_128: the minimal DBP j = 128 curve.\n- E_lambda: the Legendre j = 10976 curve on which K/Pi are naturally written.\n\nThe two are 2-isogenous, not identical.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 1, Load-bearing correction"
+    },
+    {
+      "kind": "proposition",
+      "name": "Third-kind vs first-kind periods (correct statement)",
+      "statement": "The primary and dual DBP constants are third-kind curvature periods on the\nLegendre 2-isogenous model E_lambda.\n\nThey are not the fundamental holomorphic period lattice generators.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 2"
+    },
+    {
+      "kind": "proposition",
+      "name": "Refuted period-lattice-completion claim",
+      "statement": "The primary and dual constants complete the period lattice.\n\nThat claim is refuted as stated, because it confuses third-kind curvature periods with first-kind period-lattice generators.",
+      "tag_from_source": "REFUTED",
+      "reuse_shelf": false,
+      "loc": "Section 2 / Section 10 Refuted"
+    },
+    {
+      "kind": "definition",
+      "name": "I_primary (total Gaussian-curvature integral)",
+      "statement": "I_primary = double_integral_S K_G dA",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Certified numerical value of I_primary",
+      "statement": "I_primary =\n-5.01049070266041876905002116052677764805699485672160...",
+      "tag_from_source": "CERTIFIED / STANDING RESULT",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "formula",
+      "name": "Closed form for I_primary",
+      "statement": "I_primary =\n-2^(7/4) * [\n    (3 + 2*sqrt(2))*Pi(n ; k^2)\n    - (2 + 2*sqrt(2))*K(k^2)\n]",
+      "tag_from_source": "CERTIFIED / STANDING RESULT",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "definition",
+      "name": "k^2 (primary parameter)",
+      "statement": "k^2 = (2 - sqrt(2)) / 4",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "definition",
+      "name": "n (primary parameter)",
+      "statement": "n = (4 - 3*sqrt(2)) / 8",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 3"
+    },
+    {
+      "kind": "construction",
+      "name": "Galois automorphism sqrt(2) -> -sqrt(2)",
+      "statement": "Apply the Galois automorphism:\n\nsqrt(2) -> -sqrt(2)\n\nThis sends:\n\nk^2 -> k_dual^2\n\nn -> n_dual",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "definition",
+      "name": "k_dual^2",
+      "statement": "k_dual^2 = (2 + sqrt(2)) / 4",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "definition",
+      "name": "n_dual",
+      "statement": "n_dual = (4 + 3*sqrt(2)) / 8",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "formula",
+      "name": "k_dual^2 = 1 - k^2",
+      "statement": "k_dual^2 = 1 - k^2",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "formula",
+      "name": "n_dual = 1 - n",
+      "statement": "n_dual = 1 - n",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "formula",
+      "name": "n_dual > 1",
+      "statement": "n_dual > 1",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "formula",
+      "name": "Dual formal expression I_dual",
+      "statement": "I_dual =\n-2^(7/4) * [\n    (3 - 2*sqrt(2))*Pi(n_dual ; k_dual^2)\n    - (2 - 2*sqrt(2))*K(k_dual^2)\n]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Certified CPV value I_dual_CPV",
+      "statement": "I_dual_CPV =\n-3.988001085974558097719762257539087379694121855552360291...",
+      "tag_from_source": "CERTIFIED by regular evaluation routes",
+      "reuse_shelf": true,
+      "loc": "Section 4 / Section 8"
+    },
+    {
+      "kind": "notation",
+      "name": "Deprecated stale-tail value (do not use)",
+      "statement": "Do **not** use the older stale tail:\n\nI_dual_CPV_old =\n-3.98800108597455809771976225753908737969413141367660",
+      "tag_from_source": "NOT ADMISSIBLE FOR CERTIFICATION",
+      "reuse_shelf": false,
+      "loc": "Section 4"
+    },
+    {
+      "kind": "definition",
+      "name": "Residue-theorem setup: s, n, m, P, x0",
+      "statement": "s = sqrt(2)\n\nn = n_dual = (4 + 3*s)/8\n\nm = k_dual^2 = (2 + s)/4\n\nP = -2^(7/4) * (3 - 2*s)\n\nx0 = 1 / sqrt(n)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "definition",
+      "name": "omega_bare (bare third-kind differential)",
+      "statement": "omega_bare =\ndx / ((1 - n*x^2)*y)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "definition",
+      "name": "omega_DBP (DBP-weighted differential)",
+      "statement": "omega_DBP =\nP * omega_bare",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "definition",
+      "name": "Res_bare",
+      "statement": "Res_bare =\nRes_{x=x0}(omega_bare)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exact value of Res_bare",
+      "statement": "Res_bare =\n-2^(1/4) * (3 + 2*sqrt(2))",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5 / G1"
+    },
+    {
+      "kind": "definition",
+      "name": "Res_DBP (DBP-weighted residue)",
+      "statement": "Res_DBP =\nP * Res_bare",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exact value of Res_DBP",
+      "statement": "Res_DBP = 4",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 5 / Section 10 Certified / G2"
+    },
+    {
+      "kind": "lemma",
+      "name": "Algebraic cancellation identity",
+      "statement": "(3 - 2*sqrt(2))*(3 + 2*sqrt(2)) = 1",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "corollary",
+      "name": "P * Res_bare = 4 (derivation)",
+      "statement": "P * Res_bare\n=\n[-2^(7/4)*(3 - 2*sqrt(2))]\n*\n[-2^(1/4)*(3 + 2*sqrt(2))]\n\nP * Res_bare = 2^2\n\nP * Res_bare = 4",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 5"
+    },
+    {
+      "kind": "proposition",
+      "name": "Upper analytic continuation",
+      "statement": "upper continuation =\nI_dual_CPV + 4*pi*i",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "proposition",
+      "name": "Lower analytic continuation",
+      "statement": "lower continuation =\nI_dual_CPV - 4*pi*i",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "corollary",
+      "name": "Jump between one-sided continuations",
+      "statement": "upper - lower =\n8*pi*i",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 6 / Section 10 Certified / G3"
+    },
+    {
+      "kind": "formula",
+      "name": "One-sided offset from CPV",
+      "statement": "one-sided offset from CPV =\n± i*pi*Res_DBP\n\none-sided offset from CPV =\n± 4*pi*i",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 6 / Section 10 Certified"
+    },
+    {
+      "kind": "formula",
+      "name": "Two-sided jump",
+      "statement": "two-sided jump =\n2*pi*i*Res_DBP\n\ntwo-sided jump =\n8*pi*i",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "theorem",
+      "name": "Residue theorem explains the imaginary artifact",
+      "statement": "The imaginary artifact is not numerical drift.\n\nIt is the residue theorem applied to a third-kind pole whose\nDBP-weighted residue is exactly 4.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 6"
+    },
+    {
+      "kind": "construction",
+      "name": "Pole locations on affine x-line",
+      "statement": "x = +1/sqrt(n)\n\nx = -1/sqrt(n)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "construction",
+      "name": "Four simple poles on the curve",
+      "statement": "Thus there are four simple poles on the curve:\n\n(+x0, +y0)\n(+x0, -y0)\n(-x0, +y0)\n(-x0, -y0)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "proposition",
+      "name": "Residue list by sheet convention",
+      "statement": "The residues cancel pairwise. Depending on sheet convention, the residue list is one of:\n\n+4, -4, +4, -4\n\nor:\n\n+4, -4, -4, +4",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "proposition",
+      "name": "Sum of residues vanishes / pairwise opposite residues",
+      "statement": "sum of all residues = 0\n\nand:\n\neach pole pair over the same x-value has opposite residues.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Section 7"
+    },
+    {
+      "kind": "construction",
+      "name": "Route A (regularized third-kind evaluation)",
+      "statement": "Route A:\ninterchange / regularized third-kind form using\nPi(2*sqrt(2) - 2 ; k_dual^2)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 8"
+    },
+    {
+      "kind": "construction",
+      "name": "Route B (contour/indentation evaluation)",
+      "statement": "Route B:\nexplicit contour or indentation computation",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 8"
+    },
+    {
+      "kind": "formula",
+      "name": "Certification gate: two-route agreement",
+      "statement": "abs(CPV_route_A - CPV_route_B) < 1e-130",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 8 / G4"
+    },
+    {
+      "kind": "definition",
+      "name": "omega_1 (period control)",
+      "statement": "omega_1 =\n2^(7/4) * K(k^2)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 9 / G9"
+    },
+    {
+      "kind": "definition",
+      "name": "Im(omega_2) (period control)",
+      "statement": "Im(omega_2) =\n-2^(3/4) * K(k_dual^2)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 9 / G9"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Primary constant matches j=128 standing result",
+      "statement": "[CERTIFIED]\nPrimary DBP total-curvature constant matches the j = 128 standing result.",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": false,
+      "loc": "Section 10, Certified"
+    },
+    {
+      "kind": "proposition",
+      "name": "Galois conjugation sends lambda to 1-lambda",
+      "statement": "[CERTIFIED]\nGalois conjugation sqrt(2)->-sqrt(2) sends lambda -> 1-lambda.",
+      "tag_from_source": "CERTIFIED",
+      "reuse_shelf": true,
+      "loc": "Section 10, Certified"
+    },
+    {
+      "kind": "prediction",
+      "name": "No low-height PSLQ relation among period controls",
+      "statement": "[SUPPORTED / NOT PROVEN BY PSLQ]\nNo low-height PSLQ relation places the primary or dual constants in the\nspan of the first-kind / second-kind period controls.\n\nA negative PSLQ result is evidence, not proof.",
+      "tag_from_source": "SUPPORTED / NOT PROVEN BY PSLQ",
+      "reuse_shelf": false,
+      "loc": "Section 10, Supported but Not Proven by PSLQ Alone"
+    },
+    {
+      "kind": "proposition",
+      "name": "Unsupported claim: dual constant as physical forbidden-region curvature",
+      "statement": "[UNSUPPORTED / DO NOT CLAIM]\nThe dual constant has not been shown to equal curvature over a physical\nor classically forbidden DBP integration cycle.\n\nCertified meaning currently available:\n\nThe dual constant is the Galois-conjugate / complementary-Legendre\nprincipal-value third-kind period on the 2-isogenous Legendre model.\n\nNo physical change-of-variables from the DBP surface to a shadow-domain cycle has been proven.",
+      "tag_from_source": "UNSUPPORTED / DO NOT CLAIM",
+      "reuse_shelf": false,
+      "loc": "Section 10, Unsupported / Do Not Claim"
+    },
+    {
+      "kind": "construction",
+      "name": "Exact Certification Gates G1-G9",
+      "statement": "G1. Bare residue exactness:\nRes_bare == -2^(1/4)*(3 + 2*sqrt(2))\n\nG2. Weighted residue exactness:\nP * Res_bare == 4\n\nG3. Branch jump:\none-sided continuation - CPV == ±4*pi*i\nupper - lower == 8*pi*i\n\nG4. Two-route CPV certification:\nCPV_contour == CPV_interchange\nto at least 1e-130\n\nG5. Certified decimal pin:\nI_dual_CPV matches the stored certified pin ending\n...9694121855552360291\n\nG6. Legendre invariant:\nlambda*(1 - lambda) == 1/8\n\nG7. Legendre j:\nj(lambda) == 10976\n\nG8. Isogeny:\nPhi_2(128, 10976) == 0\n\nG9. Period controls:\nomega_1 == 2^(7/4)*K(k^2)\nIm(omega_2) == -2^(3/4)*K(k_dual^2)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 11",
+      "compressed": true
+    },
+    {
+      "kind": "theorem",
+      "name": "Correct Theorem Spine",
+      "statement": "The primary DBP total-curvature constant is a third-kind curvature period\nassociated with the minimal non-CM DBP curve E_128.\n\nIts complete elliptic-integral expression is naturally written on the\nLegendre curve E_lambda with j = 10976.\n\nThe curves E_lambda and E_128 are 2-isogenous.\n\nThe Galois conjugation sqrt(2)->-sqrt(2) sends lambda -> 1-lambda,\nwhich swaps the complementary Legendre period presentation.\n\nThe dual Galois-conjugate DBP constant is a Cauchy-principal-value\nthird-kind period on E_lambda.\n\nIts imaginary branch ambiguity is exactly controlled by a DBP-weighted\nresidue equal to 4.\n\nTherefore each one-sided continuation differs from the CPV value by\n±4*pi*i, and the two one-sided continuations differ by 8*pi*i.\n\nThe primary and dual constants are not the ordinary first-kind period\nlattice generators.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Section 12",
+      "compressed": true
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/preamble", "disposition": "non-result"},
+    {"loc": "Section 0, Status Summary", "disposition": "non-result (overview; detailed claims disposed under Section 10 and their originating sections)"},
+    {"loc": "Section 1", "disposition": "units 1-11"},
+    {"loc": "Section 1, Load-bearing correction", "disposition": "unit 12"},
+    {"loc": "Section 2", "disposition": "units 13-14 (continuation text on lattice definition folded into unit 14's statement context; refuted claim as unit 14b)"},
+    {"loc": "Section 3", "disposition": "units 16-19; status/type lines are continuation of unit 17/18"},
+    {"loc": "Section 4", "disposition": "units 20-28"},
+    {"loc": "Section 5", "disposition": "units 29-36"},
+    {"loc": "Section 6", "disposition": "units 37-41"},
+    {"loc": "Section 7", "disposition": "units 42-45"},
+    {"loc": "Section 8", "disposition": "units 46-48; certified decimal pin repeat is continuation of previously captured worked-result"},
+    {"loc": "Section 9", "disposition": "units 49-50; prose about isogeny transfer is continuation"},
+    {"loc": "Section 10", "disposition": "units 51-54; remaining Certified bullets (lambda identity, j(E_lambda), Phi_2, isogeny, residue=4, branch offsets) are continuation restatements of already-captured units"},
+    {"loc": "Section 11", "disposition": "unit 55 (aggregate); individual gates restate earlier units"},
+    {"loc": "Section 12", "disposition": "unit 56"},
+    {"loc": "Section 13, What Remains Open", "disposition": "non-result (open-problem list, not stated results)"}
+  ],
+  "counts": {
+    "units": 58,
+    "by_kind": {
+      "definition": 16,
+      "formula": 14,
+      "proposition": 9,
+      "notation": 2,
+      "worked-result": 3,
+      "construction": 6,
+      "theorem": 4,
+      "lemma": 1,
+      "corollary": 2,
+      "prediction": 1
+    },
+    "dispositioned": 16
+  }
+}

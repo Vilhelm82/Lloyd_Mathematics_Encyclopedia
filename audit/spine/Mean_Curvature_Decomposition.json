@@ -1,0 +1,65 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Floor1_Mean_Curvature_Decomposition/Mean Curvature Decomposition.md",
+  "units": [
+    {
+      "id": 1,
+      "kind": "theorem",
+      "name": "Floor 1 — Mean Curvature Decomposition",
+      "statement": "The mean curvature H of an implicit constraint surface decomposes exactly as:\n\n    H = H_c + H_s     (no interaction term)\n\nwhere:\n\n    H_c = −g^T H_c g / (2|g|³)\n    H_s = (|g|² tr(H_s) − g^T H_s g) / (2|g|³)",
+      "tag_from_source": "PROVEN — Tier 1 (independently audited)",
+      "reuse_shelf": true,
+      "loc": "## Statement"
+    },
+    {
+      "id": 2,
+      "kind": "formula",
+      "name": "H_c (coupling mean-curvature term)",
+      "statement": "H_c = −g^T H_c g / (2|g|³)",
+      "tag_from_source": "PROVEN — Tier 1 (independently audited)",
+      "reuse_shelf": true,
+      "loc": "## Statement"
+    },
+    {
+      "id": 3,
+      "kind": "formula",
+      "name": "H_s (self mean-curvature term)",
+      "statement": "H_s = (|g|² tr(H_s) − g^T H_s g) / (2|g|³)",
+      "tag_from_source": "PROVEN — Tier 1 (independently audited)",
+      "reuse_shelf": true,
+      "loc": "## Statement"
+    },
+    {
+      "id": 4,
+      "kind": "corollary",
+      "name": "Load-Bearing Claim (no interaction term / linear vs. quadratic contrast with Floor 2)",
+      "statement": "The \"no interaction term\" result is load-bearing. It was flagged as the focus of the independent audit. The absence of κ_int on Floor 1 (unlike Floor 2 where κ_int exists) follows from the linearity of trace and bilinearity of quadratic forms — the mean curvature formula is LINEAR in H_F, whereas the Gaussian curvature formula is QUADRATIC, which is why Floor 2 generates an interaction term but Floor 1 does not.",
+      "tag_from_source": "load-bearing; CLEARED on all 6 subtleties; load-bearing no-interaction claim verified",
+      "reuse_shelf": false,
+      "loc": "## Load-Bearing Claim"
+    },
+    {
+      "id": 5,
+      "kind": "worked-result",
+      "name": "Numerical Verification (Canonical Surface)",
+      "statement": "F = x₁² + x₁x₂ + x₃² − 3 at (1,1,1):\n\n    H_c = −3/(14√14) ≈ −0.0572703\n    H_s = 15/(14√14) ≈ 0.2863513\n    H_c + H_s = 6/(7√14) ≈ 0.2290811 = H  ✓",
+      "tag_from_source": "Independent verification: mpmath confirmed exact value of 6/(7√14) = 0.229081064496363758...",
+      "reuse_shelf": true,
+      "loc": "## Numerical Verification (Canonical Surface)"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Header (lines 1-8: Status/Type/Source/Auditor/Dependencies)", "disposition": "non-result"},
+    {"loc": "## Statement (H = H_c + H_s decomposition)", "disposition": "unit-1"},
+    {"loc": "## Statement (H_c formula)", "disposition": "unit-2"},
+    {"loc": "## Statement (H_s formula)", "disposition": "unit-3"},
+    {"loc": "## Load-Bearing Claim", "disposition": "unit-4"},
+    {"loc": "## Audit Record (package/prompt/verdict file references, caveats, verification note)", "disposition": "non-result"},
+    {"loc": "## Numerical Verification (Canonical Surface)", "disposition": "unit-5"},
+    {"loc": "## Significance", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 5,
+    "by_kind": {"theorem": 1, "formula": 2, "corollary": 1, "worked-result": 1},
+    "dispositioned": 8
+  }
+}

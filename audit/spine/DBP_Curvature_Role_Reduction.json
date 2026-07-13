@@ -1,0 +1,428 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Shape operator S",
+      "statement": "S = −PHP/√q          (shape operator; eigenvalues = principal curvatures, one zero along n).   [+ADDED]",
+      "tag_from_source": "[+ADDED]",
+      "reuse_shelf": true,
+      "loc": "§1 Setup"
+    },
+    {
+      "kind": "definition",
+      "name": "Regularity (well-posedness)",
+      "statement": "Everything below lives on the regular locus `∏ gᵢ ≠ 0` for the role/edge results; on `gᵢ = 0` (a normal coordinate vanishes) the corresponding active output chart does not exist and the object must **refuse**, not divide by zero (see §13.3, lead L7).",
+      "tag_from_source": "[ANALYTIC]",
+      "reuse_shelf": true,
+      "loc": "§1 Setup"
+    },
+    {
+      "kind": "notation",
+      "name": "DBP coordinate frame",
+      "statement": "The self/coupling split is taken in this **DBP coordinate frame** — *not* an orthonormal vielbein. The σ_r are frame-independent invariants, but the channels carry their D/S/P meaning only in the coordinate frame, and orthonormalising (a √ of the metric) is the *sole* source of irrationality — see §14.3. Orthonormalising also rotates the channels off the role axes, mixing them.",
+      "tag_from_source": "[ANALYTIC]",
+      "reuse_shelf": true,
+      "loc": "§1 Setup"
+    },
+    {
+      "kind": "definition",
+      "name": "Channel-density polynomial Ĉ_r(t,u)",
+      "statement": "Ĉ_r(t,u) = (−1)^{r+1} Σ_{|I|=r+1}  det [ 0    g_Iᵀ ]\n                                       [ g_I  (t·H_c + u·H_s)_I ]\n`Ĉ_r` is homogeneous of degree `r` in `(t,u)`. Expand\nĈ_r(t,u) = Σ_{p+q=r} t^p u^q · κ̂_{r;p,q}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2 The channel-density tower"
+    },
+    {
+      "kind": "formula",
+      "name": "Normalized channel curvatures and canonical elementary curvature invariant",
+      "statement": "κ_{r;p,q} = κ̂_{r;p,q} / q^{(r+2)/2}\nσ_r       = Σ_{p+q=r} κ_{r;p,q} = Ĉ_r(1,1) / q^{(r+2)/2}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2 The channel-density tower"
+    },
+    {
+      "kind": "definition",
+      "name": "Reduction map Σ and ker Σ",
+      "statement": "The channel vector `C_r = (κ_{r;r,0}, …, κ_{r;0,r})` has the **reduction map**\nΣ : C_r ↦ Σ κ_{r;p,q} = σ_r,     ker Σ = { δC_r : Σ δκ_{r;p,q} = 0 }.\n\n> **The channel decomposition is not itself an intrinsic scalar invariant.** It is an exact account of how the invariant curvature `σ_r` is distributed across self / coupling / interaction channels in a chosen chart, basis, and defining-function gauge. The total is invariant; the channel account is a representative in the affine fiber over it.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2 The channel-density tower"
+    },
+    {
+      "kind": "formula",
+      "name": "n=3 specialisation (flat case)",
+      "statement": "K_G = κ_c + κ_s + κ_int,    ker Σ = {(a,b,c) : a+b+c = 0}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2 The channel-density tower, n = 3 specialisation"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone surface channel decomposition",
+      "statement": "Keystone `F = x₁² + x₁x₂ + x₃² − 3` at `(1,1,1)`:\n(κ_c, κ_s, κ_int) = (−1/49, 1/49, −3/49),   K_G = −3/49.      [MEASURED]",
+      "tag_from_source": "[MEASURED]",
+      "reuse_shelf": false,
+      "loc": "§2 The channel-density tower, n = 3 specialisation"
+    },
+    {
+      "kind": "theorem",
+      "name": "Shape-operator grounding of σ_r; completeness of {σ_r}",
+      "statement": "The σ_r are not an ad-hoc construction: **σ_r is the r-th elementary symmetric function of the shape operator S's eigenvalues** (the principal curvatures). Equivalently `Ĉ_r(1,1) = (−1)^{r+1} Σ_{|I|=r+1} det(bordered H_I)` is the standard bordered-minor expression for the r-th Gauss–Kronecker curvature numerator.\nThis is *why* `{σ_1, …, σ_{n−1}}` is the **complete set of scalar curvature invariants**: any role-invariant scalar of the curvature 2-jet is a function of S's spectrum, and the elementary symmetric functions generate all symmetric functions of the principal curvatures. A statement like \"σ_r is *the* intrinsic invariant\" is true per-rung; **completeness is the whole tower.**\n\n> Scope caveat: `{σ_r}` exhausts the *scalar* invariants. The shape operator also carries the orientation of its principal directions, which is **not** a scalar and not captured by `{σ_r}`. Whether the channel vector secretly encodes that orientation is upgrade lead **L1**.",
+      "tag_from_source": "[ANALYTIC]",
+      "reuse_shelf": true,
+      "loc": "§3 Shape-operator grounding [+ADDED]"
+    },
+    {
+      "kind": "formula",
+      "name": "Verified anchors (n=3): σ_2=K_G, σ_1=tr(S)",
+      "statement": "Verified anchors (n=3): `σ_2·q = e₂(PHP)` and `σ_1·q⁻¹·(−1) = tr(PHP)`, i.e. `σ_2 = K_G` and `σ_1 = tr(S)`.      [MEASURED]",
+      "tag_from_source": "[MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§3 Shape-operator grounding [+ADDED]"
+    },
+    {
+      "kind": "proposition",
+      "name": "Parity law",
+      "statement": "The normalization exponent `(r+2)/2` is an **integer when r is even and a half-integer when r is odd**. Therefore:\nr even  →  σ_r ∈ ℚ           (rational; even-order curvature)\nr odd   →  σ_r ∈ ℚ(√q)       (carries √q; odd-order curvature)\n`Ĉ_r(1,1)` (the numerator) is always rational; the √q enters only through `q^{(r+2)/2}`.",
+      "tag_from_source": "[ANALYTIC + MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§4 Parity law [+ADDED]"
+    },
+    {
+      "kind": "corollary",
+      "name": "Parity law consequences (n=3, n=4, Cella bridge, Lovelock connection)",
+      "statement": "n=3: `σ_2 = K_G ∈ ℚ` (even), `σ_1 = 2·mean curvature ∈ ℚ(√q)` (odd). The three-channel object lives in ℚ precisely because it refines the *even* invariant K_G.\nn=4: `σ_2 ∈ ℚ`, but the Gauss–Kronecker `σ_3 ∈ ℚ(√q)` — only its density is rational. [MEASURED]\n**Cella bridge:** this is why `κ²` and `H²` are exact in ℚ in the eval tier — squaring kills the √q. Any n>3 exactness gate must test the rational *numerators* / the densities, not the odd-order curvatures themselves.\n**Lovelock connection (§14.2):** the intrinsic scalar tower uses **only the even** σ_{2j} — exactly the rational ones above. Reason: intrinsic curvature is contractions of Riemann, and Riemann ~ S∧S carries *two* shape factors, so every intrinsic scalar has an **even** number of S-factors → even σ → ℚ. **The parity law is the Lovelock parity.** The √q (odd) sector is the extrinsic-only, mean-curvature-type part that never enters an intrinsic scalar.",
+      "tag_from_source": "[ANALYTIC + MEASURED]",
+      "reuse_shelf": false,
+      "loc": "§4 Parity law [+ADDED], Consequences"
+    },
+    {
+      "kind": "construction",
+      "name": "Canonical invariant reduction (short exact sequence)",
+      "statement": "The construction is the short exact sequence\n0  →  ker Σ  →  ChannelAccount_r  --Σ-->  InvariantCurvature_r  →  0.\nIn words:\nchannel account  =  canonical invariant  +  zero-sum gauge residue.\n\n> **Compute the full channel spectrum, then reduce by the summation quotient. The quotient is the intrinsic curvature invariant σ_r; the fiber is the exact channel account explaining how that invariant is represented in the chosen chart, basis, and gauge.**",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5 Canonical invariant reduction"
+    },
+    {
+      "kind": "definition",
+      "name": "Gauge transport law (defining-function gauge)",
+      "statement": "A defining-function gauge `F̃ = μF` with `μ(x) = 1`, `a = ∇log μ(x)`, fixes the gradient and shifts the Hessian:\ng̃ = g,    H̃ = H + gaᵀ + agᵀ.\nBecause `Pg = 0`, `P(gaᵀ + agᵀ)P = 0`.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§6 Gauge transport law"
+    },
+    {
+      "kind": "proposition",
+      "name": "Gauge invariance of shape operator and σ_r; channel account shift in ker Σ",
+      "statement": "Hence the shape operator S is unchanged, **every σ_r is preserved**, and the channel account shifts inside `ker Σ`:\nC_r(g̃, H̃) − C_r(g, H) ∈ ker Σ      (n=3:  δκ_c + δκ_s + δκ_int = 0).      [MEASURED]\nThis is the true chart-change action: not scalar change, but zero-sum redistribution of channel account.",
+      "tag_from_source": "[MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§6 Gauge transport law"
+    },
+    {
+      "kind": "proposition",
+      "name": "Passive role permutations are trivial",
+      "statement": "For a permutation matrix `P_σ`, `(g,H) ↦ (P_σ g, P_σ H P_σᵀ)` is a passive relabelling. Since `diag(P_σ H P_σᵀ) = P_σ diag(H) P_σᵀ`, the self/coupling split is equivariant and\nC_r(P_σ g, P_σ H P_σᵀ) = C_r(g, H).      [MEASURED]\nThe passive Sₙ orbit collapses to a singleton — a covariance check, not an invariant. The nontrivial role action is **active recharting** (§9): solving the relation in a different output role changes the defining function, hence induces a gauge transport.",
+      "tag_from_source": "[MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§7 Passive role permutations are trivial"
+    },
+    {
+      "kind": "corollary",
+      "name": "Single-edge coupling corollary (n=3)",
+      "statement": "Weighted coupling-edge vector `ν = (g₁H₂₃, g₂H₁₃, g₃H₁₂)`. Then\nΔ_c = νᵀ(2I − 𝟙𝟙ᵀ)ν      — a Lorentzian quadratic form, signature (2,1).\nFor a single-axis gauge `a = t·e_i`, with `{i,j,k} = {1,2,3}`:\nδκ_c(t·e_i) = 4t · g₁g₂g₃ · H_jk / q²        (H_jk = the coupling edge opposite vertex i)\n⟹  t·e_i pins κ_c  ⟺  H_jk = 0.      [PROVEN + MEASURED, 200 surfaces × 3 axes]\nWhen the opposite edge vanishes, the displacement lies on the κ_c-null ray `(0,1,−1)` of `ker Σ`; geometrically, the endpoint gauges of the active edge move ν along **null directions** of the Lorentzian form. `∏g = e₃` of the projective normal, so κ_c also goes rigid on the normal-coordinate boundary.",
+      "tag_from_source": "[PROVEN + MEASURED, 200 surfaces × 3 axes]",
+      "reuse_shelf": true,
+      "loc": "§8 Single-edge coupling corollary (n=3)"
+    },
+    {
+      "kind": "construction",
+      "name": "Active role recharting → three DBP output (graph) charts",
+      "statement": "Solving `F = 0` for each output variable gives three **graph charts**, each with `κ_int = 0` (a graph chart has no interaction channel). For a graph `z = h(x,y)` with first jet `(α,β)` and second jet `(L,M,N)`:\nκ_c = −M²/Q²,   κ_s = LN/Q²,   κ_int = 0,   K_G = (LN−M²)/Q²,   Q = 1+α²+β².\nThe implicit (non-graph) representation is a fourth point on the same orbit with `κ_int ≠ 0`. The continuous gauge orbit (§6) is the ambient; the three DBP roles are its three graph-normalization sections.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9 Active role recharting → the three DBP output charts"
+    },
+    {
+      "kind": "definition",
+      "name": "OutputRoleCurvSpec(f)",
+      "statement": "The three output roles `{P, D, S}` are the three `κ_int = 0` points on the gauge orbit, all sharing K_G:\nOutputRoleCurvSpec(f) = {C_P, C_D, C_S}      (input swaps collapse 6 ordered charts → 3 spectra).   [MEASURED]",
+      "tag_from_source": "[MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§9 Active role recharting → the three DBP output charts"
+    },
+    {
+      "kind": "theorem",
+      "name": "Placement in Theorem 8.1′ (order-2 projection)",
+      "statement": "Theorem 8.1′ (orbit/quotient form): a local order-r function φ is a **DBP invariant ⟺ φ factors through the S₃ role-jet orbit** `𝔎_r⁺ = Orb_{S₃}(D,S,P, jʳ(⊕))`. The orbit is the universal carrier of all local DBP invariants; coupling-structural invariants are exactly the orbit functions that do **not** descend to the value-only quotient `(D,S,P)/S₃`.\n**This curvature reduction is the order-2 projection of that theorem.** At `r = 2` the carrier is the orbit of `(g, H)` under the role action; its invariant quotient is the shape-operator spectrum `{σ_1, …, σ_{n−1}}` (parity-split per §4), and the channel decomposition is a *section of the gauge fiber over* `σ_{n−1}` (and over each σ_r).",
+      "tag_from_source": "[+ADDED]",
+      "reuse_shelf": true,
+      "loc": "§10 Placement in Theorem 8.1′ [+ADDED]"
+    },
+    {
+      "kind": "construction",
+      "name": "Reference implementation (channel_density / sigma_numerator / channel_vector / gauge_H)",
+      "statement": "def channel_density(g, H, r, t, u): ... def q_of(g): return sum(x*x for x in g)\ndef sigma_numerator(g,H,r): return channel_density(g, H, r, Q(1), Q(1))   # σ_r = this / q^((r+2)/2)\ndef channel_vector(g,H,r): ... a = solve(V, y); return {(p, r-p): a[p] for p in range(r+1)}\ndef gauge_H(g,H,a): return [[H[i][j]+g[i]*a[j]+a[i]*g[j] for j in range(len(g))] for i in range(len(g))]\n(`det`, `solve`, `PHP`, `e2` are in the harness.) The channel vector is recovered exactly by solving a Vandermonde system on the homogeneous-degree-r polynomial — works for any `n, r`.",
+      "tag_from_source": "",
+      "compressed": true,
+      "reuse_shelf": true,
+      "loc": "§11 Reference implementation"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC1 — gauge invariance (kill condition)",
+      "statement": "**KC1 — gauge invariance.** ∃ (g,H), gauge a, r with `sigma_numerator(g, gauge_H(g,H,a), r) ≠ sigma_numerator(g,H,r)`.",
+      "tag_from_source": "armed",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC2 — zero-sum residue (kill condition)",
+      "statement": "**KC2 — zero-sum residue.** ∃ gauge where the channel-vector shift `Σ(C_r(g̃,H̃) − C_r(g,H)) ≠ 0`.",
+      "tag_from_source": "armed",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC3 — passive triviality (kill condition)",
+      "statement": "**KC3 — passive triviality.** ∃ permutation that changes `channel_vector(g,H,r)`.",
+      "tag_from_source": "armed",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC4 — shape-operator identity, n=3 (kill condition)",
+      "statement": "**KC4 — shape-operator identity (n=3).** `σ_2 ≠ channel sum`, or `σ_2·q ≠ e₂(PHP)`, or `σ_1·q⁻¹ ≠ −tr(PHP)`.",
+      "tag_from_source": "armed",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC5 — parity / rational numerator (kill condition)",
+      "statement": "**KC5 — parity / rational numerator.** ∃ r with `sigma_numerator(g,H,r) ∉ ℚ` (it must always be rational; the √q lives only in the denominator).",
+      "tag_from_source": "armed",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC6 — single-edge law, n=3 (kill condition)",
+      "statement": "**KC6 — single-edge law (n=3).** ∃ single-axis gauge with `δκ_c(t·e_k) ≠ 4t·∏g·H_opp/q²`.",
+      "tag_from_source": "armed",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC7 — completeness sanity (kill condition, soft)",
+      "statement": "**KC7 — completeness sanity.** ∃ two surfaces, same `{σ_1,…,σ_{n−1}}` and same orientation data, that are *not* related by gauge+permutation. (Soft; flags a missing invariant.)",
+      "tag_from_source": "armed; soft",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "KC8 — ambient nonlinearity wall (kill condition, guards §14.4)",
+      "statement": "**KC8 — ambient nonlinearity wall (guards §14.4).** The ambient curvature `R̄` must be **non-additive** in the metric: `R̄[ḡ_a + ḡ_b] ≠ R̄[ḡ_a] + R̄[ḡ_b]` for generic rational metrics — this is precisely what forbids a *bilinear* channelisation of the ambient (unlike the extrinsic `S∧S`, which is bilinear and therefore *does* channelise, §14.1). KC8 **fires** iff some generic family shows `R̄` additive/bilinear in ḡ; that would breach the §14.4 wall and mean a bilinear ambient channelisation exists — **a real discovery, not a bug.** Implemented in `dbp_riemannian_checks.py` (currently holds: `R[A+B] ≠ R[A]+R[B]`).",
+      "tag_from_source": "armed; currently holds (PASS)",
+      "reuse_shelf": false,
+      "loc": "§13.1 Kill conditions"
+    },
+    {
+      "kind": "prediction",
+      "name": "L1 — orientation dof (open lead)",
+      "statement": "**L1 — orientation dof.** `{σ_r}` are the scalar invariants; S also carries principal-direction orientation. Does the channel vector encode it? Is there a finer *role-covariant frame* whose invariant part is exactly `{σ_r}` and whose covariant part is a clean orientation observable?",
+      "tag_from_source": "[OPEN]",
+      "reuse_shelf": false,
+      "loc": "§13.3 Structural-upgrade leads"
+    },
+    {
+      "kind": "prediction",
+      "name": "L2 — odd-order diagnostic (open lead)",
+      "statement": "**L2 — odd-order diagnostic.** σ_odd ∈ ℚ(√q). Is the √q-tier a useful coupling diagnostic distinct from the rational tier? Two-tier reduction (rational = Cella-exact even curvatures; √q = odd). Ties to the transfer-function exponent-family paper (radical chains).",
+      "tag_from_source": "[OPEN]",
+      "reuse_shelf": false,
+      "loc": "§13.3 Structural-upgrade leads"
+    },
+    {
+      "kind": "prediction",
+      "name": "L3 — higher jets (open lead)",
+      "statement": "**L3 — higher jets.** This is order-2. Theorem 8.1′ has the full r-jet orbit. Is there an order-3 curvature analog (cubic / third fundamental form), and does the channel split extend to the holonomy tower `HolSpec_r`?",
+      "tag_from_source": "[OPEN]",
+      "reuse_shelf": false,
+      "loc": "§13.3 Structural-upgrade leads"
+    },
+    {
+      "kind": "prediction",
+      "name": "L4 — the κ_{r;p,q} grid, n≥4 (open lead)",
+      "statement": "**L4 — the κ_{r;p,q} grid (n≥4).** For n≥4 the channel vector has many components. Hidden structure in the (p,q) grid — generating function, recursion, Pascal-like identities, channels that are always zero or always equal?",
+      "tag_from_source": "[OPEN]",
+      "reuse_shelf": false,
+      "loc": "§13.3 Structural-upgrade leads"
+    },
+    {
+      "kind": "prediction",
+      "name": "L6 — Lorentzian signature, general (n,r) (open lead)",
+      "statement": "**L6 — Lorentzian signature.** n=3 gives `Δ_c = νᵀ(2I−𝟙𝟙ᵀ)ν`, signature (2,1). Does the channel quadratic form have a fixed signature for general (n,r)? A light-cone reading where null directions = gauge-rigid directions?",
+      "tag_from_source": "[OPEN]",
+      "reuse_shelf": false,
+      "loc": "§13.3 Structural-upgrade leads"
+    },
+    {
+      "kind": "prediction",
+      "name": "L7 — singular-strata typing (open lead)",
+      "statement": "**L7 — singular-strata typing.** Classify the curvature object on the boundary where the reduction degenerates (`gᵢ=0`, umbilic, `Δ_n=0`), as typed strata with explicit refusal — consistent with the substrate axiom \"degeneracy is a stratum, not a failure.\"",
+      "tag_from_source": "[OPEN]",
+      "reuse_shelf": false,
+      "loc": "§13.3 Structural-upgrade leads"
+    },
+    {
+      "kind": "proposition",
+      "name": "L5 resolved — channels are genuine invariants of the DBP structure",
+      "statement": "The earlier worry (channels move under the O(n) frame gauge, ∴ \"irreducibly gauge-relative\") was the wrong posture. The full O(n) is **not a symmetry of a DBP system** — it scrambles directive, substrate, and product, which are physically distinct *by construction*. The channels are invariant under the actual symmetry group (S₃ role permutations + signs; §7), and look like gauge only if you discard the very distinction that defines a DBP. Verified: a generic rational rotation `R ∈ O(3)` keeps `σ₂ = −3/49` and `σ₁`'s numerator while the channels move to `(−961, −3627, 2713)/30625` (still summing to −3/49); a permutation leaves them fixed. **So the DBP coordinate frame is the physical section, not a canonicalising one, and the channels are genuine invariants of the DBP-structured surface.**",
+      "tag_from_source": "[MEASURED + ANALYTIC]",
+      "reuse_shelf": true,
+      "loc": "§13.3 L5 (RESOLVED) and §14.5 L5 resolved"
+    },
+    {
+      "kind": "theorem",
+      "name": "Gauss equation and the tensor-level channel split",
+      "statement": "For `Σᵐ ⊂ (Mᵐ⁺¹, ḡ)`, unit normal ν, shape operator S, ambient curvature R̄:\nR^Σ = R̄ᵀ + S∧S,    (S∧S)(X,Y,Z,W) = ⟨SX,Z⟩⟨SY,W⟩ − ⟨SX,W⟩⟨SY,Z⟩.\n`S∧S` (Kulkarni–Nomizu) is **bilinear in S**, so `S = S_c + S_s` lifts to a three-channel split of the entire extrinsic curvature **tensor**:\nS∧S = R_cc + R_int + R_ss,    R_cc = S_c∧S_c,  R_ss = S_s∧S_s,  R_int = S_c∧S_s + S_s∧S_c.\nThe reduction is therefore **not scalar-confined** — it is a (0,4)-tensor statement whose contractions give the scalar channels. Holds on all 81 tangent 4-tuples of a dim-3 hypersurface; a sample sectional curvature equals `κ_c+κ_int+κ_s` exactly.",
+      "tag_from_source": "[PROVEN + MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§14.1 Gauss equation and the tensor-level split"
+    },
+    {
+      "kind": "formula",
+      "name": "Universal scalar-curvature law (contracted Gauss equation) and m=2 shadow",
+      "statement": "Contracting the Gauss equation gives the universal scalar-curvature law, valid in **every** dimension m:\nScal_Σ = Scal̄ − 2 Ric̄(ν,ν) + 2 σ₂(S),     2σ₂(S) = (tr S)² − tr(S²) = 2(κ_c + κ_int + κ_s).\nFor m=2 (`Scal_Σ = 2K_Σ`, `Scal̄ − 2Ric̄(ν,ν) = 2K̄(TΣ)`, `σ₂ = det S`) this collapses to the §2 surface law:\nK_Σ = K̄(TΣ) + κ_c + κ_s + κ_int.      ← the Euclidean statement, now one shadow of the tower.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§14.2 The scalar tower — the surface law is the m=2 shadow"
+    },
+    {
+      "kind": "formula",
+      "name": "Full even Lovelock tower channel decomposition (any ambient)",
+      "statement": "The full even tower is the Lovelock scalars `L_k` of `R^Σ = R̄ᵀ + S∧S`:\nL_k^Σ = L_k(R̄ᵀ) + Σ_{j=1}^k Σ_{p+q=2j} Λ_{k,j;p,q}        (exact channel decomposition, ANY ambient).\nEach `Λ_{k,j;p,q}` is a genuine channel term: p coupling-factors and q self-factors of S contracted against k−j ambient-curvature factors (the p-vs-q split keeps the role semantics; the ambient *weights* it).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§14.2 The scalar tower — the surface law is the m=2 shadow"
+    },
+    {
+      "kind": "formula",
+      "name": "Space-form collapse of the Lovelock tower",
+      "statement": "**In a space form** `R̄ᵀ = c·(g∧g)` the weighting degenerates to a scalar and the channels collapse to pure σ-channels:\nL_k^Σ = C(m,2k)(2k)! Σ_{j=0}^k C(k,j) c^{k−j} σ_{2j}(S)/C(m,2j),    σ_{2j} = Σ_{p+q=2j} κ_{2j;p,q}.\nk=1: `Scal_Σ = m(m−1)c + 2σ₂`.  k=2: `L₂ = m(m−1)(m−2)(m−3)c² + 4(m−2)(m−3)c·σ₂ + 24σ₄`.  Flat (c=0): `L_k^Σ = (2k)!·σ_{2k}`.",
+      "tag_from_source": "[k=1,2 coefficients checked by hand against the contracted Gauss equation; σ₄ channelisation MEASURED on Σ⁴⊂ℝ⁵, exact-ℚ — check A3]",
+      "reuse_shelf": true,
+      "loc": "§14.2 The scalar tower — the surface law is the m=2 shadow"
+    },
+    {
+      "kind": "theorem",
+      "name": "Exactness is a rational-metric property, not a flat one",
+      "statement": "`K_G = det(II)/det(I)` in a **rational tangent frame** stays in ℚ for **any rational metric** — `ḡ ≠ I` gives `K_G = −9/169` (exact, ≠ Euclidean −3/49). The **ambient** curvature of a genuinely curved rational metric is exact-ℚ too: `ds² = dx² + (1+x²/2)² dy²` → `K = −2/3`, **no √ anywhere**. Reason: curvature is a *rational* function of `(g, ∂g, ∂²g)` — Christoffels and Riemann never introduce a root. The √ enters **only** via orthonormalisation (the vielbein, a √ of ḡ) and the odd-order normalisation.",
+      "tag_from_source": "[PROVEN + MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§14.3 Exactness is a rational-metric property, not a flat one"
+    },
+    {
+      "kind": "proposition",
+      "name": "Parity law extended to the ambient",
+      "statement": "> **Parity law, extended to the ambient:** even-order curvature — intrinsic *and* ambient — lies in ℚ for a rational metric; the √q sector is exactly the odd-order, extrinsic-only part. And the Gauss–Lovelock tower uses **only even** σ_{2j} — because Riemann ~ S∧S carries *two* shape factors, every intrinsic scalar carries an even number of S-factors. **The §4 parity law IS the Lovelock parity.**",
+      "tag_from_source": "[ANALYTIC + MEASURED]",
+      "reuse_shelf": true,
+      "loc": "§14.3 Exactness is a rational-metric property, not a flat one"
+    },
+    {
+      "kind": "theorem",
+      "name": "The ambient does not channelise — proven boundary (KC8)",
+      "statement": "A **bilinear** channelisation of the ambient curvature R̄ does **not** exist, for an exact reason: R̄ is **nonlinear** in the metric (`Γ ~ ḡ⁻¹∂ḡ`, `R̄ ~ ∂Γ + ΓΓ`), whereas the channel scheme works *because* `S∧S` is bilinear in S. A nonlinear object has no linear self/coupling/interaction partition. This is a derived wall, not a hedge.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§14.4 The ambient does not channelise — a proven boundary (KC8)"
+    },
+    {
+      "kind": "formula",
+      "name": "Honest general statement: intrinsic = ambient + extrinsic",
+      "statement": "Honest general statement:\nintrinsic curvature  =  ambient (input; exact-ℚ; irreducible by nonlinearity)\n                      +  extrinsic (fully channelised — tensor §14.1, Lovelock scalars §14.2; exact-ℚ on even rungs §14.3).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§14.4 The ambient does not channelise — a proven boundary (KC8)"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/status/provenance/grade-tags block", "disposition": "non-result"},
+    {"loc": "§0 Mission for CC", "disposition": "non-result"},
+    {"loc": "§1 Setup: F, g, H, q definitions and H=H_s+H_c split, n and P definitions", "disposition": "continuation (supporting notation for unit-1)"},
+    {"loc": "§1 Setup: Shape operator S formula", "disposition": "unit-1"},
+    {"loc": "§1 Setup: Regularity (well-posedness)", "disposition": "unit-2"},
+    {"loc": "§1 Setup: Frame paragraph", "disposition": "unit-3"},
+    {"loc": "§2 channel-density polynomial Ĉ_r(t,u)", "disposition": "unit-4"},
+    {"loc": "§2 normalized channel curvatures / canonical elementary curvature invariant", "disposition": "unit-5"},
+    {"loc": "§2 reduction map Σ / ker Σ / blockquote on channel decomposition", "disposition": "unit-6"},
+    {"loc": "§2 n=3 specialisation formula", "disposition": "unit-7"},
+    {"loc": "§2 Keystone worked example", "disposition": "unit-8"},
+    {"loc": "§3 shape-operator grounding / completeness statement", "disposition": "unit-9"},
+    {"loc": "§3 verified anchors formula", "disposition": "unit-10"},
+    {"loc": "§4 parity law statement", "disposition": "unit-11"},
+    {"loc": "§4 consequences (n=3, n=4, Cella bridge, Lovelock connection)", "disposition": "unit-12"},
+    {"loc": "§5 canonical invariant reduction short exact sequence", "disposition": "unit-13"},
+    {"loc": "§6 gauge transport law definition", "disposition": "unit-14"},
+    {"loc": "§6 gauge invariance / ker Σ shift result", "disposition": "unit-15"},
+    {"loc": "§7 passive role permutations trivial", "disposition": "unit-16"},
+    {"loc": "§8 single-edge coupling corollary", "disposition": "unit-17"},
+    {"loc": "§9 active role recharting formulas", "disposition": "unit-18"},
+    {"loc": "§9 OutputRoleCurvSpec definition", "disposition": "unit-19"},
+    {"loc": "§10 placement in Theorem 8.1′", "disposition": "unit-20"},
+    {"loc": "§11 reference implementation code", "disposition": "unit-21"},
+    {"loc": "§12 Verification record table (rows re-confirm units 8,9,10,15,16,17,18,19,20,37,41,39/40,29 — no new mathematical content)", "disposition": "continuation (confirms prior units; no new claims)"},
+    {"loc": "§13.1 KC1", "disposition": "unit-22"},
+    {"loc": "§13.1 KC2", "disposition": "unit-23"},
+    {"loc": "§13.1 KC3", "disposition": "unit-24"},
+    {"loc": "§13.1 KC4", "disposition": "unit-25"},
+    {"loc": "§13.1 KC5", "disposition": "unit-26"},
+    {"loc": "§13.1 KC6", "disposition": "unit-27"},
+    {"loc": "§13.1 KC7", "disposition": "unit-28"},
+    {"loc": "§13.1 KC8", "disposition": "unit-29"},
+    {"loc": "§13.2 Variation space (sweep protocol)", "disposition": "non-result"},
+    {"loc": "§13.3 L1", "disposition": "unit-30"},
+    {"loc": "§13.3 L2", "disposition": "unit-31"},
+    {"loc": "§13.3 L3", "disposition": "unit-32"},
+    {"loc": "§13.3 L4", "disposition": "unit-33"},
+    {"loc": "§13.3 L5 (RESOLVED, points to §14.5)", "disposition": "unit-36"},
+    {"loc": "§13.3 L6", "disposition": "unit-34"},
+    {"loc": "§13.3 L7", "disposition": "unit-35"},
+    {"loc": "§14 Riemannian elevation intro paragraph", "disposition": "continuation (restates unit-3 frame note, contextual)"},
+    {"loc": "§14.1 Gauss equation and tensor-level split", "disposition": "unit-37"},
+    {"loc": "§14.2 scalar tower / contracted Gauss equation / m=2 shadow", "disposition": "unit-38"},
+    {"loc": "§14.2 full even Lovelock tower Λ formula", "disposition": "unit-39"},
+    {"loc": "§14.2 space-form collapse formula with k=1,2 examples", "disposition": "unit-40"},
+    {"loc": "§14.3 exactness is a rational-metric property", "disposition": "unit-41"},
+    {"loc": "§14.3 parity law extended to the ambient", "disposition": "unit-42"},
+    {"loc": "§14.4 ambient does not channelise (proven boundary)", "disposition": "unit-43"},
+    {"loc": "§14.4 honest general statement (list, items 1-3 on how ambient is exact-ℚ / product manifolds / space-form)", "disposition": "continuation (elaborates unit-43, no new quotable identity beyond unit-44)"},
+    {"loc": "§14.4 honest general statement formula", "disposition": "unit-44"},
+    {"loc": "§14.5 L5 resolved narrative", "disposition": "unit-36"},
+    {"loc": "§15 Known gaps / honest scope (items 1-6)", "disposition": "non-result (summary of scope already captured in units above)"}
+  ],
+  "counts": {
+    "units": 44,
+    "by_kind": {
+      "definition": 8,
+      "notation": 1,
+      "formula": 9,
+      "proposition": 6,
+      "theorem": 4,
+      "corollary": 2,
+      "construction": 3,
+      "worked-result": 1,
+      "prediction": 10
+    },
+    "dispositioned": 53
+  }
+}

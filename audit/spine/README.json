@@ -1,0 +1,43 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/CWRU_Empirical_Validation/README.md",
+  "units": [
+    {
+      "kind": "worked-result",
+      "name": "D-9: Normal Bearing Operation is 100% Coupling-Dominated",
+      "statement": "κ_c/K_G = 1.000 for healthy operation\nκ_s = −0.0002 (negligible)\nAll constraint surface geometry arises from inter-channel coupling, not individual-channel nonlinearity",
+      "tag_from_source": "DEMONSTRATED",
+      "reuse_shelf": false,
+      "loc": "Key Findings > D-9: Normal Bearing Operation is 100% Coupling-Dominated"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Fault Introduction Creates Self-Curvature",
+      "statement": "Inner race fault: κ_s increases by 250× (from −0.0002 to −0.048)\nCoupling ratio drops from 1.000 to 0.882\nThe fault creates individual-channel nonlinearity that didn't previously exist",
+      "tag_from_source": "DEMONSTRATED",
+      "reuse_shelf": false,
+      "loc": "Key Findings > Fault Introduction Creates Self-Curvature"
+    },
+    {
+      "kind": "worked-result",
+      "name": "D-10: Reference-Gradient Normalisation",
+      "statement": "| Metric | Without ref-gradient | With ref-gradient | Improvement |\n|--------|:---:|:---:|:---:|\n| K_G KS statistic | 0.231 | 0.410 | +78% |\n| κ_c KS statistic | 0.250 | 0.451 | +80% |\n| Ratio KS statistic | 0.574 | 0.574 | unchanged (invariant) |\n\nThe coupling ratio is gradient-scaling invariant by construction — confirmed empirically (0.574 with and without normalisation). This validates the theoretical prediction in companion paper Section 10.2.",
+      "tag_from_source": "DEMONSTRATED; confirmed empirically",
+      "reuse_shelf": false,
+      "loc": "Key Findings > D-10: Reference-Gradient Normalisation"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title / header block (Status, Type, Source, Dependencies)", "disposition": "non-result"},
+    {"loc": "Key Findings > D-9: Normal Bearing Operation is 100% Coupling-Dominated", "disposition": "unit-1"},
+    {"loc": "Key Findings > Fault Introduction Creates Self-Curvature", "disposition": "unit-2"},
+    {"loc": "Key Findings > D-10: Reference-Gradient Normalisation (incl. table)", "disposition": "unit-3"},
+    {"loc": "Significance section (bridging narrative, 4-point recap)", "disposition": "continuation"},
+    {"loc": "Dataset section", "disposition": "non-result"},
+    {"loc": "Candidate for Paper v4 section", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 3,
+    "by_kind": {"worked-result": 3},
+    "dispositioned": 7
+  }
+}

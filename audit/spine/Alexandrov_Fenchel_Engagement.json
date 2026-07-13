@@ -1,0 +1,55 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Alexandrov_Fenchel_Engagement/Alexandrov-Fenchel Engagement.md",
+  "units": [
+    {
+      "id": "unit-1",
+      "kind": "prediction",
+      "name": "Alexandrov-Fenchel Engagement hypothesis",
+      "statement": "When both Ŝ_c and Ŝ_s are positive semidefinite, the Alexandrov-Fenchel inequality holds:\n\n    κ_int² ≥ 4 κ_c κ_s\n\nThe interaction is bounded from below — coupling and self curvature with the same sign cannot coexist without forced crosstalk.",
+      "tag_from_source": "OBSERVED PATTERN — Tier 3 / Hypothesis with partial evidence",
+      "reuse_shelf": false,
+      "loc": "## Hypothesis"
+    },
+    {
+      "id": "unit-2",
+      "kind": "definition",
+      "name": "AF gap metric Δ_AF",
+      "statement": "The AF gap metric Δ_AF = κ_int² − 4κ_cκ_s measures distance from AF saturation.",
+      "tag_from_source": "OBSERVED PATTERN — Tier 3 / Hypothesis with partial evidence",
+      "reuse_shelf": true,
+      "loc": "## Hypothesis"
+    },
+    {
+      "id": "unit-3",
+      "kind": "worked-result",
+      "name": "Isotropic surface exact AF saturation",
+      "statement": "Verified (exact saturation) on isotropic surface:\n\nF = x₁² + x₂² + x₃² + a(x₁x₂ + x₂x₃ + x₃x₁) − 3 at (1,1,1):\n\n    κ_c = a²/(3c²)        where c = 2 + 2a\n    κ_s = 4/(3c²)\n    κ_int = −4a/(3c²)\n    κ_int² = 16a²/(9c⁴) = 4 κ_c κ_s    EXACTLY\n    Δ_AF = 0 for all a\n\nThe S₃ symmetry forces Ŝ_c and Ŝ_s into perfect eigenvector alignment — the AF equality condition.",
+      "tag_from_source": "Verified (exact saturation)",
+      "reuse_shelf": false,
+      "loc": "## Evidence"
+    },
+    {
+      "id": "unit-4",
+      "kind": "worked-result",
+      "name": "Van der Waals AF disengagement",
+      "statement": "Correctly predicted disengagement on Van der Waals:\n\nrank(H_s) = 1 (only V is nonlinear), so κ_s = 0 on Floor 2 by self-confinement. AF bound permanently disengaged. The critical point is a gradient focusing event, not an AF transition. This was the right result and validated the confinement theorem in the process.",
+      "tag_from_source": "Correctly predicted",
+      "reuse_shelf": false,
+      "loc": "## Evidence"
+    }
+  ],
+  "dispositions": [
+    {"loc": "title / status block (lines 1-6)", "disposition": "non-result"},
+    {"loc": "## Hypothesis, first formula κ_int² ≥ 4 κ_c κ_s", "disposition": "unit-1"},
+    {"loc": "## Hypothesis, Δ_AF definition", "disposition": "unit-2"},
+    {"loc": "## Evidence, isotropic surface worked example", "disposition": "unit-3"},
+    {"loc": "## Evidence, Van der Waals worked example", "disposition": "unit-4"},
+    {"loc": "## ⚠ N-Variable Handoff Correction (quoted critique block)", "disposition": "non-result"},
+    {"loc": "## What to Do Next (action items 1-3)", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 4,
+    "by_kind": {"prediction": 1, "definition": 1, "worked-result": 2},
+    "dispositioned": 7
+  }
+}

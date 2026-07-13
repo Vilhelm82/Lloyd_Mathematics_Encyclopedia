@@ -1,0 +1,368 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf",
+  "units": [
+    {
+      "id": 1,
+      "kind": "formula",
+      "name": "Gap-sensitivity of coupling coefficient",
+      "statement": "κ ∝ exp(−γd), where a ±10 nm gap variation causes a 15–30% change in the coupling coefficient.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "2.1 The Scaling Wall in Photonic Computing"
+    },
+    {
+      "id": 2,
+      "kind": "formula",
+      "name": "Hamerly et al. self-configuration error scaling law",
+      "statement": "the residual matrix error after self-configuration scales as ε_c = (2/3)Nσ², where N is the mesh dimension and σ is the splitting ratio standard deviation. The fraction of achievable unitary transformations collapses exponentially as exp(−N³σ²/3). At σ = 5% (typical for broadband couplers), practical computation degrades beyond approximately N = 64.",
+      "tag_from_source": "proved (Hamerly, Bandyopadhyay, and Englund, Nature Communications, 2022)",
+      "reuse_shelf": true,
+      "loc": "2.1 The Scaling Wall in Photonic Computing"
+    },
+    {
+      "id": 3,
+      "kind": "formula",
+      "name": "Coupled-mode theory constraint equation for a directional coupler",
+      "statement": "F(κ, Δβ, R) = R − [κ²/(κ²+Δβ²)] · sin²(√(κ²+Δβ²) · L) = 0, where κ is the coupling coefficient (μm⁻¹), Δβ is the propagation constant mismatch (μm⁻¹), R is the power transfer ratio, and L is the interaction length (fixed per device). This equation defines a two-dimensional constraint surface in the three-dimensional variable space (κ, Δβ, R), encoding the complete coupling geometry of the device.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.1 The Constraint Surface for a Directional Coupler"
+    },
+    {
+      "id": 4,
+      "kind": "formula",
+      "name": "Symmetric MZI constraint equation and K_G formula",
+      "statement": "F(r, θ, T) = T − 4r(1−r) · sin²(θ/2) = 0, where θ is the differential phase and T is the cross-port power transfer. The Gaussian curvature K_G is computed from the bordered Hessian of F as described in the second parent application (AU 2026902926, Method 1, Section 4.2.2): K_G = det(H*) / |∇F|⁴",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2 The MZI Constraint and Symmetry Argument"
+    },
+    {
+      "id": 5,
+      "kind": "proposition",
+      "name": "Symmetry-derived K_G = 0 signature of the 50:50 beam splitter",
+      "statement": "At r = 0.5 exactly, the following conditions hold: (i) The gradient component ∂F/∂r = −4(1−2r) · sin²(θ/2) vanishes because 1−2r = 0. The constraint surface becomes locally cylindrical in the r-direction. (ii) The bordered Hessian determinant vanishes in the r-dependent sector, yielding K_G = 0. (iii) For any r ≠ 0.5, the derivative 4(1−2r) ≠ 0, the gradient acquires an r-component, and K_G ≠ 0. Therefore K_G = 0 is the unique geometric signature of a perfect 50:50 beam splitter. The magnitude of the curvature is proportional to |r − 0.5|², forming a parabolic calibration curve that encodes both the presence and severity of splitting ratio error.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2 The MZI Constraint and Symmetry Argument"
+    },
+    {
+      "id": 6,
+      "kind": "proposition",
+      "name": "Exact invariance of K_G under output perturbation (Class 1 structure)",
+      "statement": "In the MZI constraint F(r, θ, T) = T − 4r(1−r)sin²(θ/2), the measured output T enters linearly. It is the Class 1 passenger in the coupling class taxonomy of the second parent application. The following second partial derivatives vanish identically: ∂²F/∂T² = 0, ∂²F/∂T∂r = 0, ∂²F/∂T∂θ = 0. Because K_G is computed entirely from second partial derivatives of F (via the bordered Hessian), and all second derivatives involving T vanish, K_G is exactly invariant under perturbations of T.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.3 Exact Invariance Under Output Perturbation"
+    },
+    {
+      "id": 7,
+      "kind": "worked-result",
+      "name": "Numerical verification of exact invariance under residual coupling",
+      "statement": "Numerical verification confirms this: with residual coupling of 0.25% from a neighbouring MZI with 0.1 rad phase offset, the K_G perturbation is 1.3 × 10⁻¹³ — thirteen orders of magnitude below any detection threshold.",
+      "tag_from_source": "numerical verification confirms",
+      "reuse_shelf": false,
+      "loc": "4.3 Exact Invariance Under Output Perturbation"
+    },
+    {
+      "id": 8,
+      "kind": "proposition",
+      "name": "Role transposition invariance of K_G",
+      "statement": "By Theorem 8.1 of the Directive-Based Products Framework (referenced in the second parent application), K_G is invariant under all six permutations of the variable role assignment. Whether the test station measures the MZI by sweeping phase and inferring splitting ratio, or by fixing phase and varying input power, or by measuring cross-port transmission and back-calculating coupling, the K_G value is identical.",
+      "tag_from_source": "by Theorem 8.1 of the Directive-Based Products Framework",
+      "reuse_shelf": true,
+      "loc": "4.4 Role Transposition Invariance"
+    },
+    {
+      "id": 9,
+      "kind": "construction",
+      "name": "Fault localization isolation protocol",
+      "statement": "For a mesh of N_MZI Mach-Zehnder interferometers, the fault localization proceeds as follows: (a) For each MZI in the mesh: set all other MZIs to pass-through (θ = 0). Set the test MZI to an operating phase (e.g., θ = π/2). (b) Measure the cross-port power transfer T at the test MZI's output. (c) Compute K_G from the constraint equation F(r, θ, T) = 0 at the measured operating point, using the bordered Hessian formula. (d) Compare the computed K_G against the healthy baseline. A deviation exceeding a threshold flags the component as faulty.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.5.1 Isolation Protocol"
+    },
+    {
+      "id": 10,
+      "kind": "definition",
+      "name": "Healthy baseline and detection threshold definition",
+      "statement": "The healthy baseline is K_G ≈ 0 (with a small systematic offset from the vanishing gradient at r = 0.5). The detection threshold is determined by the measurement noise floor and the minimum splitting ratio error of concern.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.5.1 Isolation Protocol"
+    },
+    {
+      "id": 11,
+      "kind": "prediction",
+      "name": "Multiple simultaneous faults localized without ambiguity",
+      "statement": "Because K_G is computed independently for each MZI, the diagnostic signatures of different faulty components do not interfere. Multiple simultaneous faults are localized without ambiguity. This is a direct consequence of the per-component geometric computation — no inverse problem is being solved, so there is no ill-posedness.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "4.5.2 Multiple Simultaneous Faults"
+    },
+    {
+      "id": 12,
+      "kind": "worked-result",
+      "name": "Detection sensitivity and scaling law connection",
+      "statement": "At typical photonics test equipment precision (≤1% measurement noise), the detection threshold is approximately 4% (Δr = 0.02). This threshold connects directly to the Hamerly et al. scaling law. If K_G screening removes all components with |Δr| > 0.02, the effective σ of the remaining truncated distribution drops from the population value (e.g., 0.05) to approximately 0.019, reducing the residual matrix error ε_c by 7×. Equivalently, the same error budget that previously constrained the mesh to N ≈ 64 now supports N ≈ 450.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "4.5.3 Detection Sensitivity and Scaling Law Connection"
+    },
+    {
+      "id": 13,
+      "kind": "worked-result",
+      "name": "Computation time benchmarks for the bordered Hessian diagnostic",
+      "statement": "For a mesh of N_MZI components, the total computation scales linearly with N_MZI. Demonstrated performance: 6 MZIs diagnosed in 0.04 seconds; 2,352 couplers diagnosed in 1.3 seconds (1,860 couplers/second); estimated 1.1 seconds for a 64×64 mesh (~2,048 MZIs).",
+      "tag_from_source": "demonstrated performance",
+      "reuse_shelf": false,
+      "loc": "4.5.4 Computation Time"
+    },
+    {
+      "id": 14,
+      "kind": "construction",
+      "name": "Extension to general directional coupler diagnostics",
+      "statement": "The method extends beyond the symmetric MZI to the full coupled-mode theory constraint surface F(κ, Δβ, R) = 0, enabling diagnosis of: (a) Gap errors: detected via K_G deviation from baseline, with geometric sensitivity proportional to exp(−2γd) (exponentially higher at small gaps). (b) Cladding voids: detected via simultaneous perturbation of κ (reduced) and Δβ (increased), producing a distinctive K_G signature. (c) Thermal drift: detected via Δβ perturbation from transverse thermal gradients, producing a K_G shift proportional to the temperature gradient magnitude. (d) Combined faults: multiple simultaneous fault mechanisms produce composite K_G deviations that are additive in the curvature domain.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.6 Extension to General Directional Coupler Diagnostics"
+    },
+    {
+      "id": 15,
+      "kind": "worked-result",
+      "name": "Cross-domain validation of K_G against unrelated physical systems",
+      "statement": "The photonic directional coupler constraint surface is geometrically equivalent to quantum Rabi oscillations (RMS = 0.016), confirming that both are SU(2) rotations. It is structurally different from Van der Waals criticality (RMS > 1.0) and ideal gas coupling (RMS = 0.274), confirming discriminative power.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "4.7 Cross-Domain Validation"
+    },
+    {
+      "id": 16,
+      "kind": "worked-result",
+      "name": "Constraint surface characterisation across five photonic presets",
+      "statement": "(a) Synchronous coupler: K_G = 2.5×10⁻⁴ (flat baseline, Class 1). The near-zero K_G confirms the locally cylindrical geometry at the design point. (b) Asynchronous coupler: K_G = −336.5 (saddle geometry, Class 1). The K_G ∝ 1/Δβ² relationship directly quantifies fabrication sensitivity as a geometric invariant. (c) Kerr nonlinear coupler: K_G = 0.030 (bowl geometry, Class 1). The closure concentration ratio of 263 indicates that single-point K_G captures only 0.4% of total geometric content; the recursive closure pipeline of the second parent application is essential. (d) Lossy coupler: K_G = 1.958 (bowl geometry, Class 1). Loss-stable diagnostic. (e) Ring resonator at critical coupling: K_G = 1.388 (bowl geometry, Class 2). The K_G spike to −418.7 at the critical coupling condition (a = t) geometrically identifies the singularity and the principal escape direction.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "4.8 Constraint Surface Characterisation"
+    },
+    {
+      "id": 17,
+      "kind": "prediction",
+      "name": "Universal Class 1 to Class 2 transition property under recursive closure",
+      "statement": "All Class 1 systems transition to Class 2 under recursive closure (Method 2 of the second parent application), confirming the universal class transition property.",
+      "tag_from_source": "confirming the universal class transition property",
+      "reuse_shelf": false,
+      "loc": "4.8 Constraint Surface Characterisation"
+    },
+    {
+      "id": 18,
+      "kind": "worked-result",
+      "name": "Example 1: Single Fault Localization in a 4×4 Clements Mesh",
+      "statement": "System: A 4×4 Clements mesh comprising 6 MZIs arranged in 4 layers. MZI_4 has a splitting ratio fault of r = 0.55 (design value 0.50). All other MZIs have r = 0.50. Step 1: Set all MZIs except MZI_0 to pass-through (θ = 0). Set MZI_0 to θ = π/2. Measure T. Compute K_G = −0.00103 (healthy baseline). Result: MZI_0 cleared. Step 2: Repeat for MZI_1 through MZI_3. All return K_G ≈ −0.00103. Result: MZI_1, MZI_2, MZI_3 cleared. Step 3: Test MZI_4. Compute K_G = 0.02328 (deviation of 0.02431 from baseline, exceeding threshold of 0.002). Result: MZI_4 flagged as faulty. Step 4: Test MZI_5. Compute K_G ≈ −0.00103. Result: MZI_5 cleared. Localization accuracy: 6/6 correct. The faulty MZI is identified and all healthy MZIs are cleared. Total computation time: 0.04 seconds.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.1 Example 1"
+    },
+    {
+      "id": 19,
+      "kind": "worked-result",
+      "name": "Example 2: Multiple Simultaneous Faults",
+      "statement": "System: Same 4×4 Clements mesh. MZI_1 has r = 0.54, MZI_4 has r = 0.47. All other MZIs have r = 0.50. The isolation protocol tests each MZI individually. MZI_1 returns K_G deviating from baseline; MZI_4 returns K_G deviating from baseline; all other MZIs return K_G consistent with baseline. Both faults are correctly localized, all healthy MZIs are correctly cleared. Score: 6/6 correct. The K_G signatures do not interfere because the diagnostic is computed independently for each component.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.2 Example 2"
+    },
+    {
+      "id": 20,
+      "kind": "worked-result",
+      "name": "Example 3: Exact Invariance Under Imperfect Isolation",
+      "statement": "System: Same 4×4 Clements mesh. MZI_0 is under test. A neighbouring MZI has a residual phase offset of 0.1 rad (imperfect pass-through), contributing 0.25% residual coupling to the measured output T. The perturbation in T shifts the measured cross-port power by approximately 0.0025. However, because ∂²F/∂T² = ∂²F/∂T∂r = ∂²F/∂T∂θ = 0 (T enters linearly), the computed K_G changes by 1.3 × 10⁻¹³. The diagnostic result is unaffected. The exact invariance under T perturbation is confirmed.",
+      "tag_from_source": "confirmed",
+      "reuse_shelf": false,
+      "loc": "5.3 Example 3"
+    },
+    {
+      "id": 21,
+      "kind": "worked-result",
+      "name": "Example 4: Scaling Law Impact",
+      "statement": "A photonic foundry produces MZIs with splitting ratio standard deviation σ = 0.05. Using the Hamerly scaling law ε_c = (2/3)Nσ²: Without screening: At N = 64, ε_c = 0.107. The maximum practical mesh dimension for this error budget is N ≈ 64. With K_G screening: All components with |Δr| > 0.02 are identified and removed. The effective σ of the screened population drops to approximately 0.019. At this σ, the same error budget (ε_c = 0.107) supports N ≈ 450 — a 7× improvement in the scaling ceiling.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.4 Example 4"
+    },
+    {
+      "id": 22,
+      "kind": "construction",
+      "name": "System embodiment: photonic fault-localization diagnostic system",
+      "statement": "(a) A photonic constraint module that encodes the coupled-mode theory constraint equation F(κ, Δβ, R) = 0 and the MZI constraint equation F(r, θ, T) = 0, computes their partial derivatives analytically, and evaluates the bordered Hessian at measured operating points. (b) A mesh localization module that implements the isolation protocol, sequentially testing each MZI in a cascaded mesh and computing K_G for each component. (c) A fault classification module that compares each component's K_G against the healthy baseline, flags deviations exceeding a noise-floor-derived threshold, and reports the inferred splitting ratio error via the parabolic calibration curve. (d) A screening integration module that interfaces with wafer-level test equipment to provide known-good-die screening based on per-component K_G signatures, outputting accept/reject decisions and per-component quality scores for each mesh on a wafer. (e) A cross-domain validation module that confirms the diagnostic is measuring genuine constraint geometry by comparing photonic K_G profiles against profiles from unrelated physical systems, using the cross-domain equivalence method of the second parent application.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "6 System Embodiment"
+    },
+    {
+      "id": 23,
+      "kind": "construction",
+      "name": "Informal Claim 1: fault localization method",
+      "statement": "A method for localizing splitting ratio faults in individual Mach-Zehnder interferometers within a photonic computing mesh, comprising: (a) for each MZI in the mesh, computing the Gaussian curvature K_G of the coupled-mode theory constraint surface at the MZI's operating point; (b) comparing the computed K_G against a healthy baseline derived from the K_G = 0 symmetry condition at the design splitting ratio; (c) identifying an MZI as faulty when its K_G deviation from baseline exceeds a threshold determined by the measurement noise floor.",
+      "tag_from_source": "informal claims - formal claims will be drafted for the complete application",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 1"
+    },
+    {
+      "id": 24,
+      "kind": "construction",
+      "name": "Informal Claim 2: bordered Hessian computation",
+      "statement": "The method of claim 1, wherein the Gaussian curvature is computed via the bordered Hessian determinant of the coupled-mode constraint equation divided by the fourth power of the gradient magnitude.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 2"
+    },
+    {
+      "id": 25,
+      "kind": "construction",
+      "name": "Informal Claim 3: symmetry-derived healthy baseline",
+      "statement": "The method of claim 1, wherein the healthy baseline is derived from a symmetry property of the MZI constraint equation: the vanishing of the derivative of the splitting function 4r(1−r) at r = 0.5, which renders K_G = 0 as the unique geometric signature of a perfect 50:50 beam splitter.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 3"
+    },
+    {
+      "id": 26,
+      "kind": "construction",
+      "name": "Informal Claim 4: exact invariance under output perturbation",
+      "statement": "The method of claim 1, wherein the diagnostic is exactly invariant under perturbations of the measured output power due to the linear participation of the output variable in the constraint equation, such that imperfect isolation of adjacent MZIs during testing does not affect the computed K_G.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 4"
+    },
+    {
+      "id": 27,
+      "kind": "construction",
+      "name": "Informal Claim 5: isolation protocol",
+      "statement": "The method of claim 1, further comprising an isolation protocol in which, for each MZI under test, all other MZIs in the mesh are set to a pass-through configuration while the test MZI operates at a diagnostic phase, and the cross-port power transfer is measured to determine the operating point for K_G computation.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 5"
+    },
+    {
+      "id": 28,
+      "kind": "construction",
+      "name": "Informal Claim 6: detection threshold tied to scaling law",
+      "statement": "The method of claim 1, wherein the detection threshold corresponds to a splitting ratio error at which individual component errors begin to dominate the mesh error budget under a scaling law relating residual matrix error to mesh dimension and splitting ratio variance.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 6"
+    },
+    {
+      "id": 29,
+      "kind": "construction",
+      "name": "Informal Claim 7: known-good-die screening application",
+      "statement": "The method of claim 1, applied to screening photonic computing mesh components during manufacturing, wherein the K_G diagnostic is used to implement known-good-die selection by accepting components with K_G within the healthy baseline tolerance and rejecting components with K_G exceeding the fault threshold.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 7"
+    },
+    {
+      "id": 30,
+      "kind": "construction",
+      "name": "Informal Claim 8: general directional coupler fault types",
+      "statement": "The method of claim 1, wherein the K_G diagnostic is applied to the general coupled-mode theory constraint surface F(κ, Δβ, R) = 0 to detect gap errors, cladding voids, thermal drift, and combined faults in directional couplers, each fault type producing a distinct K_G signature.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 8"
+    },
+    {
+      "id": 31,
+      "kind": "construction",
+      "name": "Informal Claim 9: role transposition invariance in testing",
+      "statement": "The method of claim 1, wherein the K_G diagnostic is invariant under all six permutations of the variable role assignment (which variable is treated as directive, substrate, and product), such that different test station configurations produce the same diagnostic result.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 9"
+    },
+    {
+      "id": 32,
+      "kind": "construction",
+      "name": "Informal Claim 10: cross-domain validation",
+      "statement": "The method of claim 1, further comprising cross-domain validation by comparing the photonic constraint surface K_G profile against K_G profiles from unrelated physical systems using the cross-domain equivalence method, to confirm the diagnostic measures genuine constraint geometry.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 10"
+    },
+    {
+      "id": 33,
+      "kind": "construction",
+      "name": "Informal Claim 11: fault localization system",
+      "statement": "A system for localizing splitting ratio faults in a photonic computing mesh, comprising: a photonic test interface configured to sequentially isolate individual MZIs; a computational processor configured to compute the Gaussian curvature of the coupled-mode constraint surface for each MZI; and a diagnostic output module configured to report faulty components and their inferred splitting ratio errors.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 11"
+    },
+    {
+      "id": 34,
+      "kind": "construction",
+      "name": "Informal Claim 12: continuous monitoring configuration",
+      "statement": "The system of claim 11, configured for continuous monitoring during mesh operation, wherein the K_G diagnostic is periodically computed during maintenance windows to detect progressive splitting ratio drift.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 12"
+    },
+    {
+      "id": 35,
+      "kind": "construction",
+      "name": "Informal Claim 13: mesh reconfiguration integration",
+      "statement": "The system of claim 11, integrated with mesh reconfiguration protocols, wherein detection of a component fault triggers re-routing of computational paths around the degraded component.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": true,
+      "loc": "10 Informal Claims, Claim 13"
+    },
+    {
+      "id": 36,
+      "kind": "construction",
+      "name": "Informal Claim 14: computer-readable medium",
+      "statement": "A computer-readable medium containing instructions that, when executed by a processor, cause the processor to perform the method of any of claims 1 to 10.",
+      "tag_from_source": "informal claims",
+      "reuse_shelf": false,
+      "loc": "10 Informal Claims, Claim 14"
+    }
+  ],
+  "dispositions": [
+    {"loc": "1 Technical Field", "disposition": "non-result"},
+    {"loc": "2.1 The Scaling Wall in Photonic Computing", "disposition": "unit-1, unit-2"},
+    {"loc": "2.2 Limitation of Existing Approaches", "disposition": "non-result"},
+    {"loc": "2.3 Problem Statement", "disposition": "non-result"},
+    {"loc": "3 Summary of the Invention", "disposition": "continuation (restates units 4-8 in prose)"},
+    {"loc": "4.1 The Constraint Surface for a Directional Coupler", "disposition": "unit-3"},
+    {"loc": "4.2 The MZI Constraint and Symmetry Argument", "disposition": "unit-4, unit-5"},
+    {"loc": "4.3 Exact Invariance Under Output Perturbation", "disposition": "unit-6, unit-7"},
+    {"loc": "4.4 Role Transposition Invariance", "disposition": "unit-8"},
+    {"loc": "4.5.1 Isolation Protocol", "disposition": "unit-9, unit-10"},
+    {"loc": "4.5.2 Multiple Simultaneous Faults", "disposition": "unit-11"},
+    {"loc": "4.5.3 Detection Sensitivity and Scaling Law Connection", "disposition": "unit-12"},
+    {"loc": "4.5.4 Computation Time", "disposition": "unit-13"},
+    {"loc": "4.6 Extension to General Directional Coupler Diagnostics", "disposition": "unit-14"},
+    {"loc": "4.7 Cross-Domain Validation", "disposition": "unit-15"},
+    {"loc": "4.8 Constraint Surface Characterisation", "disposition": "unit-16, unit-17"},
+    {"loc": "5.1 Example 1", "disposition": "unit-18"},
+    {"loc": "5.2 Example 2", "disposition": "unit-19"},
+    {"loc": "5.3 Example 3", "disposition": "unit-20"},
+    {"loc": "5.4 Example 4", "disposition": "unit-21"},
+    {"loc": "6 System Embodiment", "disposition": "unit-22; remaining embodiment paragraphs (continuous monitoring mode, real-time re-routing mode) are continuation, restated as unit-34 and unit-35 in claims"},
+    {"loc": "7 Scope of Application", "disposition": "non-result (list of application domains, no new reusable fact)"},
+    {"loc": "8 Advantages Over Prior Art", "disposition": "continuation (restates units 5,6,8-17 as marketing points, no new mathematical content)"},
+    {"loc": "9 Relationship to Parent Applications", "disposition": "non-result (bibliographic/administrative)"},
+    {"loc": "10 Informal Claims, Claims 1-14", "disposition": "unit-23 through unit-36"}
+  ],
+  "counts": {
+    "units": 36,
+    "by_kind": {
+      "formula": 4,
+      "proposition": 3,
+      "worked-result": 9,
+      "construction": 17,
+      "definition": 1,
+      "prediction": 2
+    },
+    "dispositioned": 24
+  }
+}

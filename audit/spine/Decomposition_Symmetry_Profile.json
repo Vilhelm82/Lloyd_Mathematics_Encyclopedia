@@ -1,0 +1,82 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Decomposition_Symmetry_Profile/Decomposition Symmetry Profile.md",
+  "units": [
+    {
+      "kind": "formula",
+      "name": "Complete Symmetry Table",
+      "statement": "| Property | K_G | κ_c | κ_s | κ_int | Ratios (κ_c/K_G etc.) |\n|:---:|:---:|:---:|:---:|:---:|:---:|\n| Translation | ✅ Preserved | ✅ Preserved | ✅ Preserved | ✅ Preserved | ✅ Preserved |\n| Rotation | ✅ Preserved | ❌ Redistributed | ❌ Redistributed | ❌ Redistributed | ❌ Changed |\n| Scaling (λ) | ✅ 1/λ² | ✅ 1/λ² | ✅ 1/λ² | ✅ 1/λ² | ✅ Preserved |\n| Gradient scaling | ✅ Preserved | — | — | — | ✅ Preserved (CWRU) |",
+      "tag_from_source": "PROVEN (empirically characterised)",
+      "reuse_shelf": true,
+      "loc": "## Complete Symmetry Table"
+    },
+    {
+      "kind": "proposition",
+      "name": "D-13 (Coordinate Dependence — OE-5 CONFIRMED)",
+      "statement": "**D-13 (Coordinate Dependence — OE-5 CONFIRMED):** 30° rotation on the mixed surface x² + xy + z² − 3 changed the coupling ratio from 0.333 to 0.622 (+87% κ_c magnitude, +465% κ_s magnitude). The sum K_G preserved to 0.001%.",
+      "tag_from_source": "OE-5 CONFIRMED",
+      "reuse_shelf": true,
+      "loc": "## Key Results"
+    },
+    {
+      "kind": "proposition",
+      "name": "D-14 (Scale Invariance)",
+      "statement": "**D-14 (Scale Invariance):** Under uniform scaling by λ, every component scales by exactly 1/λ². All ratios preserved exactly. Tested on saddle (λ=2), mixed surface (λ=2), and paraboloid (λ=2).",
+      "tag_from_source": "Tier 1, PROVEN (empirically characterised)",
+      "reuse_shelf": true,
+      "loc": "## Key Results"
+    },
+    {
+      "kind": "worked-result",
+      "name": "MR-1d (Translation)",
+      "statement": "MR-1d (Translation): 2 surfaces, all components individually preserved. PASS.",
+      "tag_from_source": "PASS",
+      "reuse_shelf": false,
+      "loc": "## Verification Record"
+    },
+    {
+      "kind": "worked-result",
+      "name": "MR-2d (Rotation)",
+      "statement": "MR-2d (Rotation): 1 surface, components redistributed, sum preserved. OE-5 CONFIRMED.",
+      "tag_from_source": "OE-5 CONFIRMED",
+      "reuse_shelf": false,
+      "loc": "## Verification Record"
+    },
+    {
+      "kind": "worked-result",
+      "name": "MR-3d (Scaling)",
+      "statement": "MR-3d (Scaling): 3 surfaces, all components scale by 1/λ², all ratios preserved. PASS.",
+      "tag_from_source": "PASS",
+      "reuse_shelf": false,
+      "loc": "## Verification Record"
+    },
+    {
+      "kind": "prediction",
+      "name": "Deployment Implications",
+      "statement": "1. **Fixed installations:** Decomposition interpretation valid (sensor frame doesn't change)\n2. **Fleet comparisons (same sensor frame):** Valid via coupling ratio (scale-invariant)\n3. **Fleet comparisons (different sensor orientations):** Require coordinate frame alignment\n4. **Cross-site K_G comparison:** Always valid (intrinsic, Theorema Egregium)",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "## Deployment Implications"
+    }
+  ],
+  "dispositions": [
+    { "loc": "# Decomposition Symmetry Profile (D-13, D-14) [title/metadata block: Status, Type, Source, Dependencies]", "disposition": "non-result" },
+    { "loc": "## Complete Symmetry Table", "disposition": "unit-1" },
+    { "loc": "## Key Results — D-13", "disposition": "unit-2" },
+    { "loc": "## Key Results — D-14", "disposition": "unit-3" },
+    { "loc": "## Verification Record — MR-1d", "disposition": "unit-4" },
+    { "loc": "## Verification Record — MR-2d", "disposition": "unit-5" },
+    { "loc": "## Verification Record — MR-3d", "disposition": "unit-6" },
+    { "loc": "## Deployment Implications", "disposition": "unit-7" },
+    { "loc": "## Candidate for Paper v4", "disposition": "non-result" }
+  ],
+  "counts": {
+    "units": 7,
+    "by_kind": {
+      "formula": 1,
+      "proposition": 2,
+      "worked-result": 3,
+      "prediction": 1
+    },
+    "dispositioned": 9
+  }
+}

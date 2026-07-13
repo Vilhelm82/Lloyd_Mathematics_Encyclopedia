@@ -1,0 +1,393 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md",
+  "units": [
+    {
+      "kind": "construction",
+      "name": "Keystone surface and evaluation point",
+      "statement": "\\[K_G=\\kappa_c+\\kappa_s+\\kappa_{int}\\] for the keystone surface \\[F=x_1^2+x_1x_2+x_3^2-3\\] at \\((1,1,1)\\)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Purpose (top matter)"
+    },
+    {
+      "kind": "definition",
+      "name": "Gauge-renormalized defining function and gauge vector a",
+      "statement": "For a gauge-renormalized defining function \\[\\widetilde F=\\mu F,\\] with \\(\\mu=1\\) on the point, write \\[a=\\nabla\\log \\mu=(u,v,w).\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1 Gauge action"
+    },
+    {
+      "kind": "formula",
+      "name": "Gradient invariance on the point",
+      "statement": "\\[\\widetilde g=g,\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1 Gauge action"
+    },
+    {
+      "kind": "formula",
+      "name": "Hessian gauge transport law",
+      "statement": "\\[\\boxed{\\widetilde H=H+ga^T+ag^T.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 1 Gauge action"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone gradient and Hessian at the point",
+      "statement": "\\[g=(3,1,2),\\] \\[H=\\begin{pmatrix}2&1&0\\\\1&0&0\\\\0&0&2\\end{pmatrix},\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 1 Gauge action"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Gauge-shifted Hessian for the keystone",
+      "statement": "\\[\\widetilde H=\\begin{pmatrix}2+6u&1+u+3v&2u+3w\\\\1+u+3v&2v&2v+w\\\\2u+3w&2v+w&2+4w\\end{pmatrix}.\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 1 Gauge action"
+    },
+    {
+      "kind": "formula",
+      "name": "Fixed denominator |g|^4",
+      "statement": "\\[|g|^4=(3^2+1^2+2^2)^2=14^2=196.\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 1 Gauge action"
+    },
+    {
+      "kind": "formula",
+      "name": "Exact kappa_c(u,v,w) transport law",
+      "statement": "\\[\\boxed{\\kappa_c(u,v,w)={12uv+6uw+18vw+6w-1\\over 49}.}\\]",
+      "tag_from_source": "exact channel transport law",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "formula",
+      "name": "Exact kappa_s(u,v,w) transport law",
+      "statement": "\\[\\boxed{\\kappa_s(u,v,w)={12uv+6uw+3u+18vw+13v+2w+1\\over 49}.}\\]",
+      "tag_from_source": "exact channel transport law",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "formula",
+      "name": "Exact kappa_int(u,v,w) transport law",
+      "statement": "\\[\\boxed{\\kappa_{int}(u,v,w)=-{24uv+12uw+3u+36vw+13v+8w+3\\over 49}.}\\]",
+      "tag_from_source": "exact channel transport law",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "corollary",
+      "name": "Invariance of total K_G under gauge",
+      "statement": "\\[\\boxed{\\kappa_c(u,v,w)+\\kappa_s(u,v,w)+\\kappa_{int}(u,v,w)=-{3\\over49}}\\] for every rational gauge vector \\((u,v,w)\\).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "corollary",
+      "name": "Channel triple moves in an affine plane",
+      "statement": "\\[\\boxed{\\Delta\\kappa_c+\\Delta\\kappa_s+\\Delta\\kappa_{int}=0.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Base channel triple at zero gauge",
+      "statement": "\\[\\left(-{1\\over49},{1\\over49},-{3\\over49}\\right),\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "formula",
+      "name": "Gauge shift Delta kappa_c",
+      "statement": "\\[\\boxed{\\Delta\\kappa_c={6(2uv+uw+3vw+w)\\over49},}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "formula",
+      "name": "Gauge shift Delta kappa_s",
+      "statement": "\\[\\boxed{\\Delta\\kappa_s={12uv+6uw+3u+18vw+13v+2w\\over49},}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "formula",
+      "name": "Gauge shift Delta kappa_int",
+      "statement": "\\[\\boxed{\\Delta\\kappa_{int}=-{24uv+12uw+3u+36vw+13v+8w\\over49}.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 2 Exact channel transport law"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Retrodiction table for four observed gauges",
+      "statement": "| gauge \\(a=(u,v,w)\\) | \\(K_G\\) | \\((\\kappa_c,\\kappa_s,\\kappa_{int})\\) |\n|---|---:|---:|\n| \\((1,0,0)\\) | \\(-3/49\\) | \\((-1/49,4/49,-6/49)\\) |\n| \\((0,1,0)\\) | \\(-3/49\\) | \\((-1/49,2/7,-16/49)\\) |\n| \\((1,-2,3)\\) | \\(-3/49\\) | \\((-97/49,-130/49,32/7)\\) |\n| \\((-1/2,5,1)\\) | \\(-3/49\\) | \\((62/49,247/98,-377/98)\\) |\n\nAll four are direct evaluations of the transport law above.",
+      "tag_from_source": "exact retrodiction",
+      "reuse_shelf": false,
+      "loc": "Sec 3 Exact retrodiction of the four observed gauges"
+    },
+    {
+      "kind": "definition",
+      "name": "Kappa_c-pinning condition",
+      "statement": "The pure coupling channel is preserved exactly when \\[\\Delta\\kappa_c=0.\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4 The kappa_c-pinning surface"
+    },
+    {
+      "kind": "formula",
+      "name": "Pinning surface equation (expanded)",
+      "statement": "\\[\\boxed{2uv+uw+3vw+w=0.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4 The kappa_c-pinning surface"
+    },
+    {
+      "kind": "formula",
+      "name": "Pinning surface equation (factored)",
+      "statement": "\\[\\boxed{w(u+3v+1)+2uv=0.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4 The kappa_c-pinning surface"
+    },
+    {
+      "kind": "formula",
+      "name": "Rational sheet for w on the pinning surface",
+      "statement": "When \\(u+3v+1\\neq0\\), this gives the rational sheet \\[\\boxed{w=-{2uv\\over u+3v+1}.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4 The kappa_c-pinning surface"
+    },
+    {
+      "kind": "proposition",
+      "name": "Full e1/e2 axis kappa_c-preservation",
+      "statement": "Thus \\((1,0,0)\\) and \\((0,1,0)\\) are not isolated coincidences. They lie on a full \\(\\kappa_c\\)-preserving gauge sheet. In fact every pure \\(e_1\\)-axis gauge \\((u,0,0)\\) and every pure \\(e_2\\)-axis gauge \\((0,v,0)\\) preserves \\(\\kappa_c\\) for all rational \\(u,v\\).",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 4 The kappa_c-pinning surface"
+    },
+    {
+      "kind": "formula",
+      "name": "e3-axis fails to preserve kappa_c",
+      "statement": "The pure \\(e_3\\)-axis does not: \\[\\Delta\\kappa_c(0,0,w)={6w\\over49}.\\] So the asymmetry is structural.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 4 The kappa_c-pinning surface"
+    },
+    {
+      "kind": "definition",
+      "name": "Coupling edge vector nu",
+      "statement": "For any three-variable surface, define the coupling edge vector \\[\\nu=(\\nu_1,\\nu_2,\\nu_3)=(g_1H_{23},\\;g_2H_{13},\\;g_3H_{12}).\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5 Coupling-channel edge-vector lemma"
+    },
+    {
+      "kind": "lemma",
+      "name": "Coupling-channel edge-vector lemma",
+      "statement": "\\[\\boxed{\\Delta_c=2\\|\\nu\\|^2-(\\mathbf 1\\cdot\\nu)^2=u^T(2I-J)\\nu,}\\] where \\(J=\\mathbf1\\mathbf1^T\\). The metric \\(2I-J\\) has signature \\((2,1)\\). The pure coupling channel is therefore a Lorentzian quadratic form in the weighted coupling-edge vector.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5 Coupling-channel edge-vector lemma"
+    },
+    {
+      "kind": "formula",
+      "name": "Off-diagonal Hessian gauge shift",
+      "statement": "Under gauge \\(a=(a_1,a_2,a_3)\\), the off-diagonal Hessian entries shift by \\[H'_{ij}=H_{ij}+g_i a_j+a_i g_j.\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5 Coupling-channel edge-vector lemma"
+    },
+    {
+      "kind": "formula",
+      "name": "Edge vector gauge shifts (delta nu components)",
+      "statement": "\\[\\boxed{\\delta\\nu_1=g_1(g_2a_3+g_3a_2),}\\] \\[\\boxed{\\delta\\nu_2=g_2(g_1a_3+g_3a_1),}\\] \\[\\boxed{\\delta\\nu_3=g_3(g_1a_2+g_2a_1).}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5 Coupling-channel edge-vector lemma"
+    },
+    {
+      "kind": "formula",
+      "name": "Coupling-channel Delta_c gauge shift",
+      "statement": "The coupling-channel shift is \\[\\boxed{\\delta\\Delta_c=2\\nu^T(2I-J)\\delta\\nu+\\delta\\nu^T(2I-J)\\delta\\nu.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 5 Coupling-channel edge-vector lemma"
+    },
+    {
+      "kind": "formula",
+      "name": "kappa_c in terms of Delta_c",
+      "statement": "Since \\[\\kappa_c=-{\\Delta_c\\over |g|^4},\\] this gives the exact gauge law for \\(\\kappa_c\\).",
+      "tag_from_source": "exact gauge law",
+      "reuse_shelf": true,
+      "loc": "Sec 5 Coupling-channel edge-vector lemma"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone base coupling vector",
+      "statement": "For the keystone, \\[H_{12}=1,\\qquad H_{13}=H_{23}=0,\\] so the base coupling vector is \\[\\nu=(0,0,2).\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 6 Why e1 and e2 preserve kappa_c on the keystone"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Edge-vector shifts under pure e1 and e2 gauges",
+      "statement": "A pure \\(e_1\\)-gauge gives \\[\\delta\\nu=(0,2u,2u).\\] A pure \\(e_2\\)-gauge gives \\[\\delta\\nu=(6v,0,6v).\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 6 Why e1 and e2 preserve kappa_c on the keystone"
+    },
+    {
+      "kind": "corollary",
+      "name": "Null tangency proves exact preservation of kappa_c under e1, e2",
+      "statement": "Both are null directions for the Lorentzian coupling metric and are tangent to the \\(\\Delta_c\\)-level surface through \\(\\nu=(0,0,2)\\). Hence they preserve \\(\\Delta_c\\), and therefore preserve \\(\\kappa_c\\), exactly.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 6 Why e1 and e2 preserve kappa_c on the keystone"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Edge-vector shift under pure e3 gauge (non-null)",
+      "statement": "A pure \\(e_3\\)-gauge gives \\[\\delta\\nu=(3w,3w,0),\\] which is not tangent to the same level surface. It changes \\[\\Delta\\kappa_c={6w\\over49}.\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 6 Why e1 and e2 preserve kappa_c on the keystone"
+    },
+    {
+      "kind": "corollary",
+      "name": "Structural explanation of kappa_c pinning via edge incidence",
+      "statement": "This proves that the observed pinning of \\(\\kappa_c\\) under \\(e_1,e_2\\) is not accidental. It is the edge-incidence structure of the keystone coupling: the original mixed Hessian lives on edge \\((1,2)\\), and gauges at the endpoints of that edge move \\(\\nu\\) along null tangent directions, while a gauge at the opposite vertex does not.",
+      "tag_from_source": "proves",
+      "reuse_shelf": false,
+      "loc": "Sec 6 Why e1 and e2 preserve kappa_c on the keystone"
+    },
+    {
+      "kind": "lemma",
+      "name": "General single-edge lemma: setup",
+      "statement": "Suppose a surface has, at the point, exactly one nonzero coupling edge \\[H_{ij}=h,\\] with \\(H_{ik}=H_{jk}=0\\), and let \\(k\\) be the remaining index. Then the base coupling vector has only one nonzero component: \\[\\nu_k=g_kh.\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7 General single-edge lemma"
+    },
+    {
+      "kind": "lemma",
+      "name": "General single-edge lemma: endpoint gauges preserve kappa_c",
+      "statement": "A pure gauge along either endpoint \\(e_i\\) or \\(e_j\\) adds a null vector tangent to the \\(\\Delta_c\\)-level set. Hence \\[\\boxed{\\delta\\kappa_c(t e_i)=0,\\qquad\\delta\\kappa_c(t e_j)=0}\\] for all rational \\(t\\).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7 General single-edge lemma"
+    },
+    {
+      "kind": "formula",
+      "name": "Opposite-vertex gauge shift of Delta_c",
+      "statement": "A pure gauge along the opposite vertex \\(e_k\\) generally changes \\(\\kappa_c\\) linearly: \\[\\boxed{\\delta\\Delta_c=-4t\\,g_i g_j g_k h,}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7 General single-edge lemma"
+    },
+    {
+      "kind": "formula",
+      "name": "Opposite-vertex gauge shift of kappa_c",
+      "statement": "and therefore \\[\\boxed{\\delta\\kappa_c={4t\\,g_i g_j g_k h\\over |g|^4}.}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 7 General single-edge lemma"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone instance matches the single-edge lemma",
+      "statement": "For the keystone, \\((i,j,k)=(1,2,3)\\), \\(g=(3,1,2)\\), \\(h=1\\), and \\(|g|^4=196\\), so \\[\\delta\\kappa_c={4t\\cdot3\\cdot1\\cdot2\\over196}={6t\\over49},\\] matching the exact keystone law.",
+      "tag_from_source": "exact keystone law",
+      "reuse_shelf": false,
+      "loc": "Sec 7 General single-edge lemma"
+    },
+    {
+      "kind": "corollary",
+      "name": "K_G invariance vs channel allocation (general principle)",
+      "statement": "\\[\\boxed{\\text{gauge changes do not alter }K_G,\\text{ but act nontrivially on the channel allocation.}}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 8 Interpretation"
+    },
+    {
+      "kind": "corollary",
+      "name": "Endpoint vs opposite-vertex gauge principle for the keystone",
+      "statement": "\\[\\boxed{\\text{endpoint gauges of the active coupling edge preserve }\\kappa_c;\\text{ opposite-vertex gauges move it.}}\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 8 Interpretation"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/Purpose", "disposition": "unit-1"},
+    {"loc": "Sec 1 para 1 (gauge-renormalized function, a)", "disposition": "unit-2"},
+    {"loc": "Sec 1 (tilde g = g)", "disposition": "unit-3"},
+    {"loc": "Sec 1 boxed tilde H law", "disposition": "unit-4"},
+    {"loc": "Sec 1 (g and H matrices for keystone)", "disposition": "unit-5"},
+    {"loc": "Sec 1 (tilde H matrix)", "disposition": "unit-6"},
+    {"loc": "Sec 1 (|g|^4=196)", "disposition": "unit-7"},
+    {"loc": "Sec 2 boxed kappa_c formula", "disposition": "unit-8"},
+    {"loc": "Sec 2 boxed kappa_s formula", "disposition": "unit-9"},
+    {"loc": "Sec 2 boxed kappa_int formula", "disposition": "unit-10"},
+    {"loc": "Sec 2 boxed sum = -3/49", "disposition": "unit-11"},
+    {"loc": "Sec 2 boxed Delta sum = 0", "disposition": "unit-12"},
+    {"loc": "Sec 2 base triple", "disposition": "unit-13"},
+    {"loc": "Sec 2 boxed Delta kappa_c", "disposition": "unit-14"},
+    {"loc": "Sec 2 boxed Delta kappa_s", "disposition": "unit-15"},
+    {"loc": "Sec 2 boxed Delta kappa_int", "disposition": "unit-16"},
+    {"loc": "Sec 3 table + retrodiction statement", "disposition": "unit-17"},
+    {"loc": "Sec 4 opening condition Delta kappa_c=0", "disposition": "unit-18"},
+    {"loc": "Sec 4 boxed 2uv+uw+3vw+w=0", "disposition": "unit-19"},
+    {"loc": "Sec 4 boxed w(u+3v+1)+2uv=0", "disposition": "unit-20"},
+    {"loc": "Sec 4 boxed w=-2uv/(u+3v+1)", "disposition": "unit-21"},
+    {"loc": "Sec 4 e1/e2 axis proposition", "disposition": "unit-22"},
+    {"loc": "Sec 4 e3-axis counterexample", "disposition": "unit-23"},
+    {"loc": "Sec 5 definition of nu", "disposition": "unit-24"},
+    {"loc": "Sec 5 boxed Delta_c lemma + Lorentzian remark", "disposition": "unit-25"},
+    {"loc": "Sec 5 H'_ij formula", "disposition": "unit-26"},
+    {"loc": "Sec 5 boxed delta nu1/2/3", "disposition": "unit-27"},
+    {"loc": "Sec 5 boxed delta Delta_c", "disposition": "unit-28"},
+    {"loc": "Sec 5 kappa_c=-Delta_c/|g|^4", "disposition": "unit-29"},
+    {"loc": "Sec 6 H_12=1 etc, nu=(0,0,2)", "disposition": "unit-30"},
+    {"loc": "Sec 6 e1/e2 delta nu computations", "disposition": "unit-31"},
+    {"loc": "Sec 6 null-tangency conclusion", "disposition": "unit-32"},
+    {"loc": "Sec 6 e3 delta nu computation + Delta kappa_c", "disposition": "unit-33 (formula portion is a restatement of unit-23, retained once as unit-33 worked-result)"},
+    {"loc": "Sec 6 closing structural-proof paragraph", "disposition": "unit-34"},
+    {"loc": "Sec 7 opening setup (single edge, nu_k=g_k h)", "disposition": "unit-35"},
+    {"loc": "Sec 7 boxed delta kappa_c(t e_i)=delta kappa_c(t e_j)=0", "disposition": "unit-36"},
+    {"loc": "Sec 7 boxed delta Delta_c=-4t g_i g_j g_k h", "disposition": "unit-37"},
+    {"loc": "Sec 7 boxed delta kappa_c formula", "disposition": "unit-38"},
+    {"loc": "Sec 7 keystone verification paragraph", "disposition": "unit-39"},
+    {"loc": "Sec 8 opening restatement K_G=-3/49", "disposition": "continuation of unit-11"},
+    {"loc": "Sec 8 restatement kappa_c+kappa_s+kappa_int=-3/49", "disposition": "continuation of unit-11"},
+    {"loc": "Sec 8 Lorentzian-governance sentence", "disposition": "continuation of unit-25"},
+    {"loc": "Sec 8 boxed general principle (K_G invariant, allocation moves)", "disposition": "unit-40"},
+    {"loc": "Sec 8 boxed keystone-specific principle (endpoint vs opposite-vertex)", "disposition": "unit-41"},
+    {"loc": "Horizontal rules / section headers throughout", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 41,
+    "by_kind": {
+      "construction": 1,
+      "definition": 3,
+      "formula": 19,
+      "corollary": 6,
+      "lemma": 3,
+      "proposition": 1,
+      "worked-result": 8
+    },
+    "dispositioned": 41
+  }
+}

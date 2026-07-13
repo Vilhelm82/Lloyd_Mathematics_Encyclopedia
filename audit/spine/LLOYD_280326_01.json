@@ -1,0 +1,411 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf",
+  "units": [
+    {
+      "id": 1,
+      "kind": "construction",
+      "name": "Directive-Based Product (DBP) triple",
+      "statement": "Modelling the system as a Directive-Based Product (DBP) triple comprising three components: a Directive (the driving force or governing rule of the system), a Substrate (the physical medium through which the force acts), and a Product (the observable output phenomenon that exists only while the coupling between Directive and Substrate is active).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3 Summary item 1; Sec 4.3 Step 2"
+    },
+    {
+      "id": 2,
+      "kind": "definition",
+      "name": "The Directive (D)",
+      "statement": "The Directive (D): The driving force, governing rule, or input signal of the system. In an electrical system, this is typically the applied voltage. In a mechanical system, this may be the applied force or torque. In a chemical process, this may be the reactant concentration or temperature gradient. The Directive is characterised as \"pure directionality\" — it specifies what the system is being asked to do, but does not itself produce the observable output.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.3 Step 2: Triple Identification"
+    },
+    {
+      "id": 3,
+      "kind": "definition",
+      "name": "The Substrate (S)",
+      "statement": "The Substrate (S): The physical medium through which the Directive acts. In an electrical system, this is the circuit impedance (resistance, inductance, capacitance). In a mechanical system, this is the physical structure (mass, stiffness, damping). In a chemical process, this is the reaction vessel and catalyst. The Substrate exists independently of whether the coupling is active.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.3 Step 2: Triple Identification"
+    },
+    {
+      "id": 4,
+      "kind": "definition",
+      "name": "The Product (P)",
+      "statement": "The Product (P): The observable output phenomenon that exists only while the coupling between Directive and Substrate is active. In an electrical system, this is the current flow. In a mechanical system, this is the displacement or velocity. In a chemical process, this is the reaction product. The Product ceases to exist when the coupling is deactivated (e.g., current ceases when voltage is removed from a circuit).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.3 Step 2: Triple Identification / Sec 4.4"
+    },
+    {
+      "id": 5,
+      "kind": "construction",
+      "name": "Coupling operation ⊕",
+      "statement": "Defining a coupling operation that mathematically relates the three components through the equation D ⊕ S = P, where ⊕ is a domain-specific coupling satisfying defined formal properties including bilinearity, well-posedness, completeness, invariant preservation, and coupling dependence.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3 Summary item 2; Sec 4.4 Step 3: Coupling Definition"
+    },
+    {
+      "id": 6,
+      "kind": "definition",
+      "name": "Property 1 — Bilinearity",
+      "statement": "Property 1 — Bilinearity: For fixed Directive, the map from Substrate to Product is linear, and vice versa.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 7,
+      "kind": "definition",
+      "name": "Property 2 — Well-posedness",
+      "statement": "Property 2 — Well-posedness: There exists a domain-specific condition C under which the coupling is injective in each argument (i.e., different inputs produce different outputs). In electrical systems, the well-posedness condition is that impedance is neither zero (short circuit) nor infinite (open circuit).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 8,
+      "kind": "definition",
+      "name": "Property 3 — Completeness",
+      "statement": "Property 3 — Completeness: Under the well-posedness condition, knowledge of any two components of the triple uniquely determines the third (up to equivalence class).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 9,
+      "kind": "definition",
+      "name": "Property 4 — Invariant preservation",
+      "statement": "Property 4 — Invariant preservation: There exist quantities computable from the triple that depend only on the coupling relationship as a whole, not on which component is being solved for.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 10,
+      "kind": "definition",
+      "name": "Property 5 — Coupling dependence",
+      "statement": "Property 5 — Coupling dependence: The Product cannot be constructed from the Directive or Substrate alone; it requires the active coupling of both.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 11,
+      "kind": "formula",
+      "name": "Electrical (Ohm's law) instantiation of the coupling",
+      "statement": "In an electrical AC circuit, the coupling is defined by Ohm's law: V = IZ, where V is voltage (Directive), Z is impedance (Substrate), and I is current (Product).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 12,
+      "kind": "formula",
+      "name": "Nonlinear (diode) instantiation of the coupling",
+      "statement": "In nonlinear systems (e.g., semiconductor junctions), the coupling takes the form of the device characteristic equation (e.g., I = I_0(e^{V/V_T} - 1) for a diode).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.4"
+    },
+    {
+      "id": 13,
+      "kind": "formula",
+      "name": "Forward transposition (Solve for Product)",
+      "statement": "P_{computed} = D_{measured} ⊕ S_{measured}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.5 Step 4: Forward Transposition"
+    },
+    {
+      "id": 14,
+      "kind": "formula",
+      "name": "First inverse transposition (Solve for Substrate)",
+      "statement": "S_{computed} = P_{measured} ⊖_D D_{measured}. The inverse operation ⊖_D (stripping the Directive) is the partial inverse of ⊕ along the Directive axis. Its existence is guaranteed by the completeness property (Property 3) under the well-posedness condition.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.6 Step 5: First Inverse Transposition"
+    },
+    {
+      "id": 15,
+      "kind": "formula",
+      "name": "Second inverse transposition (Solve for Directive)",
+      "statement": "D_{computed} = P_{measured} ⊖_S S_{measured}. The inverse operation ⊖_S (stripping the Substrate) is the partial inverse of ⊕ along the Substrate axis.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.7 Step 6: Second Inverse Transposition"
+    },
+    {
+      "id": 16,
+      "kind": "construction",
+      "name": "Invariant closure evaluation across the three transposition frames",
+      "statement": "For each physical invariant φ in the invariant set I, compute φ from each of the three transposition frames: φ_1 = φ(D_{measured}, S_{measured}, P_{computed}) (1); φ_2 = φ(D_{measured}, S_{computed}, P_{measured}) (2); φ_3 = φ(D_{computed}, S_{measured}, P_{measured}) (3).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.8 Step 7: Invariant Closure Evaluation, eqs. (1)-(3)"
+    },
+    {
+      "id": 17,
+      "kind": "prediction",
+      "name": "Healthy-system invariant closure identity",
+      "statement": "In a healthy system satisfying the well-posedness condition: φ_1 = φ_2 = φ_3 for all φ ∈ I.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.8"
+    },
+    {
+      "id": 18,
+      "kind": "definition",
+      "name": "Electrical invariant set I",
+      "statement": "In electrical systems, the invariant set I includes: real power (P = V I cos θ), energy (∫P dt), phase relationship (θ = arg(Z)), and the well-posedness condition itself (0 < |Z| < ∞).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.8"
+    },
+    {
+      "id": 19,
+      "kind": "definition",
+      "name": "Fault detection criterion",
+      "statement": "Fault detection occurs when any invariant fails to close: |φ_i − φ_j| > ε for some threshold ε and some i ≠ j.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.8"
+    },
+    {
+      "id": 20,
+      "kind": "construction",
+      "name": "Two-channel coupling kernel K",
+      "statement": "Employing an adaptive two-channel coupling kernel K = (K_spec, K_hol, κ) that automatically determines the appropriate analysis regime: a spectral channel (K_spec) for linear system behaviour, a holonomy channel (K_hol) for nonlinear system behaviour, and a nonlinearity parameter (κ) that is computed from the system data and determines the weighting between channels without manual configuration.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 3 Summary item 6; Sec 4.9 Step 8"
+    },
+    {
+      "id": 21,
+      "kind": "definition",
+      "name": "Spectral channel K_spec",
+      "statement": "The spectral channel (K_spec): The eigenvalues, singular values, or transfer function of the coupling viewed as a linear map. In electrical systems, this is the impedance spectrum Z(ω). This channel is computed by linearising the coupling at the measured operating point and extracting spectral data using standard linear algebra methods (eigendecomposition, singular value decomposition, or Fourier analysis).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.9 Step 8"
+    },
+    {
+      "id": 22,
+      "kind": "definition",
+      "name": "Holonomy channel K_hol",
+      "statement": "The holonomy channel (K_hol): The residue accumulated by cycling through all three transpositions in sequence (Directive → Substrate → Product → Directive). Specifically: take the measured Directive, compute the Substrate via Step 5, use that computed Substrate to compute the Product via Step 4, then use that computed Product to recompute the Directive via Step 6. Compare the recomputed Directive with the original measured Directive. The magnitude of the discrepancy is K_hol. In a linear, healthy system, the cycle returns exactly to the starting value (K_hol = 0). In a nonlinear system or a system with a fault, the cycle accumulates a measurable residue (K_hol > 0).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.9 Step 8"
+    },
+    {
+      "id": 23,
+      "kind": "formula",
+      "name": "Nonlinearity parameter κ",
+      "statement": "The nonlinearity parameter (κ): Computed as the deviation of the measured coupling from its linearised approximation: κ = ‖⊕ − ⊕_lin‖, where ⊕_lin is the best linear approximation to the coupling at the measured operating point.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.9 Step 8"
+    },
+    {
+      "id": 24,
+      "kind": "construction",
+      "name": "Regime-determination rule (linear vs. nonlinear channel selection)",
+      "statement": "When κ is below a predetermined threshold (indicating the system is operating in a substantially linear regime), the diagnostic analysis relies primarily on K_spec. When κ exceeds the threshold (indicating significant nonlinearity), the analysis engages K_hol. This regime determination is automatic and requires no manual configuration.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.9 Step 8"
+    },
+    {
+      "id": 25,
+      "kind": "construction",
+      "name": "Fault classification logic (fault signature)",
+      "statement": "(a) Which invariant failed? Different invariants correspond to different physical conservation laws. A power invariant failure indicates energy is being dissipated, stored, or generated in an unaccounted manner. A phase invariant failure indicates reactive component degradation. A well-posedness condition failure indicates a fundamental structural change (approaching short or open circuit). (b) At which transposition did the failure occur? ... Failure at the forward transposition (Solve for Product) indicates the output is not consistent with the input and medium ... Failure at the first inverse transposition (Solve for Substrate) indicates the medium is not consistent with the input and output ... Failure at the second inverse transposition (Solve for Directive) indicates the driving force is not consistent with the medium and output ... (c) What is the magnitude of the discrepancy? The size of the invariant gap quantifies the severity of the fault. Small gaps may indicate degradation or drift. Large gaps indicate acute failure. (d) What does the coupling kernel reveal? When κ is small, the fault is occurring in a linear regime and K_spec identifies which spectral component (frequency, mode) is affected. When κ is large, the system is operating nonlinearly and K_hol characterises the coupling \"curvature\" ... The combination of (a), (b), (c), and (d) produces a fault signature that is specific to the fault category without requiring prior knowledge of that fault type.",
+      "compressed": true,
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.10 Step 9: Fault Classification"
+    },
+    {
+      "id": 26,
+      "kind": "construction",
+      "name": "Diagnostic output specification",
+      "statement": "The method outputs: (a) A fault/no-fault determination (binary). (b) If fault: the fault category as determined by the pattern analysis of Step 9. (c) The severity level as determined by the invariant gap magnitude. (d) The analysis regime (linear or nonlinear) as determined by κ. (e) The specific invariant(s) that failed to close, providing a starting point for physical investigation. (f) Optionally: the holonomy residue K_hol as a quantitative characterisation of the coupling nonlinearity, which may be logged for trend analysis and predictive maintenance.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 4.11 Step 10: Diagnostic Output"
+    },
+    {
+      "id": 27,
+      "kind": "worked-result",
+      "name": "Example 1: Power Factor Fault in an AC Motor Circuit (Linear Regime)",
+      "statement": "System: 240V single-phase AC supply feeding an induction motor rated at 1800W. Sensor data: V = 240 V RMS, I = 10 A RMS. Step 2 — Triple identification: D = V = 240 V, S = Z (unknown), P = I = 10 A. Step 3 — Coupling: V = IZ (Ohm's law for AC circuits). Step 5 — Solve for Substrate: Z = V/I = 240/10 = 24 Ω (magnitude only). Step 7 — Invariant check: Apparent power S = VI = 2400 VA. Expected real power from rated load: 1800 W. The power invariant does not close: 2400 ≠ 1800. Gap = 600 VA. Step 8 — Coupling kernel: System is linear (κ ≈ 0). K_spec reveals complex impedance with phase angle θ = arccos(1800/2400) = 41.4°. Full impedance: Z = 18 + j15.87 Ω. Step 9 — Fault classification: Power invariant failure at the Solve-for-Substrate transposition. Phase relationship is nonzero. Diagnosis: reactive power component present (power factor = 0.75). Reactive power Q = 1590 VAR. Fault category: excessive reactive loading. Step 10 — Output: Fault detected. Category: power factor degradation. Severity: moderate (power factor 0.75). Regime: linear. Recommended action: power factor correction (capacitor sizing calculable from the reactive power value).",
+      "compressed": true,
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 5.1"
+    },
+    {
+      "id": 28,
+      "kind": "worked-result",
+      "name": "Example 2: Nonlinear Junction Fault (Nonlinear Regime)",
+      "statement": "System: DC circuit containing a semiconductor junction. Sensor data: V = 0.65 V, I = 72 mA. Step 2 — Triple identification: D = V = 0.65 V, S = device characteristic, P = I = 72 mA. Step 8 — Coupling kernel (cyclic test): Execute the full role cycle D → S → P → D. Station 1: Given V and device, compute I = 72 mA. Consistent with measurement. Station 2: Given I and V, recover device parameters. Single operating point insufficient for unique recovery — equivalence class returned. Station 3: With recovered parameters (finite precision), recompute V. Result: V ≈ 0.47 V. Holonomy residue: K_hol = |0.65 − 0.47| = 0.18 V. κ is computed as large (exponential nonlinearity). Power invariant drift: from 46.8 mW to 33.9 mW (27.6% degradation per cycle). Step 9 — Fault classification: Large holonomy residue indicates strongly nonlinear coupling. If this system were expected to be operating linearly (e.g., in a forward-biased regime well above the knee), the holonomy magnitude diagnoses the degree of nonlinear deviation. If the holonomy exceeds expected bounds for the component, this indicates junction degradation or operating point drift.",
+      "compressed": true,
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 5.2"
+    },
+    {
+      "id": 29,
+      "kind": "construction",
+      "name": "System embodiment (diagnostic system architecture)",
+      "statement": "(a) Sensor input module: One or more sensors measuring the physical quantities corresponding to the Directive, Substrate, and Product of the system under diagnosis ... (b) Computational processor: A digital processor (microcontroller, DSP, FPGA, or general-purpose computer) programmed to execute Steps 2 through 9 of the method described above ... (c) Diagnostic output module: A display, data logging system, alarm system, or communication interface that presents the diagnostic results ... (d) Software module: Software executing the diagnostic algorithm, comprising: a triple definition module ...; a coupling computation module that implements ⊕ and its inverse operations ⊖_D and ⊖_S ...; a transposition engine that computes all three transpositions from sensor data; an invariant evaluation module ...; a coupling kernel computation module that computes K_spec, K_hol, and κ ...; a fault classification module ...",
+      "compressed": true,
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 6 System Embodiment"
+    },
+    {
+      "id": 30,
+      "kind": "construction",
+      "name": "Continuous-monitoring / predictive-maintenance embodiment",
+      "statement": "In a further embodiment, the system operates in continuous monitoring mode, repeatedly executing the diagnostic method at a defined sampling interval and logging the coupling kernel values (particularly K_hol and κ) over time. Trend analysis of these values enables predictive maintenance: gradual increases in holonomy residue or nonlinearity parameter indicate progressive system degradation before an acute fault occurs.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 6, p.11"
+    },
+    {
+      "id": 31,
+      "kind": "construction",
+      "name": "Multi-domain (domain-independent module) embodiment",
+      "statement": "In a further embodiment, the system is configured for multiple engineering domains (electrical, mechanical, chemical, industrial) by providing domain-specific implementations of the coupling operation ⊕ and its inverses, while the transposition engine, invariant evaluation, coupling kernel computation, and fault classification modules remain domain-independent.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec 6, p.11"
+    },
+    {
+      "id": 32,
+      "kind": "construction",
+      "name": "Informal claim 1 — method for diagnosing faults",
+      "statement": "A method for diagnosing faults in an engineered system, comprising: (a) acquiring sensor data from the system; (b) identifying a system triple comprising a Directive, a Substrate, and a Product from the sensor data; (c) computing a forward transposition and at least one inverse transposition of a coupling equation relating the three components; (d) evaluating closure of at least one physical invariant across the transposition frames; (e) determining the presence and category of a fault from the pattern and magnitude of any invariant discrepancy.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 1"
+    },
+    {
+      "id": 33,
+      "kind": "construction",
+      "name": "Informal claim 2 — coupling kernel and regime determination",
+      "statement": "The method of claim 1, further comprising computing a coupling kernel having a spectral channel and a holonomy channel, and automatically determining an analysis regime based on a nonlinearity parameter computed from the system data.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 2"
+    },
+    {
+      "id": 34,
+      "kind": "construction",
+      "name": "Informal claim 3 — holonomy channel computation",
+      "statement": "The method of claim 2, wherein the holonomy channel is computed by cycling through all three transpositions in sequence and measuring the residue between the starting and ending values.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 3"
+    },
+    {
+      "id": 35,
+      "kind": "construction",
+      "name": "Informal claim 4 — fault category determination",
+      "statement": "The method of claim 1, wherein the fault category is determined from a combination of: which invariant failed to close, at which transposition the failure occurred, and the magnitude of the invariant discrepancy.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 4"
+    },
+    {
+      "id": 36,
+      "kind": "construction",
+      "name": "Informal claim 5 — electrical-system application",
+      "statement": "The method of claim 1, applied to an electrical system wherein the Directive is voltage, the Substrate is impedance, and the Product is current, and the coupling equation is Ohm's law or a nonlinear device characteristic.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 5"
+    },
+    {
+      "id": 37,
+      "kind": "construction",
+      "name": "Informal claim 6 — diagnostic system",
+      "statement": "A system for diagnosing faults in an engineered system, comprising: a sensor input module; a computational processor configured to execute the method of claim 1; and a diagnostic output module.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 6"
+    },
+    {
+      "id": 38,
+      "kind": "construction",
+      "name": "Informal claim 7 — continuous monitoring system",
+      "statement": "The system of claim 6, configured for continuous monitoring and further comprising a trend analysis module that logs coupling kernel values over time to detect progressive system degradation.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 7"
+    },
+    {
+      "id": 39,
+      "kind": "construction",
+      "name": "Informal claim 8 — computer-readable medium",
+      "statement": "A computer-readable medium containing instructions that, when executed by a processor, cause the processor to perform the method of claim 1.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec 9 Informal Claims, claim 8"
+    }
+  ],
+  "dispositions": [
+    {"loc": "p.1 Title/Applicant/Date block", "status": "non-result"},
+    {"loc": "Sec 1 Technical Field", "status": "non-result"},
+    {"loc": "Sec 2.1 Existing Fault Diagnosis Methods (Background)", "status": "non-result"},
+    {"loc": "Sec 2.2 The Problem (a)-(e)", "status": "non-result"},
+    {"loc": "Sec 3 Summary item 1 (DBP triple)", "status": "unit-1"},
+    {"loc": "Sec 3 Summary item 2 (coupling equation)", "status": "unit-5"},
+    {"loc": "Sec 3 Summary item 3 (transpositions overview)", "status": "continuation (see units 13-15)"},
+    {"loc": "Sec 3 Summary item 4 (invariant closure overview)", "status": "continuation (see unit 16)"},
+    {"loc": "Sec 3 Summary item 5 (fault category overview)", "status": "continuation (see unit 25)"},
+    {"loc": "Sec 3 Summary item 6 (coupling kernel overview)", "status": "unit-20"},
+    {"loc": "Sec 3 closing paragraph (system implementing method)", "status": "non-result"},
+    {"loc": "Sec 4.1 Overview of the Method, Steps 1-10 list", "status": "non-result (index of steps, detailed in 4.2-4.11)"},
+    {"loc": "Sec 4.2 Step 1: Sensor Data Acquisition", "status": "non-result"},
+    {"loc": "Sec 4.3 Step 2: Triple Identification", "status": "units 2-4"},
+    {"loc": "Sec 4.4 Step 3: Coupling Definition", "status": "units 5-12"},
+    {"loc": "Sec 4.5 Step 4: Forward Transposition", "status": "unit-13"},
+    {"loc": "Sec 4.6 Step 5: First Inverse Transposition", "status": "unit-14"},
+    {"loc": "Sec 4.7 Step 6: Second Inverse Transposition", "status": "unit-15"},
+    {"loc": "Sec 4.8 Step 7: Invariant Closure Evaluation", "status": "units 16-19"},
+    {"loc": "Sec 4.9 Step 8: Coupling Kernel Computation and Regime Determination", "status": "units 20-24"},
+    {"loc": "Sec 4.10 Step 9: Fault Classification", "status": "unit-25"},
+    {"loc": "Sec 4.11 Step 10: Diagnostic Output", "status": "unit-26"},
+    {"loc": "Sec 5.1 Example 1", "status": "unit-27"},
+    {"loc": "Sec 5.2 Example 2", "status": "unit-28"},
+    {"loc": "Sec 6 System Embodiment, module list (a)-(d)", "status": "unit-29"},
+    {"loc": "Sec 6, continuous monitoring paragraph", "status": "unit-30"},
+    {"loc": "Sec 6, multi-domain paragraph", "status": "unit-31"},
+    {"loc": "Sec 7 Scope of Application (bullet list)", "status": "non-result"},
+    {"loc": "Sec 8 Advantages Over Prior Art (items 1-8)", "status": "non-result"},
+    {"loc": "Sec 9 Informal Claims, preamble note", "status": "non-result"},
+    {"loc": "Sec 9 Informal Claims, claim 1", "status": "unit-32"},
+    {"loc": "Sec 9 Informal Claims, claim 2", "status": "unit-33"},
+    {"loc": "Sec 9 Informal Claims, claim 3", "status": "unit-34"},
+    {"loc": "Sec 9 Informal Claims, claim 4", "status": "unit-35"},
+    {"loc": "Sec 9 Informal Claims, claim 5", "status": "unit-36"},
+    {"loc": "Sec 9 Informal Claims, claim 6", "status": "unit-37"},
+    {"loc": "Sec 9 Informal Claims, claim 7", "status": "unit-38"},
+    {"loc": "Sec 9 Informal Claims, claim 8", "status": "unit-39"},
+    {"loc": "p.13 END OF PROVISIONAL SPECIFICATION footer", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 39,
+    "by_kind": {
+      "construction": 21,
+      "definition": 11,
+      "formula": 5,
+      "worked-result": 2
+    },
+    "dispositioned": 34
+  }
+}

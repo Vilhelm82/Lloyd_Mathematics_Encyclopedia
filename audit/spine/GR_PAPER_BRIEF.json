@@ -1,0 +1,214 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/GR_PAPER_BRIEF.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Compatibility point",
+      "statement": "A **compatibility point** is a point p where all k conditions vanish simultaneously: F₁(p) = F₂(p) = ... = Fₖ(p) = 0.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup"
+    },
+    {
+      "kind": "definition",
+      "name": "Regular compatibility point",
+      "statement": "The point is **regular** if the k × n Jacobian J = [∂Fᵢ/∂xⱼ] has full row rank k at p (transverse intersection).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup"
+    },
+    {
+      "kind": "construction",
+      "name": "Lifted Compatibility Hypersurface",
+      "statement": "**Lifted Compatibility Hypersurface:** Define F_joint(x₁, ..., xₙ, X) = Σᵢ Fᵢ(x)² − X². The zero set M = {(x, X) : F_joint = 0} is a codimension-1 object in Rⁿ⁺¹. X measures total residual mismatch: X² = Σ Fᵢ². Compatibility points are where X = 0.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup"
+    },
+    {
+      "kind": "proposition",
+      "name": "Proposition (Universal Singularity Structure)",
+      "statement": "Let p be a regular compatibility point and q = (p, 0) ∈ Rⁿ⁺¹.\n\n**(i)** q is a singular point of M: ∇F_joint(q) = 0.\n\n**(ii)** The Hessian H = ∇²F_joint(q) has block structure:\n```\nH = [ 2 JᵀJ    0  ]\n    [   0      -2  ]\n```\n\n**(iii)** H has rank k+1, nullity n−k, and signature: k positive eigenvalues (from singular values of J), 1 negative eigenvalue (= −2, the X-direction), (n−k) zero eigenvalues (kernel of JᵀJ).\n\n**(iv)** Local geometry near q is a cone: −u₀² + σ₁²v₁² + σ₂²v₂² + ... + σₖ²vₖ² = 0, with ellipsoidal cross-section axes ∝ 1/σᵢ, extruded along (n−k) null directions.\n\n**(v)** The negative eigenvalue is exactly −2, independent of Fᵢ, n, k, or p.\n\nProof sketch: (i) ∂F_joint/∂xⱼ = 2 Σᵢ Fᵢ · ∂Fᵢ/∂xⱼ and ∂F_joint/∂X = −2X. At q, all Fᵢ = 0 and X = 0, so gradient vanishes. (ii) ∂²F_joint/∂xⱼ∂xₗ = 2 Σᵢ [(∂Fᵢ/∂xⱼ)(∂Fᵢ/∂xₗ) + Fᵢ · ∂²Fᵢ/∂xⱼ∂xₗ]. At q, Fᵢ = 0, so H_spatial = 2JᵀJ. Cross terms ∂²/∂xⱼ∂X = 0. ∂²/∂X² = −2. (iii) JᵀJ has rank k (since J has rank k). Full H has k positive + 1 negative + (n−k) zero eigenvalues. Rank = k+1. (iv) Direct from quadratic form of H in principal coordinates. (v) ∂²(ΣFᵢ² − X²)/∂X² = −2 universally.",
+      "tag_from_source": "provisional result awaiting independent verification",
+      "reuse_shelf": true,
+      "loc": "§1 Proposition and Proof Sketch"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 1 — Cone Aspect Ratio = Condition Number",
+      "statement": "**Corollary 1 — Cone Aspect Ratio = Condition Number:**\nAR = σ_max(J) / σ_min(J). Well-conditioned compatibility → round cone. Ill-conditioned → needle-like cone.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Three Corollaries"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 2 — Null Axis = Family Symmetry",
+      "statement": "**Corollary 2 — Null Axis = Family Symmetry:**\nIf the compatibility conditions admit a one-parameter family γ(t), then γ'(0) lies in ker(J) and therefore in the null space of H. The null axis is the geometric shadow of the solution family's continuous symmetry.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Three Corollaries"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary 3 — Coupling Graph at Vertex",
+      "statement": "**Corollary 3 — Coupling Graph at Vertex:**\n(2JᵀJ)_{jl} = 2 Σᵢ (∂Fᵢ/∂xⱼ)(∂Fᵢ/∂xₗ). Edge (j,l) present iff some constraint Fᵢ has gradient with nonzero components in both xⱼ and xₗ directions. The coupling graph is the union of gradient support graphs.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Three Corollaries"
+    },
+    {
+      "kind": "worked-result",
+      "name": "2A. Schwarzschild Photon Sphere (4D lift, k=2)",
+      "statement": "### 2A. Schwarzschild Photon Sphere (4D lift, k=2)\n- Variables: [r, B, M, X] where B = b² = (L/E)²\n- Conditions: circular null orbit (B(r−2M) − r³ = 0) + extremum (Br − 3r³ = 0)\n- Critical point: r = 3M, B = 27M²\n- Eigenvalues: [−2.000, ~0, 216.0, 1836.0]\n- Rank: 3, Signature: (++−0), H_XX: −2.000000\n- Aspect ratio: 2.91 (condition number of pair J)\n- Coupling graph: 2/3 edges (r-M coupling absent at symmetric point)\n- Null eigenvector: mass-scaling direction confirmed",
+      "tag_from_source": "confirmed",
+      "reuse_shelf": false,
+      "loc": "§2A"
+    },
+    {
+      "kind": "worked-result",
+      "name": "2B. Schwarzschild ISCO (5D lift, k=3)",
+      "statement": "### 2B. Schwarzschild ISCO (5D lift, k=3)\n- Variables: [r, E, x, a, X] where x = Lz − aE, evaluated at a = 0\n- Conditions: circular orbit (F₀) + radial extremum (F₁) + marginal stability (F₂)\n- Critical point: r = 6M, E = 2√2/3, x = 2√3\n- Eigenvalues: [−2.000, ~0, 58.697, 18271.4, 18749659.2]\n- Rank: 4, Signature: (+++−0), H_XX: −2.000000\n- Aspect ratio: 565.3 (√(18749659/58.7))\n- Coupling graph: 3/3 edges in spatial block\n- Null eigenvector: [0.837, 0.008, 0.483, −0.256, 0.000] — mass-scaling direction, r/x ≈ √3 confirmed",
+      "tag_from_source": "confirmed",
+      "reuse_shelf": false,
+      "loc": "§2B"
+    },
+    {
+      "kind": "worked-result",
+      "name": "2C. Morris-Thorne Wormhole Throat (4D lift, k=2)",
+      "statement": "### 2C. Morris-Thorne Wormhole Throat (4D lift, k=2)\n- Variables: [r, b₀, Φ₀, X] (throat radius, shape parameter, redshift)\n- Rank: 3, Signature: (++−0), H_XX: −2\n- Aspect ratio: 3.8\n- Coupling graph: 3/3 edges",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§2C"
+    },
+    {
+      "kind": "worked-result",
+      "name": "2D. Kerr Photon Orbits (4D lift, k=2)",
+      "statement": "### 2D. Kerr Photon Orbits (4D lift, k=2)\n- Variables: [r, u, a, X] where u is related to impact parameter via spin curve\n- Conditions: null orbit (u² − r³ = 0) + spin constraint (2au − r²(3−r) = 0)\n- At a = 0: both branches merge to Schwarzschild r = 3M (Investigation 1 confirmed)\n- Coupling graph transition: at a = 0, H_{u-a} = 0.000 (edge absent). At a = 0.01, H_{u-a} = 0.413 (edge activates). The u-a edge is the one that turns on when spin breaks spherical symmetry.\n- H_XX = −2.0000 at every spin tested",
+      "tag_from_source": "confirmed",
+      "reuse_shelf": false,
+      "loc": "§2D"
+    },
+    {
+      "kind": "worked-result",
+      "name": "2E. Kerr ISCO (5D lift, k=3)",
+      "statement": "### 2E. Kerr ISCO (5D lift, k=3)\n- Variables: [r, E, x, a, X]\n- Conditions: F₀ (circular orbit), F₁ (radial extremum), F₂ (marginal stability)\n- At a = 0: merges to Schwarzschild ISCO (Investigation 1 confirmed)\n- H_XX = −2.0000 at every spin tested",
+      "tag_from_source": "confirmed",
+      "reuse_shelf": false,
+      "loc": "§2E"
+    },
+    {
+      "kind": "worked-result",
+      "name": "2F. Rayleigh-Bénard Convection Onset (4D lift, k=2) — NON-GR",
+      "statement": "### 2F. Rayleigh-Bénard Convection Onset (4D lift, k=2) — NON-GR\n- Variables: [Ra, k, Ta, X] (Rayleigh number, wavenumber, Taylor number, mismatch)\n- Conditions: marginal stability (Ra·k² − (π²+k²)³ − π²Ta = 0) + critical wavenumber ((π²+k²)²(2k²−π²) − π²Ta = 0)\n- Critical point at Ta = 0: Ra_c = 27π⁴/4 ≈ 657.51, k_c = π/√2 ≈ 2.221\n- Eigenvalues: [−2.0, ~0, 243.52, 7585687]\n- Rank: 3, Signature: (++−0), H_XX: −2.000000\n- Aspect ratio: 176.5\n- Coupling graph: 2/3 edges (same structure as Schwarzschild photon sphere)\n- **Null axis alignment: |cos θ| = 1.000000** (perfect alignment with rotation-parameter family tangent)\n- Family tangent predicted analytically: (dRa/dTa, dk/dTa, 1) = (2, √2/(9π³), 1)\n- Pair Jacobian: det(J) = 9610.5, condition number = 394.6\n- Engine vs analytical Hessian max diff: 4.66 × 10⁻⁹ (cross-check confirms engine accuracy)\n- All 7 theorem checks: PASS\n- Rotation sweep Ta = 0 to 10000: H_XX = −2 and signature preserved everywhere (Ta ≥ 1000 shows tolerance artefact where null eigenvalue ~10⁻⁸ crosses relative threshold, but ratio to next eigenvalue is 10⁹:1)",
+      "tag_from_source": "PASS",
+      "reuse_shelf": false,
+      "loc": "§2F"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Investigation 1: Schwarzschild Limit (a → 0)",
+      "statement": "### Investigation 1: Schwarzschild Limit (a → 0)\n**Result:** Both prograde and retrograde Kerr branches coalesce smoothly to Schwarzschild values.\n\nPhoton convergence (max |λ_pro − λ_Schw|):\n- a = 0.001: 3.0\n- a = 0.01: 30.0\n- a = 0.1: 288\n\nISCO convergence (max |λ_pro − λ_Schw|):\n- a = 0.001: 7.7 × 10⁴\n- a = 0.01: 7.6 × 10⁵\n- a = 0.1: 6.5 × 10⁶\n\nAll H_XX = −2.0000 at every spin value for both photon and ISCO, prograde and retrograde.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§3 Investigation 1"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Investigation 2: Extremal Limit (a → 1)",
+      "statement": "### Investigation 2: Extremal Limit (a → 1)\n**Result:** Cones survive with finite geometry. Position degenerates but eigenstructure doesn't.\n\nPhoton orbit at a = 0.9999999 (ε = 10⁻⁷):\n- λ_min → 3.70, λ_max → 56.4 (finite limits, cone doesn't collapse)\n- r − r_h → 6.92 × 10⁻⁵ (position approaching horizon)\n- Aspect ratio → 3.90\n\nISCO at a = 0.9999999:\n- λ₁ → 1.35, λ₂ → 42.0, λ₃ → 465.3 (all finite)\n- r − r_h → 6.97 × 10⁻³\n\nPower-law exponents (λ ~ (1−a)^α): λ_min: Photon α 0.155, ISCO α 0.177, same class YES. λ_max: Photon α 0.090, ISCO α 0.358, same class NO. |det J|: Photon α 0.596, ISCO α 0.983, same class NO. r − r_h: Photon α 0.547 ≈ 1/2, ISCO α 0.354 ≈ 1/3, same class NO.\n\nThe r − r_h exponents recover known GR asymptotics: Photon: r_pro − r_h ~ (1−a)^(1/2) from the horizon formula (both go as √ε). ISCO: r_ISCO − r_h ~ (1−a)^(1/3) from the Bardeen formula (cube root in Z₁). The 1/2 vs 1/3 difference means photon orbits and ISCOs approach extremality in different universality classes. ISCO |det J| ~ (1−a)^0.983 ≈ (1−a)¹ — the triple-constraint Jacobian loses regularity at a rate almost exactly proportional to distance from extremality.",
+      "tag_from_source": "numerical fits with R² ~ 0.99, not analytical derivations",
+      "reuse_shelf": false,
+      "compressed": true,
+      "loc": "§3 Investigation 2 (exponent qualification per §7)"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Investigation 3: Null Eigenvector (Mass-Scaling)",
+      "statement": "### Investigation 3: Null Eigenvector (Mass-Scaling)\n**Result:** The null eigenvector at Schwarzschild has zero X-component and aligns with the mass-scaling direction.\n\nPhoton null eigenvector at a = 0: [0.343, 0.891, −0.297, 0.000] in [r, u, a, X]\n- X-component = 0 (exactly, to machine precision)\n- The direction is tangent to the r = 3M, u = 3√3·M family parameterised by M\n\nISCO null eigenvector at a = 0: [0.837, 0.008, 0.483, −0.256, 0.000] in [r, E, x, a, X]\n- X-component = 0 (exactly)\n- r/x ratio ≈ 0.837/0.483 ≈ 1.733 ≈ √3 (the ISCO radius ratio r = 6M, x ~ 2√3·M)",
+      "tag_from_source": "exactly, to machine precision",
+      "reuse_shelf": false,
+      "loc": "§3 Investigation 3"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Investigation 4: Coupling Graph Transition",
+      "statement": "### Investigation 4: Coupling Graph Transition\n**Result:** The u-a edge activates when spin turns on.\n\nAt a = 0 (Schwarzschild): H_{u-a} = 0.000000 → edge ABSENT (2/3 edges)\nAt a = 0.01 (Kerr): H_{u-a} = 0.413290 → edge PRESENT (3/3 edges)\n\nThis is explained by Corollary 3: the edge requires some Fᵢ to have gradient components in both u and a. At a = 0, the spin constraint F_spin = 2au − r²(3−r) has ∂F_spin/∂a = 2u but ∂F_null/∂a = 0, and the cross term in JᵀJ requires both constraints to contribute — which they only do when a ≠ 0.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§3 Investigation 4"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Investigation 5: Non-GR Confirmation (Rayleigh-Bénard)",
+      "statement": "### Investigation 5: Non-GR Confirmation (Rayleigh-Bénard)\n**Result:** Theorem holds outside general relativity.\n\nAll 7 checks pass at Ta = 0: H_XX = −2: PASS. Rank = k+1 = 3: PASS. Nullity = 1: PASS. Signature (++−0): PASS. Gradient = 0: PASS. Pair J regular: PASS. Null axis alignment > 0.99: PASS (actual: 1.000000).\n\nRotation sweep (Ta = 0 to 10000) table of Ra_c, k_c, Aspect, Rank, H_XX, Sig OK across Ta = 0, 10, 50, 100, 500, 1000, 5000, 10000, with H_XX = −2.0 and signature OK at every row. *Ta ≥ 1000: rank reports as 2 due to null eigenvalue (~10⁻⁸) crossing relative tolerance, but ratio to next eigenvalue is 10⁹:1. This is a finite-difference noise artefact, not a theorem violation. H_XX = −2 holds exactly everywhere.",
+      "tag_from_source": "PASS",
+      "reuse_shelf": false,
+      "compressed": true,
+      "loc": "§3 Investigation 5"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Master Classification Table",
+      "statement": "| System | k | Dim | Signature | H_XX | Rank | Aspect | Edges | Domain |\n|--------|---|-----|-----------|------|------|--------|-------|--------|\n| Schwarzschild ISCO | 2→3 | 5D | +++−0 | −2 | 4 | 565 | 3/3 | GR |\n| Schwarzschild photon | 2 | 4D | ++−0 | −2 | 3 | 2.9 | 2/3 | GR |\n| Morris-Thorne throat | 2 | 4D | ++−0 | −2 | 3 | 3.8 | 3/3 | GR |\n| Kerr photon pro (a=0.9) | 2 | 4D | ++−0 | −2 | 3 | 2.4 | 3/3 | GR |\n| Kerr photon ret (a=0.9) | 2 | 4D | ++−0 | −2 | 3 | 3.6 | 3/3 | GR |\n| Kerr ISCO pro (a=0.9) | 3 | 5D | +++−0 | −2 | 4 | 51.7 | 6/6 | GR |\n| Kerr ISCO ret (a=0.9) | 3 | 5D | +++−0 | −2 | 4 | 2139 | 6/6 | GR |\n| **Rayleigh-Bénard (Ta=0)** | **2** | **4D** | **++−0** | **−2** | **3** | **176.5** | **2/3** | **Fluid** |\n\nTotal verification: 327 points across 4 physics domains (3 spacetimes + 1 Navier-Stokes), zero exceptions to the theorem.\n\nBreakdown: 7 single-spin classifications + 312 spin-sweep points (78 per branch × 2 branches × 2 orbit types) + 8 rotation-sweep points = 327.",
+      "tag_from_source": "zero exceptions to the theorem",
+      "reuse_shelf": true,
+      "loc": "§4 Master Classification Table"
+    },
+    {
+      "kind": "construction",
+      "name": "Engine Details — HyperDualN automatic differentiation",
+      "statement": "Hessian computed via HyperDualN automatic differentiation (exact chain rule, not finite differences). Engine v2: 349/350 stress tests pass, scale-aware tolerances, auto-precision escalation. The engine derives all results from first principles — no analytical Hessian is provided to it, it discovers the structure from the constraint function alone.",
+      "tag_from_source": "349/350 stress tests pass",
+      "reuse_shelf": false,
+      "loc": "§7 Engine Details"
+    }
+  ],
+  "dispositions": [
+    "Title / Author / Patent Basis / Working Title — non-result",
+    "§1 Setup intro paragraph (F₁..Fₖ smooth functions) — continuation (context for unit-1)",
+    "§1 Setup: Compatibility point definition — unit-1",
+    "§1 Setup: Regular definition — unit-2",
+    "§1 Setup: Lifted Compatibility Hypersurface definition — unit-3",
+    "§1 Proposition (Universal Singularity Structure), parts (i)-(v) — unit-4",
+    "§1 Proof Sketch — continuation (proof of unit-4)",
+    "§1 Corollary 1 — unit-5",
+    "§1 Corollary 2 — unit-6",
+    "§1 Corollary 3 — unit-7",
+    "§2 heading 'Physical Systems Tested' — non-result",
+    "§2A Schwarzschild Photon Sphere — unit-8",
+    "§2B Schwarzschild ISCO — unit-9",
+    "§2C Morris-Thorne Wormhole Throat — unit-10",
+    "§2D Kerr Photon Orbits — unit-11",
+    "§2E Kerr ISCO — unit-12",
+    "§2F Rayleigh-Bénard Convection Onset — unit-13",
+    "§3 heading 'Investigation Results' — non-result",
+    "§3 Investigation 1: Schwarzschild Limit — unit-14",
+    "§3 Investigation 2: Extremal Limit, including power-law exponent table — unit-15",
+    "§3 Investigation 3: Null Eigenvector — unit-16",
+    "§3 Investigation 4: Coupling Graph Transition — unit-17",
+    "§3 Investigation 5: Non-GR Confirmation, including 7-checks list and rotation-sweep table — unit-18",
+    "§4 Master Classification Table and totals — unit-19",
+    "§5 'The Aspect Ratio Story' — continuation (restates aspect-ratio figures already captured in units 8-13, 19)",
+    "§5 'The Coupling Graph Story' — continuation (restates coupling-graph figures already captured in units 8, 11-13, 17, 19)",
+    "§5 'The Null Axis Story' — continuation (restates null-axis findings already captured in units 6, 13, 16)",
+    "§5 'The Extremal Limit Story' — continuation (restates units 15)",
+    "§6 Proposed Paper Structure (§1-§8 outline) — non-result",
+    "§7 Persona — non-result",
+    "§7 What NOT to do — non-result",
+    "§7 What the paper IS — non-result",
+    "§7 Engine Details — unit-20",
+    "§7 The Epigraph (quote) — non-result"
+  ],
+  "counts": {
+    "units": 20,
+    "by_kind": {
+      "definition": 2,
+      "construction": 2,
+      "proposition": 1,
+      "corollary": 3,
+      "worked-result": 12
+    },
+    "dispositioned": 34
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T4_Gradient_Irreducibility/Gradient_Irreducibility.md",
+  "units": [
+    {
+      "kind": "theorem",
+      "name": "Theorem 4 — Gradient Irreducibility",
+      "statement": "The gradient components g_i enter κ_c as free variables. A perturbation that changes g while holding H_c fixed generically changes κ_c.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": false,
+      "loc": "## Statement"
+    },
+    {
+      "kind": "formula",
+      "name": "κ_c in terms of Q and g",
+      "statement": "Writing Q = H_c² − ½tr(H_c²)I, we have κ_c = g^T Q g / |g|⁴.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": true,
+      "loc": "## Proof Summary"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Case split: Q not proportional to identity",
+      "statement": "For any nonzero H_c, Q is not proportional to the identity:\n\n- **Unequal cross-derivatives:** H_c² has unequal diagonal entries, preventing Q from being scalar.\n- **Equal cross-derivatives:** H_c² has identical diagonal entries BUT nonzero off-diagonal entries (products of distinct cross-derivatives), which again prevents Q from being a scalar multiple of I.\n\nBoth cases covered in v3 (the original paper only addressed the unequal case).",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": false,
+      "loc": "## Proof Summary"
+    }
+  ],
+  "dispositions": [
+    {"loc": "# Theorem 4 — Gradient Irreducibility (title, status/type/source/dependencies header block)", "disposition": "non-result"},
+    {"loc": "## Statement", "disposition": "unit-1"},
+    {"loc": "## Proof Summary — κ_c formula sentence", "disposition": "unit-2"},
+    {"loc": "## Proof Summary — case-split enumeration", "disposition": "unit-3"},
+    {"loc": "## Geometric Interpretation", "disposition": "non-result"},
+    {"loc": "## Significance", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 3,
+    "by_kind": {"theorem": 1, "formula": 1, "worked-result": 1},
+    "dispositioned": 6
+  }
+}

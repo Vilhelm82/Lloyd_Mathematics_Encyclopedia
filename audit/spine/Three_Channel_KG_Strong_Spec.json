@@ -1,0 +1,340 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Three-channel decomposition of K_G",
+      "statement": "K_G = κ_c + κ_s + κ_int\n\nwhere:\n\n- `κ_c` is the pure coupling channel: curvature carried only by off-diagonal Hessian structure.\n- `κ_s` is the pure self/nonlinearity channel: curvature carried only by diagonal Hessian structure.\n- `κ_int` is the interaction channel: curvature that exists only because self and coupling structure are simultaneously present.",
+      "tag_from_source": "Reference specification for an eval-tier native build first; substrate promotion remains fenced",
+      "reuse_shelf": true,
+      "loc": "§0 Executive verdict"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone discriminator preview",
+      "statement": "F = x₁² + x₁x₂ + x₃² − 3,     p = (1,1,1)\n\nκ_c   = −1/49\nκ_s   = +1/49\nκ_int = −3/49\nK_G   = −3/49\n\nHere `κ_c` and `κ_s` cancel exactly. The surviving curvature is interaction curvature.",
+      "tag_from_source": "Reference specification for an eval-tier native build first; substrate promotion remains fenced",
+      "reuse_shelf": true,
+      "loc": "§0 Executive verdict"
+    },
+    {
+      "kind": "notation",
+      "name": "V4/Cella terminology mapping for scope discipline",
+      "statement": "V4 as-built          = existing typed/stratified substrate\nCella ratified       = exact account law in the eval tier\ncella-as-trunk       = proposed/fenced substrate re-founding\nthree-channel K_G    = missing geometry-side native object",
+      "tag_from_source": "target object, not a named-equation import",
+      "reuse_shelf": false,
+      "loc": "§1 Scope discipline"
+    },
+    {
+      "kind": "notation",
+      "name": "Setup: implicit surface, gradient, Hessian",
+      "statement": "F : ℝ³ → ℝ\nS = {x ∈ ℝ³ : F(x) = 0}\np ∈ S\n\nAssume `F` is twice differentiable at `p` and the point is regular:\n\ng = ∇F(p) ≠ 0\nH = Hess F(p)\nq = g·g = |g|²\n\ng = (g₁,g₂,g₃)\n\nH = [ H₁₁ H₁₂ H₁₃\n      H₁₂ H₂₂ H₂₃\n      H₁₃ H₂₃ H₃₃ ]",
+      "tag_from_source": "regular point assumption",
+      "reuse_shelf": true,
+      "loc": "§2 Setup"
+    },
+    {
+      "kind": "definition",
+      "name": "Hessian diagonal/self and off-diagonal/coupling split",
+      "statement": "H_s = diag(H₁₁,H₂₂,H₃₃)\nH_c = H − H_s\n\nSo:\n\ntr(H_c) = 0\ntr(H_c H_s) = 0\n\nThis split is **basis-relative**. That is not a defect here; it is the point. The physical sensor/channel basis is the diagnostic basis. Only the sum `K_G` is intrinsic. The channels are explanatory coordinates, not coordinate-free curvature invariants.",
+      "tag_from_source": "basis-relative by design",
+      "reuse_shelf": true,
+      "loc": "§2 Setup"
+    },
+    {
+      "kind": "definition",
+      "name": "Bordered Hessian",
+      "statement": "H_b = [ 0   g₁   g₂   g₃\n        g₁  H₁₁ H₁₂ H₁₃\n        g₂  H₁₂ H₂₂ H₂₃\n        g₃  H₁₃ H₂₃ H₃₃ ]",
+      "tag_from_source": "signed scalar reference",
+      "reuse_shelf": true,
+      "loc": "§3 Signed scalar reference"
+    },
+    {
+      "kind": "formula",
+      "name": "Signed Gaussian curvature via bordered Hessian",
+      "statement": "For a regular implicit surface in `ℝ³`, the signed Gaussian curvature is:\n\nK_G = − det(H_b) / q²",
+      "tag_from_source": "signed scalar reference",
+      "reuse_shelf": true,
+      "loc": "§3 Signed scalar reference"
+    },
+    {
+      "kind": "formula",
+      "name": "Bordered determinant / adjugate identity",
+      "statement": "det(H_b) = − gᵀ adj(H) g\n\nwe have:\n\nK_G = gᵀ adj(H) g / q²\n\nThe bordered-Hessian form is the better implementation cross-check because it naturally exposes the determinant expansion that yields the channels.",
+      "tag_from_source": "signed scalar reference",
+      "reuse_shelf": true,
+      "loc": "§3 Signed scalar reference"
+    },
+    {
+      "kind": "definition",
+      "name": "Canonical channel definition: determinant partition",
+      "statement": "Expand `det(H_b)` and partition the monomials by whether they contain only coupling Hessian entries, only self Hessian entries, or both.\n\nThe expansion decomposes exactly as:\n\ndet(H_b) = Δ_c + Δ_s + Δ_m",
+      "tag_from_source": "canonical implementation form",
+      "reuse_shelf": true,
+      "loc": "§4 Canonical channel definition: determinant partition"
+    },
+    {
+      "kind": "formula",
+      "name": "Δ_c, Δ_s, Δ_m monomial expressions",
+      "statement": "Δ_c =  g₁²H₂₃² + g₂²H₁₃² + g₃²H₁₂²\n       − 2g₁g₂H₁₃H₂₃ − 2g₁g₃H₁₂H₂₃ − 2g₂g₃H₁₂H₁₃\n\nΔ_s = −(g₁²H₂₂H₃₃ + g₂²H₁₁H₃₃ + g₃²H₁₁H₂₂)\n\nΔ_m =  2(g₁g₂H₁₂H₃₃ + g₁g₃H₁₃H₂₂ + g₂g₃H₁₁H₂₃)",
+      "tag_from_source": "canonical implementation form",
+      "reuse_shelf": true,
+      "loc": "§4 Canonical channel definition: determinant partition"
+    },
+    {
+      "kind": "formula",
+      "name": "Channel formulas κ_c, κ_s, κ_int from Δ terms",
+      "statement": "κ_c   = −Δ_c / q²\nκ_s   = −Δ_s / q²\nκ_int = −Δ_m / q²\n\nand therefore:\n\nK_G = κ_c + κ_s + κ_int\n\nThis monomial partition is the **canonical implementation form** for `n = 3`. It is exact, signed, rational in `(g,H)`, and it contains no square root. That last point matters: exact-ℚ computation should use `q = g·g`, never `|g|`, unless a later typed layer explicitly needs a normalized normal vector.",
+      "tag_from_source": "exact, signed, rational; canonical implementation form",
+      "reuse_shelf": true,
+      "loc": "§4 Canonical channel definition: determinant partition"
+    },
+    {
+      "kind": "formula",
+      "name": "Full det(H_b) expansion (Derivation I)",
+      "statement": "det(H_b)\n= −H₁₁H₂₂g₃² + 2H₁₁H₂₃g₂g₃ − H₁₁H₃₃g₂²\n  + H₁₂²g₃² − 2H₁₂H₁₃g₂g₃ − 2H₁₂H₂₃g₁g₃\n  + 2H₁₂H₃₃g₁g₂\n  + H₁₃²g₂² + 2H₁₃H₂₂g₁g₃ − 2H₁₃H₂₃g₁g₂\n  − H₂₂H₃₃g₁² + H₂₃²g₁²",
+      "tag_from_source": "bordered-Hessian expansion",
+      "reuse_shelf": true,
+      "loc": "§5 Derivation I: bordered-Hessian expansion"
+    },
+    {
+      "kind": "proposition",
+      "name": "Exhaustive disjoint grouping of expansion into Δ_c, Δ_s, Δ_m",
+      "statement": "Pure coupling terms (only off-diagonal Hessian entries H₁₂,H₁₃,H₂₃):\nH₂₃²g₁² + H₁₃²g₂² + H₁₂²g₃²\n− 2H₁₃H₂₃g₁g₂ − 2H₁₂H₂₃g₁g₃ − 2H₁₂H₁₃g₂g₃\nThis is `Δ_c`.\n\nPure self terms (only diagonal Hessian entries H₁₁,H₂₂,H₃₃):\n−H₂₂H₃₃g₁² − H₁₁H₃₃g₂² − H₁₁H₂₂g₃²\nThis is `Δ_s`.\n\nMixed interaction terms (one coupling entry and one self entry):\n2H₁₂H₃₃g₁g₂ + 2H₁₃H₂₂g₁g₃ + 2H₁₁H₂₃g₂g₃\nThis is `Δ_m`.\n\nThe partition is exhaustive and disjoint. No term is omitted and no term is counted twice.\n\nBecause `K_G = −det(H_b)/q²`, the sign of each channel is the negative of the sign of its determinant component.",
+      "tag_from_source": "exhaustive and disjoint",
+      "reuse_shelf": true,
+      "loc": "§5 Derivation I: bordered-Hessian expansion"
+    },
+    {
+      "kind": "construction",
+      "name": "Shape operator and its channel split",
+      "statement": "n = g/|g|\nP = I − nnᵀ = I − ggᵀ/q\n\n`P` projects onto the tangent plane. The implicit-surface shape operator, restricted to the tangent plane, is:\n\nŜ = −(1/|g|) P H P\n\nSplit it by the same Hessian split:\n\nŜ_c = −(1/|g|) P H_c P\nŜ_s = −(1/|g|) P H_s P\nŜ   = Ŝ_c + Ŝ_s",
+      "tag_from_source": "shape-operator equivalence",
+      "reuse_shelf": true,
+      "loc": "§6 Derivation II: shape-operator equivalence"
+    },
+    {
+      "kind": "formula",
+      "name": "Tangent-plane two-eigenvalue product formula (det₂)",
+      "statement": "On a two-dimensional tangent plane, use:\n\ndet₂(M) = 1/2( tr(M)² − tr(M²) )\n\nwhere `det₂` means the product of the two nonzero tangent-plane eigenvalues.",
+      "tag_from_source": "shape-operator equivalence",
+      "reuse_shelf": true,
+      "loc": "§6 Derivation II: shape-operator equivalence"
+    },
+    {
+      "kind": "lemma",
+      "name": "det₂ additivity/interaction expansion",
+      "statement": "det₂(A+B) = det₂(A) + det₂(B) + tr(A)tr(B) − tr(AB)",
+      "tag_from_source": "shape-operator equivalence",
+      "reuse_shelf": true,
+      "loc": "§6 Derivation II: shape-operator equivalence"
+    },
+    {
+      "kind": "formula",
+      "name": "Channel definitions via det₂ of shape-operator pieces",
+      "statement": "Applying this to `Ŝ = Ŝ_c + Ŝ_s` gives:\n\nκ_c   = det₂(Ŝ_c)\nκ_s   = det₂(Ŝ_s)\nκ_int = tr(Ŝ_c)tr(Ŝ_s) − tr(Ŝ_cŜ_s)",
+      "tag_from_source": "shape-operator equivalence",
+      "reuse_shelf": true,
+      "loc": "§6 Derivation II: shape-operator equivalence"
+    },
+    {
+      "kind": "formula",
+      "name": "Closed-form channel expressions in g, H",
+      "statement": "A direct trace reduction gives the closed forms:\n\nκ_c = (2gᵀH_c²g − q tr(H_c²)) / (2q²)\n\nκ_s = (q(tr(H_s)² − tr(H_s²))\n       + 2gᵀH_s²g\n       − 2tr(H_s)(gᵀH_sg)) / (2q²)\n\nκ_int = (2gᵀH_cH_sg − tr(H_s)(gᵀH_cg)) / q²\n\nThese are algebraically equivalent to the determinant partition above.",
+      "tag_from_source": "algebraically equivalent to the determinant partition",
+      "reuse_shelf": true,
+      "loc": "§6 Derivation II: shape-operator equivalence"
+    },
+    {
+      "kind": "prediction",
+      "name": "The κ_s trap: naive mirrored formula is wrong",
+      "statement": "Do not mirror the `κ_c` formula naively. This tempting expression is wrong in general:\n\n(2gᵀH_s²g − q tr(H_s²)) / (2q²)\n\nIt omits the `tr(H_s)²` and `tr(H_s)(gᵀH_sg)` structure. The asymmetry is real: `H_c` is traceless, while `H_s` is not. A test suite must include a mutation that swaps in this false mirror and proves the gate catches it.",
+      "tag_from_source": "wrong in general",
+      "reuse_shelf": false,
+      "loc": "§6 The `κ_s` trap"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Keystone calculation, fully worked",
+      "compressed": true,
+      "statement": "Take F = x₁² + x₁x₂ + x₃² − 3, p = (1,1,1). Then g = ∇F(p) = (2x₁+x₂, x₁, 2x₃)|(1,1,1) = (3,1,2); q = g·g = 3²+1²+2² = 14; q² = 196. H = [[2,1,0],[1,0,0],[0,0,2]], so H₁₁=2, H₂₂=0, H₃₃=2, H₁₂=1, H₁₃=0, H₂₃=0. Coupling channel: Δ_c = g₃²H₁₂² = 2²·1² = 4, κ_c = −Δ_c/q² = −4/196 = −1/49. Self channel: Δ_s = −(g₂²H₁₁H₃₃) = −(1²·2·2) = −4, κ_s = −Δ_s/q² = +4/196 = +1/49. Interaction channel: Δ_m = 2(g₁g₂H₁₂H₃₃) = 2(3·1·1·2) = 12, κ_int = −Δ_m/q² = −12/196 = −3/49. Total: K_G = κ_c+κ_s+κ_int = −1/49+1/49−3/49 = −3/49. The cancellation is the whole theorem-dragon in miniature. A single-channel or non-negative scalar cannot see it.",
+      "tag_from_source": "fully worked",
+      "reuse_shelf": false,
+      "loc": "§7 Keystone calculation, fully worked"
+    },
+    {
+      "kind": "construction",
+      "name": "Exact-ℚ retrodiction gate table",
+      "compressed": true,
+      "statement": "A native build is not promotable until every row below passes with exact rational equality. No tolerances. No float comparisons. No sign erasure.\n\n| Surface | Point | Expected K_G | κ_c | κ_s | κ_int | Why it is in the gate |\n| x₁+x₂+x₃−3 | (1,1,1) | 0 | 0 | 0 | 0 | Flat zero-Hessian sanity check. |\n| x₁x₂+x₂x₃−2 | (1,1,1) | 0 | 0 | 0 | 0 | Open-chain coupling can still be developable/flat. |\n| x₁x₂+x₂x₃+x₃x₁−3 | (1,1,1) | 1/12 | 1/12 | 0 | 0 | Pure coupling positive curvature. |\n| x₁x₂x₃−1 | (1,1,1) | 1/3 | 1/3 | 0 | 0 | Multilinear pure-coupling case. |\n| x₃−x₁²−x₂² | (1,1,2) | 4/81 | 0 | 4/81 | 0 | Pure self positive curvature. |\n| x₁²+x₂²+x₃²−1 | (3/5,4/5,0) | 1 | 0 | 1 | 0 | Sphere at rational point; avoids irrational coordinates. |\n| x₃−x₁x₂ | (1,1,1) | −1/9 | −1/9 | 0 | 0 | Pure coupling negative curvature. |\n| x₁²+x₁x₂+x₃²−3 | (1,1,1) | −3/49 | −1/49 | 1/49 | −3/49 | Keystone cancellation; interaction carries the result. |\n| x₁²+x₂²−x₃² | (3,4,5) | 0 | 0 | 0 | 0 | Full-rank indefinite Hessian but developable cone; kills rank heuristics. |",
+      "tag_from_source": "not promotable until every row below passes with exact rational equality",
+      "reuse_shelf": true,
+      "loc": "§8 Exact-ℚ retrodiction gate"
+    },
+    {
+      "kind": "construction",
+      "name": "Gate semantics: seven required equalities",
+      "statement": "A passing implementation must prove all of these:\n\n1. got.K_G == expected.K_G\n2. got.κ_c == expected.κ_c\n3. got.κ_s == expected.κ_s\n4. got.κ_int == expected.κ_int\n5. got.K_G == got.κ_c + got.κ_s + got.κ_int\n6. got.K_G == −det(H_b)/q²\n7. det(H_b) == Δ_c + Δ_s + Δ_m\n\nAny mismatch is a hard failure. A warning is too soft. If this gate fails, the geometry-side spine remains fenced.",
+      "tag_from_source": "hard failure",
+      "reuse_shelf": true,
+      "loc": "§8 Gate semantics"
+    },
+    {
+      "kind": "construction",
+      "name": "Negative tests M1-M10",
+      "statement": "The test suite should include mutations proving that these fail:\n\nM1. Replace signed K_G with a non-negative square/proxy.\nM2. Return K_G without returning κ_c, κ_s, κ_int.\nM3. Use the naive mirrored κ_s formula.\nM4. Drop Δ_m.\nM5. Flip the bordered-Hessian sign.\nM6. Treat rank(H_s) > 0 as implying κ_s ≠ 0.\nM7. Treat H_c = 0 / H_s = 0 cases as generic rather than pure-case reductions.\nM8. Allow float tolerance to mask a rational mismatch.\nM9. Compute g,H by hand in the real path rather than through typed differentiation primitives.\nM10. Promote eval-tier success directly to substrate without provenance review.\n\nThe keystone row should kill M1, M2, M4, and M5. The cone row should kill M6. A deliberately chosen self-curved surface should kill M3.",
+      "tag_from_source": "must fail",
+      "reuse_shelf": true,
+      "loc": "§9 Negative tests: what must fail"
+    },
+    {
+      "kind": "construction",
+      "name": "Eval-tier module and test file layout",
+      "statement": "src/lloyd_v4/evals/three_channel_kg/\n  __init__.py\n  channels.py\n  bordered.py\n  primitives.py\n  retrodiction_gate.py\n  README.md\n\ntests/\n  test_three_channel_kg_exact.py\n  test_three_channel_kg_retrodiction.py\n  test_three_channel_kg_mutants.py\n  test_three_channel_kg_provenance.py",
+      "tag_from_source": "Eval-tier first",
+      "reuse_shelf": true,
+      "loc": "§10 Recommended V4/Cella implementation shape"
+    },
+    {
+      "kind": "construction",
+      "name": "Core function signatures",
+      "statement": "def split_hessian(H):\n    \"\"\"Return (H_c, H_s) with H_s diagonal and H_c off-diagonal.\"\"\"\n\n\ndef bordered_hessian_det(g, H):\n    \"\"\"Exact determinant of the 4x4 bordered Hessian.\"\"\"\n\n\ndef kg_three_channel_from_gH(g, H):\n    \"\"\"Exact n=3 channel computation from already-derived rational g,H.\"\"\"\n\n\ndef derive_gH_from_surface(surface, point):\n    \"\"\"Use V4 typed differentiation primitives to produce exact g,H with provenance.\"\"\"\n\n\ndef kg_three_channel(surface, point):\n    \"\"\"Full native eval path: derive g,H, compute channels, attach provenance.\"\"\"",
+      "tag_from_source": "Core functions",
+      "reuse_shelf": true,
+      "loc": "§10 Core functions"
+    },
+    {
+      "kind": "definition",
+      "name": "KGThreeChannelPayload result carrier",
+      "statement": "@dataclass(frozen=True)\nclass KGThreeChannelPayload:\n    surface_id: str\n    point: tuple\n    gradient: tuple\n    hessian: tuple\n    q: Fraction\n    bordered_det: Fraction\n    delta_c: Fraction\n    delta_s: Fraction\n    delta_m: Fraction\n    kappa_c: Fraction\n    kappa_s: Fraction\n    kappa_int: Fraction\n    K_G: Fraction\n    checks: dict\n    scope: str\n    provenance: object",
+      "tag_from_source": "typed result payload",
+      "reuse_shelf": true,
+      "loc": "§10 Result carrier"
+    },
+    {
+      "kind": "definition",
+      "name": "Substrate-facing status codes",
+      "statement": "REGULAR_EXACT_Q        g ≠ 0, all values exact fractions\nSINGULAR_STRATUM       g = 0, curvature undefined at this point\nOUT_OF_SCOPE           non-rational input outside exact-ℚ gate\nREFUSED                required typed primitive unavailable or non-provenanced\n\nThe important behavior is **refuse, do not lie**. At a singular point such as the cone apex, there is no curvature value to return; the correct result is a stratum/refusal, not `0`, `NaN`, or a placeholder.",
+      "tag_from_source": "refuse, do not lie",
+      "reuse_shelf": true,
+      "loc": "§10 Result carrier"
+    },
+    {
+      "kind": "construction",
+      "name": "Provenance obligations checklist",
+      "statement": "A native V4/Cella computation must record:\n\nsurface expression/source\npoint\nV4 primitive used for gradient\nV4 primitive used for Hessian\nHessian split operation\nbordered determinant operation\nchannel determinant components\nfinal additivity check\nexact-ℚ equality checks\ntrace/provenance id\n\nThe result is `substrate_derived` only if the observable can be traced through these primitives. A mathematically correct formula pasted into the repo is still merely a named-equation fallback if the provenance chain is absent.",
+      "tag_from_source": "substrate_derived only if traceable",
+      "reuse_shelf": true,
+      "loc": "§11 Provenance obligations"
+    },
+    {
+      "kind": "formula",
+      "name": "Generalization to n>3: mixed-discriminant sum",
+      "statement": "For a hypersurface in `ℝⁿ`, the tangent shape operator has dimension `(n−1)×(n−1)`:\n\nŜ = Ŝ_c + Ŝ_s\n\nBy multilinearity of determinant in the columns:\n\nK = det(Ŝ_c + Ŝ_s)\n  = Σ_{k=0}^{n−1} D_k\n\nwhere `D_k` is the sum of determinants obtained by choosing `k` columns from `Ŝ_c` and the remaining `n−1−k` columns from `Ŝ_s`.",
+      "tag_from_source": "generalization to n > 3",
+      "reuse_shelf": true,
+      "loc": "§12 Generalization to n > 3"
+    },
+    {
+      "kind": "definition",
+      "name": "Identification of pure-channel terms D_{n-1}, D_0",
+      "statement": "Thus:\n\nD_{n−1} = κ_c       pure coupling\nD_0     = κ_s       pure self\n0<k<n−1 = interaction channels",
+      "tag_from_source": "generalization to n > 3",
+      "reuse_shelf": true,
+      "loc": "§12 Generalization to n > 3"
+    },
+    {
+      "kind": "example",
+      "name": "n=4 four-term case",
+      "statement": "For `n=4`, there are four terms:\n\n(3,0) κ_c\n(2,1) interaction\n(1,2) interaction\n(0,3) κ_s",
+      "tag_from_source": "generalization to n > 3",
+      "reuse_shelf": false,
+      "loc": "§12 Generalization to n > 3"
+    },
+    {
+      "kind": "formula",
+      "name": "General mixed-discriminant form D_(p,q)",
+      "statement": "The general mixed-discriminant form is:\n\nD_(p,q) = C(n−1,p) · Δ(Ŝ_c repeated p times, Ŝ_s repeated q times)\np + q = n−1\n\nwhere `Δ` is the symmetric mixed discriminant normalized by `Δ(M,…,M)=det(M)`.",
+      "tag_from_source": "generalization to n > 3",
+      "reuse_shelf": true,
+      "loc": "§12 Generalization to n > 3"
+    },
+    {
+      "kind": "formula",
+      "name": "Generalization discipline: unaggregated interaction sum",
+      "statement": "For `n=3`, there is one interaction channel, so `κ_int` is unambiguous.\n\nFor `n>3`, there are multiple interaction orders. Do not collapse them prematurely. The honest generalization is:\n\nK = κ_c + κ_s + Σ interaction_(p,q)\n\nOnly after the separated interaction orders pass exact gates may a convenience aggregate be exposed.",
+      "tag_from_source": "honest generalization",
+      "reuse_shelf": true,
+      "loc": "§12 Generalization discipline"
+    },
+    {
+      "kind": "construction",
+      "name": "Minimal exact-ℚ reference implementation (kg_three_channel_from_gH)",
+      "compressed": true,
+      "statement": "from fractions import Fraction as Q\n\n\ndef kg_three_channel_from_gH(g, H):\n    \"\"\"Exact three-channel signed Gaussian curvature for n=3....\"\"\"\n    g1, g2, g3 = map(Q, g)\n    H11 = Q(H[0][0]); H22 = Q(H[1][1]); H33 = Q(H[2][2])\n    H12 = Q(H[0][1]); H13 = Q(H[0][2]); H23 = Q(H[1][2])\n    q = g1*g1 + g2*g2 + g3*g3\n    if q == 0:\n        raise ValueError(\"singular stratum: gradient is zero, K_G undefined\")\n    den = q*q\n    delta_c = (g1*g1*H23*H23 + g2*g2*H13*H13 + g3*g3*H12*H12 - 2*g1*g2*H13*H23 - 2*g1*g3*H12*H23 - 2*g2*g3*H12*H13)\n    delta_s = -(g1*g1*H22*H33 + g2*g2*H11*H33 + g3*g3*H11*H22)\n    delta_m = 2*(g1*g2*H12*H33 + g1*g3*H13*H22 + g2*g3*H11*H23)\n    kappa_c = -delta_c / den\n    kappa_s = -delta_s / den\n    kappa_int = -delta_m / den\n    K_G = kappa_c + kappa_s + kappa_int\n    bordered_det = delta_c + delta_s + delta_m\n    assert K_G == -bordered_det / den\n    return {\"K_G\": K_G, \"kappa_c\": kappa_c, \"kappa_s\": kappa_s, \"kappa_int\": kappa_int, \"delta_c\": delta_c, \"delta_s\": delta_s, \"delta_m\": delta_m, \"bordered_det\": bordered_det, \"q\": q}",
+      "tag_from_source": "minimal exact-ℚ reference implementation",
+      "reuse_shelf": true,
+      "loc": "§14 Minimal exact-ℚ reference implementation"
+    },
+    {
+      "kind": "construction",
+      "name": "Exact retrodiction probe (KEYSTONES data + retrodiction_gate function)",
+      "compressed": true,
+      "statement": "from fractions import Fraction as Q\n\nZ = [[Q(0),Q(0),Q(0)], [Q(0),Q(0),Q(0)], [Q(0),Q(0),Q(0)]]\nTRI = [[Q(0),Q(1),Q(1)], [Q(1),Q(0),Q(1)], [Q(1),Q(1),Q(0)]]\n\nKEYSTONES = {\n    \"plane\": ([Q(1),Q(1),Q(1)], Z, (Q(0), Q(0), Q(0), Q(0))),\n    \"open_chain\": ([Q(1),Q(2),Q(1)], [[Q(0),Q(1),Q(0)], [Q(1),Q(0),Q(1)], [Q(0),Q(1),Q(0)]], (Q(0), Q(0), Q(0), Q(0))),\n    \"closed_triangle\": ([Q(2),Q(2),Q(2)], TRI, (Q(1,12), Q(1,12), Q(0), Q(0))),\n    \"multilinear\": ([Q(1),Q(1),Q(1)], TRI, (Q(1,3), Q(1,3), Q(0), Q(0))),\n    \"paraboloid\": ([Q(-2),Q(-2),Q(1)], [[Q(-2),Q(0),Q(0)], [Q(0),Q(-2),Q(0)], [Q(0),Q(0),Q(0)]], (Q(4,81), Q(0), Q(4,81), Q(0))),\n    \"sphere_rational_point\": ([Q(6,5),Q(8,5),Q(0)], [[Q(2),Q(0),Q(0)], [Q(0),Q(2),Q(0)], [Q(0),Q(0),Q(2)]], (Q(1), Q(0), Q(1), Q(0))),\n    \"saddle\": ([Q(-1),Q(-1),Q(1)], [[Q(0),Q(-1),Q(0)], [Q(-1),Q(0),Q(0)], [Q(0),Q(0),Q(0)]], (Q(-1,9), Q(-1,9), Q(0), Q(0))),\n    \"mixed_keystone\": ([Q(3),Q(1),Q(2)], [[Q(2),Q(1),Q(0)], [Q(1),Q(0),Q(0)], [Q(0),Q(0),Q(2)]], (Q(-3,49), Q(-1,49), Q(1,49), Q(-3,49))),\n    \"cone_developable\": ([Q(6),Q(8),Q(-10)], [[Q(2),Q(0),Q(0)], [Q(0),Q(2),Q(0)], [Q(0),Q(0),Q(-2)]], (Q(0), Q(0), Q(0), Q(0))),\n}\n\n\ndef retrodiction_gate():\n    failures = []\n    for name, (g, H, expected) in KEYSTONES.items():\n        out = kg_three_channel_from_gH(g, H)\n        got = (out[\"K_G\"], out[\"kappa_c\"], out[\"kappa_s\"], out[\"kappa_int\"])\n        if got != expected:\n            failures.append((name, got, expected))\n        if out[\"K_G\"] != out[\"kappa_c\"] + out[\"kappa_s\"] + out[\"kappa_int\"]:\n            failures.append((name, \"additivity failed\", None))\n        if out[\"K_G\"] != -out[\"bordered_det\"] / (out[\"q\"] * out[\"q\"]):\n            failures.append((name, \"bordered determinant failed\", None))\n    if failures:\n        message = \"three-channel K_G retrodiction gate failed:\\n\"\n        message += \"\\n\".join(f\"{name}: got {got}, expected {expected}\" for name, got, expected in failures)\n        raise AssertionError(message)\n    return True",
+      "tag_from_source": "exact retrodiction probe",
+      "reuse_shelf": true,
+      "loc": "§15 Exact retrodiction probe"
+    },
+    {
+      "kind": "construction",
+      "name": "Promotion checklist",
+      "statement": "The geometry-side fence can only be reconsidered after all are true:\n\n[ ] Exact monomial n=3 implementation exists in eval tier.\n[ ] Gradient/Hessian are produced by typed primitives, not hand-supplied in the native path.\n[ ] Retrodiction gate passes exactly in ℚ.\n[ ] Independent bordered-Hessian determinant cross-check passes.\n[ ] Shape-operator closed forms match monomial forms on randomized exact rational cases.\n[ ] Negative tests fail the known bad substitutes.\n[ ] Singular strata refuse loudly.\n[ ] Basis-dependence caveat is present in docs.\n[ ] HR138 is relabelled as κ_c-special-case evidence.\n[ ] Theorem 8.1 is not frozen until the full three-channel gate passes.\n[ ] Substrate promotion is separately signed off.\n\nThe shorter strategic sentence:\n\nThe native geometry object is not a scalar upgrade; it is a provenance-bearing, signed, exact-ℚ, three-channel observable whose keystone proof is the −3/49 interaction regime.",
+      "tag_from_source": "reconsidered after all are true",
+      "reuse_shelf": true,
+      "loc": "§16 Promotion checklist"
+    },
+    {
+      "kind": "prediction",
+      "name": "Final concise claim",
+      "statement": "The missing geometry-side native is now specified: signed Gaussian curvature decomposes exactly as `K_G = κ_c + κ_s + κ_int`, where the three channels are the exhaustive monomial partition of the bordered-Hessian determinant relative to the privileged variable basis. The keystone surface proves the interaction channel is essential: pure coupling and pure self cancel, leaving `κ_int = K_G = −3/49`. Therefore the former non-negative scalar is not merely incomplete; it is structurally incapable of representing the object. The path forward is an eval-tier exact-ℚ build with typed-gradient/Hessian provenance, hard retrodiction gates, and only then fenced substrate-promotion review.",
+      "tag_from_source": "strongest defensible claim",
+      "reuse_shelf": false,
+      "loc": "§17 Final concise claim"
+    }
+  ],
+  "dispositions": [
+    {"loc": "§0 Executive verdict", "note": "unit-1, unit-2 plus non-result caution about n²/g³, n²/(4g³), κ², H² proxies (non-result: rejects invalid fallback forms, no new object stated)"},
+    {"loc": "§1 Scope discipline", "note": "unit-3 (terminology mapping); remainder is non-result process framing (three separable demands, promotion discipline narrative)"},
+    {"loc": "§2 Setup", "note": "unit-4 (notation), unit-5 (Hessian split + trace identities)"},
+    {"loc": "§3 Signed scalar reference", "note": "unit-6 (bordered Hessian def), unit-7 (K_G formula), unit-8 (adjugate identity)"},
+    {"loc": "§4 Canonical channel definition", "note": "unit-9 (partition def), unit-10 (Δ formulas), unit-11 (κ formulas)"},
+    {"loc": "§5 Derivation I", "note": "unit-12 (full expansion), unit-13 (exhaustive/disjoint grouping proposition)"},
+    {"loc": "§6 Derivation II", "note": "unit-14 (shape operator construction), unit-15 (det₂ formula), unit-16 (det₂ additivity lemma), unit-17 (channel defs via det₂), unit-18 (closed forms), unit-19 (κ_s trap warning)"},
+    {"loc": "§7 Keystone calculation", "note": "unit-20 (fully worked example)"},
+    {"loc": "§8 Exact-ℚ retrodiction gate", "note": "unit-21 (gate table), unit-22 (gate semantics)"},
+    {"loc": "§9 Negative tests", "note": "unit-23 (M1-M10 mutation list)"},
+    {"loc": "§10 Recommended V4/Cella implementation shape", "note": "unit-24 (module layout), unit-25 (function signatures), unit-26 (payload dataclass), unit-27 (status codes); non-result: 'Eval-tier first' header is process framing"},
+    {"loc": "§11 Provenance obligations", "note": "unit-28 (provenance checklist); remainder is narrative commentary, non-result"},
+    {"loc": "§12 Generalization to n>3", "note": "unit-29 (mixed-discriminant sum), unit-30 (D_{n-1}/D_0 identification), unit-31 (n=4 example), unit-32 (D_(p,q) formula), unit-33 (generalization discipline formula)"},
+    {"loc": "§13 Documentation updates this spec enables", "note": "non-result: prescriptive documentation language guidance (avoid/prefer phrasing), no new mathematical object"},
+    {"loc": "§14 Minimal exact-ℚ reference implementation", "note": "unit-34 (reference implementation code)"},
+    {"loc": "§15 Exact retrodiction probe", "note": "unit-35 (KEYSTONES data + gate function)"},
+    {"loc": "§16 Promotion checklist", "note": "unit-36 (checklist + strategic sentence)"},
+    {"loc": "§17 Final concise claim", "note": "unit-37 (final claim)"}
+  ],
+  "counts": {
+    "units": 37,
+    "by_kind": {
+      "definition": 7,
+      "worked-result": 2,
+      "notation": 2,
+      "formula": 11,
+      "proposition": 1,
+      "lemma": 1,
+      "construction": 10,
+      "example": 1,
+      "prediction": 2
+    },
+    "dispositioned": 18
+  }
+}

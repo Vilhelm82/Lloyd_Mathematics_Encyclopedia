@@ -18,3 +18,12 @@ apply:   (1) Any subject page presenting the Galois horizon material must presen
          `upgraded-by: <doc>` (kept, not dropped — provenance stays visible).
          (3) The dedup/merge step must check these three sources against each other
          explicitly when collapsing duplicate/refined claims.
+
+---
+**Status change (2026-07-13):** rulings are an OVERRIDE channel, not the discovery
+mechanism. Cross-document relationships are discovered systematically by the
+relations sweep (grep candidate edges from in-document statements + agent
+classification) and by object-collision detection at merge (units sharing
+internal_terms across sources → refinement candidates). MR-001 doubles as the
+known-answer test: the sweep must rediscover it independently or the sweep is
+too weak to trust.

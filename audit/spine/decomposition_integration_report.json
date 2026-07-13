@@ -1,0 +1,236 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md",
+  "units": [
+    {
+      "id": 1,
+      "kind": "formula",
+      "name": "Curvature decomposition identity",
+      "statement": "K_G = κ_c + κ_s + κ_int",
+      "tag_from_source": "exact (not an approximation) and unique (the algebraic and geometric derivation routes produce identical expressions — Theorem 3)",
+      "reuse_shelf": true,
+      "loc": "Section 2.1"
+    },
+    {
+      "id": 2,
+      "kind": "formula",
+      "name": "Coupling curvature κ_c",
+      "statement": "κ_c | Coupling curvature | (2g^T H_c² g − |g|² tr(H_c²)) / 2|g|⁴ | Curvature from cross-variable coupling (H_ij, i≠j)",
+      "tag_from_source": "exact",
+      "reuse_shelf": true,
+      "loc": "Section 2.1, table row κ_c"
+    },
+    {
+      "id": 3,
+      "kind": "notation",
+      "name": "Self-curvature κ_s (referenced formula)",
+      "statement": "κ_s | Self-curvature | (see Eq. 8) | Curvature from individual-variable nonlinearity (H_ii)",
+      "tag_from_source": "exact",
+      "reuse_shelf": true,
+      "loc": "Section 2.1, table row κ_s",
+      "paraphrased": false
+    },
+    {
+      "id": 4,
+      "kind": "formula",
+      "name": "Interaction curvature κ_int",
+      "statement": "κ_int | Interaction curvature | (2g^T H_c H_s g − tr(H_s)(g^T H_c g)) / |g|⁴ | Cross-talk between coupling and self on the tangent plane",
+      "tag_from_source": "exact",
+      "reuse_shelf": true,
+      "loc": "Section 2.1, table row κ_int"
+    },
+    {
+      "id": 5,
+      "kind": "definition",
+      "name": "lloyd_diagnose decomposition output fields",
+      "statement": "kappa_coupling: κ_c — curvature from inter-variable coupling; kappa_self: κ_s — curvature from individual nonlinearity; kappa_interaction: κ_int — coupling-self interaction on tangent plane; sum: κ_c + κ_s + κ_int (should equal K_G); cross_derivatives: All H_ij (i≠j) with variable-name labels; coupling_graph: Edge list, edge count, possible edges, closure status; dominant_source: \"coupling\", \"self\", \"interaction\", or \"none\"; coupling_fraction: |κ_c| / (|κ_c| + |κ_s| + |κ_int|); coupling_ratio: κ_c / K_G (gradient-scaling invariant, Section 10.2); self_ratio: κ_s / K_G; interaction_ratio: κ_int / K_G",
+      "tag_from_source": "n/a (implementation description)",
+      "reuse_shelf": true,
+      "loc": "Section 2.3",
+      "compressed": true
+    },
+    {
+      "id": 6,
+      "kind": "formula",
+      "name": "Explicit-surface interaction curvature vanishing",
+      "statement": "κ_int = 0 for all explicit surfaces (provable from Hessian structure)",
+      "tag_from_source": "provable",
+      "reuse_shelf": true,
+      "loc": "Section 2.4"
+    },
+    {
+      "id": 7,
+      "kind": "formula",
+      "name": "Explicit-surface coupling curvature (two-way split)",
+      "statement": "κ_c = −f_xy² / (1 + f_x² + f_y²)² — from the cross-derivative alone",
+      "tag_from_source": "closed-form",
+      "reuse_shelf": true,
+      "loc": "Section 2.4"
+    },
+    {
+      "id": 8,
+      "kind": "formula",
+      "name": "Explicit-surface self-curvature (two-way split)",
+      "statement": "κ_s = f_xx · f_yy / (1 + f_x² + f_y²)² — from the product of diagonal second derivatives",
+      "tag_from_source": "closed-form",
+      "reuse_shelf": true,
+      "loc": "Section 2.4"
+    },
+    {
+      "id": 9,
+      "kind": "construction",
+      "name": "Reference-gradient normalisation",
+      "statement": "Reference-gradient normalisation (Section 10.2 of the paper) is also implemented: store the median gradient from baseline data and use it as a fixed denominator for all subsequent windows. This isolates structural coupling changes from operating-point drift.",
+      "tag_from_source": "implemented",
+      "reuse_shelf": true,
+      "loc": "Section 2.4"
+    },
+    {
+      "id": 10,
+      "kind": "worked-result",
+      "name": "Decomposition identity verification across test surfaces",
+      "statement": "Verified on 17 physicist test surfaces locally, then 12 surfaces via live MCP tools. Every identity holds to machine precision. Table: V = IR (Ohm) K_G=−5.95e-4, κ_c=−5.95e-4, κ_s=0, κ_int=0, Δ=4.3e-19, dominant coupling (100%); x·y·z = 1 K_G=+0.333, κ_c=+0.333, κ_s=0, κ_int=0, Δ=2.2e-16, dominant coupling (100%); P = ½ρv² K_G=−1.58e-8, κ_c=−1.58e-8, κ_s=~0, κ_int=0, dominant coupling (100%); C = BW·log(1+SNR) K_G=−5.77e-6, κ_c=−5.77e-6, κ_s=~0, κ_int=0, dominant coupling (100%); P = I²R K_G=−4.55e-5, κ_c=−4.55e-5, κ_s=0, κ_int=0, dominant coupling (100%); ω² = k² + m² (KG massive) K_G=−3.85e-8, κ_c=0, κ_s=−3.85e-8, κ_int=0, Δ=1.2e-18, dominant self (100%); Diode e^(V/Vt) K_G=−3.11e-2, κ_c=−17.97, κ_s=+17.94, κ_int=~0, Δ=2.5e-11, dominant coupling (50%); GR Schwarzschild K_G=−2.89e-14, κ_c=−6.94e-14, κ_s=+4.05e-14, κ_int=~0, Δ=1.2e-25, dominant coupling (63%); van der Waals K_G=−0.125, κ_c=−0.125, κ_s=0, κ_int=~0, Δ=2.8e-17, dominant coupling (100%); z = x²y + xy² K_G=−0.033, κ_c=−0.044, κ_s=+0.011, κ_int=~0, dominant coupling (80%); x₁²+x₁x₂+x₃²−3 (mixed) K_G=−3/49, κ_c=−1/49, κ_s=+1/49, κ_int=−3/49, dominant interaction (60%); Y = X + H (flat) K_G=0, κ_c=0, κ_s=0, κ_int=0, dominant none.",
+      "tag_from_source": "verified to machine precision",
+      "reuse_shelf": false,
+      "loc": "Section 3.1",
+      "compressed": true
+    },
+    {
+      "id": 11,
+      "kind": "worked-result",
+      "name": "P = I²R has zero self-curvature",
+      "statement": "The P = I²R result is notable: despite the I² quadratic term, self-curvature is exactly zero. A single diagonal Hessian entry cancels in the shape operator projection. The curvature is entirely from the I·R coupling cross-derivative.",
+      "tag_from_source": "notable / footnote result",
+      "reuse_shelf": false,
+      "loc": "Section 3.1, footnote"
+    },
+    {
+      "id": 12,
+      "kind": "worked-result",
+      "name": "P = I²R zero self-curvature (theoretical discovery restatement)",
+      "statement": "Despite containing the quadratic term I², the constraint P − I²R = 0 has κ_s = 0 exactly. The self-curvature formula involves differences that cancel when there is only one non-zero diagonal Hessian entry. The I² nonlinearity produces no constraint surface curvature on its own — it requires the coupling to R to generate curvature. This validates Theorem 2's claim that the decomposition captures geometric, not algebraic, structure.",
+      "tag_from_source": "validates Theorem 2's claim",
+      "reuse_shelf": false,
+      "loc": "Section 5.2"
+    },
+    {
+      "id": 13,
+      "kind": "construction",
+      "name": "Hessian structure for explicit surfaces F = z − f(x,y)",
+      "statement": "For any constraint of the form F(x,y,z) = z − f(x,y) = 0, the interaction curvature vanishes exactly. This is because the Hessian has the structure: H = | −f_xx  −f_xy   0 | | −f_xy  −f_yy   0 | |   0      0     0 | The zero third row/column makes the H_c·H_s cross-products vanish in the interaction formula. This means the windowed time-series decomposition (which fits P = f(D,S)) always gives a clean two-way split with no ambiguity.",
+      "tag_from_source": "exact",
+      "reuse_shelf": true,
+      "loc": "Section 5.1"
+    },
+    {
+      "id": 14,
+      "kind": "worked-result",
+      "name": "Appendix B mixed-surface cross-check",
+      "statement": "The mixed surface x₁² + x₁x₂ + x₃² − 3 at (1,1,1) produces: κ_c = −1/49 = −0.02041 (coupling and self cancel); κ_s = +1/49 = +0.02041; κ_int = −3/49 = −0.06122 (interaction is the sole contributor to K_G). All values match the paper's analytical derivation to machine precision. This surface represents a regime where individual-component nonlinearity and inter-variable coupling mask each other geometrically — a condition uniquely identifiable through κ_int that would be invisible to any method examining coupling or self-curvature in isolation.",
+      "tag_from_source": "match the paper's analytical derivation to machine precision",
+      "reuse_shelf": false,
+      "loc": "Section 5.3"
+    },
+    {
+      "id": 15,
+      "kind": "worked-result",
+      "name": "CWRU scalar K_G fault detection",
+      "statement": "All fault types detected at STRONG significance level (KS p-value < 0.001). Normal baseline K_G mean −0.454. Inner race 7mil (smallest): KS 0.441, Cohen's d 1.117, K_G → −0.219, Flattens (toward 0). Inner race 21mil (severe): KS 0.225, Cohen's d 0.150, K_G → −0.422, Flattens (mild). Ball 7mil (smallest): KS 0.289, Cohen's d 0.324, K_G → −0.525, Deepens (more negative). Outer race 7mil (smallest): KS 0.212, Cohen's d 0.173, K_G → −0.416, Flattens (mild). Different fault types shift K_G in different directions. Inner race faults flatten the constraint surface; ball faults deepen it. This geometric signature discriminates fault type without training data.",
+      "tag_from_source": "STRONG significance level (KS p-value < 0.001)",
+      "reuse_shelf": false,
+      "loc": "Section 4.2",
+      "compressed": true
+    },
+    {
+      "id": 16,
+      "kind": "worked-result",
+      "name": "CWRU decomposed fault detection",
+      "statement": "Normal: κ_c mean −0.446, κ_s mean −0.0002, κ_c/K_G ratio 1.000. IR fault 21mil: κ_c mean −0.378, κ_s mean −0.048, κ_c/K_G ratio 0.882. Normal bearing operation is 100% coupling-dominated. Self-curvature is negligible (κ_s = −0.0002). All constraint surface geometry arises from inter-channel coupling. The inner race fault introduces self-curvature that didn't exist before (κ_s: −0.0002 → −0.048, a 250× increase). The fault creates individual-channel nonlinearity. The coupling ratio drops from 1.000 to 0.882. The framework classifies this as a coupling fault — the inter-variable coupling structure has changed.",
+      "tag_from_source": "diagnostic findings",
+      "reuse_shelf": false,
+      "loc": "Section 4.3"
+    },
+    {
+      "id": 17,
+      "kind": "worked-result",
+      "name": "Reference-gradient normalisation improvement",
+      "statement": "K_G KS statistic without ref-gradient 0.231, with ref-gradient 0.410, improvement +78%. κ_c KS statistic 0.250 → 0.451, +80%. κ_s KS statistic 0.588 → 0.553 (already strong). Ratio KS statistic 0.574 → 0.574 (unchanged — invariant). The reference-gradient approach removes operating-point drift from the curvature measurement, making structural changes more visible. The ratio is already gradient-scaling invariant by construction, confirming the theoretical prediction.",
+      "tag_from_source": "confirming the theoretical prediction",
+      "reuse_shelf": false,
+      "loc": "Section 4.4"
+    },
+    {
+      "id": 18,
+      "kind": "example",
+      "name": "Before/after diagnostic output example",
+      "statement": "Before (scalar K_G only): System diagnosis: K_G = -0.031; Shape: Hyperbolic (saddle); Coupling class: Class 1; → \"Curvature detected. Something changed.\" After (decomposed K_G): System diagnosis: K_G = -0.031; κ_c = -17.97 (coupling); κ_s = +17.94 (self); κ_int = ~0 (interaction); Coupling ratio: 0.50; Coupling graph: V-Vt (1/3 edges, OPEN); Dominant source: coupling (50%); → \"Near-cancellation: coupling and self curvatures are 600× larger than total K_G but nearly cancel. A conventional monitor sees K_G ≈ 0 and reports 'flat — no problem.' The decomposition reveals violent internal structure hidden by cancellation.\"",
+      "tag_from_source": "n/a (illustrative diagnostic example)",
+      "reuse_shelf": false,
+      "loc": "Section 6"
+    },
+    {
+      "id": 19,
+      "kind": "prediction",
+      "name": "κ_int = 0 property as candidate remark/corollary",
+      "statement": "Today's implementation confirms all closed-form expressions from the paper (Equations 7–9), validates all nine Table 1 surfaces plus the Appendix B mixed surface, and discovers the κ_int = 0 property for explicit surfaces (not previously noted in the paper — a candidate for inclusion as a remark or corollary).",
+      "tag_from_source": "candidate for inclusion as a remark or corollary",
+      "reuse_shelf": false,
+      "loc": "Section 8, Academic Paper"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/metadata (lines 1-9)", "status": "non-result"},
+    {"loc": "Section 1 heading (line 11)", "status": "non-result"},
+    {"loc": "Section 1.1 Capabilities incl. invariant table", "status": "non-result — descriptive background of pre-existing engine, not a newly stated result"},
+    {"loc": "Section 1.2 Physicist Test Results table", "status": "non-result — prior test log, not a reusable identity or new finding"},
+    {"loc": "Section 1.3 Fundamental Limitation", "status": "non-result — motivational framing"},
+    {"loc": "Section 2 heading", "status": "non-result"},
+    {"loc": "Section 2.1 decomposition identity", "status": "unit-1"},
+    {"loc": "Section 2.1 κ_c row", "status": "unit-2"},
+    {"loc": "Section 2.1 κ_s row", "status": "unit-3"},
+    {"loc": "Section 2.1 κ_int row", "status": "unit-4"},
+    {"loc": "Section 2.1 exactness/uniqueness sentence", "status": "continuation of unit-1 (attribution to external Theorem 3, not restated here)"},
+    {"loc": "Section 2.2 Files Modified table", "status": "non-result — engineering/process log"},
+    {"loc": "Section 2.3 New Diagnostic Fields table", "status": "unit-5"},
+    {"loc": "Section 2.4 first paragraph (explicit surface Hessian zeros)", "status": "continuation, folded into unit-6/unit-13"},
+    {"loc": "Section 2.4 κ_int = 0 statement", "status": "unit-6"},
+    {"loc": "Section 2.4 κ_c closed form", "status": "unit-7"},
+    {"loc": "Section 2.4 κ_s closed form", "status": "unit-8"},
+    {"loc": "Section 2.4 'zero additional computation' sentence", "status": "non-result — implementation note"},
+    {"loc": "Section 2.4 reference-gradient sentence", "status": "unit-9"},
+    {"loc": "Section 3 heading", "status": "non-result"},
+    {"loc": "Section 3.1 heading + verification table", "status": "unit-10"},
+    {"loc": "Section 3.1 footnote on P=I²R", "status": "unit-11"},
+    {"loc": "Section 3.2 Before vs After comparison table", "status": "non-result — descriptive capability comparison, no new math claim"},
+    {"loc": "Section 4 heading", "status": "non-result"},
+    {"loc": "Section 4.1 Dataset description", "status": "non-result — dataset description"},
+    {"loc": "Section 4.2 heading + table + key finding", "status": "unit-15"},
+    {"loc": "Section 4.3 heading + table + diagnostic findings", "status": "unit-16"},
+    {"loc": "Section 4.4 heading + table + explanation", "status": "unit-17"},
+    {"loc": "Section 5 heading", "status": "non-result"},
+    {"loc": "Section 5.1 κ_int=0 explanation + Hessian matrix", "status": "unit-13"},
+    {"loc": "Section 5.2 P=I²R theoretical discovery", "status": "unit-12"},
+    {"loc": "Section 5.3 Appendix B cross-check", "status": "unit-14"},
+    {"loc": "Section 6 heading", "status": "non-result"},
+    {"loc": "Section 6 before code block", "status": "unit-18 (part)"},
+    {"loc": "Section 6 after code block", "status": "unit-18 (part)"},
+    {"loc": "Section 7 Production Readiness table", "status": "non-result — deployment status tracking"},
+    {"loc": "Section 8 heading", "status": "non-result"},
+    {"loc": "Section 8 SpaceX/Defence Brief paragraph", "status": "non-result — business/downstream messaging"},
+    {"loc": "Section 8 Academic Paper paragraph", "status": "unit-19"},
+    {"loc": "Section 8 Process Journal paragraph", "status": "non-result — enumerates findings already captured as unit-10, unit-11/12, unit-6/13, unit-16, unit-17; no new content"},
+    {"loc": "Closing italic note (line 296)", "status": "non-result — colophon"}
+  ],
+  "counts": {
+    "units": 19,
+    "by_kind": {
+      "formula": 6,
+      "notation": 1,
+      "definition": 1,
+      "construction": 2,
+      "worked-result": 7,
+      "example": 1,
+      "prediction": 1
+    },
+    "dispositioned": 41
+  }
+}

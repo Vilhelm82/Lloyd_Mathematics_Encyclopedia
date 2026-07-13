@@ -1,0 +1,55 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Dual_Confinement/Dual Confinement.md",
+  "units": [
+    {
+      "kind": "prediction",
+      "name": "Self-confinement",
+      "statement": "**Self-confinement:** If rank(H_s) = r_s, then e_k(Ŝ_s) = 0 identically for all k > r_s.",
+      "tag_from_source": "HYPOTHESIS — Hypothesis with partial empirical support",
+      "reuse_shelf": false,
+      "loc": "Statement (as hypothesis)"
+    },
+    {
+      "kind": "prediction",
+      "name": "Coupling-confinement",
+      "statement": "**Coupling-confinement:** If rank(H_c) = r_c, then e_k(Ŝ_c) = 0 identically for all k > r_c.",
+      "tag_from_source": "HYPOTHESIS — Hypothesis with partial empirical support",
+      "reuse_shelf": false,
+      "loc": "Statement (as hypothesis)"
+    },
+    {
+      "kind": "prediction",
+      "name": "Selection rule",
+      "statement": "**Selection rule:** Interaction term (p, q) on Floor k = p+q survives iff rank(H_c) ≥ p AND rank(H_s) ≥ q.",
+      "tag_from_source": "HYPOTHESIS — Hypothesis with partial empirical support",
+      "reuse_shelf": false,
+      "loc": "Statement (as hypothesis)"
+    },
+    {
+      "kind": "prediction",
+      "name": "Pre-registered test case",
+      "statement": "Run the pre-registered test case: F = wx + yz + w² − 3 at (1,1,1,1) — requires n-variable engine",
+      "tag_from_source": "pre-registered test case (requires n-variable engine)",
+      "reuse_shelf": false,
+      "loc": "What to Do Next, item 1"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/Status/Type/Source/Reframing header", "disposition": "non-result"},
+    {"loc": "Statement (as hypothesis) — Self-confinement", "disposition": "unit-1"},
+    {"loc": "Statement (as hypothesis) — Coupling-confinement", "disposition": "unit-2"},
+    {"loc": "Statement (as hypothesis) — Selection rule", "disposition": "unit-3"},
+    {"loc": "Evidence — Self-confinement empirical note", "disposition": "non-result"},
+    {"loc": "Evidence — Coupling-confinement untestable-at-n=3 note", "disposition": "non-result"},
+    {"loc": "Evidence — no formal proof note", "disposition": "non-result"},
+    {"loc": "⚠ N-Variable Handoff Correction (quoted flag calling it an unproven conjecture)", "disposition": "non-result"},
+    {"loc": "What to Do Next, item 1 (pre-registered test case)", "disposition": "unit-4"},
+    {"loc": "What to Do Next, item 2 (pursue formal proof if hypothesis holds)", "disposition": "non-result"},
+    {"loc": "What to Do Next, item 3 (document counterexample if it fails)", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 4,
+    "by_kind": {"prediction": 4},
+    "dispositioned": 11
+  }
+}

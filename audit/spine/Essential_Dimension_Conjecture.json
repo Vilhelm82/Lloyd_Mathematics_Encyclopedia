@@ -1,0 +1,85 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Essential_Dimension_Conjecture/Essential Dimension Conjecture.md",
+  "units": [
+    {
+      "kind": "prediction",
+      "name": "Conjecture 1 (original, companion paper v3)",
+      "statement": "For a polynomial constraint F(x₁, ..., xₙ) = 0 defining a smooth hypersurface, the Gauss-Kronecker curvature K = 0 at all generic points if and only if the essential dimension of F is strictly less than n.",
+      "tag_from_source": "PARTIALLY PROVEN, PARTIALLY FALSIFIED",
+      "reuse_shelf": false,
+      "loc": "Statement (original — Conjecture 1 of companion paper v3), lines 10-12"
+    },
+    {
+      "kind": "theorem",
+      "name": "\"If\" direction: Essential dim < n → K = 0",
+      "statement": "Essential dimension < n means F can be expressed in fewer variables via affine substitution. The constraint surface is a generalised cylinder with translation symmetry along (n − d) directions. At least (n − d) principal curvatures vanish identically. The Gauss-Kronecker curvature (product of all principal curvatures) is therefore zero.\n\nThis is a theorem, not a conjecture. It follows from standard differential geometry of cylinders.",
+      "tag_from_source": "EFFECTIVELY PROVEN",
+      "reuse_shelf": false,
+      "loc": "Status of Each Direction — \"If\" direction, lines 16-20"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Counterexample: the cone x² + y² − z² = 0 (D-12)",
+      "statement": "The cone x² + y² − z² = 0 has:\n- K_G = 0 everywhere (it is a ruled/developable surface)\n- Essential dimension 3 = n (the polynomial is algebraically irreducible — no affine substitution reduces it)\n\nThe cone is swept by straight lines through the origin. All ruled surfaces have K_G = 0 (they are developable). But ruled surfaces are NOT characterised by low essential dimension.",
+      "tag_from_source": "FALSIFIED BY CONE (D-12)",
+      "reuse_shelf": true,
+      "loc": "Status of Each Direction — \"Only if\" direction, lines 22-28"
+    },
+    {
+      "kind": "prediction",
+      "name": "Corrected conjecture, Option 1 (exclusion)",
+      "statement": "K = 0 at generic points on a non-developable smooth hypersurface iff essential dimension < n.",
+      "tag_from_source": "proposed restatement",
+      "reuse_shelf": false,
+      "loc": "Corrected conjecture (proposed restatements), line 32"
+    },
+    {
+      "kind": "prediction",
+      "name": "Corrected conjecture, Option 2 (disjunction)",
+      "statement": "K = 0 at generic points → essential dim < n OR the surface is ruled/developable.",
+      "tag_from_source": "proposed restatement",
+      "reuse_shelf": false,
+      "loc": "Corrected conjecture (proposed restatements), line 34"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Empirical support tally",
+      "statement": "21/21 polynomial test surfaces consistent with the original conjecture (before cone was identified). The cone was already in the test suite as Test 1.3.1 but wasn't in the essential dimension table. Adding it: 21/22 consistent, 1 counterexample (the cone).",
+      "tag_from_source": "Empirical Support",
+      "reuse_shelf": false,
+      "loc": "Empirical Support, lines 38"
+    },
+    {
+      "kind": "corollary",
+      "name": "Recovery of Theorem 5 (bilinear n=3 special case)",
+      "statement": "For bilinear forms in three variables, essential dimension < 3 is equivalent to factorability. Theorem 5 is the special case of the (corrected) conjecture where ruled surfaces don't arise (bilinear forms with closed graph are irreducible and non-ruled).",
+      "tag_from_source": "Recovery of Theorem 5",
+      "reuse_shelf": false,
+      "loc": "Recovery of Theorem 5, line 42"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title / header, line 1", "disposition": "non-result"},
+    {"loc": "Status/Type/Source/Dependencies metadata block, lines 3-6", "disposition": "non-result"},
+    {"loc": "Statement (original — Conjecture 1 of companion paper v3), lines 10-12", "disposition": "unit-1"},
+    {"loc": "Status of Each Direction header, line 14", "disposition": "non-result"},
+    {"loc": "\"If\" direction: Essential dim < n → K = 0, lines 16-20", "disposition": "unit-2"},
+    {"loc": "\"Only if\" direction header and counterexample, lines 22-28", "disposition": "unit-3"},
+    {"loc": "Corrected conjecture header, line 30", "disposition": "non-result"},
+    {"loc": "Option 1 (exclusion), line 32", "disposition": "unit-4"},
+    {"loc": "Option 2 (disjunction), line 34", "disposition": "unit-5"},
+    {"loc": "Empirical Support, line 38", "disposition": "unit-6"},
+    {"loc": "Recovery of Theorem 5, line 42", "disposition": "unit-7"},
+    {"loc": "Action Required for Paper v4, line 46", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 7,
+    "by_kind": {
+      "prediction": 3,
+      "theorem": 1,
+      "worked-result": 2,
+      "corollary": 1
+    },
+    "dispositioned": 12
+  }
+}

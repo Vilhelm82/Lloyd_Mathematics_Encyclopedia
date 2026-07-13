@@ -1,0 +1,56 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/Gr_Applications.md",
+  "units": [
+    {
+      "id": 1,
+      "kind": "prediction",
+      "name": "Schwarzschild κ_c/κ_s = 12/5",
+      "statement": "The coupling-to-self curvature ratio on the Schwarzschild metric constraint surface is 12/5 at every radius. This is a constant — it doesn't depend on where you are on the surface.",
+      "tag_from_source": "Computed, not independently verified in the current validation framework.",
+      "reuse_shelf": false,
+      "loc": "## Known Results > ### Schwarzschild κ_c/κ_s = 12/5"
+    },
+    {
+      "id": 2,
+      "kind": "prediction",
+      "name": "ISCO as Perfect Cancellation",
+      "statement": "The Innermost Stable Circular Orbit is a perfect cancellation event: κ_c + κ_s + κ_int = 0. It is not a true curvature zero but a cancellation of the three components. The decomposition reveals structure that scalar K_G hides.",
+      "tag_from_source": "Computed, not independently verified.",
+      "reuse_shelf": false,
+      "loc": "## Known Results > ### ISCO as Perfect Cancellation"
+    },
+    {
+      "id": 3,
+      "kind": "prediction",
+      "name": "Λ as Class 1 Geometric Passenger",
+      "statement": "The cosmological constant Λ is classified as a Class 1 geometric passenger — it enters the constraint surface without changing the coupling class or the decomposition ratios.",
+      "tag_from_source": "Computed, not independently verified.",
+      "reuse_shelf": false,
+      "loc": "## Known Results > ### Λ as Class 1 Geometric Passenger"
+    },
+    {
+      "id": 4,
+      "kind": "prediction",
+      "name": "Lloyd Exponent and Zeta",
+      "statement": "Lloyd Exponent a = +2 universally for real-coefficient ODE functions; a = 0 for Riemann zeta. γ = 0 for all real functions, γ ≈ 7/6 for zeta — geometric invariant distinguishing real from complex analytic zero structure.",
+      "tag_from_source": "Computed, exploratory. Not in current publication track.",
+      "reuse_shelf": false,
+      "loc": "## Known Results > ### Lloyd Exponent and Zeta"
+    }
+  ],
+  "dispositions": [
+    {"loc": "# GR Applications (title)", "disposition": "non-result"},
+    {"loc": "**Status:** RESULTS FROM EARLIER WORK — Tier 3 / **Type:** ... / **Source:** ...", "disposition": "non-result"},
+    {"loc": "## Known Results (section header + intro paragraph)", "disposition": "non-result"},
+    {"loc": "### Schwarzschild κ_c/κ_s = 12/5", "disposition": "unit-1"},
+    {"loc": "### ISCO as Perfect Cancellation", "disposition": "unit-2"},
+    {"loc": "### Λ as Class 1 Geometric Passenger", "disposition": "unit-3"},
+    {"loc": "### Lloyd Exponent and Zeta", "disposition": "unit-4"},
+    {"loc": "## What to Do with These (section, incl. numbered list of publication prerequisites)", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 4,
+    "by_kind": {"prediction": 4},
+    "dispositioned": 8
+  }
+}

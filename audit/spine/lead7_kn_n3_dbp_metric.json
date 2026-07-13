@@ -1,0 +1,378 @@
+{
+  "file": "cella:research/paper/lead7_kn_n3_dbp_metric.tex",
+  "units": [
+    {
+      "kind": "formula",
+      "name": "eq:n2metric (n=2 DBP channel metric)",
+      "statement": "h=\\sum_i \\kappa_{c,i}\\,\\dd E^i\\otimes \\dd E^i,\\qquad g^{\\mathrm{DBP}}=-h^{-1}, where $\\kappa_{c,i}=-\\Lambda_i^2/q_i^2$ is the (single) coupling channel of chart $i$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:intro, eq:n2metric"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:U (Kerr-Newman fundamental relation)",
+      "statement": "U(S,J,Q)=\\frac{S}{4\\pi}+\\frac{\\pi J^2}{S}+\\frac{Q^2}{2}+\\frac{\\pi Q^4}{4S}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:setup, eq:U"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:U1 (first derivatives of U and conjugate potentials)",
+      "statement": "U_S=\\frac{S^2-\\pi^2(4J^2+Q^4)}{4\\pi S^2},\\qquad U_J=\\frac{2\\pi J}{S},\\qquad U_Q=\\frac{Q(S+\\pi Q^2)}{S}. The conjugate potentials are $T=\\partial M/\\partial S=U_S/2M$, $\\Omega=U_J/2M$, $\\Phi_e=U_Q/2M$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:setup, eq:U1"
+    },
+    {
+      "kind": "definition",
+      "name": "def:wedge (Outer physical wedge)",
+      "statement": "\\Wp=\\{S,J,Q>0,\\ U_S>0\\}=\\{S,J,Q>0,\\ S^2>\\pi^2(4J^2+Q^4)\\}. Equivalently $\\Wp$ is the outer--horizon branch $S=\\Sp:=\\pi\\big(2M^2-Q^2+2\\sqrt{\\mathrm{disc}}\\,\\big)$, $\\mathrm{disc}:=M^4-M^2Q^2-J^2>0$, on which $T>0$; the inner branch is $S=\\Sm:=\\pi(2M^2-Q^2-2\\sqrt{\\mathrm{disc}}\\,)$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:setup, def:wedge"
+    },
+    {
+      "kind": "example",
+      "name": "rem:domain (Why Wp and not {disc>0})",
+      "statement": "The region $\\{\\mathrm{disc}>0\\}$ also contains the inner branch $S=\\Sm$, on which $U_S<0$; there some of the positivity below fails. For instance at $(S,J,Q)=(\\pi\\sqrt3/2,\\ \\tfrac14,\\ 1)$ one has $\\mathrm{disc}=\\tfrac1{48}>0$ but $U_S=-\\tfrac1{6\\pi}<0$, and a coupling numerator vanishes. All theorems are stated on $\\Wp$.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:setup, rem:domain"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:divisors (role divisors on Wp)",
+      "statement": "T=0\\iff U_S=0,\\qquad \\Omega=0\\iff J=0,\\qquad \\Phi_e=0\\iff Q=0.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:setup, eq:divisors"
+    },
+    {
+      "kind": "definition",
+      "name": "def:davies (Davies surface)",
+      "statement": "The Davies surface referred to below is the fixed--$(J,Q)$ heat--capacity divergence locus, $\\partial_S T\\big|_{J,Q}=0\\quad\\Longleftrightarrow\\quad 2U\\,U_{SS}-U_S^2=0$, which lies in the interior of $\\Wp$ for the relevant parameter range. It serves here as an interior comparison locus---the transition where the $n=2$ information/GTD curvatures diverge---not as a role divisor.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:setup, def:davies"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:qi (chart norm and role-coupling numerators)",
+      "statement": "q_i=1+|\\nabla f_i|^2=1+\\frac{4U+U_a^2+U_b^2}{U_i^2}=\\frac{U_i^2+4U+U_a^2+U_b^2}{U_i^2},\\qquad D_{i,a}=U_{ii}U_a-U_iU_{ia}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:selection, eq:qi"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:couplings (mass-role coupling)",
+      "statement": "\\Lambda_{i,\\{M,a\\}}=\\frac{2M\\,D_{i,a}}{U_i^3},\\qquad\\text{so}\\qquad \\Lambda_{i,\\{M,a\\}}^2=\\frac{4U\\,D_{i,a}^2}{U_i^6}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:selection, eq:couplings"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:rr (role-role coupling)",
+      "statement": "\\Lambda_{i,\\{a,b\\}}=\\frac{\\partial^2 f_i}{\\partial E_a\\partial E_b} =-\\frac{D_{i,\\{a,b\\}}}{U_i^3},\\qquad D_{i,\\{a,b\\}}=U_i^2U_{ab}-U_i\\big(U_aU_{ib}+U_bU_{ia}\\big)+U_aU_bU_{ii}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:selection, eq:rr"
+    },
+    {
+      "kind": "construction",
+      "name": "eq:family (the weighted family g_F(u))",
+      "statement": "g_F(u)_{ii}=q_i^2\\Big(\\tfrac1{\\Lambda_{i,\\{M,j\\}}^2}+\\tfrac1{\\Lambda_{i,\\{M,k\\}}^2} +\\tfrac{u}{\\Lambda_{i,\\{j,k\\}}^2}\\Big). Both assembly rules reduce to \\eqref{eq:n2metric} at $n=2$ (a single mass--role pair, no role--role pair), so all satisfy the $n=2$ reduction constraint.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:selection, eq:family"
+    },
+    {
+      "kind": "theorem",
+      "name": "thm:selection (Selection of u=0)",
+      "statement": "Sum--then--invert fails the complementarity law: its scalar curvature is finite on the reflection--fixed faces $\\Omega=0$ and $\\Phi_e=0$ for every role--role weight. Invert--then--sum with $u>0$ reproduces the boundary divergences with the correct orders $3/4/4$ but develops a spurious interior curvature pole on the locus $\\Lambda_{Q,\\{S,J\\}}=0$, which lies in the interior of $\\Wp$ and is distinct from the Davies surface. The choice $u=0$ removes the interior pole while retaining all boundary divergences, and is the unique member of \\eqref{eq:family} that is both positive definite and interior--regular on $\\Wp$: any $u>0$ develops a pole at the role--role zero, any $u<0$ loses positive definiteness there.",
+      "tag_from_source": "Certificate-assisted proof",
+      "reuse_shelf": false,
+      "loc": "sec:selection, thm:selection"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:Gi (diagonal entries G_i of g_F)",
+      "statement": "G_i:=g_F{}_{ii}=q_i^2\\Big(\\Lambda_{i,\\{M,j\\}}^{-2}+\\Lambda_{i,\\{M,k\\}}^{-2}\\Big) =\\frac{(U_i^2+4U+U_a^2+U_b^2)^2\\,U_i^2}{4U}\\Big(\\frac1{D_{i,a}^2}+\\frac1{D_{i,b}^2}\\Big), the second equality being the radical--free form obtained from \\eqref{eq:qi}--\\eqref{eq:couplings} (the $M=\\sqrt U$ cancels).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:selection, eq:Gi"
+    },
+    {
+      "kind": "theorem",
+      "name": "thm:rational (Rationality)",
+      "statement": "On $\\Wp$ the metric entries $G_S,G_J,G_Q$ of \\eqref{eq:Gi}, and hence the scalar curvature $R[g_F]$, are rational functions of $(S,J,Q,\\pi)$.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:clean, thm:rational"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:Dfactors (six mass-role numerator factorizations)",
+      "statement": "D_{S,J}=\\tfrac{J(4\\pi^2J^2+\\pi^2Q^4+S^2)}{2S^4},\\quad D_{S,Q}=\\tfrac{Q(4\\pi^2J^2Q^2+8\\pi J^2S+\\pi^2Q^6+2\\pi Q^4S+Q^2S^2)}{4S^4}, D_{J,S}=\\tfrac{4\\pi^2J^2-\\pi^2Q^4+S^2}{2S^3},\\quad D_{J,Q}=\\tfrac{2\\pi Q(S+\\pi Q^2)}{S^2}, D_{Q,J}=\\tfrac{2\\pi J(S+3\\pi Q^2)}{S^2},\\quad D_{Q,S}=\\tfrac{(S+\\pi Q^2)^3-4\\pi^2J^2(S+3\\pi Q^2)}{4\\pi S^3}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:clean, eq:Dfactors"
+    },
+    {
+      "kind": "proposition",
+      "name": "prop:massfactor (Mass-role zeros occur only at role divisors)",
+      "statement": "On $\\Wp$ every mass--role coupling is finite and nonzero. In the closure $\\overline\\Wp$ the zero locus of each mass--role coupling, and the polar locus of each, is contained in $\\{J=0\\}\\cup\\{Q=0\\}\\cup\\{U_S=0\\}$.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:clean, prop:massfactor"
+    },
+    {
+      "kind": "proposition",
+      "name": "prop:chargezero (Role-role interior zero)",
+      "statement": "By \\eqref{eq:rr} with $U_{JQ}=0$, the $Q$--chart role--role coupling is $\\Lambda_{Q,\\{S,J\\}}=-D_{Q,\\{S,J\\}}/U_Q^3$ with $D_{Q,\\{S,J\\}}=-\\frac{J\\big(12\\pi^3J^2Q^2+4\\pi^2J^2S+3\\pi^3Q^6+5\\pi^2Q^4S+\\pi Q^2S^2-S^3\\big)}{2S^4}$. The bracket has indefinite sign (through the $-S^3$ term), so $\\Lambda_{Q,\\{S,J\\}}$ vanishes on an interior curve of $\\Wp$. On the $M=2$ slice this occurs at $J\\approx0.826$, $Q\\approx1.699$ (with $S=\\Sp\\approx28.266$, so $\\mathrm{disc}/M^4\\approx0.236$); on the same $M,J$ slice the Davies point occurs at $Q\\approx1.656$. The two loci are distinct: the role--role zero is a channel--isotropy stratum, not a role boundary.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:clean, prop:chargezero"
+    },
+    {
+      "kind": "theorem",
+      "name": "thm:clean (Interior regularity)",
+      "statement": "$R[g_F]$ is finite and analytic on the interior of $\\Wp$; its only singular support in $\\overline\\Wp$ is $U_S\\,J\\,Q=0$, the three role divisors.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:clean, thm:clean"
+    },
+    {
+      "kind": "lemma",
+      "name": "lem:generic (Quadratic coordinate collapse with finite transverse components)",
+      "statement": "Let a diagonal metric near $x=0$ have the native component collapsing quadratically and the two transverse components finite, \\dd s^2=(A_2x^2+A_3x^3+O(x^4))\\dd x^2+(P_0+P_1x+O(x^2))\\dd y^2+(R_0+R_1x+O(x^2))\\dd z^2, with $A_2,P_0,R_0\\neq0$. Then R=\\frac1{A_2}\\Big(\\frac{P_1}{P_0}+\\frac{R_1}{R_0}\\Big)x^{-3}+O(x^{-2}), independent of $A_3$ and all higher data. The odd order arises from the linear drift $P_1,R_1$ of the transverse components.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:lemmas, lem:generic"
+    },
+    {
+      "kind": "proposition",
+      "name": "prop:mm5 (Parity-fixed inverse-channel normal form)",
+      "statement": "Let $m\\ge1$, $B>0$, $A_\\alpha>0$. For the pure diagonal normal form on an $(m{+}1)$--dimensional state space, \\dd s^2=Bx^2\\,\\dd x^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha\\,\\dd y_\\alpha^2, the scalar curvature is exactly R=-\\frac{m(m+5)}{B}\\,x^{-4}, independent of all transverse amplitudes $A_\\alpha$. In particular $m=2$ (a three--dimensional state space) gives $R=-14\\,x^{-4}/B$.",
+      "tag_from_source": "Verified independently from a first-principles Ricci computation for m=1,2,3",
+      "reuse_shelf": true,
+      "loc": "sec:lemmas, prop:mm5"
+    },
+    {
+      "kind": "corollary",
+      "name": "lem:reflection (Asymptotic parity-fixed face)",
+      "statement": "Suppose near $x=0$, with all components even in $x$, g_{xx}=B(y)x^2+O(x^4),\\qquad g_{\\alpha\\alpha}=A_\\alpha(y)x^{-2}+O(1),\\qquad B(y)>0,\\ A_\\alpha(y)>0. Then $R=-\\dfrac{m(m+5)}{B(y)}\\,x^{-4}+O(x^{-2})$; for $m=2$, $R=-14\\,x^{-4}/B(y)+O(x^{-2})$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:lemmas, lem:reflection"
+    },
+    {
+      "kind": "worked-result",
+      "name": "rem:transverse-poles (The transverse x^-2 poles are essential)",
+      "statement": "The collapsing--only form $\\dd s^2=Bx^2\\dd x^2+\\dd y^2+\\dd z^2$ is flat ($R\\equiv0$, after $r=\\sqrt B\\,x^2/2$): the $m=0$ member has no fibre. The order--$4$ pole needs a genuinely collapsing fibre, i.e.\\ the transverse $x^{-2}$ poles. The DBP reflection faces carry them (\\S\\ref{sec:law}), so Cor.~\\ref{lem:reflection} applies with $m=2$; it promotes the generic order $3$ to the reflection order $4$, and makes the coefficient $-14/B$ inevitable rather than a symbolic coincidence.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:lemmas, rem:transverse-poles"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:COmega (reflection coefficient C_Omega)",
+      "statement": "B_J=\\frac{D_{\\Omega,1}D_{\\Omega,2}^2}{256\\,Q^2S^5\\pi^3(S-\\pi Q^2)^2},\\quad D_{\\Omega,1}=(S-\\pi Q^2)^2+16\\pi^2Q^2S^2,\\ \\ D_{\\Omega,2}=D_{\\Omega,1}+16\\pi S^3, so that $C_\\Omega=-14/B_J$, i.e. C_\\Omega(S,Q)=-\\frac{3584\\,Q^2S^5\\pi^3(S-\\pi Q^2)^2}{D_{\\Omega,1}D_{\\Omega,2}^2}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:law, eq:COmega"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:CPhi (reflection coefficient C_Phi)",
+      "statement": "C_\\Phi(S,J)=-\\frac{14336\\,J^2S^5\\pi^5(S-2\\pi J)^2(S+2\\pi J)^2(4\\pi^2J^2+S^2)}{D_{\\Phi,1}D_{\\Phi,2}^2}, with $D_{\\Phi,1}=(S^2-4\\pi^2J^2)^2+64\\pi^4J^2S^2$ and $D_{\\Phi,2}=D_{\\Phi,1}+64\\pi^3J^2S^3+16\\pi S^5$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:law, eq:CPhi"
+    },
+    {
+      "kind": "proposition",
+      "name": "unnamed proposition (positivity of D_Omega, D_Phi and sign of C_Omega, C_Phi)",
+      "statement": "$D_{\\Omega,1},D_{\\Omega,2}>0$ and $D_{\\Phi,1},D_{\\Phi,2}>0$ for $S,J,Q>0$. Hence $C_\\Omega<0$ on $\\Omega=0$ away from the corner $S=\\pi Q^2$, and $C_\\Phi<0$ on $\\Phi_e=0$ away from the corner $S=2\\pi J$; at those corners---the intersections $\\Omega=0\\cap T=0$ and $\\Phi_e=0\\cap T=0$---the coefficient vanishes to second order.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:law, unlabeled proposition following eq:CPhi"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:A2 (extremal collapsing coefficient)",
+      "statement": "A_2=\\left.\\frac{(4U+U_J^2+U_Q^2)^2}{4U}\\Big(\\frac1{U_J^2}+\\frac1{U_Q^2}\\Big)\\right|_{S=\\Sext}>0, the $U_S^2$ term of $q_S$ dropping since $U_S=0$ at extremality.",
+      "tag_from_source": "certified symbolically (lead7_test7)",
+      "reuse_shelf": true,
+      "loc": "sec:extremal, eq:A2"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:Cext (extremal coefficient R_ext)",
+      "statement": "\\Rext=\\frac1{A_2}\\Big(\\frac{P_1}{P_0}+\\frac{R_1}{R_0}\\Big) =\\frac1{A_2}\\left.\\partial_S\\log(G_JG_Q)\\right|_{S=\\Sext}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:extremal, eq:Cext"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:denext (extremal denominator factorization)",
+      "statement": "\\mathrm{den}\\ \\propto\\ Q^2\\pi\\,(3Q^2\\pi+S)\\,(Q^4\\pi+Q^2S-Q^2\\pi+S)\\, (Q^4\\pi^2+4Q^2S^2\\pi^2-2Q^2S\\pi+S^2) \\times(Q^4\\pi^2+Q^2S\\pi-Q^2\\pi^2+2S^2+S\\pi)^3 \\times(Q^{10}\\pi^3+Q^8S\\pi^2-9Q^6S^2\\pi^3+3Q^4S^3\\pi^2+5Q^2S^4\\pi+S^5).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:extremal, eq:denext"
+    },
+    {
+      "kind": "proposition",
+      "name": "prop:denpos (Extremal denominator positivity)",
+      "statement": "Every factor of \\eqref{eq:denext} is positive on the open edge $S>\\pi Q^2$. In particular, with $t=S/(\\pi Q^2)>1$ the last factor equals $Q^{10}\\pi^3\\big[1+t+\\pi^2t^2\\,h(t)\\big]$ with $h(t)=t^3+5t^2+3t-9$; since $h(1)=0$ and $h'(t)=3t^2+10t+3>0$, one has $h(t)>0$ for $t>1$, so the bracket is a sum of positive terms.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:extremal, prop:denpos"
+    },
+    {
+      "kind": "worked-result",
+      "name": "rem:interlock (Interlock)",
+      "statement": "The degree--ten factor of \\eqref{eq:denext} is exactly the numerator factor carried by $R_0=G_Q|_{\\Sext}$ (certificate \\texttt{lead7\\_test7}): the same object whose positivity Prop.~\\ref{prop:denpos} settles via $h$ controls both the extremal denominator and the transverse metric value $P_0,R_0>0$ that Lemma~\\ref{lem:generic} needs. The order--$3$ conclusion is thus entirely symbolic: Lemma~\\ref{lem:generic} (the $\\delta^{-3}$ normal form) together with $A_2>0$ \\eqref{eq:A2} and $\\Rext<0$ (Prop.~\\ref{prop:W}) give exact order $3$ at every open point, with no fitted exponent.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:extremal, rem:interlock"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:Wsign (transverse monotonicity function W)",
+      "statement": "W(S,Q):=\\Big[\\partial_{\\tilde S}\\big(G_JG_Q\\big)(\\tilde S,J,Q)\\Big]_{\\tilde S=S,\\; J^2=(S^2-\\pi^2Q^4)/(4\\pi^2)},\\qquad S>\\pi Q^2 . Thus whether the order--$3$ extremal pole can cancel is exactly the question of whether the transverse metric product $G_JG_Q$ (the role--frame transverse density) has a critical point under outward entropy displacement from extremality.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:gate, eq:Wsign"
+    },
+    {
+      "kind": "proposition",
+      "name": "prop:W (Transverse monotonicity)",
+      "statement": "On the open extremal edge, written as $Q>0$, $S>\\pi Q^2$ after eliminating $J$, one has $W(S,Q)<0$. Consequently $\\Rext<0$ there, and the extremal pole has exact order $3$ at every open point.",
+      "tag_from_source": "Certificate-assisted proof",
+      "reuse_shelf": false,
+      "loc": "sec:gate, prop:W"
+    },
+    {
+      "kind": "formula",
+      "name": "eq:cornermetric (corner metric limits on balanced diagonal a=1)",
+      "statement": "\\epsilon^6 G_S\\to \\frac{N_0^2\\,s^5}{\\pi\\,(s+8\\pi\\rho^2)^2} =\\frac{(16\\pi s+1)^2 s^5}{256\\pi^5(s+8\\pi\\rho^2)^2},\\quad G_J\\to \\frac{N_0^2\\pi\\rho^2}{s},\\quad G_Q\\to \\frac{N_0^2 s}{4\\pi\\rho^2}, so $G_S$ collapses as $\\epsilon^{6}$ while $G_J,G_Q$ are $\\epsilon$--independent and scale as $\\rho^{\\pm2}$ (their product $G_JG_Q\\to N_0^4/4$ is $\\rho$--independent).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:corner, eq:cornermetric"
+    },
+    {
+      "kind": "proposition",
+      "name": "prop:corner (Corner order and Newton wedge)",
+      "statement": "Along $Q=\\epsilon$, $J=\\rho\\epsilon^{a}$ the scalar curvature diverges as $R\\sim\\epsilon^{-m(a)}$ with m(a)=\\max\\bigl(4a-2,\\ 4-2a\\bigr), a Newton polygon with vertex $(a,m)=(1,2)$ and edges $m=4-2a$ ($0\\le a\\le1$, the $\\Phi_e$ side, $m(0)=4$) and $m=4a-2$ ($a\\ge1$, the $\\Omega$ side). The minimum over all directions is $m=2$, attained only on the balanced diagonal: $\\epsilon^2R\\to\\Rc(s,\\rho)<0$, finite. The double--reflection corner is thus the mildest point of the boundary---the two order--$4$ collapses partially cancel to order $2$.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:corner, prop:corner"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Corner residues and mixed-channel excess",
+      "statement": "\\kappa_\\Omega(s)=\\lim_{Q\\to0}\\frac{C_\\Omega}{Q^2}=-\\frac{3584\\,\\pi^3 s}{(16\\pi s+1)^2},\\qquad \\kappa_\\Phi(s)=\\lim_{J\\to0}\\frac{C_\\Phi}{J^2}=-\\frac{14336\\,\\pi^5}{s(16\\pi s+1)^2}, with $\\rho^4\\Rc\\to\\kappa_\\Omega(s)$ as $\\rho\\to0$ and $\\Rc/\\rho^2\\to\\kappa_\\Phi(s)$ as $\\rho\\to\\infty$. But $\\Rc$ is \\emph{not} the two--face superposition: $\\Rc(s,\\rho)-\\kappa_\\Omega(s)\\rho^{-4}-\\kappa_\\Phi(s)\\rho^2$ is a nonzero mixed--channel term (numerically $\\Rc(1,1)=-1801.25$ against the superposition $-1711.56$, an excess $-89.70$), the curvature signature of the cross term in $G_S$'s denominator that neither single face resolves.",
+      "tag_from_source": "certificate lead7_test9 (exact-partial curvature; the kappa's are exact residues of the closed forms C_Omega, C_Phi)",
+      "reuse_shelf": true,
+      "loc": "sec:corner, corner residues paragraph"
+    },
+    {
+      "kind": "theorem",
+      "name": "thm:law (n=3 complementarity law)",
+      "statement": "On the open wedge $\\Wp$, $R[g_F]$ is finite and analytic, including on the Davies surface. As one approaches the boundary role divisors in $\\overline{\\Wp}$, the scalar curvature has the leading behaviours R\\sim \\Rext\\,\\delta^{-3}\\ (T=0),\\qquad R\\sim C_\\Omega\\,J^{-4}\\ (\\Omega=0),\\qquad R\\sim C_\\Phi\\,Q^{-4}\\ (\\Phi_e=0), $\\Rext$ rational in $(S,Q,\\pi)$ with positive denominator and (Prop.~\\ref{prop:W}) $\\Rext<0$ on the open edge, and $C_\\Omega,C_\\Phi$ given by \\eqref{eq:COmega}--\\eqref{eq:CPhi}.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "sec:law, thm:law"
+    },
+    {
+      "kind": "construction",
+      "name": "Table of local singular types (divisor / local type / pole order / leading coefficient)",
+      "statement": "divisor & local type & pole order & leading coefficient\\\\ $T=0$ (extremal) & generic collapse & $3$ & $\\Rext=A_2^{-1}\\,\\partial_S\\log(G_JG_Q)|_{\\Sext}<0$\\\\ $\\Omega=0$ (spin) & parity--fixed reflection & $4$ & $C_\\Omega=-14/B_J$\\\\ $\\Phi_e=0$ (charge) & parity--fixed reflection & $4$ & $C_\\Phi=-14/B_Q$\\\\ $\\Omega=\\Phi_e=0$ (Schwarzschild) & double corner & wedge, $\\min 2$ & mixed stratum ($\\Rc$)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "sec:law, table of local types"
+    },
+    {
+      "kind": "construction",
+      "name": "Output charts (appendix): outer branches S(M,J,Q), J(M,S,Q), Q(M,S,J)",
+      "statement": "S=\\pi\\Big(2M^2-Q^2+2\\sqrt{M^4-M^2Q^2-J^2}\\Big), J=\\sqrt{M^4-M^2Q^2-w^2},\\qquad w:=\\frac{S}{2\\pi}-M^2+\\frac{Q^2}{2}, Q=\\sqrt{-\\frac{S}{\\pi}+\\frac{2}{\\pi}\\sqrt{\\pi S M^2-\\pi^2J^2}}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "app:charts"
+    }
+  ],
+  "dispositions": [
+    {"loc": "title/author/date", "status": "non-result"},
+    {"loc": "abstract", "status": "non-result (summary; results appear as units elsewhere)"},
+    {"loc": "sec:intro, paragraph 'The n=2 picture'", "status": "non-result, references unit eq:n2metric"},
+    {"loc": "sec:intro, paragraph 'The n=3 selection problem'", "status": "non-result (motivating discussion)"},
+    {"loc": "sec:intro, paragraph 'Result' with eq:main and numbered contributions 1-4", "status": "non-result summary; eq:main duplicates eq:Gi/eq:main content captured as eq:Gi unit; contributions reference thm:selection, thm:rational, thm:clean, thm:law, prop:mm5, prop:corner already captured"},
+    {"loc": "sec:intro, paragraph 'Method: local valuations, not global expansion'", "status": "non-result (methodological discussion)"},
+    {"loc": "sec:intro, paragraph 'Reader map'", "status": "non-result"},
+    {"loc": "sec:intro, paragraph 'Relation to GTD'", "status": "non-result"},
+    {"loc": "sec:intro, paragraph 'Verification'", "status": "non-result (process/tooling description)"},
+    {"loc": "sec:setup, def:wedge", "status": "unit-4"},
+    {"loc": "sec:setup, rem:domain", "status": "unit-5"},
+    {"loc": "sec:setup, eq:divisors", "status": "unit-6"},
+    {"loc": "sec:setup, def:davies", "status": "unit-7"},
+    {"loc": "sec:selection, paragraph 'Couplings' with eq:qi, eq:couplings, eq:rr", "status": "units 8,9,10"},
+    {"loc": "sec:selection, paragraph 'The family g_F(u)' with eq:family", "status": "unit-11"},
+    {"loc": "sec:selection, thm:selection and its proof", "status": "unit-12"},
+    {"loc": "sec:selection, eq:Gi and surrounding discussion", "status": "unit-13"},
+    {"loc": "sec:clean, thm:rational and proof", "status": "unit-14"},
+    {"loc": "sec:clean, eq:Dfactors", "status": "unit-15"},
+    {"loc": "sec:clean, prop:massfactor and proof", "status": "unit-16"},
+    {"loc": "sec:clean, prop:chargezero", "status": "unit-17"},
+    {"loc": "sec:clean, thm:clean and proof", "status": "unit-18"},
+    {"loc": "sec:lemmas, intro sentence", "status": "non-result (transition sentence)"},
+    {"loc": "sec:lemmas, lem:generic", "status": "unit-19"},
+    {"loc": "sec:lemmas, transition sentence before prop:mm5", "status": "non-result"},
+    {"loc": "sec:lemmas, prop:mm5 and proof", "status": "unit-20"},
+    {"loc": "sec:lemmas, lem:reflection (corollary)", "status": "unit-21"},
+    {"loc": "sec:lemmas, rem:transverse-poles", "status": "unit-22"},
+    {"loc": "sec:law subsec Reflection faces, intro sentence", "status": "non-result"},
+    {"loc": "sec:law, eq:COmega", "status": "unit-23"},
+    {"loc": "sec:law, eq:CPhi", "status": "unit-24"},
+    {"loc": "sec:law, unlabeled proposition after eq:CPhi", "status": "unit-25"},
+    {"loc": "sec:extremal, intro paragraph with eq:A2", "status": "unit-26"},
+    {"loc": "sec:extremal, eq:Cext", "status": "unit-27"},
+    {"loc": "sec:extremal, eq:denext", "status": "unit-28"},
+    {"loc": "sec:extremal, prop:denpos", "status": "unit-29"},
+    {"loc": "sec:extremal, rem:interlock", "status": "unit-30"},
+    {"loc": "sec:gate, eq:Wsign", "status": "unit-31"},
+    {"loc": "sec:gate, prop:W and proof", "status": "unit-32"},
+    {"loc": "sec:corner, intro paragraph with eq:cornermetric", "status": "unit-33"},
+    {"loc": "sec:corner, prop:corner", "status": "unit-34"},
+    {"loc": "sec:corner, corner residues and mixed excess paragraph", "status": "unit-35"},
+    {"loc": "sec:law, thm:law", "status": "unit-36"},
+    {"loc": "sec:law, table of local types", "status": "unit-37"},
+    {"loc": "sec:law, closing sentence after table", "status": "non-result"},
+    {"loc": "sec:discussion, paragraph 'What selects the metric'", "status": "non-result (summary of thm:selection)"},
+    {"loc": "sec:discussion, paragraph 'Why 3/4/4'", "status": "non-result (summary of prop:mm5/thm:law/prop:corner)"},
+    {"loc": "sec:discussion, paragraph 'Locality, and why this is economical'", "status": "non-result (methodological discussion)"},
+    {"loc": "app:charts, output branch formulas", "status": "unit-38"},
+    {"loc": "app:charts, remaining paragraphs (role-role channel discussion)", "status": "non-result (restates eq:rr and prop:chargezero)"},
+    {"loc": "app:certs, certificate list", "status": "non-result (tooling/process description)"},
+    {"loc": "thebibliography", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 38,
+    "by_kind": {
+      "formula": 16,
+      "definition": 2,
+      "theorem": 4,
+      "proposition": 7,
+      "lemma": 1,
+      "corollary": 1,
+      "construction": 3,
+      "example": 1,
+      "worked-result": 3
+    },
+    "dispositioned": 52
+  }
+}

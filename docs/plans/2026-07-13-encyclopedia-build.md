@@ -197,6 +197,17 @@ Report the two counts; they must be equal.
 
 ---
 
+
+
+### Task 4b: Relations sweep (cross-document upgrade/supersession discovery)
+
+Runs after extraction, before merge. Discovers what MR-rulings would otherwise hand-enter:
+- [ ] **Step 1 (mechanical, ~free):** grep every in-scope doc for (a) mentions of other corpus doc names/stems, (b) relation phrases (supersede/correct/upgrade/replace/extend/improve/refine/formerly/"previous version"). Emit candidate edge list `audit/relations_candidates.json`.
+- [ ] **Step 2 (targeted agents, Sonnet):** only for docs with candidates — classify each edge `upgrades|corrects|extends|uses|contradicts` with the verbatim grounding sentence. No grounding sentence → no edge. Write `audit/relations.json`.
+- [ ] **Step 3 (merge input):** merge consumes relations.json + object-collision pairs (units sharing internal_terms across sources) + draft chains + maintainer_rulings.md (override only). Consolidation presents upgraded accounts; inventory marks `upgraded-by`.
+- [ ] **Known-answer test:** the sweep must independently rediscover MR-001 (LANDEN v1.1 + LOCAL_CURVATURE v1.0 upgrade galois_horizon_cover v1.0). Failure = sweep defect; fix before trusting its output.
+- Extraction contract addendum (future runs incl. lev4): each unit/record gains optional `relations:[{target_doc, relation, grounding_quote}]` so in-document declarations are captured at read time.
+
 ### Task 5: Phase 4 — authoring (WORKFLOW)
 
 **Execution:** Workflow tool, parallel per subject. Deliverables are the human-facing markdown.

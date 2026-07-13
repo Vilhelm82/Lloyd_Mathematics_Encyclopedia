@@ -1,0 +1,390 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Status discipline labels (Established / Realization / Bridge / Conditional)",
+      "statement": "Established & A self-contained proof is included or reduces to a precise classical theorem whose hypotheses are checked.\\\\ Realization & Proved for a named family, not promoted to a universal statement for framed constraint hypersurfaces.\\\\ Bridge & An exact comparison or common architecture; no equivalence is asserted.\\\\ Conditional & Depends on a banked computation, certificate, or companion proof that must be re-verified before publication.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.1.3 Status discipline"
+    },
+    {
+      "kind": "construction",
+      "name": "The spine (common logical order and local/global instantiation)",
+      "statement": "\\boxed{\\begin{gathered} \\text{carrier}\\longrightarrow\\text{orbit quotient} \\longrightarrow\\text{account fibre}\\\\ \\longrightarrow\\text{admissible selection} \\longrightarrow\\text{typed strata} \\longrightarrow\\text{local normal form} \\end{gathered}} ... \\begin{array}{c@{\\qquad}c} \\textbf{framed constraint geometry}&\\textbf{global cover geometry}\\\\[1mm] \\text{active output-chart atlas}&\\text{signed radical carrier}\\\\ \\downarrow&\\downarrow\\\\ \\text{chart-orbit quotient}&\\text{norm eliminant and }U=m^2\\\\ \\downarrow&\\downarrow\\\\ \\text{curvature-channel account}&\\text{physical/shadow root fibre}\\\\ \\downarrow&\\downarrow\\\\ \\text{admissible metric}&\\text{first definite-pencil exit}\\\\ \\downarrow&\\downarrow\\\\ \\text{chart/isotropy strata}&\\text{collision/wall strata}. \\end{array}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "compressed": true,
+      "loc": "Sec.1.2 The spine"
+    },
+    {
+      "kind": "definition",
+      "name": "active chart-jet carrier",
+      "statement": "The group $G_{\\mathrm{act}}=S_3$ acts by re-solving the same relation in each output coordinate and transporting the jet by the finite inverse-function theorem. The carrier is \\[ \\mathcal O_r(x)=G_{\\mathrm{act}}\\cdot J_r(x). \\] Retaining coordinate values gives \\[ \\mathcal O_r^+(x) =G_{\\mathrm{act}}\\cdot(x_1,x_2,x_3,J_r(x)). \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.2.1 The local chart datum"
+    },
+    {
+      "kind": "notation",
+      "name": "Global cover data: signed norm, oriented axial lift, sign group, deck group",
+      "statement": "For real parameters $(M,N_1,\\ldots,N_k)$ define \\[ w_i(U)=\\sqrt{U+N_i^2},\\qquad s_\\varepsilon(U)=\\sum_i\\varepsilon_iw_i(U), \\quad\\varepsilon\\in\\{\\pm1\\}^k. \\] The signed norm is the polynomial \\[ N_k(U)=\\prod_{\\varepsilon\\in\\{\\pm1\\}^k} \\left(4M-s_\\varepsilon(U)\\right), \\] and its oriented axial lift is $q_k(m)=N_k(m^2)$. We distinguish \\[ H_{\\mathrm{sign}}=(C_2)^k,\\qquad G_{\\mathrm{deck}}=\\langle\\tau\\rangle,\\quad\\tau(m)=-m, \\] from $G_{\\mathrm{act}}$ and any global monodromy group; here $C_2$ is the cyclic group of order two.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.2.2 Global cover data"
+    },
+    {
+      "kind": "proposition",
+      "name": "non-identification guardrail",
+      "statement": "The constructions do not provide canonical identifications \\[ S_3\\not\\cong(C_2)^k,\\qquad X_r/S_3\\not\\cong\\operatorname{Spec}\\Q[U]/(N_k), \\qquad \\Sigma_r\\not\\equiv\\operatorname{Norm}. \\] Local chart recharting and global analytic-continuation monodromy also act on different sets.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.2.2 Global cover data"
+    },
+    {
+      "kind": "definition",
+      "name": "active-recharting invariant",
+      "statement": "A function $\\phi:X_r\\to Y$ is an order-$r$ active-recharting invariant if \\[ \\phi(\\mathcal T_\\sigma\\xi)=\\phi(\\xi) \\] for every $\\sigma\\in S_3$ wherever both sides are defined.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Active Recharting Orbit Theorem (thm:orbit)",
+      "statement": "Let $\\pi_r:X_r\\to X_r/S_3$ be the set-orbit map. Then $\\phi:X_r\\to Y$ is an order-$r$ active-recharting invariant if and only if there is a unique $\\bar\\phi:X_r/S_3\\to Y$ satisfying \\[ \\phi=\\bar\\phi\\circ\\pi_r. \\] The same holds for the value-plus-jet carrier $X_r^+$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.3, Theorem 3.1 (thm:orbit)"
+    },
+    {
+      "kind": "proposition",
+      "name": "rational finite-jet action (prop:rationalaction)",
+      "statement": "At orders one and two, active output-chart recharting is a rational $S_3$ action whose denominators are powers of the relevant first derivatives. At each fixed finite order the same conclusion follows recursively from the finite inverse-function theorem.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.3, Proposition 3.2 (prop:rationalaction)"
+    },
+    {
+      "kind": "theorem",
+      "name": "bordered-minor channel reduction (thm:reduction)",
+      "statement": "Fix the oriented shape operator \\[ P=I-\\frac{gg^{\\mathsf T}}q,\\qquad S=-\\frac{PHP}{\\sqrt q}. \\] Then \\[ \\sigma_r(S) =\\frac{\\widehat{\\mathcal C}_r(1,1)}{q^{(r+2)/2}} =\\sum_{p+s=r}\\kappa_{r;p,s}. \\] If $V_r=\\R^{r+1}$ is the ambient coefficient space and \\[ \\Sigma_r:V_r\\to\\R,\\qquad (c_0,\\ldots,c_r)\\longmapsto\\sum_jc_j, \\] then \\[ 0\\longrightarrow\\ker\\Sigma_r \\longrightarrow V_r \\mathop{\\longrightarrow}^{\\Sigma_r}\\R \\longrightarrow0 \\] is exact. A geometrically realizable channel vector lies in the affine hyperplane over the reduced elementary extrinsic curvature $\\sigma_r$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.4, Theorem 4.1 (thm:reduction)"
+    },
+    {
+      "kind": "construction",
+      "name": "bordered-minor channel polynomial $\\widehat{\\mathcal C}_r(t,v)$ and channel coefficients $\\kappa_{r;p,s}$",
+      "statement": "Let $F:\\R^n\\to\\R$ define a regular hypersurface point and put \\[ g=\\nabla F,\\qquad H=\\nabla^2F,\\qquad q=g^{\\mathsf T}g\\neq0. \\] In the distinguished coordinate frame, split \\[ H=H_c+H_s,\\qquad H_s=\\operatorname{diag}(H),\\qquad H_c=H-H_s. \\] For $1\\leq r\\leq n-1$ define \\[ \\widehat{\\mathcal C}_r(t,v) =(-1)^{r+1}\\sum_{|I|=r+1} \\det\\begin{pmatrix} 0&g_I^{\\mathsf T}\\\\ g_I&(tH_c+vH_s)_I \\end{pmatrix} =\\sum_{p+s=r}t^pv^s\\widehat\\kappa_{r;p,s}. \\] Set \\[ \\kappa_{r;p,s} =\\frac{\\widehat\\kappa_{r;p,s}}{q^{(r+2)/2}}. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.4 Channel accounts and invariant reduction"
+    },
+    {
+      "kind": "corollary",
+      "name": "gauge-channel transport (cor:gauge)",
+      "statement": "The oriented shape operator and every $\\sigma_r$ are fixed, while \\[ C_r(\\widetilde F)-C_r(F)\\in\\ker\\Sigma_r. \\] For $n=3,r=2$ this is \\[ \\delta\\kc+\\delta\\kint+\\delta\\ks=0. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.4.1 Gauge transport (cor:gauge)"
+    },
+    {
+      "kind": "formula",
+      "name": "The Gaussian three-channel theorem",
+      "statement": "For a regular implicit surface in $\\R^3$, \\[ \\KG=\\kc+\\kint+\\ks. \\] For a graph $z=h(x,y)$, with $Q_0=1+h_x^2+h_y^2$, \\[ \\kc=-\\frac{h_{xy}^2}{Q_0^2},\\qquad \\ks=\\frac{h_{xx}h_{yy}}{Q_0^2},\\qquad \\kint=0. \\] Thus the three active output-chart graph records lie on the one-dimensional slice \\[ \\kint=0,\\qquad \\kc+\\ks=\\KG \\] inside the two-dimensional affine account plane over $\\KG$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.4.3 The Gaussian three-channel theorem"
+    },
+    {
+      "kind": "theorem",
+      "name": "two-realization quotient--selection separation (thm:separation)",
+      "statement": "The local chart and global cover realizations share the following exact separation. (a) In the local realization, the reduced invariant $\\sigma_r$ does not determine a channel representative whenever $\\ker\\Sigma_r\\neq0$. Graph normalization, defining-function gauge, or a metric construction supplies additional representative data. (b) In the global realization, the polynomial $N_k(U)$ determines an unordered root multiset and does not by itself label one root as physical. On the strict chamber, an oriented definite pencil selects the physical root as its first positive boundary exit. (c) Neither selection is part of the bare invariant quotient.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.5, Theorem 5.1 (thm:separation)"
+    },
+    {
+      "kind": "construction",
+      "name": "Kerr--Newman weighted inverse-channel metric family $g_F(\\eta)$",
+      "statement": "For the Kerr--Newman relation $M^2=U(S,J,Q)$, each output coordinate $i$ carries two mass--coordinate couplings and one coordinate--coordinate coupling. Denote the coordinate--coordinate weight by $\\eta$: \\[ g_F(\\eta)_{ii} =q_i^2\\left( \\Lambda_{i,\\{M,j\\}}^{-2} +\\Lambda_{i,\\{M,k\\}}^{-2} +\\eta\\Lambda_{i,\\{j,k\\}}^{-2} \\right). \\] Let \\[ \\Wp=\\{S,J,Q>0:U_S>0\\} \\] be the outer physical wedge.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.6, before Theorem 6.1"
+    },
+    {
+      "kind": "theorem",
+      "name": "family-relative Kerr--Newman selection (thm:metricselection)",
+      "statement": "\\realization. Within the displayed weighted family: (i) each $\\eta>0$ produces an interior metric and curvature pole at a coordinate--coordinate coupling zero; (ii) each $\\eta<0$ loses positive definiteness near that zero; (iii) $\\eta=0$ is positive definite and interior-regular on $\\Wp$, while retaining the desired mass--coordinate boundary divergences. Thus $g_F(0)$ is the unique admissible member of this family.",
+      "tag_from_source": "Realization",
+      "reuse_shelf": false,
+      "loc": "Sec.6, Theorem 6.1 (thm:metricselection)"
+    },
+    {
+      "kind": "corollary",
+      "name": "analytic corridor (cor:interior)",
+      "statement": "\\conditional. The scalar curvature of $g_F(0)$ is analytic on $\\Wp$, including the Davies surface, and its singular support in the closure is contained in \\[ \\{T=0\\}\\cup\\{\\Omega=0\\}\\cup\\{\\Phi_e=0\\}. \\]",
+      "tag_from_source": "Conditional",
+      "reuse_shelf": false,
+      "loc": "Sec.6, Corollary 6.2 (cor:interior)"
+    },
+    {
+      "kind": "theorem",
+      "name": "generic normalization--reflection chain (thm:genericcover)",
+      "statement": "Assume the square classes of $m^2+N_i^2$ are independent. Then: (i) $E/L$ is multiquadratic with group $H_{\\mathrm{sign}}=(C_2)^k$; (ii) the stabilizer of $s$ in $H_{\\mathrm{sign}}$ is trivial, hence $L(s)=E$; (iii) the orbit norm \\[ \\Phi_k(m,M)= \\prod_{\\varepsilon\\in\\{\\pm1\\}^k} \\left(4M-\\sum_i\\varepsilon_iw_i\\right) \\] lies in $F_0[m,M]$, is even in $m$, and equals $N_k(U,M)$; (iv) the observable-field map induces \\[ F[m]/(\\Phi_k)\\cong E; \\] (v) $N_k(U)$ is irreducible over $F$ and has degree \\[ \\delta_k=\\frac12\\left( 2^k-\\mathbf 1_{2\\mid k}\\binom{k}{k/2} \\right); \\] (vi) the involution \\[ \\tau(m)=-m,\\qquad\\tau(w_i)=w_i \\] has fixed field $E^\\tau=F(U)$, and every $w_i$ descends to $F(U)$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "compressed": true,
+      "loc": "Sec.7.1, Theorem 7.1 (thm:genericcover)"
+    },
+    {
+      "kind": "construction",
+      "name": "sign-conjugate Nie--Parrilo--Sturmfels pencil $L(m)$ and mass chamber $\\Cham$",
+      "statement": "Let $X_i,Z_i$ be Pauli matrices acting in the $i$th tensor slot and put \\[ L_0=4MI+\\sum_iN_iX_i,\\qquad Z=\\sum_iZ_i,\\qquad L(m)=L_0-mZ. \\] This is the sign-conjugate form of the Nie--Parrilo--Sturmfels pencil, with \\[ \\det L(m)=N_k(m^2). \\] Define \\[ \\Cham=\\left\\{(M,N):4M>\\sum_i|N_i|\\right\\}. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.7.2, before Lemma 7.2"
+    },
+    {
+      "kind": "lemma",
+      "name": "chamber equals definiteness (lem:definite)",
+      "statement": "\\[ L_0\\succ0\\quad\\Longleftrightarrow\\quad(M,N)\\in\\Cham. \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.7.2, Lemma 7.2 (lem:definite)"
+    },
+    {
+      "kind": "theorem",
+      "name": "spectral chamber and physical selection (thm:cover)",
+      "statement": "\\established. Let \\[ D_k= \\begin{cases} 2^k,&k\\text{ odd},\\\\ 2^k-\\binom{k}{k/2},&k\\text{ even}, \\end{cases} \\qquad\\delta_k=D_k/2. \\] For every real $(M,N)\\in\\Cham$, including zero or repeated charges: (i) $\\rank C=\\delta_k$ and \\[ N_k(U)=\\det(L_0) \\prod_{j=1}^{\\delta_k} \\left(1-U\\sigma_j(T)^2\\right); \\] (ii) every root of $N_k$ is real and strictly positive; (iii) each sign vector with positive imbalance $a_\\varepsilon=\\sum_i\\varepsilon_i>0$ crosses the level $4M$ exactly once and transversely, while zero- and negative-imbalance sheets do not cross; (iv) the all-plus root $U_{\\mathrm{phys}}$ is the unique least root; (v) \\[ U_{\\mathrm{phys}} =\\lambda_{\\max}\\left( L_0^{-1/2}ZL_0^{-1/2} \\right)^{-2} =\\left[ \\max_{v\\neq0}\\frac{v^{\\mathsf T}Zv} {v^{\\mathsf T}L_0v} \\right]^{-2}; \\] (vi) if $N_k(U)=\\sum_{r=0}^{\\delta_k}c_rU^r$, then $(-1)^rc_r>0$ for every $r$.",
+      "tag_from_source": "Established",
+      "reuse_shelf": true,
+      "compressed": true,
+      "loc": "Sec.7.2, Theorem 7.3 (thm:cover)"
+    },
+    {
+      "kind": "corollary",
+      "name": "four-channel global simplicity",
+      "statement": "For $k=4$, if $N_i^2\\neq N_j^2$ for $i\\neq j$, then all five roots are simple at every strict-chamber point. The physical root is first, and larger $|N_i|$ gives the later associated single-minus shadow root.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.7.2, Corollary (four-channel global simplicity)"
+    },
+    {
+      "kind": "corollary",
+      "name": "physical analytic section",
+      "statement": "The map $(M,N)\\mapsto U_{\\mathrm{phys}}(M,N)$ is real-analytic on the strict chamber and is fixed by continuation around every loop contained in that chamber.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.7.2, Corollary (physical analytic section)"
+    },
+    {
+      "kind": "theorem",
+      "name": "$S_5$ obstruction (thm:S5)",
+      "statement": "\\conditional. Assuming the exact Dedekind certificates described in the companion calculation, $N_4$ is irreducible over $F$ with generic Galois group $S_5$. Consequently the generic seed mass-square is not expressible by radicals over the observable field.",
+      "tag_from_source": "Conditional",
+      "reuse_shelf": false,
+      "loc": "Sec.8, Theorem 8.1 (thm:S5)"
+    },
+    {
+      "kind": "corollary",
+      "name": "totally real arithmetic, correctly scoped",
+      "statement": "Every strict-chamber specialization has five positive real roots counted with multiplicity. Any rational or algebraic chamber specialization that is separately certified irreducible with Galois group $S_5$ defines a totally real $S_5$ quintic field.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.8, Corollary (totally real arithmetic, correctly scoped)"
+    },
+    {
+      "kind": "example",
+      "name": "specialization guardrail: $(M,N_1,N_2,N_3,N_4)=(2,1,1,1,1)$",
+      "statement": "Generic $S_5$ does not persist at every chamber point. At $(M,N_1,N_2,N_3,N_4)=(2,1,1,1,1)$, \\[ N_4(U)=2^{30}(3-U)(15-U)^4. \\] The physical root is simple while four shadow sheets collide.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.8, Remark (specialization guardrail)"
+    },
+    {
+      "kind": "proposition",
+      "name": "ordered horizon reconstruction",
+      "statement": "\\conditional. Under the generic descent and square-class hypotheses, signed radicals lie in $F(U)$, the oriented axis field is obtained by adjoining $m$, and the ordered horizon field is generated by either normalized horizon entropy. The rational entropy product reconstructs its conjugate.",
+      "tag_from_source": "Conditional",
+      "reuse_shelf": false,
+      "loc": "Sec.8, Proposition (ordered horizon reconstruction)"
+    },
+    {
+      "kind": "lemma",
+      "name": "fixed-germ parity",
+      "statement": "If a scalar invariant $R(x,y)$ is constructed naturally from a metric germ whose components are even in $x$, then $R(-x,y)=R(x,y)$. Its Laurent expansion contains no odd powers of $x$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.9, Lemma (fixed-germ parity)"
+    },
+    {
+      "kind": "proposition",
+      "name": "generic quadratic collapse (prop:generic)",
+      "statement": "Let a diagonal metric satisfy \\[ g_{xx}=Ax^2+O(x^3),\\qquad g_{\\alpha\\alpha} =P_{\\alpha0}+P_{\\alpha1}x+O(x^2), \\quad AP_{\\alpha0}\\neq0. \\] Then \\[ R= \\frac1A\\sum_{\\alpha=1}^{m} \\frac{P_{\\alpha1}}{P_{\\alpha0}}x^{-3} +O(x^{-2}). \\] The pole has exact order three only if the displayed coefficient is nonzero.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.9, Proposition 9.1 (prop:generic)"
+    },
+    {
+      "kind": "theorem",
+      "name": "pure parity-fixed inverse-channel normal form (thm:paritynormal)",
+      "statement": "For $m\\geq1$, $B>0$, and $A_\\alpha>0$, \\[ ds^2=Bx^2dx^2+x^{-2}\\sum_{\\alpha=1}^{m} A_\\alpha dy_\\alpha^2 \\] has scalar curvature \\[ R=-\\frac{m(m+5)}B x^{-4}. \\] The coefficient is independent of all transverse amplitudes.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.9, Theorem 9.2 (thm:paritynormal)"
+    },
+    {
+      "kind": "corollary",
+      "name": "asymptotic fixed face",
+      "statement": "Assume a diagonal, even, $C^2$ polyhomogeneous germ for which \\[ g_{xx}=B(y)x^2+O(x^4),\\qquad g_{\\alpha\\alpha}=A_\\alpha(y)x^{-2}+O(1), \\] with positive $B,A_\\alpha$ and uniform control of the stated remainders and transverse derivatives. Then \\[ R=-\\frac{m(m+5)}{B(y)}x^{-4}+O(x^{-2}). \\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Sec.9, Corollary (asymptotic fixed face)"
+    },
+    {
+      "kind": "proposition",
+      "name": "conditional corner vertex rule (prop:corner)",
+      "statement": "\\conditional. Suppose a diagonal metric has specified monomial weights \\[ g_i=h_i(s)x^{p_i}y^{q_i}u_i(x,y,s), \\] where each $u_i$ is a nonvanishing polyhomogeneous unit and the polar coefficients below are nonzero. Then the polar part of scalar curvature is supported on the candidate vertices \\[ V_1=(-(p_1+2),-q_1),\\quad V_2=(-p_2,-(q_2+2)),\\quad V_0=(-p_0,-q_0). \\] Along $x=\\rho\\epsilon^{a_x}$, $y=\\epsilon^{a_y}$, the pole order is the support function of the surviving vertices.",
+      "tag_from_source": "Conditional",
+      "reuse_shelf": false,
+      "loc": "Sec.9.1 Corners, Proposition (prop:corner)"
+    },
+    {
+      "kind": "theorem",
+      "name": "open-stratum inverse-channel complementarity (thm:344)",
+      "statement": "\\conditional. For the selected metric $g_F(0)$: (i) scalar curvature is analytic in the open outer wedge, including on the Davies surface; (ii) on the open generic extremal stratum $T=0$, away from its intersections with reflection faces, curvature has exact pole order three; (iii) on the open reflection-fixed strata $\\Omega=0$ and $\\Phi_e=0$, away from further intersections, curvature has exact pole order four and leading coefficient $-14/B$; (iv) the verified Schwarzschild intersection $\\Omega=\\Phi_e=0$ has a direction-dependent Newton wedge.",
+      "tag_from_source": "Conditional",
+      "reuse_shelf": false,
+      "loc": "Sec.10, Theorem 10.1 (thm:344)"
+    },
+    {
+      "kind": "proposition",
+      "name": "local and global symmetry are independent",
+      "statement": "\\bridge. After lifting local chart-labelled data to every analytically continued solution sheet, global monodromy acts on the sheet index while local chart permutation acts on the coordinate index. When analytic continuation preserves the coordinate labels, the two actions commute; they are not canonically identified.",
+      "tag_from_source": "Bridge",
+      "reuse_shelf": false,
+      "loc": "Sec.11.1 Self-glue monodromy, Proposition"
+    },
+    {
+      "kind": "formula",
+      "name": "safe algebraic statement on the third-kind differential residue",
+      "statement": "The safe algebraic statement is narrower: for the explicitly defined third-kind differential on the specified curve, the weighted residue is four and the two oriented indentations differ from the principal value by $\\pm4\\pi i$, hence from one another by $8\\pi i$. Its interpretation in the original DBP realization requires the missing differential and cycle derivation.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Sec.11.2 Corrected curvature constants, Remark"
+    },
+    {
+      "kind": "prediction",
+      "name": "intrinsic orbit--quotient--selection principle",
+      "statement": "There is a class of systems equipped with \\[ (\\text{carrier},\\text{ symmetry},\\text{ quotient}, \\text{ real chamber},\\text{ selected section},\\text{ wall data}) \\] and morphisms preserving these data, such that: (i) the local active-recharting systems and global horizon-cover systems are objects of the class; (ii) invariant observables factor through the quotient; (iii) physical observables require the selected section; (iv) selected sections avoid the interior branch locus; (v) boundary degenerations are typed functorially by stabiliser and wall data.",
+      "tag_from_source": "conjecture",
+      "reuse_shelf": false,
+      "loc": "Sec.13, Conjecture (intrinsic orbit--quotient--selection principle)"
+    },
+    {
+      "kind": "notation",
+      "name": "Notation collision ledger",
+      "statement": "mass square & $U=m^2$ & metric-family $u$\\\\ coordinate--coordinate metric weight & $\\eta$ & mass-square $u$\\\\ channel polynomial variable & $v$ & mass-square $U$\\\\ gradient norm & $q=g^{\\mathsf T}g$ & charge $Q$ without context\\\\ active chart group & $G_{\\mathrm{act}}=S_3$ & global monodromy group\\\\ sign group & $H_{\\mathrm{sign}}=(C_2)^k$ & axial deck group\\\\ axial deck group & $G_{\\mathrm{deck}}=\\langle\\tau\\rangle$ & charge reflection\\\\ mass chamber & $\\Cham$ & outer KN wedge $\\Wp$\\\\ channel tuple & $(\\kc,\\kint,\\ks)$ & alternating tuple orders",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Appendix B, Notation collision ledger"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/author/date block", "status": "non-result"},
+    {"loc": "Abstract", "status": "non-result (summary of results, no new quotable identity beyond what is captured in units)"},
+    {"loc": "Table of contents", "status": "non-result"},
+    {"loc": "Sec.1 Introduction, Sec.1.1 Scope and terminology", "status": "non-result"},
+    {"loc": "Sec.1.2 The spine", "status": "unit-2 (construction)"},
+    {"loc": "Sec.1.3 Status discipline table", "status": "unit-1 (notation)"},
+    {"loc": "Sec.1.3, STOP--PROOF note after status table", "status": "non-result (process caveat, not a math claim)"},
+    {"loc": "Sec.2.1 The local chart datum, intro text", "status": "non-result (context prose)"},
+    {"loc": "Sec.2.1, Definition (active chart-jet carrier)", "status": "unit-3 (definition)"},
+    {"loc": "Sec.2.2 Global cover data, displayed formulas", "status": "unit-4 (notation)"},
+    {"loc": "Sec.2.2, Proposition (non-identification guardrail)", "status": "unit-5 (proposition)"},
+    {"loc": "Sec.2.2, proof of non-identification guardrail", "status": "non-result (proof text)"},
+    {"loc": "Sec.2.2, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.3, Definition (active-recharting invariant)", "status": "unit-6 (definition)"},
+    {"loc": "Sec.3, Theorem (Active Recharting Orbit Theorem, thm:orbit) and proof", "status": "unit-7 (theorem); proof is non-result"},
+    {"loc": "Sec.3, Proposition (rational finite-jet action, prop:rationalaction)", "status": "unit-8 (proposition)"},
+    {"loc": "Sec.3, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.3, Remark (mixed invariants)", "status": "non-result (discursive caveat, no new quotable identity)"},
+    {"loc": "Sec.4, intro text defining g,H,q,H_c,H_s and channel polynomial", "status": "unit-9 (construction: bordered-minor channel polynomial)"},
+    {"loc": "Sec.4, Theorem (bordered-minor channel reduction, thm:reduction) and proof route", "status": "unit-10 (theorem); proof route is non-result"},
+    {"loc": "Sec.4, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.4.1 Gauge transport, displayed transformation formulas", "status": "non-result (setup for corollary, subsumed in unit-11 statement context)"},
+    {"loc": "Sec.4.1, Corollary (gauge-channel transport, cor:gauge)", "status": "unit-11 (corollary)"},
+    {"loc": "Sec.4.1, Remark after cor:gauge", "status": "non-result (scope caveat about reachability and orientation sign flip)"},
+    {"loc": "Sec.4.3 The Gaussian three-channel theorem, displayed formulas", "status": "unit-12 (formula)"},
+    {"loc": "Sec.4.3, two STOP--PROOF notes", "status": "non-result"},
+    {"loc": "Sec.5, Theorem (two-realization quotient--selection separation, thm:separation) and proof", "status": "unit-13 (theorem); proof is non-result"},
+    {"loc": "Sec.5, Remark after thm:separation", "status": "non-result"},
+    {"loc": "Sec.6, intro/displayed metric family formula", "status": "unit-14 (construction: weighted metric family g_F(eta))"},
+    {"loc": "Sec.6, Theorem (family-relative Kerr--Newman selection, thm:metricselection) and proof route", "status": "unit-15 (theorem); proof route is non-result"},
+    {"loc": "Sec.6, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.6, Corollary (analytic corridor, cor:interior)", "status": "unit-16 (corollary)"},
+    {"loc": "Sec.6, STOP--PROOF note after cor:interior", "status": "non-result"},
+    {"loc": "Sec.7 Selection realization II, intro text", "status": "non-result"},
+    {"loc": "Sec.7.1 Generic algebraic theorem, notation setup (F_0,L,w_i,E,s,F,U)", "status": "non-result (notation subsumed in thm:genericcover statement)"},
+    {"loc": "Sec.7.1, Theorem (generic normalization--reflection chain, thm:genericcover) and proof route", "status": "unit-17 (theorem); proof route is non-result"},
+    {"loc": "Sec.7.1, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.7.2 The pointwise real theorem, intro/pencil definitions", "status": "unit-18 (construction: sign-conjugate NPS pencil and chamber)"},
+    {"loc": "Sec.7.2, Lemma (chamber equals definiteness, lem:definite) and proof", "status": "unit-19 (lemma); proof is non-result"},
+    {"loc": "Sec.7.2, block-diagonalization setup (X_all, A,B,C,T)", "status": "non-result (construction subsumed as context for thm:cover)"},
+    {"loc": "Sec.7.2, Theorem (spectral chamber and physical selection, thm:cover) and proof", "status": "unit-20 (theorem); proof is non-result"},
+    {"loc": "Sec.7.2, Corollary (four-channel global simplicity) and proof", "status": "unit-21 (corollary); proof is non-result"},
+    {"loc": "Sec.7.2, Corollary (physical analytic section) and proof", "status": "unit-22 (corollary); proof is non-result"},
+    {"loc": "Sec.7.2, two STOP--PROOF notes", "status": "non-result"},
+    {"loc": "Sec.8 Four-charge arithmetic consequences, intro text", "status": "non-result"},
+    {"loc": "Sec.8, Theorem ($S_5$ obstruction, thm:S5) and proof (certificate route)", "status": "unit-23 (theorem); proof is non-result"},
+    {"loc": "Sec.8, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.8, Corollary (totally real arithmetic, correctly scoped)", "status": "unit-24 (corollary)"},
+    {"loc": "Sec.8, Remark (specialization guardrail) with worked numeric example", "status": "unit-25 (example)"},
+    {"loc": "Sec.8, Proposition (ordered horizon reconstruction)", "status": "unit-26 (proposition)"},
+    {"loc": "Sec.8, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.9 Involution, parity, and local curvature valuations, intro text", "status": "non-result"},
+    {"loc": "Sec.9, Lemma (fixed-germ parity) and proof", "status": "unit-27 (lemma); proof is non-result"},
+    {"loc": "Sec.9, Proposition (generic quadratic collapse, prop:generic)", "status": "unit-28 (proposition)"},
+    {"loc": "Sec.9, Theorem (pure parity-fixed inverse-channel normal form, thm:paritynormal) and proof", "status": "unit-29 (theorem); proof is non-result"},
+    {"loc": "Sec.9, Corollary (asymptotic fixed face)", "status": "unit-30 (corollary)"},
+    {"loc": "Sec.9, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.9.1 Corners, intro text", "status": "non-result"},
+    {"loc": "Sec.9.1, Proposition (conditional corner vertex rule, prop:corner)", "status": "unit-31 (proposition)"},
+    {"loc": "Sec.9.1, two STOP--PROOF notes", "status": "non-result"},
+    {"loc": "Sec.10 Kerr--Newman complementarity as boundary realization, Theorem (open-stratum inverse-channel complementarity, thm:344) and dependency proof", "status": "unit-32 (theorem); proof is non-result"},
+    {"loc": "Sec.10, two STOP--PROOF notes", "status": "non-result"},
+    {"loc": "Sec.10, Remark (scope)", "status": "non-result"},
+    {"loc": "Sec.11 Global continuation and arithmetic periods remain companions, Sec.11.1 intro text", "status": "non-result"},
+    {"loc": "Sec.11.1, Proposition (local and global symmetry are independent)", "status": "unit-33 (proposition)"},
+    {"loc": "Sec.11.1, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.11.2 Corrected curvature constants, intro text", "status": "non-result"},
+    {"loc": "Sec.11.2, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.11.2, Remark (safe algebraic statement)", "status": "unit-34 (formula)"},
+    {"loc": "Sec.12 What the paper absorbs and what it retires (list and prose)", "status": "non-result (bookkeeping/meta list)"},
+    {"loc": "Sec.13 The remaining unification theorem, Conjecture (intrinsic orbit--quotient--selection principle)", "status": "unit-35 (prediction)"},
+    {"loc": "Sec.13, STOP--PROOF note", "status": "non-result"},
+    {"loc": "Sec.14 Conclusion", "status": "non-result"},
+    {"loc": "Appendix A, Source absorption map (table)", "status": "non-result (process/bookkeeping table, not a math result)"},
+    {"loc": "Appendix B, Notation collision ledger (table)", "status": "unit-36 (notation)"},
+    {"loc": "Appendix C, Bibliographic placeholders", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 36,
+    "by_kind": {
+      "theorem": 9,
+      "lemma": 2,
+      "proposition": 6,
+      "corollary": 6,
+      "definition": 2,
+      "notation": 3,
+      "formula": 2,
+      "construction": 4,
+      "prediction": 1,
+      "example": 1
+    },
+    "dispositioned": 76
+  }
+}

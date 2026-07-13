@@ -1,0 +1,104 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Essential_Dimension_Collapse_AF/Essential Dimension Collapse at AF Saturation.md",
+  "units": [
+    {
+      "id": 1,
+      "kind": "construction",
+      "name": "Isotropic test surface F at (1,1,1)",
+      "statement": "the isotropic surface F = x₁² + x₂² + x₃² + a(x₁x₂ + x₂x₃ + x₃x₁) − 3 at (1,1,1)",
+      "tag_from_source": "OBSERVATION (single surface)",
+      "reuse_shelf": true,
+      "loc": "Observation, para 1"
+    },
+    {
+      "id": 2,
+      "kind": "worked-result",
+      "name": "Gaussian curvature vanishes at a=2",
+      "statement": "At a = 2:\n- K_G = (a−2)²/(3c²) = 0",
+      "tag_from_source": "OBSERVATION (single surface)",
+      "reuse_shelf": true,
+      "loc": "Observation, bullet list under 'At a = 2'"
+    },
+    {
+      "id": 3,
+      "kind": "formula",
+      "name": "Polynomial factorization of F at a=2",
+      "statement": "Polynomial factors: F = (x₁ + x₂ + x₃)² − 3",
+      "tag_from_source": "OBSERVATION (single surface)",
+      "reuse_shelf": true,
+      "loc": "Observation, bullet list under 'At a = 2'"
+    },
+    {
+      "id": 4,
+      "kind": "worked-result",
+      "name": "Essential dimension collapse 3→1",
+      "statement": "Essential dimension drops 3 → 1",
+      "tag_from_source": "OBSERVATION (single surface)",
+      "reuse_shelf": false,
+      "loc": "Observation, bullet list under 'At a = 2'"
+    },
+    {
+      "id": 5,
+      "kind": "formula",
+      "name": "Perfect coupling-self balance at a=2",
+      "statement": "κ_c = κ_s = 4/(3c²) — perfect coupling-self balance",
+      "tag_from_source": "OBSERVATION (single surface)",
+      "reuse_shelf": true,
+      "loc": "Observation, bullet list under 'At a = 2'"
+    },
+    {
+      "id": 6,
+      "kind": "worked-result",
+      "name": "AF saturation maintained through transition",
+      "statement": "Δ_AF still equals 0 — AF saturation maintained",
+      "tag_from_source": "OBSERVATION (single surface)",
+      "reuse_shelf": false,
+      "loc": "Observation, bullet list under 'At a = 2'"
+    },
+    {
+      "id": 7,
+      "kind": "prediction",
+      "name": "Three-concept confluence at one geometric event",
+      "statement": "Three framework concepts meet at one geometric event:\n1. **Decomposition:** coupling-self balance (κ_c = κ_s)\n2. **Essential dimension:** polynomial factors, dimension collapses\n3. **AF saturation:** Δ_AF = 0 maintained through the transition",
+      "tag_from_source": "OBSERVATION (single surface); \"could be a deep structural connection or it could be an artefact of the symmetry\"",
+      "reuse_shelf": false,
+      "loc": "Observation, numbered list following bullets"
+    },
+    {
+      "id": 8,
+      "kind": "prediction",
+      "name": "Upgrade criterion — pattern on ≥3 independent surfaces",
+      "statement": "If the pattern holds on ≥3 independent surfaces with different symmetry groups, upgrade to Tier 2",
+      "tag_from_source": "Tier 3 (proposed upgrade condition, not yet met)",
+      "reuse_shelf": false,
+      "loc": "What to Do Next, bullet 3"
+    }
+  ],
+  "dispositions": [
+    { "loc": "Title (line 1)", "disposition": "non-result" },
+    { "loc": "Metadata block: Status/Type/Source (lines 3-5)", "disposition": "non-result" },
+    { "loc": "Observation heading (line 9)", "disposition": "continuation" },
+    { "loc": "Observation intro sentence naming the surface (line 11)", "disposition": "unit-1" },
+    { "loc": "'At a = 2' bullet: K_G formula (line 14)", "disposition": "unit-2" },
+    { "loc": "'At a = 2' bullet: polynomial factorization (line 15)", "disposition": "unit-3" },
+    { "loc": "'At a = 2' bullet: essential dimension drop (line 16)", "disposition": "unit-4" },
+    { "loc": "'At a = 2' bullet: coupling-self balance (line 17)", "disposition": "unit-5" },
+    { "loc": "'At a = 2' bullet: AF saturation maintained (line 18)", "disposition": "unit-6" },
+    { "loc": "Numbered list of three framework concepts (lines 20-23)", "disposition": "unit-7" },
+    { "loc": "Significance heading and paragraph (lines 25-27)", "disposition": "non-result" },
+    { "loc": "What to Do Next heading (line 29)", "disposition": "continuation" },
+    { "loc": "What to Do Next bullet: search other surfaces (line 31)", "disposition": "non-result" },
+    { "loc": "What to Do Next bullet: check AF/coupling-self at transitions (line 32)", "disposition": "non-result" },
+    { "loc": "What to Do Next bullet: upgrade criterion (line 33)", "disposition": "unit-8" }
+  ],
+  "counts": {
+    "units": 8,
+    "by_kind": {
+      "construction": 1,
+      "worked-result": 3,
+      "formula": 2,
+      "prediction": 2
+    },
+    "dispositioned": 15
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Gradient_Focusing_Classification/Gradient Focusing Classification.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Proposed Five-Fault Taxonomy",
+      "statement": "1. **Coupling fault** — κ_c changes via cross-derivative shift\n2. **Self fault** — κ_s changes via diagonal Hessian shift\n3. **Interaction fault** — κ_int changes via joint coupling-self shift\n4. **Gradient modulation** — gradient drifts but Hessian structure fixed\n5. **Gradient focusing** — |g| minimises at fixed numerator (NEW)",
+      "tag_from_source": "HYPOTHESIS — Tier 3",
+      "reuse_shelf": true,
+      "loc": "## Proposed Five-Fault Taxonomy"
+    },
+    {
+      "kind": "formula",
+      "name": "Gradient Focusing metric K_G",
+      "statement": "K_G = numerator / |g|⁴.",
+      "tag_from_source": "HYPOTHESIS — Tier 3",
+      "reuse_shelf": true,
+      "loc": "## Mechanism"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gradient Focusing mechanism (fifth fault class)",
+      "statement": "At a phase transition, |g| reaches a local minimum (one gradient component → 0 because the isotherm inflects). The |g|⁴ denominator shrinks, K_G spikes — but the numerator stays approximately constant. This is geometrically distinct from coupling/self/interaction faults.",
+      "tag_from_source": "HYPOTHESIS — Tier 3",
+      "reuse_shelf": false,
+      "loc": "## Mechanism"
+    },
+    {
+      "kind": "prediction",
+      "name": "Gradient focusing / phase-transition correspondence hypothesis",
+      "statement": "Plausible physical interpretation: thermodynamic phase transitions correspond to gradient focusing rather than coupling singularities",
+      "tag_from_source": "Consistent with Finding 3 (cone tip progression — near-zero gradient amplification); \"Not a theorem. The mathematical content is correct: when |g| → 0, the 1/|g|⁴ factor amplifies noise catastrophically. The physical interpretation — that thermodynamic phase transitions correspond to gradient focusing rather than coupling singularities — is plausible but untested across enough systems to be called a theorem. Reframe as a hypothesis.\"",
+      "reuse_shelf": false,
+      "loc": "## Evidence; ## ⚠ N-Variable Handoff Correction"
+    }
+  ],
+  "dispositions": [
+    {"loc": "title/header block (Status/Type/Source/Reframing)", "status": "non-result"},
+    {"loc": "## Proposed Five-Fault Taxonomy", "status": "unit-1"},
+    {"loc": "## Mechanism", "status": "unit-2, unit-3"},
+    {"loc": "## Evidence", "status": "unit-4 (partial: evidence bullets support the hypothesis)"},
+    {"loc": "## ⚠ N-Variable Handoff Correction", "status": "unit-4 (partial: quoted correction supplies tag_from_source)"},
+    {"loc": "## Engineering Response", "status": "non-result"},
+    {"loc": "## What to Do Next", "status": "non-result"}
+  ],
+  "counts": {
+    "units": 4,
+    "by_kind": {"definition": 1, "formula": 1, "prediction": 2},
+    "dispositioned": 7
+  }
+}

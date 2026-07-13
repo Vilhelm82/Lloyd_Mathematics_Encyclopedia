@@ -1,0 +1,94 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Two_Lights_Computation/Two Lights Computation Method.md",
+  "units": [
+    {
+      "kind": "formula",
+      "name": "Bordered Hessian Gaussian curvature formula (problem formula)",
+      "statement": "K_G = −det(H_b)/|∇F|⁴",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## The Problem"
+    },
+    {
+      "kind": "construction",
+      "name": "The Solution — variable elimination via implicit function theorem",
+      "statement": "Eliminate the variable with the largest gradient component using the implicit function theorem to obtain an explicit surface z = f(x, y). Compute curvature from the explicit formula.",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## The Solution"
+    },
+    {
+      "kind": "formula",
+      "name": "Explicit-surface Gaussian curvature formula",
+      "statement": "K = (f_xx · f_yy − f_xy²) / (1 + f_x² + f_y²)²",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## The Solution"
+    },
+    {
+      "kind": "formula",
+      "name": "First-derivative ratio bound",
+      "statement": "First derivatives f_x = −g_i/g_k are ratios with |f_x| ≤ 1 by construction",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## The Solution — Key properties"
+    },
+    {
+      "kind": "formula",
+      "name": "Denominator range bound",
+      "statement": "Denominator (1 + f_x² + f_y²)² is always in [1, 9]",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## The Solution — Key properties"
+    },
+    {
+      "kind": "construction",
+      "name": "Variant A (Single best projection)",
+      "statement": "Eliminate argmax|g_i|. Simplest. Falls back to bordered Hessian if g_k ≈ 0.",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## Three Proposed Variants"
+    },
+    {
+      "kind": "construction",
+      "name": "Variant B (Stability-weighted ensemble — \"two lights\")",
+      "statement": "Compute from all three eliminations, weight by w_k = |g_k|²/|∇F|². Best-conditioned projection dominates. Weighted average is exact (K_G is intrinsic).",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## Three Proposed Variants"
+    },
+    {
+      "kind": "construction",
+      "name": "Variant C (Centrifuge-projection hybrid)",
+      "statement": "Use the centrifuge's identified natural coupling to select the elimination variable. Combines diagnostic richness with numerical stability.",
+      "tag_from_source": "PROPOSED, NOT YET VALIDATED — Tier 2",
+      "reuse_shelf": true,
+      "loc": "## Three Proposed Variants"
+    }
+  ],
+  "dispositions": [
+    { "loc": "title/header block (Status, Type, Source, Dependencies)", "disposition": "non-result" },
+    { "loc": "## The Problem", "disposition": "unit-1" },
+    { "loc": "## The Problem (surrounding narrative on |∇F|⁴ noise amplification, Finding 3 / OE-4)", "disposition": "non-result" },
+    { "loc": "## The Solution (elimination construction)", "disposition": "unit-2" },
+    { "loc": "## The Solution (displayed curvature formula)", "disposition": "unit-3" },
+    { "loc": "## The Solution — Key properties, bullet 1 (f_x ratio bound)", "disposition": "unit-4" },
+    { "loc": "## The Solution — Key properties, bullet 2 (denominator range)", "disposition": "unit-5" },
+    { "loc": "## The Solution — Key properties, bullet 3 (\"No fourth-power gradient magnitude...\")", "disposition": "continuation" },
+    { "loc": "## The Solution — Key properties, bullet 4 (κ_int = 0 by D-6, external dependency reference)", "disposition": "non-result" },
+    { "loc": "## Three Proposed Variants — Variant A", "disposition": "unit-6" },
+    { "loc": "## Three Proposed Variants — Variant B", "disposition": "unit-7" },
+    { "loc": "## Three Proposed Variants — Variant C", "disposition": "unit-8" },
+    { "loc": "## Infrastructure", "disposition": "non-result" },
+    { "loc": "## Current Status", "disposition": "non-result" },
+    { "loc": "## What to Say in Presentation", "disposition": "non-result" }
+  ],
+  "counts": {
+    "units": 8,
+    "by_kind": {
+      "formula": 4,
+      "construction": 4
+    },
+    "dispositioned": 15
+  }
+}

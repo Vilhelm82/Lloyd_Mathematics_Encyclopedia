@@ -1,0 +1,274 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md",
+  "units": [
+    {
+      "id": 1,
+      "kind": "notation",
+      "name": "Setup: F, g, H, q and self/coupling Hessian split",
+      "statement": "Let \\(F:\\mathbb R^n\\to\\mathbb R\\) define a smooth hypersurface \\(F=0\\) at a regular point \\(x\\), with\n\\[\ng=\\nabla F(x),\\qquad H=\\nabla^2F(x),\\qquad q=g^Tg\\ne0.\n\\]\nFix the privileged coordinate basis and split the Hessian into self and coupling parts:\n\\[\nH=H_s+H_c,\n\\qquad\nH_s=\\operatorname{diag}(H),\n\\qquad\nH_c=H-H_s.\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature, opening setup (lines 5-19)"
+    },
+    {
+      "id": 2,
+      "kind": "definition",
+      "name": "Channel-density polynomial \\(\\widehat{\\mathcal C}_r(t,u)\\)",
+      "statement": "For \\(1\\le r\\le n-1\\), define the channel-density polynomial\n\\[\n\\widehat{\\mathcal C}_r(t,u)\n=\n(-1)^{r+1}\n\\sum_{|I|=r+1}\n\\det\n\\begin{pmatrix}\n0 & g_I^T\\\\\ng_I & (tH_c+uH_s)_I\n\\end{pmatrix}.\n\\]\nExpand\n\\[\n\\widehat{\\mathcal C}_r(t,u)\n=\n\\sum_{p+q=r}t^pu^q\\widehat\\kappa_{r;p,q}.\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature (lines 21-41)"
+    },
+    {
+      "id": 3,
+      "kind": "definition",
+      "name": "Normalized channel curvatures \\(\\kappa_{r;p,q}\\)",
+      "statement": "Then the normalized channel curvatures are\n\\[\n\\kappa_{r;p,q}=\\frac{\\widehat\\kappa_{r;p,q}}{q^{(r+2)/2}},\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature (lines 43-47)"
+    },
+    {
+      "id": 4,
+      "kind": "theorem",
+      "name": "Canonical elementary curvature invariant \\(\\sigma_r\\)",
+      "statement": "and the canonical elementary curvature invariant is their sum:\n\\[\n\\boxed{\n\\sigma_r\n=\n\\sum_{p+q=r}\\kappa_{r;p,q}\n=\n\\frac{\\widehat{\\mathcal C}_r(1,1)}{q^{(r+2)/2}}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature (lines 49-59)"
+    },
+    {
+      "id": 5,
+      "kind": "definition",
+      "name": "Channel vector \\(C_r\\)",
+      "statement": "Equivalently, the channel vector\n\\[\nC_r=(\\kappa_{r;r,0},\\kappa_{r;r-1,1},\\ldots,\\kappa_{r;0,r})\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature (lines 61-65)"
+    },
+    {
+      "id": 6,
+      "kind": "theorem",
+      "name": "Canonical reduction map \\(\\Sigma\\)",
+      "statement": "has a canonical reduction map\n\\[\n\\boxed{\n\\Sigma:C_r\\longmapsto \\sum_{p+q=r}\\kappa_{r;p,q}=\\sigma_r.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature (lines 67-73)"
+    },
+    {
+      "id": 7,
+      "kind": "corollary",
+      "name": "Invariant quotient \\(C_r/\\ker\\Sigma\\cong\\sigma_r\\)",
+      "statement": "Thus the invariant object is the quotient\n\\[\n\\boxed{\nC_r/\\ker\\Sigma\\cong \\sigma_r,\n\\qquad\n\\ker\\Sigma=\n\\{\\delta C_r:\\sum\\delta\\kappa_{r;p,q}=0\\}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Theorem: Channel account reduces canonically to invariant curvature (lines 75-84)"
+    },
+    {
+      "id": 8,
+      "kind": "worked-result",
+      "name": "Three-variable Gaussian case: channel triple \\(C_2\\) and \\(K_G\\)",
+      "statement": "For \\(n=3\\), \\(r=2\\), the theorem reduces to\n\\[\nC_2=(\\kappa_c,\\kappa_{int},\\kappa_s),\n\\]\nwith\n\\[\n\\boxed{\nK_G=\\kappa_c+\\kappa_s+\\kappa_{int}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "The three-variable Gaussian case (lines 92-104)"
+    },
+    {
+      "id": 9,
+      "kind": "formula",
+      "name": "Zero-sum transport plane \\(\\ker\\Sigma\\), n=3",
+      "statement": "The zero-sum transport plane is\n\\[\n\\boxed{\n\\ker\\Sigma\n=\\{(a,b,c):a+b+c=0\\}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "The three-variable Gaussian case (lines 106-113)"
+    },
+    {
+      "id": 10,
+      "kind": "formula",
+      "name": "Gauge/chart invariance constraint on channel triple",
+      "statement": "So any chart or gauge change preserving the represented surface may move the channel triple, but only inside the affine plane\n\\[\n\\boxed{\n\\kappa_c+\\kappa_s+\\kappa_{int}=K_G.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "The three-variable Gaussian case (lines 115-121)"
+    },
+    {
+      "id": 11,
+      "kind": "worked-result",
+      "name": "Keystone example: \\(F=x_1^2+x_1x_2+x_3^2-3\\) at (1,1,1)",
+      "statement": "For the keystone\n\\[\nF=x_1^2+x_1x_2+x_3^2-3\n\\quad\\text{at}\\quad(1,1,1),\n\\]\nthis gives the canonical base representative\n\\[\n\\boxed{\n(\\kappa_c,\\kappa_s,\\kappa_{int})\n=\n\\left(-\\frac1{49},\\frac1{49},-\\frac3{49}\\right),\n\\qquad\nK_G=-\\frac3{49}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "The three-variable Gaussian case (lines 123-140)"
+    },
+    {
+      "id": 12,
+      "kind": "definition",
+      "name": "Defining-function gauge \\(\\widetilde F=\\mu F\\)",
+      "statement": "A defining-function gauge\n\\[\n\\widetilde F=\\mu F,\n\\qquad \\mu(x)=1,\n\\qquad a=\\nabla\\log\\mu(x),\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Gauge transport law (lines 146-152)"
+    },
+    {
+      "id": 13,
+      "kind": "formula",
+      "name": "Gauge transport of gradient and Hessian",
+      "statement": "fixes the gradient and shifts the Hessian by\n\\[\n\\boxed{\n\\widetilde g=g,\n\\qquad\n\\widetilde H=H+ga^T+ag^T.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Gauge transport law (lines 154-162)"
+    },
+    {
+      "id": 14,
+      "kind": "lemma",
+      "name": "Tangent projector kills gauge shift",
+      "statement": "Because the tangent projector \\(P=I-gg^T/q\\) satisfies \\(Pg=0\\),\n\\[\nP(ga^T+ag^T)P=0.\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Gauge transport law (lines 164-168)"
+    },
+    {
+      "id": 15,
+      "kind": "theorem",
+      "name": "Invariance of \\(\\sigma_r\\) under gauge; channel shift lies in \\(\\ker\\Sigma\\)",
+      "statement": "Therefore every total elementary curvature \\(\\sigma_r\\) is preserved, while the channel account may change:\n\\[\n\\boxed{\nC_r(\\widetilde g,\\widetilde H)-C_r(g,H)\\in\\ker\\Sigma.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Gauge transport law (lines 170-176)"
+    },
+    {
+      "id": 16,
+      "kind": "corollary",
+      "name": "Zero-sum channel redistribution, n=3,r=2",
+      "statement": "For \\(n=3,r=2\\), this is exactly\n\\[\n\\boxed{\n\\delta\\kappa_c+\\delta\\kappa_s+\\delta\\kappa_{int}=0.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Gauge transport law (lines 178-184)"
+    },
+    {
+      "id": 17,
+      "kind": "proposition",
+      "name": "Passive role permutations are trivial (equivariance of self/coupling split)",
+      "statement": "For a permutation matrix \\(P_\\sigma\\),\n\\[\n(g,H)\\mapsto(P_\\sigma g,P_\\sigma HP_\\sigma^T)\n\\]\nis only a passive coordinate relabelling. Since\n\\[\n\\operatorname{diag}(P_\\sigma HP_\\sigma^T)\n=P_\\sigma\\operatorname{diag}(H)P_\\sigma^T,\n\\]\nthe self/coupling split is equivariant. Hence\n\\[\n\\boxed{\nC_r(P_\\sigma g,P_\\sigma HP_\\sigma^T)=C_r(g,H)\n}\n\\]\nup to label order. The passive \\(S_n\\) orbit collapses to a singleton. It is a covariance check, not a new invariant.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Passive role permutations are trivial (lines 192-213)"
+    },
+    {
+      "id": 18,
+      "kind": "definition",
+      "name": "Weighted coupling-edge vector \\(\\nu\\), n=3",
+      "statement": "Define the weighted coupling-edge vector\n\\[\n\\nu=(g_1H_{23},\\,g_2H_{13},\\,g_3H_{12}).\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Single-edge coupling corollary, n=3 (lines 221-224)"
+    },
+    {
+      "id": 19,
+      "kind": "corollary",
+      "name": "Lorentzian quadratic form for pure coupling channel \\(\\Delta_c\\)",
+      "statement": "Then\n\\[\n\\boxed{\n\\Delta_c=\\nu^T(2I-\\mathbf1\\mathbf1^T)\\nu,\n}\n\\]\nso the pure coupling channel is governed by a Lorentzian quadratic form.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Single-edge coupling corollary, n=3 (lines 227-235)"
+    },
+    {
+      "id": 20,
+      "kind": "formula",
+      "name": "Single-axis gauge shift of \\(\\kappa_c\\)",
+      "statement": "For a pure single-axis gauge \\(a=te_i\\), with \\(\\{i,j,k\\}=\\{1,2,3\\}\\),\n\\[\n\\boxed{\n\\delta\\kappa_c(te_i)\n=\n\\frac{4t\\,g_1g_2g_3H_{jk}}{q^2}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Single-edge coupling corollary, n=3 (lines 237-245)"
+    },
+    {
+      "id": 21,
+      "kind": "corollary",
+      "name": "Single-axis pinning criterion for \\(\\kappa_c\\)",
+      "statement": "Thus a single-axis gauge preserves \\(\\kappa_c\\) exactly when the opposite coupling edge vanishes:\n\\[\n\\boxed{\nte_i\\text{ pins }\\kappa_c\n\\iff\nH_{jk}=0.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Single-edge coupling corollary, n=3 (lines 247-255)"
+    },
+    {
+      "id": 22,
+      "kind": "worked-result",
+      "name": "Keystone example: coupling-edge pinning by gauge choice",
+      "statement": "For the keystone, the only active coupling edge is \\(H_{12}=1\\). Therefore the \\(e_1\\) and \\(e_2\\) gauges preserve \\(\\kappa_c\\), while the \\(e_3\\) gauge moves it.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "Single-edge coupling corollary, n=3 (lines 257)"
+    },
+    {
+      "id": 23,
+      "kind": "theorem",
+      "name": "Canonical invariant reduction exact sequence",
+      "statement": "The whole construction reduces to the exact sequence\n\\[\n\\boxed{\n0\\longrightarrow\\ker\\Sigma\n\\longrightarrow\n\\operatorname{ChannelAccount}_r\n\\xrightarrow{\\ \\Sigma\\ }\n\\operatorname{InvariantCurvature}_r\n\\longrightarrow0.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Canonical invariant reduction (lines 263-274)"
+    },
+    {
+      "id": 24,
+      "kind": "formula",
+      "name": "Channel account = canonical invariant + zero-sum gauge residue",
+      "statement": "In words:\n\\[\n\\boxed{\n\\text{channel account}\n=\n\\text{canonical invariant}\n+\n\\text{zero-sum gauge residue}.\n}\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "Canonical invariant reduction (lines 276-286)"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title and heading (line 1)", "disposition": "non-result"},
+    {"loc": "Theorem: Channel account reduces canonically to invariant curvature, opening setup (lines 5-19)", "disposition": "unit-1"},
+    {"loc": "Channel-density polynomial and its expansion (lines 21-41)", "disposition": "unit-2"},
+    {"loc": "Normalized channel curvatures (lines 43-47)", "disposition": "unit-3"},
+    {"loc": "Boxed sigma_r formula (lines 49-59)", "disposition": "unit-4"},
+    {"loc": "Channel vector C_r definition (lines 61-65)", "disposition": "unit-5"},
+    {"loc": "Boxed reduction map Sigma (lines 67-73)", "disposition": "unit-6"},
+    {"loc": "Boxed quotient C_r/kerSigma (lines 75-84)", "disposition": "unit-7"},
+    {"loc": "Closing prose on channel account vs invariant scalar (lines 86)", "disposition": "continuation of unit-7"},
+    {"loc": "Section heading: three-variable Gaussian case (line 90)", "disposition": "non-result"},
+    {"loc": "C_2 triple and boxed K_G formula (lines 92-104)", "disposition": "unit-8"},
+    {"loc": "Boxed kerSigma zero-sum plane (lines 106-113)", "disposition": "unit-9"},
+    {"loc": "Transitional prose (lines 115-117)", "disposition": "continuation of unit-9"},
+    {"loc": "Boxed invariance constraint kappa_c+kappa_s+kappa_int=K_G (lines 119-121)", "disposition": "unit-10"},
+    {"loc": "Keystone function and point statement (lines 123-129)", "disposition": "continuation of unit-11"},
+    {"loc": "Boxed keystone numeric channel triple and K_G (lines 131-140)", "disposition": "unit-11"},
+    {"loc": "Section heading: Gauge transport law (line 144)", "disposition": "non-result"},
+    {"loc": "Defining-function gauge definition (lines 146-152)", "disposition": "unit-12"},
+    {"loc": "Boxed gradient/Hessian gauge transport (lines 154-162)", "disposition": "unit-13"},
+    {"loc": "Tangent projector lemma (lines 164-168)", "disposition": "unit-14"},
+    {"loc": "Boxed channel shift in kerSigma / sigma_r invariance (lines 170-176)", "disposition": "unit-15"},
+    {"loc": "Boxed zero-sum redistribution n=3,r=2 (lines 178-184)", "disposition": "unit-16"},
+    {"loc": "Prose interpreting chart-change action (line 186)", "disposition": "continuation of unit-16"},
+    {"loc": "Section heading: Passive role permutations are trivial (line 190)", "disposition": "non-result"},
+    {"loc": "Permutation equivariance proposition and boxed C_r invariance (lines 192-213)", "disposition": "unit-17"},
+    {"loc": "Prose on active recharting vs passive relabelling (lines 215)", "disposition": "continuation of unit-17"},
+    {"loc": "Section heading: Single-edge coupling corollary, n=3 (line 219)", "disposition": "non-result"},
+    {"loc": "Weighted coupling-edge vector nu definition (lines 221-224)", "disposition": "unit-18"},
+    {"loc": "Boxed Lorentzian quadratic form Delta_c (lines 227-235)", "disposition": "unit-19"},
+    {"loc": "Boxed single-axis gauge shift formula (lines 237-245)", "disposition": "unit-20"},
+    {"loc": "Boxed pinning criterion (lines 247-255)", "disposition": "unit-21"},
+    {"loc": "Keystone coupling-edge example (line 257)", "disposition": "unit-22"},
+    {"loc": "Section heading: Canonical invariant reduction (line 261)", "disposition": "non-result"},
+    {"loc": "Boxed exact sequence (lines 263-274)", "disposition": "unit-23"},
+    {"loc": "Boxed words formula: channel account = invariant + residue (lines 276-286)", "disposition": "unit-24"},
+    {"loc": "Blockquote summary: 'Compute the full channel spectrum...' (lines 288-290)", "disposition": "continuation of unit-23/unit-24 (prose restatement, no new content)"},
+    {"loc": "Closing sentence unifying the results (line 292)", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 24,
+    "by_kind": {
+      "notation": 1,
+      "definition": 5,
+      "theorem": 4,
+      "corollary": 4,
+      "formula": 5,
+      "lemma": 1,
+      "proposition": 1,
+      "worked-result": 3
+    },
+    "dispositioned": 37
+  }
+}

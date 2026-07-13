@@ -1,0 +1,511 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+  "units": [
+    {
+      "kind": "construction",
+      "name": "Candidate D aggregation-then-inversion metric",
+      "statement": "C_i = sum of Λ_i,pair^2 / q_i^2\n\nand then inverts:\n\ng_ii = 1 / C_i",
+      "tag_from_source": "failed for a precise structural reason",
+      "reuse_shelf": true,
+      "loc": "§1 What Candidate D taught us"
+    },
+    {
+      "kind": "prediction",
+      "name": "Reflection-fixed face conditions for Candidate D failure",
+      "statement": "the metric saw the extremal boundary but failed to make the intrinsic curvature diverge on the two reflection-fixed faces:\n\nΩ = 0\nΦ_e = 0",
+      "tag_from_source": "matches the Candidate D report",
+      "reuse_shelf": false,
+      "loc": "§1"
+    },
+    {
+      "kind": "formula",
+      "name": "GTD-II curvature law",
+      "statement": "GTD-II curvature:\norder-2 poles on transition / Davies loci\nfinite on role boundaries",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1"
+    },
+    {
+      "kind": "formula",
+      "name": "DBP curvature complementarity law",
+      "statement": "DBP curvature:\nfinite on transition / Davies loci\norder-3 poles on generic role boundaries\norder-4 poles at reflection-fixed role boundaries",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1"
+    },
+    {
+      "kind": "prediction",
+      "name": "Diagnosis of Candidate D's reflection-face failure",
+      "statement": "Candidate D failing exactly at the reflection-fixed faces indicates that norm aggregation erased the channel-zero mechanism responsible for the order-4 pole.",
+      "tag_from_source": "indicates",
+      "reuse_shelf": false,
+      "loc": "§1"
+    },
+    {
+      "kind": "construction",
+      "name": "Candidate B pullback metric",
+      "statement": "g_B = (dO)^T (dO)",
+      "tag_from_source": "failed for a structural reason too",
+      "reuse_shelf": true,
+      "loc": "§2 Do not repair Candidate B as a pullback metric"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Candidate B valuation scaling near role boundary",
+      "statement": "O_or_κ ~ t^(-2)\n\nThen:\n\ndO_or_dκ ~ t^(-3)\n\nSo the pullback metric behaves like:\n\ng_B ~ t^(-6)",
+      "tag_from_source": "typically behaves like",
+      "reuse_shelf": true,
+      "loc": "§2"
+    },
+    {
+      "kind": "formula",
+      "name": "Paper (DBP/Candidate A) inverse-channel valuation",
+      "statement": "The paper metric instead uses inverse channel values, so the collapsing component behaves like:\n\ng_A ~ t^2",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Candidate B extremal pole order mismatch",
+      "statement": "This difference explains why Candidate B produced an extremal pole around order 8 and missed Schwarzschild.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§2"
+    },
+    {
+      "kind": "prediction",
+      "name": "Inverse-channel valuation law principle",
+      "statement": "Carrier faithfulness is not enough to define the DBP metric.\n\nThe metric must preserve the inverse-channel valuation law.",
+      "tag_from_source": "Bank this lesson",
+      "reuse_shelf": true,
+      "loc": "§2"
+    },
+    {
+      "kind": "definition",
+      "name": "Candidate F naming",
+      "statement": "Candidate F:\nelementary pair-channel inverse metric",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3 Candidate F — inverse-before-sum pair-channel metric"
+    },
+    {
+      "kind": "definition",
+      "name": "Output charge functional form and elementary pair couplings",
+      "statement": "For each output charge:\n\nE_i = f_i(M, E_j, E_k)\n\nthere are three input-pair couplings:\n\nΛ_i,{M,j}\nΛ_i,{M,k}\nΛ_i,{j,k}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "definition",
+      "name": "Elementary channel strength C_i,{a,b}",
+      "statement": "Define the positive elementary channel strengths:\n\nC_i,{a,b} = Λ_i,{a,b}^2 / q_i^2\n\nwith:\n\nq_i = 1 + |∇f_i|^2",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Candidate D diagonal metric with weight t",
+      "statement": "Candidate D did:\n\ng_D,ii = 1 / ( C_i,{M,j} + C_i,{M,k} + t*C_i,{j,k} )",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Candidate F diagonal metric, weighted form",
+      "statement": "Candidate F instead does:\n\ng_F,ii =\n    w_MQ / C_i,{M,j}\n  + w_MQ / C_i,{M,k}\n  + w_QQ / C_i,{j,k}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Candidate F diagonal metric, single relative weight u",
+      "statement": "or, with one relative weight:\n\ng_F,ii =\n    1 / C_i,{M,j}\n  + 1 / C_i,{M,k}\n  + u / C_i,{j,k}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Reciprocal channel-strength identity",
+      "statement": "Since:\n\n1 / C_i,{a,b} = q_i^2 / Λ_i,{a,b}^2",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "formula",
+      "name": "Candidate F metric expressed via Λ",
+      "statement": "this is:\n\ng_F,ii = q_i^2 * [\n    1 / Λ_i,{M,j}^2\n  + 1 / Λ_i,{M,k}^2\n  + u / Λ_i,{j,k}^2\n]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§3"
+    },
+    {
+      "kind": "construction",
+      "name": "First test case u = 1 (Frobenius-dual version)",
+      "statement": "Use the first test case:\n\nu = 1\n\nThis gives the simplest Frobenius-dual version.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§3"
+    },
+    {
+      "kind": "prediction",
+      "name": "Candidate F reduces to paper metric at n = 2",
+      "statement": "At `n = 2`, each output chart has only one off-diagonal pair coupling, so Candidate F becomes:\n\ng_F,ii = 1 / C_i\n\nwhich is exactly the channel-inverse metric:\n\ng_DBP = -h^(-1)",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4 Why Candidate F is the right next test"
+    },
+    {
+      "kind": "prediction",
+      "name": "Candidate F preserves individual channel zeros",
+      "statement": "It also preserves the thing Candidate D erased:\n\nindividual channel zeros\n\nAt a reflection-fixed boundary, the order-4 divergence is tied to a symmetry-forced cross-derivative vanishing. Candidate D sums squared channels, so a zero channel can be masked. Candidate F inverts each elementary channel separately, so a zero elementary channel gives:\n\n1 / C_i,{a,b} -> infinity",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§4"
+    },
+    {
+      "kind": "prediction",
+      "name": "Repair principle: invert elementary channels before assembling",
+      "statement": "Do not invert the norm of the channels.\n\nInvert the elementary channel values first, then assemble.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§4"
+    },
+    {
+      "kind": "prediction",
+      "name": "Expected behavior: n=2 reduction",
+      "statement": "n = 2 reduction:\nexactly reproduces Candidate A / paper metric.",
+      "tag_from_source": "expected",
+      "reuse_shelf": false,
+      "loc": "§5 Expected behavior of Candidate F"
+    },
+    {
+      "kind": "prediction",
+      "name": "Expected behavior: extremal T=0 pole order",
+      "statement": "extremal T = 0:\nR diverges, expected generic order 3.",
+      "tag_from_source": "expected",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "prediction",
+      "name": "Expected behavior: Ω=0 reflection-fixed pole order",
+      "statement": "Ω = 0:\nR diverges, expected reflection-fixed order 4.",
+      "tag_from_source": "expected",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "prediction",
+      "name": "Expected behavior: Φ_e=0 reflection-fixed pole order",
+      "statement": "Φ_e = 0:\nR diverges, expected reflection-fixed order 4.",
+      "tag_from_source": "expected",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "prediction",
+      "name": "Expected behavior: Davies D3 finiteness",
+      "statement": "Davies D3:\nR finite.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "prediction",
+      "name": "Expected behavior: Kerr limit Q->0 reduction",
+      "statement": "Kerr limit Q -> 0:\nreduces cleanly to the n = 2 Kerr channel-inverse metric.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "prediction",
+      "name": "Consequence if Candidate F passes",
+      "statement": "The correct n = 3 lift is not output-norm inverse.\n\nIt is elementary pair-channel inverse geometry.\n\nThe reflection-fixed order law forces preservation of individual channel zeros.",
+      "tag_from_source": "If Candidate F passes, it gives a stronger result than Candidate D",
+      "reuse_shelf": false,
+      "loc": "§5"
+    },
+    {
+      "kind": "proposition",
+      "name": "Theorem-shaped negative result on norm-before-inversion metrics",
+      "statement": "No norm-before-inversion diagonal metric can reproduce the full n = 3\nreflection-boundary complementarity law whenever the reflection singularity is\ncarried by an individual channel zero masked by another nonzero channel in the\nsame output chart.",
+      "tag_from_source": "theorem-shaped negative result",
+      "reuse_shelf": true,
+      "loc": "§6 The theorem hiding in Candidate D's failure"
+    },
+    {
+      "kind": "corollary",
+      "name": "Simplified selection rule against Candidate D(t)",
+      "statement": "Reflection-fixed pole order requires zero-sensitive channel assembly.\n\nPositive norm aggregation is zero-blind.\n\nTherefore Candidate D(t)-type metrics cannot be the n = 3 DBP metric.",
+      "tag_from_source": "Simpler version",
+      "reuse_shelf": true,
+      "loc": "§6"
+    },
+    {
+      "kind": "construction",
+      "name": "Candidate E: pair-channel incidence tensor",
+      "statement": "Candidate E:\npair-channel incidence tensor",
+      "tag_from_source": "should stay on the bench",
+      "reuse_shelf": true,
+      "loc": "§7 Candidate E — full pair-channel tensor, if F fails"
+    },
+    {
+      "kind": "formula",
+      "name": "Candidate E tensor definition",
+      "statement": "Define:\n\ng_E =\nΣ_i Σ_{a<b in inputs(i)}\n    W_i,{a,b} * θ_i,{a,b} ⊗ θ_i,{a,b}",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§7"
+    },
+    {
+      "kind": "definition",
+      "name": "Candidate E weight choices",
+      "statement": "with either inverse-channel weights:\n\nW_i,{a,b} = 1 / C_i,{a,b}\n\nor direct-channel weights:\n\nW_i,{a,b} = C_i,{a,b}\n\ndepending on whether the channel should collapse or pole in that direction.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§7"
+    },
+    {
+      "kind": "notation",
+      "name": "Incidence one-forms θ_i,{M,j} and θ_i,{j,k}",
+      "statement": "The key unresolved choice is the incidence one-form:\n\nθ_i,{M,j}\n\nand:\n\nθ_i,{j,k}\n\nThe charge-charge pair should probably not be assigned only to:\n\ndE_i\n\nIt should likely carry an incidence form such as:\n\ndE_j - dE_k",
+      "tag_from_source": "unresolved choice",
+      "reuse_shelf": true,
+      "loc": "§7"
+    },
+    {
+      "kind": "construction",
+      "name": "First testable Candidate E version",
+      "statement": "A first testable Candidate E version:\n\nθ_i,{M,j} = dE_i\n\nθ_i,{M,k} = dE_i\n\nθ_i,{j,k} = dE_j - dE_k\n\nBut only open Candidate E if Candidate F fails.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§7"
+    },
+    {
+      "kind": "prediction",
+      "name": "Interior-pole scan gate for Candidate F",
+      "statement": "Because it inverts each elementary channel separately, it will blow up wherever any elementary channel vanishes:\n\nΛ_i,{a,b} = 0\n\nThis could introduce interior singularities.\n\nThat is not automatically bad. It may mean those are real channel-isotropy strata. But for the GTD complementarity metric, spurious interior curvature poles would be a failure unless they coincide with known role, Davies, or phase strata.\n\nSo Candidate F must include this gate:\n\nInterior-pole scan:\nfactor or sample all Λ_i,{a,b}=0 loci inside the physical KN wedge.\n\nIf R[g_F] has interior singularities away from Davies/role strata:\n    Candidate F fails as the complementarity metric,\n    but identifies channel-isotropy singularities for LEAD-2.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§8 Watch for spurious interior poles"
+    },
+    {
+      "kind": "formula",
+      "name": "Power-mean assembly family",
+      "statement": "g_i^(α) = [ Σ_p w_p * C_i,p^α ]^(-1/α)",
+      "tag_from_source": "controlled family",
+      "reuse_shelf": true,
+      "loc": "§9 Optional systematic family — power-mean assembly"
+    },
+    {
+      "kind": "formula",
+      "name": "Power-mean special case α=1 (Candidate D)",
+      "statement": "α = 1:\nCandidate D, norm-before-inversion.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9"
+    },
+    {
+      "kind": "formula",
+      "name": "Power-mean special case α→-1 (harmonic assembly)",
+      "statement": "α -> -1:\nharmonic assembly, zero-sensitive.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9"
+    },
+    {
+      "kind": "formula",
+      "name": "Power-mean limiting case: direct reciprocal sum (Candidate F)",
+      "statement": "direct reciprocal sum:\nCandidate F, strongest zero-sensitive version.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§9"
+    },
+    {
+      "kind": "construction",
+      "name": "Test F0: n=2 identity check",
+      "statement": "Test F0:\nImplement Candidate F with u = 1.\n\nCheck n = 2:\nmust equal paper Candidate A exactly.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§10 Test ladder for Candidate F"
+    },
+    {
+      "kind": "prediction",
+      "name": "Test F1: Kerr-Newman boundary pole-order targets",
+      "statement": "Test F1:\nRun Kerr-Newman boundaries.\n\nTargets:\nT = 0      R pole order 3\nΩ = 0      R pole order 4\nΦ_e = 0    R pole order 4\nD3         R finite",
+      "tag_from_source": "Targets",
+      "reuse_shelf": false,
+      "loc": "§10"
+    },
+    {
+      "kind": "prediction",
+      "name": "Test F2: Kretschmann scalar target",
+      "statement": "Test F2:\nRun Kretschmann.\n\nTarget:\nK diverges at all role boundaries,\nfinite on D3.",
+      "tag_from_source": "Target",
+      "reuse_shelf": false,
+      "loc": "§10"
+    },
+    {
+      "kind": "prediction",
+      "name": "Test F3: interior singularity scan target",
+      "statement": "Test F3:\nInterior singularity scan.\n\nTarget:\nno unapproved curvature poles in the physical wedge.",
+      "tag_from_source": "Target",
+      "reuse_shelf": false,
+      "loc": "§10"
+    },
+    {
+      "kind": "prediction",
+      "name": "Test F4: Q->0 Kerr reduction target",
+      "statement": "Test F4:\nQ -> 0 Kerr reduction.\n\nTarget:\nrecovers the n = 2 metric or conformal class strongly enough to preserve\nthe exact pole coefficients.",
+      "tag_from_source": "Target",
+      "reuse_shelf": false,
+      "loc": "§10"
+    },
+    {
+      "kind": "prediction",
+      "name": "Test F5: weight u sensitivity question",
+      "statement": "Test F5:\nIf F works, try weight u.\n\nQuestion:\nis u = 1 forced, or does every positive u work?\nIf every u works, find the canonical selector.",
+      "tag_from_source": "Question",
+      "reuse_shelf": false,
+      "loc": "§10"
+    },
+    {
+      "kind": "definition",
+      "name": "LEAD-7 brief: Candidate F primary designation",
+      "statement": "CANDIDATE F — elementary pair-channel inverse metric [PRIMARY NEXT]\n\nFor each output charge Ei, compute every elementary off-diagonal coupling channel\nin that output chart. Invert each elementary channel strength before assembling.\n\nThis is the direct n = 3 generalization of the paper's inverse-channel metric.\nIt preserves the role-boundary valuation law and reduces exactly to the n = 2\nmetric. Its risk is spurious interior poles from elementary channel zeros.",
+      "tag_from_source": "PRIMARY NEXT",
+      "reuse_shelf": false,
+      "loc": "§11 Recommended LEAD-7 brief update"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Candidate B reclassification data",
+      "statement": "CANDIDATE B — carrier-pullback information metric [REFUTED for paper lift]\n\nFails n = 2 pole-order retrodiction:\nextremal order ~8, Schwarzschild no pole.\n\nUseful as a separate sensitivity geometry, not as the DBP complementarity metric.",
+      "tag_from_source": "REFUTED for paper lift",
+      "reuse_shelf": false,
+      "loc": "§11"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Candidate C reclassification data",
+      "statement": "CANDIDATE C — three-channel pullback [BENCH]\n\nComplementary but wrong extremal order.\nMay be a distinct geometry, not the paper metric.",
+      "tag_from_source": "BENCH",
+      "reuse_shelf": false,
+      "loc": "§11"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Candidate D(t) reclassification data",
+      "statement": "CANDIDATE D(t) — output-channel norm inverse [REFUTED for full n = 3 complementarity]\n\nPasses n = 2 reduction and extremal n = 3 divergence.\nFails reflection-fixed faces Ω = 0 and Φ_e = 0 for all tested t.\n\nUseful as evidence that norm-before-inversion aggregation is zero-blind.",
+      "tag_from_source": "REFUTED for full n = 3 complementarity",
+      "reuse_shelf": false,
+      "loc": "§11"
+    },
+    {
+      "kind": "prediction",
+      "name": "Bottom-line zero-sensitivity criterion",
+      "statement": "A valid n = 3 DBP complementarity metric must be zero-sensitive at the\nelementary pair-channel level.\n\nAggregating channels by a positive norm before inversion is too coarse.",
+      "tag_from_source": "theorem-shaped criterion",
+      "reuse_shelf": true,
+      "loc": "§12 Bottom line"
+    }
+  ],
+  "dispositions": [
+    {"loc": "title/purpose/core-verdict header", "disposition": "non-result"},
+    {"loc": "§1 para 1 (Candidate D failed for a precise structural reason)", "disposition": "continuation"},
+    {"loc": "§1 Candidate D aggregation formula", "disposition": "unit-1"},
+    {"loc": "§1 explanation of destroyed channel-zero information", "disposition": "continuation"},
+    {"loc": "§1 reflection-fixed face conditions", "disposition": "unit-2"},
+    {"loc": "§1 successful n=2 DBP metric sentence", "disposition": "continuation"},
+    {"loc": "§1 GTD-II curvature block", "disposition": "unit-3"},
+    {"loc": "§1 DBP curvature block", "disposition": "unit-4"},
+    {"loc": "§1 closing diagnosis sentence", "disposition": "unit-5"},
+    {"loc": "§2 intro sentence", "disposition": "continuation"},
+    {"loc": "§2 Candidate B formula", "disposition": "unit-6"},
+    {"loc": "§2 near-role-boundary behavior intro", "disposition": "continuation"},
+    {"loc": "§2 valuation scaling block", "disposition": "unit-7"},
+    {"loc": "§2 wrong valuation class sentence + g_A formula", "disposition": "unit-8"},
+    {"loc": "§2 pullback vs inverse-channel explanation sentence", "disposition": "continuation"},
+    {"loc": "§2 extremal pole order-8 sentence", "disposition": "unit-9"},
+    {"loc": "§2 sensitivity vs accessibility sentence", "disposition": "continuation"},
+    {"loc": "§2 bank-this-lesson box", "disposition": "unit-10"},
+    {"loc": "§3 intro sentences", "disposition": "continuation"},
+    {"loc": "§3 Candidate F naming box", "disposition": "unit-11"},
+    {"loc": "§3 E_i and pair couplings block", "disposition": "unit-12"},
+    {"loc": "§3 C_i,{a,b} and q_i definitions", "disposition": "unit-13"},
+    {"loc": "§3 Candidate D formula with t", "disposition": "unit-14"},
+    {"loc": "§3 Candidate F weighted formula w_MQ/w_QQ", "disposition": "unit-15"},
+    {"loc": "§3 Candidate F single-weight u formula", "disposition": "unit-16"},
+    {"loc": "§3 reciprocal identity", "disposition": "unit-17"},
+    {"loc": "§3 Candidate F expressed via Λ", "disposition": "unit-18"},
+    {"loc": "§3 u=1 test case sentence", "disposition": "unit-19"},
+    {"loc": "§4 heading + n=2 reduction paragraph", "disposition": "unit-20"},
+    {"loc": "§4 channel-zero preservation paragraph", "disposition": "unit-21"},
+    {"loc": "§4 repair principle box", "disposition": "unit-22"},
+    {"loc": "§5 heading sentence", "disposition": "continuation"},
+    {"loc": "§5 n=2 reduction expectation", "disposition": "unit-23"},
+    {"loc": "§5 extremal T=0 expectation", "disposition": "unit-24"},
+    {"loc": "§5 Ω=0 expectation", "disposition": "unit-25"},
+    {"loc": "§5 Φ_e=0 expectation", "disposition": "unit-26"},
+    {"loc": "§5 Davies D3 expectation", "disposition": "unit-27"},
+    {"loc": "§5 Kerr limit expectation", "disposition": "unit-28"},
+    {"loc": "§5 if-passes consequence box", "disposition": "unit-29"},
+    {"loc": "§6 intro sentence", "disposition": "continuation"},
+    {"loc": "§6 theorem-shaped negative result box", "disposition": "unit-30"},
+    {"loc": "§6 simpler version box", "disposition": "unit-31"},
+    {"loc": "§6 closing remark on usefulness", "disposition": "continuation"},
+    {"loc": "§7 intro sentence", "disposition": "continuation"},
+    {"loc": "§7 Candidate E naming box", "disposition": "unit-32"},
+    {"loc": "§7 g_E tensor definition", "disposition": "unit-33"},
+    {"loc": "§7 weight choice definitions", "disposition": "unit-34"},
+    {"loc": "§7 incidence one-form discussion", "disposition": "unit-35"},
+    {"loc": "§7 first testable Candidate E version", "disposition": "unit-36"},
+    {"loc": "§8 intro sentence", "disposition": "continuation"},
+    {"loc": "§8 interior-pole scan gate block", "disposition": "unit-37"},
+    {"loc": "§9 intro sentence", "disposition": "continuation"},
+    {"loc": "§9 power-mean family formula", "disposition": "unit-38"},
+    {"loc": "§9 α=1 special case", "disposition": "unit-39"},
+    {"loc": "§9 α→-1 special case", "disposition": "unit-40"},
+    {"loc": "§9 direct reciprocal sum special case", "disposition": "unit-41"},
+    {"loc": "§9 closing sentence on canonical exponent", "disposition": "continuation"},
+    {"loc": "§10 intro sentence", "disposition": "continuation"},
+    {"loc": "§10 Test F0", "disposition": "unit-42"},
+    {"loc": "§10 Test F1", "disposition": "unit-43"},
+    {"loc": "§10 Test F2", "disposition": "unit-44"},
+    {"loc": "§10 Test F3", "disposition": "unit-45"},
+    {"loc": "§10 Test F4", "disposition": "unit-46"},
+    {"loc": "§10 Test F5", "disposition": "unit-47"},
+    {"loc": "§11 intro sentence", "disposition": "continuation"},
+    {"loc": "§11 Candidate F primary brief box", "disposition": "unit-48"},
+    {"loc": "§11 Candidate B reclassification box", "disposition": "unit-49"},
+    {"loc": "§11 Candidate C reclassification box", "disposition": "unit-50"},
+    {"loc": "§11 Candidate D reclassification box", "disposition": "unit-51"},
+    {"loc": "§12 intro sentence", "disposition": "continuation"},
+    {"loc": "§12 best-next-candidate restatement", "disposition": "continuation (restates unit-11)"},
+    {"loc": "§12 deeper-alternative restatement", "disposition": "continuation (restates unit-32)"},
+    {"loc": "§12 bottom-line zero-sensitivity criterion box", "disposition": "unit-52"},
+    {"loc": "§12 closing sentence", "disposition": "continuation"}
+  ],
+  "counts": {
+    "units": 52,
+    "by_kind": {
+      "construction": 6,
+      "prediction": 20,
+      "formula": 13,
+      "definition": 5,
+      "notation": 1,
+      "worked-result": 5,
+      "proposition": 1,
+      "corollary": 1
+    },
+    "dispositioned": 74
+  }
+}

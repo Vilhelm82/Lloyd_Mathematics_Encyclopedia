@@ -1,0 +1,69 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/D6_Interaction_Vanishing_Explicit_Surfaces/Interaction Curvature Vanishes on Explicit Surfaces.md",
+  "units": [
+    {
+      "kind": "theorem",
+      "name": "D-6 — Interaction Curvature Vanishes on Explicit Surfaces (main statement)",
+      "statement": "For any explicit constraint surface F = x_n − f(x₁, ..., x_{n-1}), the interaction curvature κ_int = 0 identically.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": true,
+      "loc": "## Statement"
+    },
+    {
+      "kind": "proposition",
+      "name": "Hessian structure argument (proof)",
+      "statement": "The Hessian of F = x_n − f(x₁, ..., x_{n-1}) has a zero n-th row and n-th column (except for the diagonal entry H_nn which is also zero for explicit surfaces). This structure causes all H_c · H_s cross-products to vanish, yielding κ_int = 0 exactly.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": true,
+      "loc": "## Proof"
+    },
+    {
+      "kind": "formula",
+      "name": "n=3 explicit-surface curvature decomposition (F = z − f(x,y))",
+      "statement": "κ_c = −f_xy² / (1 + f_x² + f_y²)²\nκ_s = f_xx · f_yy / (1 + f_x² + f_y²)²\nκ_int = 0     (exact, by structure)\nK_G = κ_c + κ_s",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": true,
+      "loc": "## Proof (n=3 case, F = z − f(x,y))"
+    },
+    {
+      "kind": "corollary",
+      "name": "Clean two-way decomposition",
+      "statement": "Clean two-way decomposition: On explicit surfaces, K_G splits into exactly two components with no cross-talk. Diagnostic interpretation is unambiguous.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": false,
+      "loc": "## Significance, item 1"
+    },
+    {
+      "kind": "corollary",
+      "name": "Enables Two Lights",
+      "statement": "Enables Two Lights: The projection-based computation method relies on D-6 to guarantee the decomposition remains clean after variable elimination via the implicit function theorem.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": false,
+      "loc": "## Significance, item 2"
+    },
+    {
+      "kind": "corollary",
+      "name": "All time-series data is Monge",
+      "statement": "All time-series data is Monge: Every regression-fitted surface P = f(D, S) is explicit. This means ALL deployed time-series diagnostics have κ_int = 0, guaranteeing a clean coupling/self separation.",
+      "tag_from_source": "PROVEN — Tier 1",
+      "reuse_shelf": false,
+      "loc": "## Significance, item 3"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/header block (lines 1-9)", "disposition": "non-result"},
+    {"loc": "## Statement", "disposition": "unit-1"},
+    {"loc": "## Proof, opening structural argument", "disposition": "unit-2"},
+    {"loc": "## Proof, n=3 formula block", "disposition": "unit-3"},
+    {"loc": "## Verification", "disposition": "non-result"},
+    {"loc": "## Significance, item 1", "disposition": "unit-4"},
+    {"loc": "## Significance, item 2", "disposition": "unit-5"},
+    {"loc": "## Significance, item 3", "disposition": "unit-6"},
+    {"loc": "## Scope", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 6,
+    "by_kind": {"theorem": 1, "proposition": 1, "formula": 1, "corollary": 3},
+    "dispositioned": 9
+  }
+}

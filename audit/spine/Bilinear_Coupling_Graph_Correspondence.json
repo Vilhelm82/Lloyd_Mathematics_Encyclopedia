@@ -1,0 +1,59 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T5_Bilinear_Graph_Correspondence/Bilinear Coupling Graph Correspondence.md",
+  "units": [
+    {
+      "kind": "theorem",
+      "name": "Theorem 5 — Bilinear Coupling Graph Correspondence (n = 3)",
+      "statement": "For constraint surfaces where H_s = 0 everywhere (purely bilinear coupling): (a) K_G = κ_c everywhere on the surface. (b) κ_c = 0 at generic points iff the coupling polynomial factors. (c) Factorability is equivalent to the coupling graph having open topology. Therefore: K_G = 0 iff the coupling graph is open. Graph closure is necessary and sufficient for nonzero Gaussian curvature in bilinear systems.",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "## Statement"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Empirical Demonstration (graph-closure progression)",
+      "statement": "The progression from the additive surface (no edges, K_G = 0) through the open chain x₁x₂ + x₂x₃ (two edges, K_G = 0) to the closed triangle x₁x₂ + x₂x₃ + x₃x₁ (three edges, K_G = 1/12) and the multiplicative coupling x₁x₂x₃ (K_G = 1/3). Curvature emerges precisely at graph closure.",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "## Empirical Demonstration"
+    },
+    {
+      "kind": "example",
+      "name": "n > 3 counterexample to naive edge-count/curvature correspondence",
+      "statement": "At n > 3, graph topology inverts: the 4-ring has 4 edges but K = 0; the disconnected pair x₁x₂ + x₃x₄ has 2 edges but K ≠ 0",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": false,
+      "loc": "## Scope Limitations"
+    },
+    {
+      "kind": "corollary",
+      "name": "Relationship to Essential Dimension (Theorem 5 as special case)",
+      "statement": "Theorem 5 is the special case of the Essential Dimension Conjecture restricted to bilinear forms in three variables, where factorability and essential dimension coincide.",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": false,
+      "loc": "## Relationship to Essential Dimension"
+    }
+  ],
+  "dispositions": [
+    {"loc": "# Theorem 5 — Bilinear Coupling Graph Correspondence (n = 3) (title)", "disposition": "non-result"},
+    {"loc": "Status/Type/Source/Dependencies/Downstream metadata block", "disposition": "non-result"},
+    {"loc": "## Statement (a)(b)(c) + Therefore clause", "disposition": "unit-1"},
+    {"loc": "## Mechanism (Factorability → generalised cylinder → developable → K_G = 0)", "disposition": "continuation (proof-sketch supporting unit-1)"},
+    {"loc": "## Empirical Demonstration", "disposition": "unit-2"},
+    {"loc": "## Scope Limitations — bullet: Restricted to bilinear coupling (no higher-degree terms)", "disposition": "non-result"},
+    {"loc": "## Scope Limitations — bullet: Restricted to n = 3 variables", "disposition": "non-result"},
+    {"loc": "## Scope Limitations — bullet: At higher polynomial degree, factorability ≠ essential dim < n (see Essential Dimension Conjecture)", "disposition": "non-result (cross-reference)"},
+    {"loc": "## Scope Limitations — bullet: At n > 3, graph topology inverts...", "disposition": "unit-3"},
+    {"loc": "## Relationship to Essential Dimension", "disposition": "unit-4"}
+  ],
+  "counts": {
+    "units": 4,
+    "by_kind": {
+      "theorem": 1,
+      "worked-result": 1,
+      "example": 1,
+      "corollary": 1
+    },
+    "dispositioned": 10
+  }
+}

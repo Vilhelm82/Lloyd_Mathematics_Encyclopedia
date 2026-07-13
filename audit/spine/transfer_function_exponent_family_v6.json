@@ -1,0 +1,383 @@
+{
+  "file": "cella:archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Status vocabulary",
+      "statement": "A recurring status vocabulary is used throughout, displayed in grey brackets after each empirical claim: \\status{proven} (derived and reproduced with zero counterexamples on the stated scope), \\status{verified, eval-layer} (reproduced by running code, but a measurement/observation rather than a substrate derivation), \\status{partial} (core holds, a sub-claim open), \\status{open}, and \\status{refuted}.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and notation"
+    },
+    {
+      "kind": "definition",
+      "name": "Controlled branch expansion (def:controlled-branch)",
+      "statement": "A branch observable has controlled exponent $\\alpha$ if\n\\begin{equation}\\label{eq:controlled-branch}\n    g(f)=g_0+c f^{\\alpha}L(f)(1+r(f)),\n    \\qquad c\\ne0,\\quad \\alpha\\ne0,\n\\end{equation}\nwhere $L(f)>0$ is $C^2$ on $(0,\\varepsilon)$ and slowly varying in logarithmic scale, $DL/L\\to0$ and $D(DL/L)\\to0$ as $f\\to0^+$, and the remainder is controlled by $r\\to0,\\ Dr\\to0,\\ D^2r\\to0$. The pure algebraic case is $L\\equiv1$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§1 Setup and notation, Definition (def:controlled-branch)"
+    },
+    {
+      "kind": "theorem",
+      "name": "Robust branch transfer law (thm:robust-transfer, Theorem 1)",
+      "statement": "Assume $g$ has the controlled branch expansion \\eqref{eq:controlled-branch}. Let $\\eta(f):=\\delta f/f$ and assume $\\eta(f)\\to0$ as $f\\to0^+$. Then\n\\begin{equation}\\label{eq:finite-difference-transfer}\n    \\frac{\\Delta_{\\delta f}g(f)}{\\delta f}\n    =c f^{\\alpha-1}L(f)\\left(\\alpha+\\frac{DL}{L}+o(1)+O(\\eta(f))\\right),\n\\end{equation}\nand, since $\\alpha\\ne0$, $T_{\\delta f}(f)\\sim|\\alpha c| f^{\\alpha-1}L(f)$ as $f\\to0^+$, with limiting log--log transfer slope $\\lim_{f\\to0^+}D\\log T_{\\delta f}(f)=\\alpha-1$.",
+      "tag_from_source": "proven (chain rule); verified eval-layer",
+      "reuse_shelf": true,
+      "loc": "§2 The transfer law (Theorem 1), thm:robust-transfer"
+    },
+    {
+      "kind": "corollary",
+      "name": "Pure algebraic branch (cor:pure-algebraic)",
+      "statement": "If $g(f)=g_0+c f^\\alpha+O_2(f^{\\alpha+\\rho})$ with $c\\ne0,\\alpha\\ne0,\\rho>0$ (where $h=O_2(f^\\mu)$ means $h^{(k)}=O(f^{\\mu-k})$, $k=0,1,2$) and $\\delta f/f\\to0$, then $D\\log T_{\\delta f}(f)=\\alpha-1+O(f^\\rho)+O(\\delta f/f)+o(1)$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2, Corollary cor:pure-algebraic"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Synthetic validation of transfer law on V4 primitives",
+      "statement": "On the synthetic family $g(f)=c f^\\alpha$, calling the V4 primitives reproduces the predicted slope $\\alpha-1$ to $\\sim10^{-11}$. The four headline digit strings below were reproduced bit-for-bit by running the current primitives on the canonical grid $f\\in\\{10^{-6},\\dots,10^{-1}\\}$, $\\delta f/f=10^{-6}$ (revalidation cluster~B). [Table: $\\alpha=0.5$ predicted $-0.5$ measured $-0.500000000021128$, $R^2=1.0$; $\\alpha=1.5$ predicted $+0.5$ measured $+0.499999999988428$; $\\alpha=2.0$ predicted $+1.0$ measured $+1.000000000001573$; $\\alpha=3.0$ predicted $+2.0$ measured $+1.999999999992809$.]",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§2.1 Direct measurement in the V4 typed substrate",
+      "compressed": true
+    },
+    {
+      "kind": "construction",
+      "name": "directional_alpha_probe primitive",
+      "statement": "The \\texttt{directional\\_alpha\\_probe} primitive (Task~018) composes the slope fit with a typed-stratum classifier, recovering $\\alpha$ to $\\sim10^{-10}$ on clean cases and refusing cleanly when transfer evidence is cancellation-dominated.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§2.1 Direct measurement in the V4 typed substrate"
+    },
+    {
+      "kind": "prediction",
+      "name": "Cross-fixture slope-space lead: E converges toward alpha=1",
+      "statement": "The C-extractor $E:=\\log_2|\\text{base\\_operand}|$ has a local log--log slope at the branch that converges across fixtures toward $\\alpha=1$. \\status{verified, eval-layer; open lead.} ... This is the single cross-fixture-invariant candidate in the current toolset and is therefore carried as an \\emph{open lead}: a measurement-robustness result across two fixtures, not yet an assertion that $\\alpha=1$ is a substrate invariant.",
+      "tag_from_source": "verified, eval-layer; open lead",
+      "reuse_shelf": false,
+      "loc": "§2.2 A cross-fixture slope-space lead (open Gate-2 candidate)",
+      "compressed": true
+    },
+    {
+      "kind": "theorem",
+      "name": "BACL invariant (thm:bacl, Substrate Theorem)",
+      "statement": "For positive floats $a,b$ with $\\mathrm{ulp}(a)\\ge\\mathrm{ulp}(b)$, the exact real difference satisfies $a-b=j\\cdot\\mathrm{ulp}(b)$ for some integer $j$.",
+      "tag_from_source": "proven",
+      "reuse_shelf": true,
+      "loc": "§4 The foundational substrate, Substrate Theorem thm:bacl"
+    },
+    {
+      "kind": "theorem",
+      "name": "Conjecture C, no-binade-drop (thm:conjecture-c, Substrate Theorem)",
+      "statement": "For $f\\in[2^k,2^{k+1})$ in the float64 normal range and $R=\\mathrm{round}(\\sqrt f)$, $\\mathrm{round}(R\\cdot R)\\ge 2^k$.",
+      "tag_from_source": "proven",
+      "reuse_shelf": true,
+      "loc": "§4, Substrate Theorem thm:conjecture-c"
+    },
+    {
+      "kind": "theorem",
+      "name": "c2 integer-lattice, n=2 (thm:c2, Substrate Theorem)",
+      "statement": "In the float64 normal range, the reassociated routing $c_2=\\mathrm{round}(V_2+(x_{\\mathrm{term}}-1))$ lands on an integer multiple of $\\mathrm{ulp}(f)$, with $|j|\\le1$ for $n{=}2$.",
+      "tag_from_source": "proven (conditional on Conjecture C)",
+      "reuse_shelf": true,
+      "loc": "§4, Substrate Theorem thm:c2"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Higher radical degrees are grid-conditioned, not bounded",
+      "statement": "The integer-lattice property itself (zero non-integer residuals) is grid-independent and holds for $n\\ge3$. The \\emph{rank} (the spread of $|j|$) is route- and grid-dependent: on a fixed grid, \\texttt{numpy.cbrt}\\,+\\,float64 cubing produces a markedly wider $|j|$ spread than \\texttt{pow}$(\\cdot,1/3)$ (a robust qualitative route signature), but the specific maximum is an artifact of the grid --- on the audit's hybrid grid $\\max|j|=7$ for \\texttt{numpy.cbrt} vs.\\ $2$ for \\texttt{pow}, whereas a plain dense \\texttt{linspace} gives $8$ and a denser grid $11$. The paper therefore states the \\emph{route ordering} (\\texttt{numpy.cbrt} rank $\\gg$ \\texttt{pow} rank) as the finding, and does \\textbf{not} treat any particular $\\max|j|$ as a bound.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§4, paragraph on higher radical degrees"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Consequence: the lattice grain is derived, not merely observed",
+      "statement": "Substrate Theorems~\\ref{thm:bacl}--\\ref{thm:c2} together with the Sterbenz exact-subtraction condition (\\S\\ref{sec:sterbenz}) derive why the four-form residuals populate the lattices reported in \\S\\ref{sec:crossfixture}: the half-integer grain of $F_2$ and the integer grain of $F_4$ are consequences of binade-aligned cancellation plus the $c_2$ routing, with explicit scope gates. Earlier drafts listed this as a forward task; it is now closed for $n{=}2$.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§4, paragraph 'Consequence: the lattice grain is derived'"
+    },
+    {
+      "kind": "definition",
+      "name": "Four-form classification (F1, F2, F3, F4)",
+      "statement": "Each fixture is evaluated through four algebraically-equivalent routings of the identity $R^n-f=0$ ($R=\\sqrt[n]{f}$); all four are algebraically zero, so non-zero values are arithmetic-path residuals:\n\\[\nF_1:=R^2-f_{\\mathrm{direct}},\\quad\nF_2:=R^2-1+x_{\\mathrm{term}},\\quad\nF_3:=R-\\sqrt{f_{\\mathrm{direct}}},\\quad\nF_4:=R-\\sqrt{f_{\\mathrm{alt}}}.\n\\]",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§5 Cross-fixture four-form classification invariants"
+    },
+    {
+      "kind": "observation",
+      "name": "Cross-fixture classification invariants (obs:cross-fixture)",
+      "statement": "Across the four fixtures, the following classification-level features are jointly observed at float64 on the reference grid: (1) $F_3$ silence: $F_3=0$ at every cell, every precision. (2) $F_2$ non-integer (half-integer) lattice in every fixture; the nonzero $F_2$ residuals lie on a half-integer lattice in all four fixtures, and the '0.5 vs 0.25' figure from earlier drafts is a measurement-convention artifact, not a substrate distinction. (3) $F_4$ integer lattice character (residual $0$) at float64 (float32 $F_4$ is silent on this grid). (4) $F_1\\parallel F_2$ polarity coupling: where both fire on a cell, their signs agree with $100\\%$ frequency across the perturbation grids. (5) Sterbenz boundary directional density bias: the predicted boundary shift produces a directional density bias in $F_2$ firings in every fixture.",
+      "tag_from_source": "verified, eval-layer (mixed per item)",
+      "reuse_shelf": false,
+      "loc": "§5, Observation obs:cross-fixture",
+      "compressed": true
+    },
+    {
+      "kind": "worked-result",
+      "name": "F1/F2 common-mode structure",
+      "statement": "$F_1$ and $F_2$ are computed from the bit-identical $R^2$ operand (confirmed in fixture source and by \\texttt{.hex()} equality, all four fixtures). Hence $F_1-F_2=(1-x_{\\mathrm{term}})-f_{\\mathrm{direct}}$, in which $R^2$ cancels: exactly in real arithmetic (so the difference is $R$-independent), and in float64 \\emph{to within one unit in the last place} (exact at $\\sim40$--$45\\%$ of cells, sub-ULP $\\le1.11\\times10^{-16}$ elsewhere). $F_4$ uses a distinct operand $f_{\\mathrm{alt}}\\ne f_{\\mathrm{direct}}$, so its round-off is form-specific.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§5, paragraph 'F1/F2 common-mode structure'"
+    },
+    {
+      "kind": "lemma",
+      "name": "Sterbenz, restated (lem:sterbenz)",
+      "statement": "For IEEE~754 floats $a,b$ of the same precision with $a/2\\le b\\le 2a$, the difference $a-b$ is computed exactly.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§6 The Sterbenz boundary and sub-lattice alignment, Lemma lem:sterbenz"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Sterbenz-exact boundary and directional density bias data",
+      "statement": "The $F_2$ chain begins with $R^n-1$, which is Sterbenz-exact when $R^n\\ge1/2$: Schwarzschild $r\\ge4$; SR $\\beta\\le1/\\sqrt2$; pure algebraic $x\\le1/2$; cube-root $x\\le1/2$. The directional density of $F_2$ firings is biased toward the Sterbenz-exact half-space; reproduced per-side counts: Schwarzschild boundary $r=4.0$: below $6/0.054$, above $22/0.880$, bias above (Sterbenz side); SR boundary $\\beta=1/\\sqrt2$: below $86/0.896$, above $9/0.220$, bias below; Pure algebraic boundary $x=0.5$: below $55/0.797$, above $9/0.132$, bias below; Cube-root boundary $x=0.5$: below $65/0.942$, above $33/0.485$, bias below.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§6, boundary arithmetic and density table",
+      "compressed": true
+    },
+    {
+      "kind": "observation",
+      "name": "Sterbenz boundary as a b_k component (obs:sterbenz)",
+      "statement": "The Sterbenz exact-subtraction condition is a derivable, operand-dependent, path-specific mechanism contributing to the arithmetic-path conditioning amplitude $b_k$ of Theorem~\\ref{thm:precision-separation}; it predicts a fixture-shifted directional density bias, confirmed in every fixture. It is one identifiable component of $b_k$, not the whole.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "§6, Observation obs:sterbenz"
+    },
+    {
+      "kind": "observation",
+      "name": "Sub-lattice alignment (obs:sublattice)",
+      "statement": "$c_2$ is the sole Pareto-frontier member; $c_1$ is strictly dominated by $c_2$ on \\texttt{lattice\\_class} (integer vs.\\ non-integer) and \\texttt{max\\_integer\\_residual} ($0$ vs.\\ $0.25$), while tying on $b_k$ (overlapping confidence intervals) and operation-chain depth (both $2$). The cancellation control $c_3$ stays off-frontier.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§6.1 Sub-lattice alignment, Observation obs:sublattice"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Cross-fixture extension of sub-lattice dominance, with corrected prediction",
+      "statement": "$c_2$ dominates $c_1$ on lattice class in all four fixtures (byte-stable artifact). The campaign's \\emph{stronger} pre-registered prediction --- that $c_1$ be specifically half/quarter-integer in all four --- is \\textbf{false}: $c_1$ is quarter-integer only in Schwarzschild and is ``irregular'' in SR, pure algebraic, and cube-root. Only the weaker statement (``$c_2$ dominates $c_1$ on lattice class in all four'') is carried.",
+      "tag_from_source": "verified, eval-layer; one sub-prediction refuted",
+      "reuse_shelf": false,
+      "loc": "§6.1, paragraph 'Cross-fixture extension, with a corrected prediction'"
+    },
+    {
+      "kind": "lemma",
+      "name": "Exponent-only non-identifiability (lem:nonident)",
+      "statement": "If $R(f)=C f^{\\alpha-1}L(f)(1+o(1))$, then from the exponent and total amplitude $C$ alone one cannot uniquely split $R$ into geometric and arithmetic-conditioning components of the same exponent: any $C=A+B$ fits.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§7 Precision-scaling separation (Theorem 2), Lemma lem:nonident"
+    },
+    {
+      "kind": "theorem",
+      "name": "Precision-scaling separation test (thm:precision-separation, Theorem 2)",
+      "statement": "Suppose measurements at precision $p$ and path $k$ have $R_{p,k}(f)=(a+u_p b_k)f^{\\alpha-1}L(f)(1+o(1))+o(u_p f^{\\alpha-1}L(f))$, with $a$ the path-invariant geometric amplitude and $b_k$ the path-dependent conditioning amplitude. Then the measured branch amplitude $C_{p,k}:=\\lim_{f\\to0^+}R_{p,k}(f)/(f^{\\alpha-1}L(f))$ satisfies $C_{p,k}=a+u_p b_k$, and with $\\ge2$ distinct precisions $a,b_k$ are identifiable per path by a linear fit in $u_p$.",
+      "tag_from_source": "verified, eval-layer (R^2=1.0)",
+      "reuse_shelf": true,
+      "loc": "§7, Theorem thm:precision-separation"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Validated core of precision-scaling separation",
+      "statement": "Task~017c executed the multi-precision battery (\\texttt{float32}, \\texttt{float64}, \\texttt{float128} where applicable, Decimal oracle) on all four fixtures. The linear-in-$u_p$ model fits the regular-region $C_{p,k}$ at $R^2=1.0$ across all four fixtures and load-bearing paths; an independent OLS reproduces $R^2=1.0$ to eight decimals on the twelve load-bearing $F_1/F_2/F_4$ rows. ($F_3$'s $R^2=1.0$ is a degenerate calibration-zero sentinel and carries no evidence.)",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§7, paragraph 'Validated core'"
+    },
+    {
+      "kind": "prediction",
+      "name": "Sub-claim: cbrt F1 intercept",
+      "statement": "\\textbf{cbrt $F_1$ intercept} \\status{partial}: its $95\\%$ CI is $[5.1\\times10^{-21},\\,5.8\\times10^{-17}]$ --- excludes zero, but entirely below the oracle precision floor ($u_p\\approx1.1\\times10^{-16}$); the geometric component is identifiable only as bounded-above.",
+      "tag_from_source": "partial",
+      "reuse_shelf": false,
+      "loc": "§7, sub-claim 1"
+    },
+    {
+      "kind": "prediction",
+      "name": "Sub-claim: F1/F2/F4 slope distinguishability",
+      "statement": "\\textbf{$F_1/F_2/F_4$ slope distinguishability} \\status{open/refuted}: with only $3$--$6$ distinct $u_p$ values the $b_k$ confidence intervals overlap (their lower bounds run down to $\\sim0$) in all four fixtures; the slopes do \\emph{not} statistically separate. Point slopes differ (e.g.\\ Schwarzschild $F_1{=}0.173$, $F_2{=}0.231$, $F_4{=}1.088$) but this is not significant at the available precision count.",
+      "tag_from_source": "open/refuted",
+      "reuse_shelf": false,
+      "loc": "§7, sub-claim 2"
+    },
+    {
+      "kind": "prediction",
+      "name": "Sub-claim: Sterbenz-region b_k vanishing",
+      "statement": "\\textbf{Sterbenz-region $b_k$} \\status{refuted, reframed}: the over-strong prediction that $b_k$ vanishes inside the Sterbenz-exact half-space is not supported in any fixture. The verified observation is the opposite --- the $F_2$ Sterbenz-region $b_k$ CI upper bound is \\emph{larger} than the regular-region bound in every fixture: [table] Schwarzschild $0.231\\to0.665$; SR $0.383\\to0.738$; pure algebraic $0.364\\to0.738$; cube-root $0.437\\to0.990$.",
+      "tag_from_source": "refuted, reframed",
+      "reuse_shelf": false,
+      "loc": "§7, sub-claim 3 and table",
+      "compressed": true
+    },
+    {
+      "kind": "formula",
+      "name": "Exact-rational re-measurement of Sterbenz-region b_k",
+      "statement": "Re-running the $F_2$ Sterbenz-region probe with residuals carried as exact rationals (\\texttt{Fraction}) escapes that floor: $97\\%$ of Sterbenz cells then yield $\\ge2$ distinct nonzero residuals, and the fit gives\n\\[\nb_k^{\\text{Sterbenz}}=0.720\\ (R^2{=}1.0),\\qquad b_k^{\\text{regular}}=0.400\\ (R^2{=}1.0),\\qquad \\text{ratio }1.80.\n\\]\nThis \\textbf{refutes} the vanishing prediction by exact measurement. \\emph{However}, at every tier the F2 Sterbenz residual sits at that tier's own rounding floor ($\\text{residual}/u_p\\in\\{0,\\pm1\\}$, $\\sim59\\%$ exactly zero, parity-random sign), so $\\text{RMS}\\propto u_p$ by construction and $b_k$ here measures the \\textbf{unit-roundoff floor coefficient}, not an emergent substrate boundary.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": true,
+      "loc": "§7, paragraph 'Exact-rational re-measurement of the Sterbenz-region b_k'"
+    },
+    {
+      "kind": "proposition",
+      "name": "Two-term finite-window bias (prop:bias)",
+      "statement": "If $g(f)=g_0+c f^\\alpha(1+a f^\\rho+O_2(f^{\\rho+\\epsilon}))$ with $\\alpha\\ne0,\\rho>0,\\epsilon>0$, then for $\\delta f/f=o(f^\\rho)$,\n$D\\log|g'(f)|=\\alpha-1+\\frac{a\\rho(\\alpha+\\rho)}{\\alpha}f^\\rho+O(f^{2\\rho})+O(f^{\\rho+\\epsilon})$.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8 Finite-window bias and non-algebraic discrimination, Proposition prop:bias"
+    },
+    {
+      "kind": "construction",
+      "name": "Nested-window diagnostic",
+      "statement": "Replace a fixed stability threshold with model comparison on local slopes $s_j$ over nested windows: compare a constant-slope model against $M_A$ (algebraic subleading powers), $M_L$ (logarithmic/slow variation), and $M_E$ (essential/super-power drift) by AIC/BIC. Classify as a pure algebraic branch only when $M_A$ or the constant model wins and $s_\\infty$ is stable under window deletion.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "§8.1 Automatic threshold and the nested-window diagnostic"
+    },
+    {
+      "kind": "worked-result",
+      "name": "V4 eval-layer retest of nested-window diagnostic",
+      "statement": "It correctly rejects iterated-logarithm Fixture~E as non-algebraic ($M_E$ wins; $\\Delta\\mathrm{AIC}=1749$) and recovers Fixture~C's $s_\\infty=1.25$ exactly. The drift gate is \\textbf{window-count fragile}: Fixture~E reads STABLE at $n_{\\text{windows}}=2$ and UNSTABLE for $n_{\\text{windows}}\\ge3$ (drift ratio $\\{2{:}1.05,\\,3{:}2.45,\\,4{:}3.08\\}$). Pin $n_{\\text{windows}}\\ge3$. The headline ``$0/9$ false-accepts'' holds only for the C/D/E fixture set; an adversarial probe finds $2/9$. The claim that off-grid algebraic exponents are \\emph{mis-rejected} is \\textbf{refuted}: they are still classified algebraic; only $s_\\infty$ recovery accuracy degrades.",
+      "tag_from_source": "partial (mixed per item: verified eval-layer / partial / refuted)",
+      "reuse_shelf": false,
+      "loc": "§8.1, paragraph 'V4 eval-layer retest'",
+      "compressed": true
+    },
+    {
+      "kind": "worked-result",
+      "name": "A bounded blind spot of the AIC/BIC harness",
+      "statement": "For $f(x)=\\log^2(1/f)$ and $f(x)=\\sqrt f\\,\\log(1/f)$ the instantaneous local exponent decays as $O(1/t)$, $t=\\log(1/f)$ (independently reproduced: local slopes $-2/t$ and $1/2-1/t$). Within binary64's finite dynamic range these are model-selection-indistinguishable from an algebraic branch plus a slow power-law correction $M_A$; the AIC/BIC harness false-accepts both (one is gate-marginal, drift $1.99$ vs.\\ gate $2.0$). This is an eval-layer limitation of \\emph{this} harness, recorded as a known blind spot --- not a ``proven topological degeneracy.''",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§8.1, paragraph 'A bounded blind spot'"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Subnormal square-root identity",
+      "statement": "For subnormal inputs $f<2^{-1022}$, the canonical round-trip $V_2=\\mathrm{round}(\\mathrm{round}(\\sqrt f)^2)$ equals $f$ exactly ($j=0$): the intermediate root $R<2^{-511}$ is in the normal range with absolute rounding error $\\le2^{-565}$, the continuous squaring error $2r\\delta<2^{-1075}$ is below the subnormal round-to-nearest threshold $\\tfrac12\\cdot2^{-1074}$, and truncation annihilates it. This was verified on $95.4$ million subnormals (block-exhaustive at both seams plus dense sampling), $0$ counterexamples; it is \\emph{not} a full enumeration of all $\\sim4.5\\times10^{15}$ subnormals, so the universal statement rests on the (sound) analytic half-ULP argument, not on exhaustion.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§9 Subnormal regime, paragraph 'Subnormal square-root identity'"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Subnormal cube-root combinatorics",
+      "statement": "The cube-root round-trip residual $(V_3-f)/2^{-1074}$ is an exact integer, mapping predominantly to $\\{-4,\\dots,+1\\}$ ($\\approx99\\%$ in an independent $5$M-sample run) with localised excursions over the exact set $\\{-7,\\dots,+3\\}$. \\texttt{numpy.cbrt} is \\emph{not} correctly rounded ($27/64$ diverge from an \\texttt{mpmath} oracle on the original grid); the residual nevertheless lands on the integer lattice, and under a correctly-rounded cube root the spread tightens to $\\{-1,0,1\\}$.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§9, paragraph 'Subnormal cube-root combinatorics'"
+    },
+    {
+      "kind": "formula",
+      "name": "Information-loss function W(k)",
+      "statement": "$W(k)=\\min\\!\\left(53,\\ -\\left\\lfloor \\alpha k+\\log_2|c|\\right\\rfloor\\right),$\nthe graded floor form. (Two competing forms that appeared in working notes --- $\\min(53,53+\\alpha k+C)$ and $\\min(53,53-k)$ --- are incorrect: the first has the wrong sign on $k$, the second is flat-pinned at $53$.) Derivation: $V_n-1\\approx c f^\\alpha\\approx2^{\\alpha k+\\log_2|c|}$, whose binary exponent is $\\lfloor\\alpha k+\\log_2|c|\\rfloor$; the number of cancelled leading bits relative to the $\\sim1$ scale is its negation, capped at $53$.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": true,
+      "loc": "§10 The information-loss function"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Parity trap",
+      "statement": "On the $V_n<1$ side of the constraint, the late-reassociation residual takes only $\\{-\\tfrac12,0,+\\tfrac12\\}\\,\\mathrm{ulp}(1)$ with a large fraction exactly at $\\pm\\tfrac12\\,\\mathrm{ulp}(1)$ ($5075/10000$ in one run), whereas the $V_n>1$ side takes $\\{-1,0,+1\\}\\,\\mathrm{ulp}(1)$ with none at half-ulp --- a strictly one-sided half-ulp clustering driven by parity, reproduced across all four fixtures.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§11 Parity and route-optimality observations, paragraph 'Parity trap'"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Route-optimality inversion",
+      "statement": "The Late-vs-Early reassociation optimum crosses over at the Sterbenz boundary --- Late reassociation wins on lattice burden inside the Sterbenz region, Early outside --- in all four fixtures, stable across grid density (hence a fixed lattice property, not resampling noise). This is a binary64-only lattice-burden phenomenon (cf.\\ Observation~\\ref{obs:sublattice}), \\textbf{not} a precision-scaling boundary; earlier conflation of the two is corrected here.",
+      "tag_from_source": "verified, eval-layer",
+      "reuse_shelf": false,
+      "loc": "§11, paragraph 'Route-optimality inversion'"
+    },
+    {
+      "kind": "prediction",
+      "name": "Open challenges (six forward tasks)",
+      "statement": "(1) Precision-scaling slope separation: the regular-region $R^2=1.0$ core is validated; $F_1/F_2/F_4$ slope distinguishability and the cbrt $F_1$ geometric intercept remain open. (2) Cross-fixture $\\alpha\\to1$ slope (Gate-2 candidate): an open lead, its disciplined, pre-registered extension across more fixtures is the most direct route to a cross-fixture-invariant object. (3) Operation-level derivation of Observation~\\ref{obs:cross-fixture}: deriving the full five-feature classification from per-operation rounding propagation is forward. (4) Multi-fixture refinery audits: whether the full Pareto structure generalises is open. (5) Substrate-promoted nested-window harness: the eval-layer diagnostic is not yet a typed substrate primitive. (6) Subnormal $C_n$ and correctly-rounded higher roots: $C_{\\text{subnormal}}$ and $C_n$ ($n\\ge3$) are frozen open; a correctly-rounded cube root would sharpen \\S\\ref{sec:substrate} and \\S\\ref{sec:subnormal}.",
+      "tag_from_source": "open",
+      "reuse_shelf": false,
+      "loc": "§12 Open challenges",
+      "compressed": true
+    }
+  ],
+  "dispositions": [
+    "title/author/date block (lines 24-30) | non-result | metadata",
+    "abstract (lines 35-42) | non-result | recap of results captured as units below (contains no new claim not stated in body)",
+    "\\tableofcontents (line 44) | non-result | typesetting",
+    "unit-1 (Status vocabulary) | unit-1 | §1",
+    "unit-2 (Definition controlled-branch) | unit-2 | §1",
+    "unit-3 (Theorem 1 robust-transfer) | unit-3 | §2",
+    "proof of Theorem 1 (lines 78-79) | continuation | proof of unit-3, not separately catalogued",
+    "remark on differentiability gap (line 81) | continuation | commentary on unit-3",
+    "unit-4 (Corollary pure-algebraic) | unit-4 | §2",
+    "§2.1 intro paragraph (lines 87-89) | continuation | context for unit-5/unit-6",
+    "unit-5 (Synthetic validation table) | unit-5 | §2.1",
+    "unit-6 (directional_alpha_probe) | unit-6 | §2.1",
+    "unit-7 (cross-fixture slope-space lead + table) | unit-7 | §2.2",
+    "§4 intro paragraph (lines 126-128) | continuation | context for units 8-10",
+    "unit-8 (BACL invariant) | unit-8 | §4",
+    "unit-9 (Conjecture C) | unit-9 | §4",
+    "unit-10 (c2 integer-lattice n=2) | unit-10 | §4",
+    "unit-11 (higher radical degrees paragraph) | unit-11 | §4",
+    "unit-12 (Consequence: lattice grain derived) | unit-12 | §4",
+    "§5 intro paragraph and fixture definitions (lines 149-158) | unit-13 | fixture list is context; F1-F4 definitions captured as unit-13",
+    "unit-13 (F1-F4 definitions) | unit-13 | §5",
+    "unit-14 (Observation cross-fixture) | unit-14 | §5",
+    "status remark after Observation (line 171) | continuation | commentary on unit-14",
+    "unit-15 (F1/F2 common-mode paragraph) | unit-15 | §5",
+    "unit-16 (Lemma Sterbenz restated) | unit-16 | §6",
+    "unit-17 (Sterbenz boundary density data) | unit-17 | §6",
+    "unit-18 (Observation Sterbenz b_k component) | unit-18 | §6",
+    "§6.1 intro paragraph (lines 201-203) | continuation | context for unit-19",
+    "unit-19 (Observation sub-lattice alignment) | unit-19 | §6.1",
+    "unit-20 (cross-fixture extension corrected prediction) | unit-20 | §6.1",
+    "§7 intro sentence (line 214) | continuation | motivates unit-21",
+    "unit-21 (Lemma exponent-only non-identifiability) | unit-21 | §7",
+    "resolution sentence (line 220) | continuation | transition to unit-22",
+    "unit-22 (Theorem 2 precision-separation) | unit-22 | §7",
+    "unit-23 (validated core paragraph) | unit-23 | §7",
+    "unit-24 (sub-claim cbrt F1 intercept) | unit-24 | §7",
+    "unit-25 (sub-claim slope distinguishability) | unit-25 | §7",
+    "unit-26 (sub-claim Sterbenz-region b_k + table) | unit-26 | §7",
+    "unit-27 (exact-rational re-measurement formula) | unit-27 | §7",
+    "unit-28 (Proposition two-term finite-window bias) | unit-28 | §8",
+    "remark on subleading terms (line 261) | continuation | commentary on unit-28",
+    "unit-29 (nested-window diagnostic construction) | unit-29 | §8.1",
+    "unit-30 (V4 eval-layer retest bullets) | unit-30 | §8.1",
+    "unit-31 (bounded blind spot paragraph) | unit-31 | §8.1",
+    "§9 intro sentence (line 279) | continuation | context for unit-32/33",
+    "unit-32 (subnormal square-root identity) | unit-32 | §9",
+    "unit-33 (subnormal cube-root combinatorics) | unit-33 | §9",
+    "§10 intro sentence (line 287 lead-in) | continuation | context for unit-34",
+    "unit-34 (information-loss function W(k)) | unit-34 | §10",
+    "unit-35 (parity trap) | unit-35 | §11",
+    "unit-36 (route-optimality inversion) | unit-36 | §11",
+    "unit-37 (open challenges list) | unit-37 | §12",
+    "§13 provenance appendix: build provenance paragraph (line 312) | non-result | bookkeeping/provenance",
+    "§13: numbering correspondence paragraph (line 314) | non-result | cross-reference bookkeeping",
+    "§13: status summary table (lines 316-341) | non-result | recap of statuses already captured per-unit above",
+    "§13: scope discipline paragraph (line 343) | non-result | editorial policy statement"
+  ],
+  "counts": {
+    "units": 37,
+    "by_kind": {
+      "notation": 1,
+      "definition": 2,
+      "theorem": 5,
+      "corollary": 1,
+      "worked-result": 13,
+      "construction": 2,
+      "prediction": 5,
+      "observation": 3,
+      "lemma": 2,
+      "formula": 2,
+      "proposition": 1
+    },
+    "dispositioned": 56
+  }
+}

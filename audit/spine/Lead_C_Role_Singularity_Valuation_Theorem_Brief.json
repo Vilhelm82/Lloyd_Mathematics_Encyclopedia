@@ -1,0 +1,322 @@
+{
+  "file": "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md",
+  "units": [
+    {
+      "kind": "prediction",
+      "name": "Role-singularity target statement (Executive instruction)",
+      "statement": "Carrier-stratum labels identify which role-channel component collapses or becomes unreadable; valuation geometry determines the curvature pole exponent.",
+      "tag_from_source": "theorem-shaped conjectural brief",
+      "reuse_shelf": false,
+      "loc": "§0 Executive instruction for Claude"
+    },
+    {
+      "kind": "prediction",
+      "name": "Informal statement of role-singular stratum behavior",
+      "statement": "When an active output-role chart fails — e.g. `a = f_D = 0` or `b = f_S = 0` — the failure is not merely division by zero. It is a role-singular stratum. Transported coupling channels diverge in a controlled way, the channel-inverse metric degenerates or develops component poles, and the curvature pole order is determined by the valuations of these objects.",
+      "tag_from_source": "theorem-shaped conjectural brief",
+      "reuse_shelf": false,
+      "loc": "§2.1 Informal statement"
+    },
+    {
+      "kind": "theorem",
+      "name": "Role-Singularity Valuation Law — candidate statement v0",
+      "statement": "Let `γ(t)` be a one-parameter exact-ℚ or exact-symbolic family crossing a role stratum at `t = 0`. Let `y(t)` be the unsolvable output derivative for that role, e.g. `y(t) = a(t) = f_D(γ(t))` or `y(t) = b(t) = f_S(γ(t))`. Assume `v_t(y) = m > 0` where `v_t` is the Laurent valuation at `t = 0`. Let `Λ_i(t)` be the transported coupling channel native to the failing output role, with `Λ_i(t) ~ t^{-m} · unit(t)`, `κ_{c,i}(t) = -Λ_i(t)^2 / q_0(t)^2`, and let `h = Σ_i κ_{c,i} dE_i ⊗ dE_i`, `g_DBP = -h^{-1}`. Then the pole order of the scalar curvature of `g_DBP` is determined by a finite valuation ledger: `PoleOrder(R[g_DBP]) = Function(v_t(y), v_t(Λ_i), v_t(κ_{c,i}), v_t(g_DBP components), v_t(det g_DBP), v_t(Brioschi numerator), symmetry/fixed-locus correction)`. For simple `n=2` role boundaries observed so far: `generic simple role boundary: pole order 3`, `reflection-fixed simple role boundary: pole order 4`, `transition locus (Davies/spinodal): GTD order 2, DBP finite`.",
+      "compressed": true,
+      "tag_from_source": "theorem-shaped conjectural brief; not yet a Cella-grade theorem",
+      "reuse_shelf": true,
+      "loc": "§2.3 Candidate theorem statement, v0"
+    },
+    {
+      "kind": "prediction",
+      "name": "Stronger conjectural form — simple role boundaries (m=1)",
+      "statement": "For simple role boundaries (`m = 1`): `generic role boundary: PoleOrder(R[g_DBP]) = 3`, `reflection-fixed role boundary: PoleOrder(R[g_DBP]) = 4`",
+      "tag_from_source": "theorem-shaped conjectural brief",
+      "reuse_shelf": true,
+      "loc": "§2.4 Stronger conjectural form"
+    },
+    {
+      "kind": "prediction",
+      "name": "Provisional higher-order (m>1) pole-order formulas",
+      "statement": "For higher-order role derivative zeros (`m > 1`), test the provisional formulas: `generic: PoleOrder ≈ 2m + 1`, `reflection-fixed: PoleOrder ≈ 2m + 2`. These higher-`m` formulas are **not proven** and should be treated as conjectural until exact families are generated.",
+      "tag_from_source": "not proven ... conjectural",
+      "reuse_shelf": true,
+      "loc": "§2.4 Stronger conjectural form"
+    },
+    {
+      "kind": "definition",
+      "name": "Laurent valuation v_t",
+      "statement": "For a Laurent series `f(t) = t^k u(t), u(0) ≠ 0`, define `v_t(f) = k`.",
+      "tag_from_source": "definition",
+      "reuse_shelf": true,
+      "loc": "§3.1 Valuation"
+    },
+    {
+      "kind": "definition",
+      "name": "Pole order",
+      "statement": "Pole order is `pole(f) = max(0, -v_t(f))`. For vectors/tensors, record valuations componentwise.",
+      "tag_from_source": "definition",
+      "reuse_shelf": true,
+      "loc": "§3.1 Valuation"
+    },
+    {
+      "kind": "definition",
+      "name": "Role-singular stratum / ROLE_CHART_UNAVAILABLE tokens",
+      "statement": "At order 2 for a local graph `P = f(D,S)` with jet `(a,b,A,B,C) = (f_D, f_S, f_DD, f_DS, f_SS)`, the active role transpositions use denominators `a` or `b`. Define: `ROLE_CHART_UNAVAILABLE_D : a = 0`, `ROLE_CHART_UNAVAILABLE_S : b = 0`. The existing vocabulary token is `ROLE_CHART_UNAVAILABLE`.",
+      "tag_from_source": "definition",
+      "reuse_shelf": true,
+      "loc": "§3.2 Role-singular stratum"
+    },
+    {
+      "kind": "definition",
+      "name": "Channel-isotropic stratum / CHANNEL_ISOTROPIC token",
+      "statement": "Existing token: `CHANNEL_ISOTROPIC`. Use it for loci such as `Λ_ρ = 0` where the fingerprint rank drops or the role-channel orbit loses faithfulness in the certified sense.",
+      "tag_from_source": "definition",
+      "reuse_shelf": true,
+      "loc": "§3.3 Channel-isotropic stratum"
+    },
+    {
+      "kind": "formula",
+      "name": "Output-role channels, n=2 seed",
+      "statement": "From the GTD/DBP paper: `Λ_P = B`, `Λ_D = (A b - a B) / a`, `Λ_S = (C a - b B) / b`, `κ_{c,i} = -Λ_i^2 / q_0^2`, `q_0 = 1 + a^2 + b^2`. At `a = 0`, the `D`-output channel may diverge. At `b = 0`, the `S`-output channel may diverge.",
+      "tag_from_source": "paper-level definition (source anchor, GTD/DBP paper)",
+      "reuse_shelf": true,
+      "loc": "§3.4 Output-role channels in the n=2 seed"
+    },
+    {
+      "kind": "formula",
+      "name": "DBP channel-inverse metric, n=2",
+      "statement": "Paper-level definition: `h = Σ_i κ_{c,i} dE_i ⊗ dE_i`, `g_DBP = -h^{-1}`. This must be re-certified before being used as load-bearing proof currency.",
+      "tag_from_source": "paper-level definition; must be re-certified before being used as load-bearing proof currency",
+      "reuse_shelf": true,
+      "loc": "§3.5 DBP channel-inverse metric, n=2"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: Kerr extremal boundary",
+      "statement": "Kerr | Extremal `T=M_S=0`, `S=2πJ` | `R[g_DBP] ~ (S-2πJ)^(-3)` | generic simple role boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: Kerr Schwarzschild boundary",
+      "statement": "Kerr | Schwarzschild `Ω=M_J=0`, `J=0` | `R[g_DBP] ~ J^(-4)` | reflection-fixed role boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: RN extremal boundary",
+      "statement": "RN | Extremal | order 3 | generic simple role boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: RN Q=0 boundary",
+      "statement": "RN | `Q=0` | order 4 | reflection-fixed role boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: vdW P=0 boundary",
+      "statement": "vdW | `P=0` boundary | order 3 | generic simple role boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: Kerr/RN Davies transition",
+      "statement": "Kerr/RN | Davies | GTD order 2, DBP finite | transition, not role-boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Seed evidence: vdW spinodal transition",
+      "statement": "vdW | spinodal | GTD order 2, DBP finite | transition, not role-boundary",
+      "tag_from_source": "Known/paper-level behavior",
+      "reuse_shelf": false,
+      "loc": "§4 Seed evidence table"
+    },
+    {
+      "kind": "prediction",
+      "name": "Rejected candidate law: pole order = Specht-module dimension",
+      "statement": "Do **not** say: `pole order = dimension of lost Specht module`. That is too simple and likely false.",
+      "tag_from_source": "too simple and likely false",
+      "reuse_shelf": false,
+      "loc": "§5 What the theorem should not say"
+    },
+    {
+      "kind": "formula",
+      "name": "Gaussian curvature formula for diagonal surface metric",
+      "statement": "For a diagonal surface metric `ds² = E(t,y) dt² + G(t,y) dy²`, Gaussian curvature can be written as `K = -1/(2√(E G)) [ ∂_t( (∂_t G)/√(E G) ) + ∂_y( (∂_y E)/√(E G) ) ]`. This formula is quoted in the GTD/DBP paper for the diagonal GTD case and is useful as a local valuation model.",
+      "tag_from_source": "quoted in the GTD/DBP paper; useful as a local valuation model",
+      "reuse_shelf": true,
+      "loc": "§6.1 Generic diagonal-metric model"
+    },
+    {
+      "kind": "formula",
+      "name": "Generic diagonal-metric pole-order derivation",
+      "statement": "Suppose a generic role boundary has `E(t,y) ~ e₂(y) t^(2m)`, `G(t,y) ~ g₀(y) + g_ℓ(y) t^ℓ + ...` with `g_ℓ ≠ 0`. Then `√(E G) ~ t^m`, `∂_t G ~ t^(ℓ-1)`, `(∂_t G)/√(E G) ~ t^(ℓ-1-m)`, `∂_t(...) ~ t^(ℓ-2-m)`, `1/√(E G) ~ t^(-m)`, so the first term predicts `K ~ t^(ℓ - 2 - 2m)`, `PoleOrder = 2m + 2 - ℓ`.",
+      "tag_from_source": "derivation from the diagonal curvature formula",
+      "reuse_shelf": true,
+      "loc": "§6.1 Generic diagonal-metric model"
+    },
+    {
+      "kind": "formula",
+      "name": "Generic first-slope specialization: PoleOrder = 2m+1 and PoleOrder = 3",
+      "statement": "For the generic first-slope case `ℓ = 1`: `PoleOrder = 2m + 1`. For simple zeros `m = 1`: `PoleOrder = 3`. This matches the generic role-boundary seed cases.",
+      "tag_from_source": "matches the generic role-boundary seed cases",
+      "reuse_shelf": true,
+      "loc": "§6.1 Generic diagonal-metric model"
+    },
+    {
+      "kind": "prediction",
+      "name": "Reflection-fixed model warning and expected result",
+      "statement": "Do **not** trust a one-line diagonal metric model to prove the reflection-fixed case. The paper says the reflection-fixed edge does something more subtle: at Schwarzschild `J=0`, reflection symmetry forces `M_SJ → 0`; the native component collapses; a transverse metric component carries a pole; that transverse pole cancels out of the leading curvature coefficient; the order is lifted from 3 to 4. This must be proven by the exact Brioschi/Laurent valuation ledger, not guessed from a toy model. Expected simple-reflection result: `PoleOrder = 4`",
+      "compressed": true,
+      "tag_from_source": "not proven by toy model; must be proven by the exact Brioschi/Laurent valuation ledger",
+      "reuse_shelf": false,
+      "loc": "§6.2 Reflection-fixed model warning"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 1 — Role derivative zero produces channel divergence",
+      "statement": "Claim. If `v_t(a)=m>0` and the numerator of `Λ_D=(Ab-aB)/a` is a unit at `t=0`, then `v_t(Λ_D) = -m`, `v_t(κ_{c,D}) = -2m`. Similarly for `b=0` and `Λ_S`. Proof method. Direct valuation on the exact role-channel formula. Kill condition. A certified family with `a=0` and unit numerator but no `Λ_D` divergence.",
+      "tag_from_source": "proposed proof architecture (theorem-shaped, not yet proven)",
+      "reuse_shelf": false,
+      "loc": "§7 Theorem 1"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 2 — Channel divergence produces inverse-metric boundary degeneration",
+      "statement": "Claim. If `v_t(κ_{c,i})=-2m`, then the corresponding inverse-channel metric component has `v_t(g_DBP,ii) = 2m` unless cancelled by the surface restriction / coordinate projection. Proof method. Exact inversion of diagonal `h` in the `n=2` seed; later generalize cautiously. Kill condition. A verified `n=2` role boundary where the native metric component does not scale as predicted.",
+      "tag_from_source": "proposed proof architecture (theorem-shaped, not yet proven)",
+      "reuse_shelf": false,
+      "loc": "§7 Theorem 2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 3 — Generic role-boundary pole order",
+      "statement": "Claim. For a simple generic role boundary (`m=1`) with a nonzero transverse first slope in the non-collapsing metric component, the curvature pole order is 3. Proof method. Formal Laurent computation with the diagonal curvature formula, then confirm by exact Brioschi rational form. General conjecture. `PoleOrder = 2m + 1` if the first nonzero transverse term has `ℓ=1`. More generally: `PoleOrder = 2m + 2 - ℓ` for `G(t)=g₀+g_ℓ t^ℓ+...`, subject to the second curvature term not dominating.",
+      "tag_from_source": "proposed proof architecture (theorem-shaped, not yet proven); general conjecture",
+      "reuse_shelf": true,
+      "loc": "§7 Theorem 3"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 4 — Reflection-fixed correction",
+      "statement": "Claim. For a simple reflection-fixed role boundary, the generic order-3 boundary pole is promoted to order 4. Proof method. 1. Define the involution `ρ`, e.g. `J ↦ -J` or `Q ↦ -Q`. 2. Prove the fixed boundary forces an additional vanishing, e.g. `M_SJ → 0`. 3. Compute exact valuations of the metric components. 4. Compute exact valuations of the Brioschi numerator and denominator. 5. Show the transverse pole cancels from the leading coefficient. 6. Prove resulting order is 4. Known seed. Kerr Schwarzschild and RN `Q=0` are order 4; vdW lacks reflection symmetry and remains order 3.",
+      "tag_from_source": "proposed proof architecture (theorem-shaped, not yet proven)",
+      "reuse_shelf": false,
+      "loc": "§7 Theorem 4"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 5 — Transition/role complementarity",
+      "statement": "Claim. Transition loci such as Davies/spinodal are not role-boundary strata: GTD curvature sees them with order 2, while DBP curvature is finite there. Role boundaries are seen by DBP and missed by conventional GTD-II. Proof method. Exact factorization of denominators and non-divisibility checks, first for Kerr, then RN/vdW.",
+      "tag_from_source": "proposed proof architecture (theorem-shaped, not yet proven)",
+      "reuse_shelf": false,
+      "loc": "§7 Theorem 5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Expected deliverable: Theorem (Role-Singularity Valuation Law, n=2 seed)",
+      "statement": "Let F(D,S,P)=0 be a regular 3-role constraint surface away from the role boundary, with channel-inverse metric g_DBP=-h^{-1}. Let γ(t) cross a simple role boundary at t=0 where one output derivative vanishes to order 1. If the boundary is not fixed by a role-reflection symmetry and the transverse channel has nonzero first variation, then R[g_DBP] has pole order 3. If the boundary is fixed by an involutive role-reflection symmetry forcing the cross-coupling derivative to vanish, and the native channel collapse is simple, then R[g_DBP] has pole order 4. In both cases, the leading coefficient is determined by the valuation ledger of the native role channel and the first non-cancelling Brioschi numerator term. Transition loci such as Davies/spinodal are not role-boundary strata and are not detected by this pole law.",
+      "tag_from_source": "A successful theorem should look something like (target deliverable, not yet proven)",
+      "reuse_shelf": true,
+      "loc": "§11 Expected theorem deliverable"
+    },
+    {
+      "kind": "corollary",
+      "name": "Corollary: GTD-II/DBP complementarity across Kerr, RN, vdW",
+      "statement": "Corollary: For Kerr, RN, and vdW, the GTD-II and DBP curvature singular sets are complementary: GTD-II has order-2 poles on transition loci; DBP has order-3 generic role-boundary poles and order-4 reflection-fixed role-boundary poles. The corollary should remain surface-specific until more families are added.",
+      "tag_from_source": "target deliverable, not yet proven; should remain surface-specific until more families are added",
+      "reuse_shelf": false,
+      "loc": "§11 Expected theorem deliverable (Corollary)"
+    },
+    {
+      "kind": "notation",
+      "name": "Channel tuple slot-labeling convention guard",
+      "statement": "RC-1 convention hazard: never quote channel tuples without slot labels. Current case law: internal tuple order can differ from labelled `(κ_c, κ_s, κ_int)`. The stdout originally printed `(-1/49,-3/49,+1/49)` without slot labels, creating a false contradiction. ... Never quote a channel tuple without slot labels. ... Therefore every output must say one of: `channels_c_s_int = (...)`, `channels_c_int_s = (...)`, `(kc,ks,kint) = (...)`, `(kc,kint,ks) = (...)`. Unlabelled `channels = (...)` is banned.",
+      "compressed": true,
+      "tag_from_source": "case law / correction guard",
+      "reuse_shelf": true,
+      "loc": "§1 item 7 (RC-1 convention hazard); §13 Correction/convention guard"
+    },
+    {
+      "kind": "formula",
+      "name": "Certified keystone channel values",
+      "statement": "The certified keystone labels are: `(κ_c, κ_s, κ_int) = (-1/49, +1/49, -3/49)`, `K_G = -3/49`, `κ_c + κ_s = 0`, `κ_int survives`.",
+      "tag_from_source": "certified keystone labels",
+      "reuse_shelf": true,
+      "loc": "§13 Correction/convention guard"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title / Purpose / Working title / Status / Primary target header", "disposition": "non-result"},
+    {"loc": "§0 Executive instruction for Claude", "disposition": "unit-1"},
+    {"loc": "§1 Source anchors and trust currency, items 1-6", "disposition": "non-result"},
+    {"loc": "§1 Source anchors and trust currency, item 7 (RC-1 hazard)", "disposition": "unit-31"},
+    {"loc": "§2.1 Informal statement", "disposition": "unit-2"},
+    {"loc": "§2.2 Proposed theorem name", "disposition": "non-result"},
+    {"loc": "§2.3 Candidate theorem statement, v0", "disposition": "unit-3"},
+    {"loc": "§2.4 Stronger conjectural form (m=1 formulas)", "disposition": "unit-4"},
+    {"loc": "§2.4 Stronger conjectural form (m>1 provisional formulas)", "disposition": "unit-5"},
+    {"loc": "§3.1 Valuation (v_t definition)", "disposition": "unit-6"},
+    {"loc": "§3.1 Valuation (pole order definition)", "disposition": "unit-7"},
+    {"loc": "§3.2 Role-singular stratum", "disposition": "unit-8"},
+    {"loc": "§3.3 Channel-isotropic stratum", "disposition": "unit-9"},
+    {"loc": "§3.4 Output-role channels in the n=2 seed", "disposition": "unit-10"},
+    {"loc": "§3.5 DBP channel-inverse metric, n=2", "disposition": "unit-11"},
+    {"loc": "§4 Seed evidence table, row Kerr extremal", "disposition": "unit-12"},
+    {"loc": "§4 Seed evidence table, row Kerr Schwarzschild", "disposition": "unit-13"},
+    {"loc": "§4 Seed evidence table, row RN extremal", "disposition": "unit-14"},
+    {"loc": "§4 Seed evidence table, row RN Q=0", "disposition": "unit-15"},
+    {"loc": "§4 Seed evidence table, row vdW P=0", "disposition": "unit-16"},
+    {"loc": "§4 Seed evidence table, row Kerr/RN Davies", "disposition": "unit-17"},
+    {"loc": "§4 Seed evidence table, row vdW spinodal", "disposition": "unit-18"},
+    {"loc": "§5 What the theorem should not say (rejected candidate law)", "disposition": "unit-19"},
+    {"loc": "§5 What the theorem should not say (reasons 1-3, restatement)", "disposition": "continuation of unit-19"},
+    {"loc": "§6.1 Generic diagonal-metric model (curvature formula)", "disposition": "unit-20"},
+    {"loc": "§6.1 Generic diagonal-metric model (derivation of PoleOrder=2m+2-ℓ)", "disposition": "unit-21"},
+    {"loc": "§6.1 Generic diagonal-metric model (ℓ=1, m=1 specializations)", "disposition": "unit-22"},
+    {"loc": "§6.2 Reflection-fixed model warning", "disposition": "unit-23"},
+    {"loc": "§7 Theorem 1", "disposition": "unit-24"},
+    {"loc": "§7 Theorem 2", "disposition": "unit-25"},
+    {"loc": "§7 Theorem 3", "disposition": "unit-26"},
+    {"loc": "§7 Theorem 4", "disposition": "unit-27"},
+    {"loc": "§7 Theorem 5", "disposition": "unit-28"},
+    {"loc": "§8 Verification campaign outline (name, stages 0-E)", "disposition": "non-result"},
+    {"loc": "§9 Required artifacts to verify against", "disposition": "non-result"},
+    {"loc": "§10 Kill conditions K-C1..K-C9", "disposition": "non-result"},
+    {"loc": "§11 Expected theorem deliverable (theorem block)", "disposition": "unit-29"},
+    {"loc": "§11 Expected theorem deliverable (corollary)", "disposition": "unit-30"},
+    {"loc": "§12 Notes for the eventual n=3 lift", "disposition": "non-result"},
+    {"loc": "§13 Correction/convention guard (rule restatement)", "disposition": "unit-31 (restated)"},
+    {"loc": "§13 Correction/convention guard (certified keystone values)", "disposition": "unit-32"},
+    {"loc": "§14 Suggested Claude prompt", "disposition": "non-result"},
+    {"loc": "§15 Bottom line", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 32,
+    "by_kind": {
+      "theorem": 7,
+      "prediction": 6,
+      "definition": 4,
+      "formula": 6,
+      "worked-result": 7,
+      "corollary": 1,
+      "notation": 1
+    },
+    "dispositioned": 43
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/coupling_field_theory_paper.md",
+  "units": [
+    {
+      "kind": "construction",
+      "name": "The Lloyd Framework (constraint-surface diagnostic)",
+      "statement": "The Lloyd Framework models any system governed by a constraint equation F(x₁, ..., xₙ) = 0 as an implicit hypersurface in variable space. The Gaussian curvature K_G (for n = 3) or Gauss-Kronecker curvature K (for general n) of this surface provides a coordinate-independent measure of the coupling geometry. Monitoring K over time detects coupling changes — including changes invisible to conventional single-channel or linear multivariate diagnostics.",
+      "tag_from_source": "validated, verified by independent computational systems",
+      "reuse_shelf": true,
+      "loc": "Section 1.1"
+    },
+    {
+      "kind": "formula",
+      "name": "Curvature decomposition",
+      "statement": "The scalar curvature K_G decomposes exactly as K_G = κ_c + κ_s + κ_int, where κ_c (coupling curvature) measures curvature from inter-variable coupling, κ_s (self-curvature) measures curvature from individual-variable nonlinearity, and κ_int (interaction curvature) measures their geometric interplay on the tangent plane.",
+      "tag_from_source": "derived independently through algebraic classification of the bordered Hessian determinant and through tangent-plane projection via the shape operator; both routes yield identical closed-form expressions, establishing the decomposition's uniqueness",
+      "reuse_shelf": true,
+      "loc": "Section 1.2"
+    },
+    {
+      "kind": "theorem",
+      "name": "Gradient irreducibility theorem",
+      "statement": "The gradient of F — which defines the normal to the constraint surface and therefore the tangent plane on which curvature is measured — enters the coupling curvature κ_c as a free variable that cannot be eliminated by any choice of formulation. ... the coupling curvature on a surface is the cross-section of the ambient coupling tensor projected onto the tangent plane, and the tangent plane's orientation is an intrinsic part of the measurement. No decomposition, no change of coordinates, and no alternative formulation can separate the \"what\" (the coupling) from the \"where\" (the surface orientation) [Lloyd, 2026d, Theorem 4].",
+      "compressed": true,
+      "tag_from_source": "geometric fact; cited as Theorem 4 in Lloyd 2026d",
+      "reuse_shelf": true,
+      "loc": "Section 1.3"
+    },
+    {
+      "kind": "proposition",
+      "name": "Coupling graph correspondence (bilinear, n=3)",
+      "statement": "For bilinear constraint equations in three variables, K_G = 0 if and only if the coupling graph has open topology (the coupling polynomial factors). Graph closure is necessary and sufficient for nonzero curvature. At higher polynomial degree and in dimensions n > 3, this graph correspondence breaks: factorable polynomials can have nonzero curvature, and connected coupling graphs can have zero curvature.",
+      "tag_from_source": "established for bilinear n=3; breaks at higher degree/dimension",
+      "reuse_shelf": true,
+      "loc": "Section 1.4"
+    },
+    {
+      "kind": "definition",
+      "name": "Essential dimension",
+      "statement": "The essential dimension of the constraint polynomial — the minimum number of independent linear combinations of variables needed to express it.",
+      "tag_from_source": "the true invariant",
+      "reuse_shelf": true,
+      "loc": "Section 1.4"
+    },
+    {
+      "kind": "prediction",
+      "name": "Essential dimension conjecture",
+      "statement": "Conjecture: K = 0 at generic points if and only if the essential dimension is strictly less than n. This conjecture holds on all twenty-one tested surfaces across n = 3 and n = 4 with zero exceptions.",
+      "tag_from_source": "Conjecture; holds on all twenty-one tested surfaces across n = 3 and n = 4 with zero exceptions",
+      "reuse_shelf": true,
+      "loc": "Section 1.4"
+    },
+    {
+      "kind": "construction",
+      "name": "Centrifuge operation / S₃ group structure",
+      "statement": "The centrifuge operation evaluates K_G under all permutations of variable roles. For three variables, this produces six values whose pattern of degeneracies and ratios encodes coupling topology. The permutation group S₃ acts on the coupling equivalence classes, and the coupling kernel factorises under this action (Theorem 8.1 in [Lloyd, 2026a]).",
+      "tag_from_source": "established (references Theorem 8.1 in Lloyd 2026a); relationship to curvature decomposition \"partially explored\"; whether centrifuge spectrum contains geometric information beyond scalar K_G is an open question",
+      "reuse_shelf": true,
+      "loc": "Section 1.5"
+    },
+    {
+      "kind": "theorem",
+      "name": "Theorem 8.1 (coupling kernel factorisation under S₃)",
+      "statement": "Theorem 8.1 establishes that the coupling kernel factorises under the S₃ action, which is a necessary condition for the analogy to be substantive.",
+      "tag_from_source": "established (cited from Lloyd 2026a, Theorem 8.1)",
+      "reuse_shelf": true,
+      "loc": "Sections 1.5, 3.4"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Whole Fish principle example",
+      "statement": "The Whole Fish principle says the curvature of the whole cannot be recovered from the curvatures of the parts. Each pairwise coupling surface (xy = 1, yz = 1, zx = 1) is intrinsically flat (K_G = 0). Their union (xy + yz + zx = 3) has K_G = 1/12. The curvature is an emergent property of the closed coupling — it exists only in the whole and cannot be attributed to any component.",
+      "tag_from_source": "established finding referenced as the Whole Fish principle",
+      "reuse_shelf": true,
+      "loc": "Section 2.1"
+    },
+    {
+      "kind": "prediction",
+      "name": "Q4.1 — geometric flow for curvature evolution",
+      "statement": "**The question.** Given K_G(t) on a degrading system's constraint surface, can K_G(t + dt) be predicted from K_G(t) and its spatial derivatives alone? ... What success looks like. A single ordinary or partial differential equation in K_G that predicts remaining useful life within ±20% on held-out units, without any physical model of the degradation mechanism.",
+      "compressed": true,
+      "tag_from_source": "open question, testable hypothesis with falsification criteria; unresolved/speculative",
+      "reuse_shelf": false,
+      "loc": "Section 4.1"
+    },
+    {
+      "kind": "prediction",
+      "name": "Q4.2 — coupling action principle",
+      "statement": "**The question.** Physical field equations typically arise from an action principle: the system evolves to extremise (usually minimise) a functional of the field. Is there a functional of the coupling curvature whose extremisation yields the observed curvature evolution? ... What success looks like. A functional S[K_G] whose Euler-Lagrange equation reproduces the observed curvature flow from Question 4.1.",
+      "compressed": true,
+      "tag_from_source": "open question, testable hypothesis; unresolved/speculative",
+      "reuse_shelf": false,
+      "loc": "Section 4.2"
+    },
+    {
+      "kind": "prediction",
+      "name": "Q4.3 — failure as geometric singularity",
+      "statement": "**The question.** When a physical system fails, does the constraint surface develop a geometric singularity (a point where curvature diverges, the gradient vanishes, or the topology changes)? ... What success looks like. A consistent geometric signature of failure across multiple datasets and domains. If failure always corresponds to the same type of geometric event (e.g., essential dimension drop), that would be a universal geometric characterisation of system failure.",
+      "compressed": true,
+      "tag_from_source": "open question, testable hypothesis; unresolved/speculative",
+      "reuse_shelf": false,
+      "loc": "Section 4.3"
+    },
+    {
+      "kind": "prediction",
+      "name": "Q4.4 — conserved quantities of coupling geometry",
+      "statement": "**The question.** In every field theory, conservation laws arise from symmetries (Noether's theorem). ... Do these symmetries produce conserved quantities — geometric properties that remain constant even as the system degrades? ... What success looks like. A geometric quantity that is conserved during degradation. Such a quantity would be the coupling analogue of energy in mechanics — a property of the coupling that is redistributed but not destroyed as the system evolves.",
+      "compressed": true,
+      "tag_from_source": "open question, testable hypothesis; unresolved/speculative",
+      "reuse_shelf": false,
+      "loc": "Section 4.4"
+    },
+    {
+      "kind": "prediction",
+      "name": "Q4.5 — decomposition predicts fault mechanism",
+      "statement": "**The question.** The decomposition separates K_G into coupling, self, and interaction components. Does a coupling-dominated K_G shift (κ_c changing, κ_s stable) reliably correspond to a physically distinct fault mechanism from a self-dominated shift? ... What success looks like. A mapping: coupling faults → κ_c shifts, sensor/component faults → κ_s shifts, operating-point changes → κ_int shifts. If this mapping holds across datasets, the decomposition provides fault mechanism classification from geometry alone.",
+      "compressed": true,
+      "tag_from_source": "open question, testable hypothesis; unresolved/speculative",
+      "reuse_shelf": false,
+      "loc": "Section 4.5"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title/author/date block", "disposition": "non-result"},
+    {"loc": "Abstract", "disposition": "continuation (summarizes units 1-3,4-6,9 stated in body)"},
+    {"loc": "Section 1 intro", "disposition": "non-result"},
+    {"loc": "Section 1.1", "disposition": "unit-1"},
+    {"loc": "Section 1.2", "disposition": "unit-2"},
+    {"loc": "Section 1.3", "disposition": "unit-3"},
+    {"loc": "Section 1.4", "disposition": "unit-4, unit-5, unit-6"},
+    {"loc": "Section 1.5", "disposition": "unit-7, unit-8 (Theorem 8.1 cited)"},
+    {"loc": "Section 2.1", "disposition": "unit-9 (Whole Fish); remaining prose is non-result interpretive narrative restating units 1,3,4/6"},
+    {"loc": "Section 2.2", "disposition": "non-result (historical analogy narrative: electromagnetism, gravity, information geometry, gauge theory)"},
+    {"loc": "Section 2.3", "disposition": "non-result (narrative framing of open question, no new formal unit)"},
+    {"loc": "Section 3.1", "disposition": "non-result (empirical observation narrative, no formula/theorem stated)"},
+    {"loc": "Section 3.2", "disposition": "non-result (discussion of Ricci flow / mean curvature flow as candidate framework; no new definition introduced beyond restating Q4.1)"},
+    {"loc": "Section 3.3", "disposition": "non-result (interpretive discussion connecting essential dimension, unit-5, to information theory; no new formal statement)"},
+    {"loc": "Section 3.4", "disposition": "unit-8 referenced again (Theorem 8.1); remaining text non-result (gauge-theory analogy discussion)"},
+    {"loc": "Section 4.1", "disposition": "unit-10"},
+    {"loc": "Section 4.2", "disposition": "unit-11"},
+    {"loc": "Section 4.3", "disposition": "unit-12"},
+    {"loc": "Section 4.4", "disposition": "unit-13"},
+    {"loc": "Section 4.5", "disposition": "unit-14"},
+    {"loc": "Section 5", "disposition": "non-result (scope/disclaimer statement)"},
+    {"loc": "Section 6", "disposition": "non-result (methodological note)"},
+    {"loc": "Section 7 Conclusion", "disposition": "non-result (summary narrative, restates units 2,5,3 and open question of Section 4.1)"},
+    {"loc": "References", "disposition": "non-result"}
+  ],
+  "counts": {
+    "units": 14,
+    "by_kind": {
+      "construction": 2,
+      "formula": 1,
+      "theorem": 2,
+      "proposition": 1,
+      "definition": 1,
+      "prediction": 6,
+      "worked-result": 1
+    },
+    "dispositioned": 22
+  }
+}

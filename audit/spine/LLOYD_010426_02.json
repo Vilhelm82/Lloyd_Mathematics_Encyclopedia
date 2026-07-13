@@ -1,0 +1,340 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Structured Coupling (generalised coupling property)",
+      "statement": "The coupling is a smooth (continuously differentiable) function F(D, S, P) = 0 relating the three components. In the linear regime, the coupling is bilinear: for fixed Directive, the map from Substrate to Product is linear, and vice versa. In the nonlinear regime, the coupling is a smooth nonlinear function of all three components. The departure from bilinearity is quantified by the nonlinearity parameter kappa, defined as the norm of the difference between the coupling and its best linear approximation at the operating point. The diagnostic method automatically determines the appropriate analysis regime based on the computed value of kappa: when kappa is below a predetermined threshold, the system is diagnosed using linear methods; when kappa exceeds the threshold, nonlinear methods are engaged.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.1 Generalised Coupling Property: Structured Coupling"
+    },
+    {
+      "kind": "definition",
+      "name": "Constraint Surface",
+      "statement": "Given the coupling equation F(D, S, P) = 0, the set of all (D, S, P) triples satisfying this equation defines a two-dimensional surface (the constraint surface) embedded in three-dimensional variable space. This surface encodes the complete coupling relationship between the three components.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2.1 The Constraint Surface"
+    },
+    {
+      "kind": "formula",
+      "name": "Gaussian curvature K_G of the constraint surface (bordered Hessian formula)",
+      "statement": "K_G = det(BH) / |gradF|^4, where BH is the 4x4 bordered Hessian matrix: BH = | 0 F_D F_S F_P | / | F_D F_DD F_DS F_DP | / | F_S F_SD F_SS F_SP | / | F_P F_PD F_PS F_PP |, and |gradF|^2 = F_D^2 + F_S^2 + F_P^2 is the squared gradient magnitude. The subscripts denote partial derivatives of the coupling equation F with respect to the system variables. The Gaussian curvature K_G is parameterisation-independent by Gauss's Theorema Egregium: it depends only on the intrinsic geometry of the constraint surface, not on how the system variables are measured, scaled, or parameterised.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2.2 Gaussian Curvature"
+    },
+    {
+      "kind": "formula",
+      "name": "Mean curvature H of the constraint surface",
+      "statement": "H = (|gradF|^2 · trace(H_F) - gradF^T · H_F · gradF) / (2 · |gradF|^3), where H_F is the 3x3 Hessian matrix of second partial derivatives of F.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2.3 Mean Curvature"
+    },
+    {
+      "kind": "formula",
+      "name": "Isotropy Ratio R",
+      "statement": "The isotropy ratio R is computed from the unit normal vector n = gradF / |gradF| as: R = 1 - min(n_i^2) / max(n_i^2), where n_i are the components of the unit normal vector. The isotropy ratio measures how symmetrically the three system components participate in the coupling at the operating point: - R near zero indicates all three components participate equally (symmetric coupling); - R near one indicates one component is effectively decoupled from the other two (asymmetric coupling, indicating a \"linear passenger\" that enters the coupling equation linearly while the other two enter nonlinearly).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2.4 Isotropy Ratio"
+    },
+    {
+      "kind": "definition",
+      "name": "Diagnostic Interpretation of K_G, coupling complexity class, and isotropy ratio",
+      "statement": "(a) Gaussian curvature K_G: - K_G near zero: nearly flat constraint surface, indicating quasi-linear coupling consistent with normal operation in many systems; - K_G large and positive: bowl-shaped geometry, indicating strongly convergent coupling; - K_G large and negative: saddle geometry, indicating the coupling curves in opposite directions along different axes -- a structurally significant operating point such as a critical point, phase transition, or regime boundary; - Progressive changes in K_G over time: indicate changes in coupling geometry that may precede acute faults. (b) Coupling complexity classification: - Class 1: the determinant of the Hessian matrix H_F equals zero, indicating at least one component enters the coupling linearly (a \"linear passenger\"); - Class 2: the determinant of H_F is nonzero, indicating all three components enter the coupling nonlinearly. (c) Isotropy ratio R: - R near zero with high K_G: all components equally involved in a strongly nonlinear coupling; - R near one: identifies which component is the linear passenger, guiding diagnostic interpretation.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2.5 Diagnostic Interpretation"
+    },
+    {
+      "kind": "construction",
+      "name": "Diagnostic Field Extension (curvature profile)",
+      "statement": "The Gaussian curvature K_G may be computed not only at the current operating point but across a range of operating conditions, producing a curvature profile (diagnostic field) that maps the geometric structure of the coupling across its operating domain. This profile is characterised by: - The critical value lambda_1: the K_G value at any critical point of the coupling; - The approach exponent alpha: the rate at which K_G approaches its critical value near a critical point; - The concentration ratio rho: the ratio of K_G at the critical point to K_G far from criticality; - The baseline curvature lambdainfinity: the K_G value far from any critical point; - The profile shape: classified as Plateau (broadly elevated near critical point), Spike (sharply peaked), Flat (uniformly low), or Regime-dependent (varying across the operating range).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.2.6 Diagnostic Field Extension"
+    },
+    {
+      "kind": "construction",
+      "name": "Method 2: Recursive Self-Audit (Closure Diagnostic) procedure",
+      "statement": "The recursive self-audit comprises: Level 0: Compute the primary diagnostic (K_G, H, R, and profile characteristics) on the original constraint surface. Level n (n greater than or equal to 1): Identify three quantities from the Level n-1 outputs as a new triple. Construct the constraint relating these three quantities. Compute K_G on this meta-constraint surface. This produces the Level n diagnostic value. Termination: The recursion terminates when |K_G^n - K_G^(n-1)| falls below a specified tolerance, indicating no new non-trivial geometric content is being extracted.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.3.1-4.3.2 Principle and Procedure"
+    },
+    {
+      "kind": "prediction",
+      "name": "Convergence Guarantee (dimensional cascade)",
+      "statement": "The recursive procedure converges within a finite number of iterations (typically 3 to 4 for three-variable systems) due to a dimensional cascade: each recursive level reduces the dimensionality of the diagnostic output by one degree, progressing from a two-dimensional surface field (infinitely many values) to a one-dimensional profile (a function of one parameter) to a single number to a constant. Once the output is a constant, further recursion produces no new information.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.3.3 Convergence Guarantee"
+    },
+    {
+      "kind": "definition",
+      "name": "Closure Tuple",
+      "statement": "The recursive self-audit produces a closure tuple: (K_G^0, K_G^1, n*, K_Ginfinity) where: - K_G^0 is the primary (Level 0) Gaussian curvature; - K_G^1 is the meta-level (Level 1) Gaussian curvature; - n* is the closure depth (number of iterations to convergence); - K_Ginfinity is the fixed-point curvature value at convergence. This closure tuple provides a complete characterisation of the coupling at all levels of diagnostic self-examination. Two couplings with identical closure tuples are diagnostically equivalent at every level.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.3.4 Closure Tuple"
+    },
+    {
+      "kind": "prediction",
+      "name": "Class Transition Detection",
+      "statement": "The recursive self-audit may reveal that the coupling complexity class changes between levels. For example, a Class 1 coupling at Level 0 (linear passenger present) may produce a Class 2 meta-coupling at Level 1 (no linear passenger). This class transition indicates hidden structural complexity not visible to single-pass analysis.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.3.5 Class Transition Detection"
+    },
+    {
+      "kind": "construction",
+      "name": "Method 3: Systematic Configuration Validation (Centrifuge) procedure",
+      "statement": "For a system with three measured quantities (x_1, x_2, x_3), there exist six possible assignments of these quantities to the Directive, Substrate, and Product roles. The centrifuge diagnostic tests all six assignments to identify the optimal configuration and detect structural properties of the coupling. For each of the six role assignments: (a) Compute the forward and inverse transpositions as described in the parent application. (b) Compute the coupling kernel (including K_G, K_spec, K_hol, and kappa). (c) If the recursive self-audit (Method 2) is employed, compute the closure tuple. (d) Record whether the transpositions are computable (the inverse exists and is unique) or degenerate (the inverse does not exist or is not unique).",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.4.1-4.4.2 Principle and Procedure"
+    },
+    {
+      "kind": "definition",
+      "name": "Centrifuge Outputs (natural coupling, degeneracy pattern, complexity class, resolution limits)",
+      "statement": "(a) The natural coupling: the role assignment producing the lowest holonomy residue, the most stable recursive closure, and/or the most geometrically informative K_G values. This is the assignment most consistent with the system's inherent structure. (b) The degeneracy pattern: which role assignments are degenerate and which are well-defined. The number and pattern of degenerate configurations characterise the coupling complexity: - 0 degenerate: fully invertible coupling (rare); - 2–4 degenerate: typical for nonlinear couplings; - 5–6 degenerate: highly constrained or over-determined coupling. (c) The coupling complexity class: determined from the Hessian determinant as described in Method 1. (d) Resolution limits: if the coupling kernel values (particularly kappa) collapse to zero for specific variable assignments, this indicates a decomposition at which the geometric content vanishes -- a structural limit of the diagnostic at that configuration.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.4.3 Outputs"
+    },
+    {
+      "kind": "construction",
+      "name": "Method 4: Cross-Domain Equivalence Detection — Profile Extraction",
+      "statement": "Two systems with different physical implementations may share the same underlying coupling geometry. The cross-domain equivalence method detects such shared structure by comparing the geometric profiles of the two systems' constraint surfaces. For each system, compute the K_G profile as a function of a common parameterisation variable (for example, distance from a critical point, operating condition, or normalised input level). Normalise each profile to the range [0, 1] by dividing by the maximum value.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.5.1-4.5.2 Principle and Profile Extraction"
+    },
+    {
+      "kind": "construction",
+      "name": "Direct Comparison (Destructive Interference)",
+      "statement": "Subtract one normalised profile from the other to produce a residual signal. Compute: (a) The root-mean-square (RMS) residual: a scalar measure of overall profile mismatch. (b) The spectral decomposition (via Fourier transform) of the residual: identifies whether differences are in overall shape (low-frequency components) or fine structure (high-frequency components). (c) The geometric content of the residual: compute the curvature of the residual trajectory to determine whether the differences have geometric structure or are parametric only.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.5.3 Direct Comparison (Destructive Interference)"
+    },
+    {
+      "kind": "construction",
+      "name": "Harmonisation via Reparameterisation (power-law fit, quantile matching)",
+      "statement": "If the direct comparison reveals significant mismatch: (a) Power-law reparameterisation: fit a power-law mapping delta_1 = a · delta_2^b between the two systems' parameterisation variables. The parameters (a, b) characterise the rate difference between the systems. (b) Optimal monotonic reparameterisation (quantile matching): for each normalised profile value v in [0, 1], find the parameterisation values delta_1 and delta_2 at which the respective profiles equal v. The resulting mapping delta_1(delta_2) is the optimal monotonic reparameterisation. Apply this mapping and recompute the residual.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.5.4 Harmonisation via Reparameterisation"
+    },
+    {
+      "kind": "definition",
+      "name": "Reparameterisation Equivalence and Equivalence Classification",
+      "statement": "Reparameterisation equivalence: if the post-harmonisation residual is below a threshold (for example, RMS < 10^-3), the two systems' profiles are reparameterisation-equivalent -- they are the same geometric shape at different rates. In differential geometry, two curves related by monotonic reparameterisation are the same curve. Equivalence Classification: The cross-domain comparison classifies system pairs as: - Geometrically identical: post-harmonisation RMS approximately equal to 0 and residual curvature approximately equal to 0. The systems share the same constraint surface geometry. - Parametrically different: significant pre-harmonisation mismatch but negligible post-harmonisation mismatch. Same shape, different rate. - Structurally different: significant mismatch persists after harmonisation. Different coupling geometry.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "4.5.5 Equivalence Classification"
+    },
+    {
+      "kind": "construction",
+      "name": "System Embodiment (four modules)",
+      "statement": "The methods of the invention may be implemented as extensions to the diagnostic system described in the parent application, comprising: (a) An intrinsic geometry module that computes K_G, H, and R from the coupling equation and sensor data, using the bordered Hessian computation described in Method 1. (b) A recursive audit module that applies the diagnostic to its own outputs, iterating until convergence and producing the closure tuple, as described in Method 2. (c) A centrifuge module that systematically tests all role assignments and outputs the natural coupling, degeneracy pattern, and complexity class, as described in Method 3. (d) A cross-domain comparison module that compares K_G profiles of two or more systems, performs harmonisation via quantile matching, and classifies system pairs as geometrically identical, parametrically different, or structurally different, as described in Method 4. These modules may operate independently or in combination with the diagnostic method of the parent application. The intrinsic geometry module (a) may be used as a standalone diagnostic without requiring the transposition engine or invariant closure evaluation of the parent application.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "6 System Embodiment"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Example 1: Intrinsic Geometric Diagnostics (Nonlinear Regime, semiconductor diode)",
+      "statement": "System: A semiconductor diode operating at V = 0.65 V, I = 72 mA, with thermal voltage S = 0.026 V. The coupling equation is F(V, I, S) = I - I_0(e^(V/S) - 1) = 0. Step 1: Compute the partial derivatives of F at the operating point. Step 2: Compute the bordered Hessian BH and gradient magnitude |gradF|. Step 3: K_G = det(BH) / |gradF|^4 = 0.105 (positive, indicating bowl geometry). Step 4: Isotropy ratio R = 1.000 (one component -- current I -- enters linearly, confirming it is the linear passenger). Step 5: det(H_F) = 0 → Class 1 coupling. Diagnosis: The positive K_G indicates the coupling is in a stable nonlinear regime. The isotropy ratio identifies current as the linear passenger. The Class 1 classification is consistent with the diode equation structure (I enters linearly; V and S enter nonlinearly via the exponential).",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.1 Example 1"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Example 2: Recursive Self-Audit (Landau theory of phase transitions)",
+      "statement": "System: Landau theory of phase transitions, F(phi, T, h) = (T - T^c)phi + phi^3 - h = 0. Level 0: At the critical point (phi → 0, T = T^c), K_G^0 = 1.000. Class 1 (h is linear passenger). Level 1: Construct the meta-constraint from the Level 0 outputs (K_G, distance from critical point tau, profile parameter b). The meta-surface F^1(K, tau, b) = K·(4tau^2 + b*tau + 1)^2 - 1 = 0 has K_G^1 = 0.155. Class 2 (no linear passenger at the meta-level). Class transition detected: The coupling is Class 1 at Level 0 but Class 2 at Level 1. The recursive self-audit reveals hidden complexity not visible to single-pass analysis. Closure tuple: (1.000, 0.155, 3, approximately equal to 0).",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.2 Example 2"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Example 3: Centrifuge Validation (Landau system)",
+      "statement": "System: The same Landau system as Example 2, with variables (phi, T, h). Centrifuge result: 6 role assignments tested. The natural coupling is D = T, S = phi, P = h (temperature drives the order parameter through the field). 4 of 6 configurations are degenerate. The non-degenerate configurations correspond to the physically meaningful role assignments.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.3 Example 3"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Example 4: Cross-Domain Equivalence (Van der Waals gas vs Curie-Weiss magnet)",
+      "statement": "System A: Van der Waals gas near its critical point. K_G profile computed as a function of reduced temperature. System B: Curie-Weiss magnet near the Curie point. K_G profile computed as a function of reduced temperature. Direct comparison: RMS mismatch = 0.35 (significant). After harmonisation: K_G profiles match to RMS < 10^-4. The two systems are parametrically different but geometrically equivalent -- they share the same constraint surface shape despite being different physical systems. Both exhibit K_G → 1 at the critical point (a universal geometric invariant of critical phenomena).",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "5.4 Example 4"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 1",
+      "statement": "A method for diagnosing a system modelled as a three-component coupling F(x_1, x_2, x_3) = 0, comprising computing the Gaussian curvature of the constraint surface defined by said coupling equation at one or more operating points, and classifying the system state based on the computed curvature values.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 1"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 2",
+      "statement": "The method of claim 1, wherein the Gaussian curvature is computed via the bordered Hessian determinant of the coupling equation divided by the fourth power of the gradient magnitude.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 2"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 3",
+      "statement": "The method of claim 1, further comprising computing the isotropy ratio from the unit normal vector of the constraint surface to determine coupling symmetry.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 3"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 4",
+      "statement": "The method of claim 1, further comprising computing the Gaussian curvature at a plurality of operating points to produce a curvature profile characterised by a critical value, approach exponent, concentration ratio, and profile shape.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 4"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 5",
+      "statement": "A method for self-auditing a diagnostic of a system modelled as a three-component coupling, comprising: (a) computing a primary diagnostic of the system to obtain diagnostic output values; (b) identifying three quantities from said diagnostic output values as a new three-component coupling; (c) computing a secondary diagnostic of said new coupling; (d) repeating steps (b) and (c) until convergence; (e) producing a closure tuple comprising the primary diagnostic value, the secondary diagnostic value, the convergence depth, and the fixed-point value.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 5"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 6",
+      "statement": "The method of claim 5, wherein convergence is guaranteed within a finite number of iterations by a dimensional cascade.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 6"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 7",
+      "statement": "A method for validating the diagnostic configuration of a system with three measured quantities, comprising testing all possible assignments of said quantities to three defined roles, computing the diagnostic for each assignment, and identifying the natural coupling as the assignment producing the most stable and informative diagnostic.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 7"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 8",
+      "statement": "The method of claim 7, further comprising identifying degenerate configurations and determining the coupling complexity class from the determinant of the Hessian matrix.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 8"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 9",
+      "statement": "A method for detecting structural equivalence between two systems, each modelled as a three-component coupling, comprising: (a) computing a normalised curvature profile for each system; (b) computing an optimal monotonic reparameterisation between the two profiles via quantile matching; (c) computing the residual between the harmonised profiles; (d) classifying the system pair as geometrically identical, parametrically different, or structurally different based on the residual magnitude and spectral content.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 9"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 10",
+      "statement": "The method of claim 9, further comprising a destructive interference step in which the normalised profiles are subtracted and the residual is analysed via Fourier decomposition to identify whether differences are in overall shape or fine structure.",
+      "tag_from_source": "",
+      "reuse_shelf": true,
+      "loc": "9 Informal Claims, claim 10"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 11",
+      "statement": "A system implementing the method of any preceding claim, comprising a computational processor, input means for receiving system data, and output means for presenting diagnostic results.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "9 Informal Claims, claim 11"
+    },
+    {
+      "kind": "construction",
+      "name": "Claim 12",
+      "statement": "A computer-readable medium containing instructions that, when executed by a processor, cause the processor to perform the method of any of claims 1 to 10.",
+      "tag_from_source": "",
+      "reuse_shelf": false,
+      "loc": "9 Informal Claims, claim 12"
+    }
+  ],
+  "dispositions": [
+    {"loc": "1 Technical Field", "status": "non-result"},
+    {"loc": "2 Background, 2.1 Limitation of Existing Coupling Diagnostics", "status": "non-result"},
+    {"loc": "2.2 Limitation of Linear Coupling Assumption", "status": "non-result"},
+    {"loc": "3 Summary of the Invention (Method 1-4 overview)", "status": "continuation"},
+    {"loc": "4.1 Generalised Coupling Property: Structured Coupling", "status": "unit-1"},
+    {"loc": "4.2.1 The Constraint Surface", "status": "unit-2"},
+    {"loc": "4.2.2 Gaussian Curvature", "status": "unit-3"},
+    {"loc": "4.2.3 Mean Curvature", "status": "unit-4"},
+    {"loc": "4.2.4 Isotropy Ratio", "status": "unit-5"},
+    {"loc": "4.2.5 Diagnostic Interpretation", "status": "unit-6"},
+    {"loc": "4.2.6 Diagnostic Field Extension", "status": "unit-7"},
+    {"loc": "4.3.1 Principle", "status": "continuation"},
+    {"loc": "4.3.2 Procedure", "status": "unit-8"},
+    {"loc": "4.3.3 Convergence Guarantee", "status": "unit-9"},
+    {"loc": "4.3.4 Closure Tuple", "status": "unit-10"},
+    {"loc": "4.3.5 Class Transition Detection", "status": "unit-11"},
+    {"loc": "4.4.1 Principle", "status": "continuation"},
+    {"loc": "4.4.2 Procedure", "status": "unit-12"},
+    {"loc": "4.4.3 Outputs", "status": "unit-13"},
+    {"loc": "4.5.1 Principle", "status": "continuation"},
+    {"loc": "4.5.2 Profile Extraction", "status": "unit-14"},
+    {"loc": "4.5.3 Direct Comparison (Destructive Interference)", "status": "unit-15"},
+    {"loc": "4.5.4 Harmonisation via Reparameterisation", "status": "unit-16"},
+    {"loc": "4.5.5 Equivalence Classification", "status": "unit-17"},
+    {"loc": "4.5.6 Applications", "status": "non-result"},
+    {"loc": "5.1 Example 1: Intrinsic Geometric Diagnostics", "status": "unit-19"},
+    {"loc": "5.2 Example 2: Recursive Self-Audit", "status": "unit-20"},
+    {"loc": "5.3 Example 3: Centrifuge Validation", "status": "unit-21"},
+    {"loc": "5.4 Example 4: Cross-Domain Equivalence", "status": "unit-22"},
+    {"loc": "6 System Embodiment", "status": "unit-18"},
+    {"loc": "7 Scope of Application", "status": "non-result"},
+    {"loc": "8 Advantages Over Prior Art", "status": "non-result"},
+    {"loc": "9 Informal Claims, claim 1", "status": "unit-23"},
+    {"loc": "9 Informal Claims, claim 2", "status": "unit-24"},
+    {"loc": "9 Informal Claims, claim 3", "status": "unit-25"},
+    {"loc": "9 Informal Claims, claim 4", "status": "unit-26"},
+    {"loc": "9 Informal Claims, claim 5", "status": "unit-27"},
+    {"loc": "9 Informal Claims, claim 6", "status": "unit-28"},
+    {"loc": "9 Informal Claims, claim 7", "status": "unit-29"},
+    {"loc": "9 Informal Claims, claim 8", "status": "unit-30"},
+    {"loc": "9 Informal Claims, claim 9", "status": "unit-31"},
+    {"loc": "9 Informal Claims, claim 10", "status": "unit-32"},
+    {"loc": "9 Informal Claims, claim 11", "status": "unit-33"},
+    {"loc": "9 Informal Claims, claim 12", "status": "unit-34"}
+  ],
+  "counts": {
+    "units": 34,
+    "by_kind": {
+      "definition": 6,
+      "formula": 3,
+      "construction": 19,
+      "prediction": 2,
+      "worked-result": 4,
+      "theorem": 0,
+      "lemma": 0,
+      "proposition": 0,
+      "corollary": 0,
+      "notation": 0,
+      "example": 0
+    },
+    "dispositioned": 44
+  }
+}

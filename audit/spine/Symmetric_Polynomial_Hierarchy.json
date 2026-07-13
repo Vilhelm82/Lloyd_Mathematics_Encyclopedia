@@ -1,0 +1,80 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Symmetric_Polynomial_Hierarchy/Symmetric Polynomial Hierarchy.md",
+  "units": [
+    {
+      "kind": "notation",
+      "name": "Shape operator decomposition",
+      "statement": "Shape operator decomposition Ŝ = Ŝ_c + Ŝ_s",
+      "tag_from_source": "Dependencies",
+      "reuse_shelf": true,
+      "loc": "header, Dependencies line"
+    },
+    {
+      "kind": "theorem",
+      "name": "Symmetric Polynomial Hierarchy (k-th elementary symmetric polynomial decomposition)",
+      "statement": "The k-th elementary symmetric polynomial of the shape operator eigenvalues decomposes into k+1 terms of definite coupling-self order via the mixed discriminant expansion:\n\n    e_k = e_k(Ŝ_c) + Σ_{p+q=k, p≥1, q≥1} D_{(p,q)}(Ŝ_c, Ŝ_s) + e_k(Ŝ_s)",
+      "tag_from_source": "DERIVED, AWAITING n-VARIABLE VALIDATION — Tier 2; Theorem (in waiting)",
+      "reuse_shelf": true,
+      "loc": "## Statement"
+    },
+    {
+      "kind": "proposition",
+      "name": "Floor 1 — mean curvature decomposition",
+      "statement": "Floor 1 | k=1 | Mean curvature | Components: 2 | Interaction terms: 0 (no interaction) | Independently verified? ✅ YES (Gemini audit)",
+      "tag_from_source": "✅ YES (Gemini audit); Proven",
+      "reuse_shelf": false,
+      "loc": "## Floor Structure, table row 1; ## What's Proven vs What's Derived"
+    },
+    {
+      "kind": "proposition",
+      "name": "Floor 2 — Gaussian curvature (K_G) decomposition",
+      "statement": "Floor 2 | k=2 | Gaussian curvature (n=3) | Components: 3 | Interaction terms: 1 (κ_int) | Independently verified? ✅ YES (138 surfaces)",
+      "tag_from_source": "✅ YES (138 surfaces); Proven",
+      "reuse_shelf": false,
+      "loc": "## Floor Structure, table row 2; ## What's Proven vs What's Derived"
+    },
+    {
+      "kind": "prediction",
+      "name": "Floor 3 — e₃ decomposition (n=4 required)",
+      "statement": "Floor 3 | k=3 | e₃ (n=4 required) | Components: 4 | Interaction terms: 2 distinct orders | Independently verified? ❌ NO (needs n-var engine)",
+      "tag_from_source": "❌ NO (needs n-var engine); Not yet validated",
+      "reuse_shelf": false,
+      "loc": "## Floor Structure, table row 3"
+    },
+    {
+      "kind": "prediction",
+      "name": "General floor k decomposition",
+      "statement": "Floor k | k | e_k | Components: k+1 | Interaction terms: k−1 | Independently verified? ❌ NO (k ≥ 3)",
+      "tag_from_source": "❌ NO (k ≥ 3); Derived",
+      "reuse_shelf": true,
+      "loc": "## Floor Structure, table row 4 (general row)"
+    },
+    {
+      "kind": "formula",
+      "name": "n-variable floor and diagnostic channel count",
+      "statement": "For an n-variable system: n−1 floors total, n(n+1)/2 − 1 total diagnostic channels.",
+      "tag_from_source": "Derived",
+      "reuse_shelf": true,
+      "loc": "## Floor Structure, closing line"
+    }
+  ],
+  "dispositions": [
+    {"loc": "Title '# Symmetric Polynomial Hierarchy'", "disposition": "non-result"},
+    {"loc": "Header metadata block (Status/Type/Source/Dependencies/Blockers)", "disposition": "non-result", "note": "Dependencies line's shape-operator decomposition captured as unit-1 notation"},
+    {"loc": "## Statement", "disposition": "unit-2"},
+    {"loc": "## Floor Structure heading", "disposition": "non-result"},
+    {"loc": "## Floor Structure table row 1 (Floor 1)", "disposition": "unit-3"},
+    {"loc": "## Floor Structure table row 2 (Floor 2)", "disposition": "unit-4"},
+    {"loc": "## Floor Structure table row 3 (Floor 3)", "disposition": "unit-5"},
+    {"loc": "## Floor Structure table row 4 (general Floor k)", "disposition": "unit-6"},
+    {"loc": "## Floor Structure closing line (n-variable count)", "disposition": "unit-7"},
+    {"loc": "## What's Proven vs What's Derived", "disposition": "continuation", "note": "restates unit-3 and unit-4 verification status and unit-5/unit-2 derivation status; no new result"},
+    {"loc": "## What to Say in Presentation", "disposition": "non-result", "note": "presentation narrative text"},
+    {"loc": "## ⚠ MANUAL PLACEMENT REQUIRED", "disposition": "non-result", "note": "administrative filing instruction"}
+  ],
+  "counts": {
+    "units": 7,
+    "by_kind": {"notation": 1, "theorem": 1, "proposition": 2, "prediction": 2, "formula": 1},
+    "dispositioned": 12
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "file": "cella:archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Rank_Hc_Lemma/(H_c) ≥ 2 Lemma.md",
+  "units": [
+    {
+      "kind": "lemma",
+      "name": "rank(H_c) ≥ 2 Lemma",
+      "statement": "For any nonzero symmetric matrix M ∈ Sym(n, ℝ) with zero diagonal entries (M_ii = 0 for all i), the rank of M is at least 2.",
+      "tag_from_source": "PROVEN",
+      "reuse_shelf": true,
+      "loc": "## Statement (lines 11-13); proof at ## Proof (lines 15-17): \"By contradiction. Assume rank(M) = 1. Then M = λvvᵀ for some nonzero v ∈ ℝⁿ and λ ≠ 0. The diagonal entries M_ii = λv_i². Since M_ii = 0 for all i, we require v_i = 0 for all i, hence v = 0, contradicting nonzero rank. Therefore rank(M) ≥ 2.\""
+    },
+    {
+      "kind": "corollary",
+      "name": "Coupling-confinement untestable at n = 3 (Structural Consequence 1)",
+      "statement": "Coupling-confinement is untestable at n = 3. The confinement theorem says e_k(Ŝ_c) = 0 for k > rank(H_c). At n = 3, the only floor is Floor 2 (k = 2). Since rank(H_c) ≥ 2, the confinement bound never engages — coupling curvature is always allowed on Floor 2.",
+      "tag_from_source": "PROVEN (stated as Structural Consequence of the proven lemma)",
+      "reuse_shelf": true,
+      "loc": "## Structural Consequence, item 1 (lines 21-23)"
+    },
+    {
+      "kind": "corollary",
+      "name": "Coupling-confinement first engages at n = 4 (Structural Consequence 2)",
+      "statement": "Coupling-confinement first engages at n = 4. At n = 4, Floor 3 exists (k = 3). If rank(H_c) = 2, then e₃(Ŝ_c) = 0 — coupling curvature vanishes on the top floor.",
+      "tag_from_source": "PROVEN (stated as Structural Consequence of the proven lemma)",
+      "reuse_shelf": true,
+      "loc": "## Structural Consequence, item 2 (lines 21, 25)"
+    },
+    {
+      "kind": "corollary",
+      "name": "HVP Tests 2.4/2.5 invalidity (Structural Consequence 3)",
+      "statement": "HVP Tests 2.4 and 2.5 are mathematically invalid as originally written (they assumed rank(H_c) = 1 was possible). Flagged for revision.",
+      "tag_from_source": "PROVEN (stated as Structural Consequence of the proven lemma); flagged for revision",
+      "reuse_shelf": false,
+      "loc": "## Structural Consequence, item 3 (lines 21, 27)"
+    }
+  ],
+  "dispositions": [
+    "Title '# rank(H_c) ≥ 2 Lemma' (line 1) | non-result | document title",
+    "Metadata block: Status/Type/Source/Dependencies/Downstream (lines 3-7) | non-result | provenance/process metadata, not a math unit",
+    "'## Statement' heading and statement text (lines 11-13) | unit-1 | states the lemma",
+    "'## Proof' heading and proof text (lines 15-17) | continuation of unit-1 | justification of the lemma, not a separate reusable result",
+    "'## Structural Consequence' heading (line 19) | non-result | section header introducing enumerated consequences",
+    "Structural Consequence item 1 (lines 21-23) | unit-2 | corollary re n=3 untestability",
+    "Structural Consequence item 2 (lines 21, 25) | unit-3 | corollary re n=4 first engagement",
+    "Structural Consequence item 3 (lines 21, 27) | unit-4 | corollary re invalidity of HVP Tests 2.4/2.5"
+  ],
+  "counts": {
+    "units": 4,
+    "by_kind": {
+      "lemma": 1,
+      "corollary": 3
+    },
+    "dispositioned": 8
+  }
+}
