@@ -1,0 +1,1453 @@
+{
+ "subject": "local-curvature-asymptotics",
+ "existing_entries": [
+  {
+   "id": "E-0080",
+   "claim_key": "a8ef7c6c4365",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Boundary robustness and intrinsic rates: under boundary-adapted reparametrization x = c(y) xp + k xp^2 the pole order 4 of the parity-fixed model is invariant with form-invariant coefficient -14/(B c^4), and an odd xp^{-3} term with coefficient 56k/(B c^5) appears exactly when the change breaks parity; in proper distance d, R d^2 = -m(m+5)/4 identically on parity faces (a pure number) while the generic face has intrinsic blow-up rate d^{-3/2} with lim R d^{3/2} = (P11/P10 + P21/P20) A^{-1/4}/2^{3/2}, giving coordinate-free singularity rates.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/cv_e2_canonical_gauge.py",
+    "cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py"
+   ],
+   "internal_terms": [
+    "boundary robustness",
+    "metric-distance normalization",
+    "intrinsic rate"
+   ],
+   "nomenclature_ids": [
+    "N-065"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/verification/cv_e2_canonical_gauge.py",
+    "cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py",
+    "cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md",
+    "cella:research/campaigns/CV_curvature_valence/LOG.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0081",
+   "claim_key": "aaaa9b1f75f7",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Corner vertex rule (codimension 2): for a diagonal monomial metric germ near a normal-crossing divisor xy = 0, the polar part of the scalar curvature is supported on at most three explicit exponent-vector vertices with closed-form coefficients A, B, C_0 in the weights (proved symbolically for arbitrary weights), so the blow-up order along x = rho eps^{a_x}, y = eps^{a_y} is the support function m(a) = max(p_x a_x - r_y a_y, p_y a_y - r_x a_x) of a two-vertex Newton polytope, with the vertex-vanishing loci A=0, B=0 as exact cancellation conditions; the corner order can drop strictly below both single-face orders, and the balanced-direction coefficient contains a genuinely mixed (non-additive) term.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/pfc_test2_corner_valuation.py",
+    "cella:research/verification/pfc_test3_vertex_rule.py"
+   ],
+   "internal_terms": [
+    "corner vertex rule",
+    "Newton polytope",
+    "front-face coefficient",
+    "milder-corner phenomenon"
+   ],
+   "nomenclature_ids": [
+    "N-020"
+   ],
+   "connections": [
+    "B-025",
+    "B-026"
+   ],
+   "sources": [
+    "cella:research/paper/pfc_normal_forms.tex",
+    "cella:research/verification/pfc_test2_corner_valuation.py",
+    "cella:research/verification/pfc_test3_vertex_rule.py",
+    "cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md",
+    "cella:research/campaigns/PFC_local_calculus/BRIEF.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0082",
+   "claim_key": "4eab426aefb9",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Exact divisor-channel decomposition: for any positive diagonal metric germ with monomial-unit expansions g_i = h_i z^{P_i} near a normal-crossing divisor, the scalar curvature decomposes exactly as R[g] = sum_{a<=k} z^{-P_a-2e_a} F_a + sum_{mu>k} z^{-P_mu} F_mu with every coefficient germ smooth up to the corner and depending only on the exponent matrix and first/second derivatives of the units, so curvature valuations are computed without assembling the global Christoffel-Ricci expression; the codimension-k Newton-polyhedron valuation theorem, closed corner formulas, a four-way cancellation hierarchy (structural, exponent-collision, front-face, higher-jet) and a weighted initial-form extension complete the calculus.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md"
+   ],
+   "internal_terms": [
+    "divisor-channel decomposition",
+    "cancellation hierarchy",
+    "weighted curvature valuation"
+   ],
+   "nomenclature_ids": [
+    "N-035"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0083",
+   "claim_key": "08b28166b3a1",
+   "subject": "local-curvature-asymptotics",
+   "claim": "For a diagonal metric g = sum_i H_i^2 (dx^i)^2 with rotation coefficients beta_ij = (d_i H_j)/H_i, the scalar curvature equals R = -2 sum_{i<j} (1/(H_i H_j))[d_i beta_ij + d_j beta_ji + sum_{k != i,j} beta_ki beta_kj] (the classical Lame orthogonal-coordinate formula), verified by exact symbolic agreement against first-principles Christoffel/Ricci computation for a fully general diagonal 3-metric and a polynomial 4-metric.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/cv_e1_lame_formula.py",
+    "cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py"
+   ],
+   "internal_terms": [
+    "Lame scalar-curvature formula"
+   ],
+   "nomenclature_ids": [
+    "N-069"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/verification/cv_e1_lame_formula.py",
+    "cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py",
+    "cella:research/campaigns/CV_curvature_valence/LOG.md",
+    "cella:docs/files/mathematics_first_curvature_valuation_plan.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0084",
+   "claim_key": "a78de62f12c3",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Generic quadratic collapse: if the collapsing component is g_x = A x^2 + O(x^3) and the transverse components stay finite with first-order drift, g_{y_alpha} = P_{alpha 0} + P_{alpha 1} x + O(x^2), the scalar curvature has an order-3 pole R = (1/A) sum_alpha (P_{alpha 1}/P_{alpha 0}) x^{-3} + O(x^{-2}), independent of the cubic coefficient and quadratic transverse data; the odd order arises exactly from parity breaking.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/pfc_test1_local_normal_forms.py"
+   ],
+   "internal_terms": [
+    "generic quadratic collapse"
+   ],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/paper/pfc_normal_forms.tex",
+    "cella:research/verification/pfc_test1_local_normal_forms.py",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+    "cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+    "cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0085",
+   "claim_key": "9301d34ad6cc",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Master quadric: the local curvature classification of monomial collapse germs is governed by the single quadratic form C(p) = -(1/2)[sum p_a^2 + sum_{a<b} p_a p_b - (p_0+2) sum p_a] in the exponents, which simultaneously gives the single-face leading coefficient, both corner vertex coefficients, and the cancellation locus; C(2,-2,...,-2) = -m(m+5), and the vanishing locus contains the scalar-flat isotropic exponents p_a = 4/(m+1) (the metric dr^2 + sum r^{4/(m+1)} dy^2 is exactly scalar-flat).",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md"
+   ],
+   "internal_terms": [
+    "master quadric C(p)",
+    "scalar-flat isotropic exponents"
+   ],
+   "nomenclature_ids": [
+    "N-076"
+   ],
+   "connections": [
+    "B-023"
+   ],
+   "sources": [
+    "cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0086",
+   "claim_key": "1965e33bf514",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Parity-fixed normal form: for the diagonal warped-product metric ds^2 = B x^2 dx^2 + x^{-2} sum_{alpha=1}^m A_alpha dy_alpha^2 (m >= 1, B > 0, A_alpha > 0), the scalar curvature is exactly R = -m(m+5)/B x^{-4}, independent of all transverse amplitudes, with the decomposition m(m+5) = 6m + m(m-1) (radial focusing plus transverse fibre shear); under even (parity-preserving) perturbations of the germ the leading coefficient is stable and the odd x^{-3} term is absent, and for m=2 the coefficient is -14/B.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/verification/lead7_test10_reflection_lemma.py",
+    "cella:research/verification/pfc_test1_local_normal_forms.py"
+   ],
+   "internal_terms": [
+    "parity-fixed inverse-channel normal form",
+    "-m(m+5)/B law"
+   ],
+   "nomenclature_ids": [
+    "N-085"
+   ],
+   "connections": [],
+   "sources": [
+    "cella:research/paper/pfc_normal_forms.tex",
+    "cella:research/paper/pfc_normal_forms.pdf",
+    "cella:research/verification/lead7_test10_reflection_lemma.py",
+    "cella:research/verification/pfc_test1_local_normal_forms.py",
+    "cella:research/reports/LEAD7_retrodiction_n3.md",
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+    "cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+    "cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+    "cella:research/campaigns/PFC_local_calculus/BRIEF.md",
+    "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md",
+    "cella:docs/files/mathematics_first_curvature_valuation_plan.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0087",
+   "claim_key": "de5bbdfa68e9",
+   "subject": "local-curvature-asymptotics",
+   "claim": "Role-singularity valuation law (conjecture): for a one-parameter family crossing a simple role boundary of an inverse-channel metric, the curvature pole order is a function of the Laurent valuations of the transported channel, the metric components and the determinant/Brioschi numerator -- order 3 at a generic simple boundary, rising to 4 when the boundary is fixed by an involutive role reflection, with transition (Davies/spinodal) loci giving finite curvature; higher-order zeros are conjectured to give orders 2m+1 (generic) and 2m+2 (reflection-fixed).",
+   "significance": "substantive",
+   "status_evidence": "conjectured",
+   "evidence_artifacts": [
+    "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md",
+    "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md"
+   ],
+   "internal_terms": [
+    "Role-Singularity Valuation Law",
+    "valuation ledger"
+   ],
+   "nomenclature_ids": [
+    "N-102"
+   ],
+   "connections": [
+    "B-024"
+   ],
+   "sources": [
+    "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md",
+    "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md"
+   ],
+   "notes": null
+  }
+ ],
+ "existing_further": [
+  {
+   "subject": "local-curvature-asymptotics",
+   "claim": "For a diagonal surface metric with E ~ e_2(y) t^{2m} and G ~ g_0 + g_l t^l, the Gaussian curvature has Laurent order 2m + 2 - l at t=0 (the two-dimensional role-boundary pole-order ledger).",
+   "claim_key": "e072db9cc3c1",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md"
+   ]
+  },
+  {
+   "subject": "local-curvature-asymptotics",
+   "claim": "The rejected representation-theoretic shortcut -- pole order equals the dimension of a lost Specht module -- is identified as too crude and likely false, since it cannot explain the 3-to-4 shift under reflection symmetry.",
+   "claim_key": "41ac2c35d1ba",
+   "status_evidence": "refuted",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md"
+   ]
+  },
+  {
+   "subject": "local-curvature-asymptotics",
+   "claim": "The stated 75-check exact verification companion of the complete local curvature calculus could not be located on disk in the audited corpus, so its machine-verification claim rests on the document's own record.",
+   "claim_key": "65076d981f2a",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md"
+   ]
+  },
+  {
+   "subject": "local-curvature-asymptotics",
+   "claim": "Under a boundary-adapted coordinate change x' = c(y) x + O(x^2), c > 0, the scalar pole order of R[g] is invariant and the leading coefficient rescales by c^r; the diagonal normal form itself is only a computational gauge.",
+   "claim_key": "635dc8ca3c57",
+   "status_evidence": "demonstrated",
+   "evidence_artifacts": [],
+   "sources": [
+    "cella:docs/files/mathematics_first_curvature_valuation_plan.md"
+   ]
+  }
+ ],
+ "branches": [
+  {
+   "id": "B-023",
+   "context": "Across the fan wall where a spectator exponent crosses a=1 in the corner geometry, does the leading wedge-edge coefficient follow sector weights (-28) or balanced weights (-84)?",
+   "taken": "Pre-registered as a measured fork (P-A/P-B), with a third outcome falsifying the composition law; not yet measured.",
+   "untaken": "Either candidate value, pending the measurement.",
+   "still_live": "yes",
+   "would_yield": "Determines the composition law of the master quadric across fan walls -- one exact computation away.",
+   "subjects": [
+    "local-curvature-asymptotics"
+   ],
+   "sources": [
+    "cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md"
+   ]
+  },
+  {
+   "id": "B-024",
+   "context": "What predicts the curvature pole order at a role-singular boundary.",
+   "taken": "The explicit valuation ledger (channel, metric, Brioschi-numerator valuations plus a symmetry correction).",
+   "untaken": "Pole order = dimension of the lost Specht module -- rejected as too crude (cannot explain the 3-to-4 reflection shift).",
+   "still_live": "no",
+   "would_yield": "Mechanism settled; the valuation law itself remains a conjecture to prove.",
+   "subjects": [
+    "local-curvature-asymptotics"
+   ],
+   "sources": [
+    "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md",
+    "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md"
+   ]
+  },
+  {
+   "id": "B-025",
+   "context": "Whether the codimension-2 corner vertex rule and front-face coefficient classification extend to codimension k >= 3.",
+   "taken": "The codimension-2 case closed as a full symbolic theorem; higher codimension left open.",
+   "untaken": "The general Newton-polytope-in-R^k corner law and a general front-face (facet-sum) coefficient classification.",
+   "still_live": "yes",
+   "would_yield": "A complete tropical/Newton-polyhedron calculus for curvature valuations at arbitrary corners; the divisor-channel decomposition supplies the starting machinery.",
+   "subjects": [
+    "local-curvature-asymptotics"
+   ],
+   "sources": [
+    "cella:research/campaigns/PFC_local_calculus/PREREG_PFC4_corner.md",
+    "cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+    "cella:docs/pathfinder/GAP_LEDGER.md"
+   ]
+  },
+  {
+   "id": "B-026",
+   "context": "Whether the single-monomial (toric) corner germ is non-generic for the corner polytope.",
+   "taken": "With correct weight labeling the toric germ realizes the polytope generically; cancellations are the explicit loci A=0, B=0.",
+   "untaken": "The earlier swapped-weight claim of structural non-genericity, corrected.",
+   "still_live": "no",
+   "would_yield": "Settled as a labeling error.",
+   "subjects": [
+    "local-curvature-asymptotics"
+   ],
+   "sources": [
+    "cella:research/verification/pfc_test2_corner_valuation.py"
+   ]
+  }
+ ],
+ "nomenclature": [
+  {
+   "id": "N-020",
+   "internal": "corner vertex rule",
+   "standard": "Newton-polytope support-function law for curvature pole orders at codimension-2 corners, with explicit vertex coefficients",
+   "relationship": "novel",
+   "nearest_neighbor": "Varchenko-Kouchnirenko-Khovanskii Newton-polyhedron asymptotics; Graev's Newton polytopes for Einstein metrics",
+   "basis": "cella:research/paper/pfc_normal_forms.tex Prop 4 / Thm 5",
+   "confidence": "medium"
+  },
+  {
+   "id": "N-035",
+   "internal": "divisor-channel decomposition",
+   "standard": "exact weighted asymptotic (Newton-polyhedron) expansion of scalar curvature of diagonal germs near normal crossings",
+   "relationship": "novel",
+   "nearest_neighbor": "toric/Newton-polyhedron methods in singularity theory",
+   "basis": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md Theorem 3.1",
+   "confidence": "low",
+   "flag": "low-confidence"
+  },
+  {
+   "id": "N-065",
+   "internal": "intrinsic blow-up rate",
+   "standard": "proper-distance (geodesic) normalization of a curvature blow-up law",
+   "relationship": "novel",
+   "nearest_neighbor": "Kasner/cone-singularity rates in geodesic distance",
+   "basis": "cella:research/verification/cv_e2_canonical_gauge.py",
+   "confidence": "low",
+   "flag": "low-confidence"
+  },
+  {
+   "id": "N-069",
+   "internal": "Lame formula",
+   "standard": "classical Lame/orthogonal-coordinate scalar-curvature formula via rotation coefficients",
+   "relationship": "identical-to",
+   "nearest_neighbor": null,
+   "basis": "cella:research/verification/cv_e1_lame_formula.py",
+   "confidence": "high"
+  },
+  {
+   "id": "N-076",
+   "internal": "master quadric C(p)",
+   "standard": "leading-coefficient quadratic form for monomial (toric) curvature germs",
+   "relationship": "novel",
+   "nearest_neighbor": "Newton-polyhedron vertex coefficients",
+   "basis": "cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md",
+   "confidence": "low",
+   "flag": "low-confidence"
+  },
+  {
+   "id": "N-085",
+   "internal": "parity-fixed normal form",
+   "standard": "exact scalar curvature of a warped product over a flat fibre with power-law warp (Bishop-O'Neill formula instance)",
+   "relationship": "special-case-of",
+   "nearest_neighbor": "warped-product curvature formulas",
+   "basis": "cella:research/paper/pfc_normal_forms.tex Theorem 1",
+   "confidence": "high"
+  },
+  {
+   "id": "N-102",
+   "internal": "Role-Singularity Valuation Law",
+   "standard": "Laurent-valuation classification of curvature blow-up at degeneracies of inversion-built metrics",
+   "relationship": "novel",
+   "nearest_neighbor": "stratified asymptotic analysis of degenerating metrics",
+   "basis": "cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md",
+   "confidence": "low",
+   "flag": "low-confidence"
+  }
+ ],
+ "new_units": [
+  {
+   "id": "unit-1",
+   "kind": "definition",
+   "name": "Convention (parity-fixed germ)",
+   "statement": "A germ is \\emph{parity--fixed} if every component is even in $x$ (invariant under $x\\mapsto-x$); then $R$ is even in $x$ and all odd--order poles vanish identically.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "loc": "Section 1 (\"The local setting\"), Convention paragraph, lines 46-48",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "cdfab06ffaf4"
+  },
+  {
+   "id": "unit-2",
+   "kind": "theorem",
+   "name": "Theorem 1 (Pure parity--fixed normal form) [thm:pure]",
+   "statement": "Let $m\\ge1$, $B>0$, $A_\\alpha>0$. For\n\\[\n\\dd s^2=Bx^2\\,\\dd x^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha\\,\\dd y_\\alpha^2,\n\\]\nthe scalar curvature is exactly\n\\[\nR=-\\frac{m(m+5)}{B}\\,x^{-4},\n\\]\nindependent of all transverse amplitudes $A_\\alpha$. In particular $m=2$ gives $R=-14\\,x^{-4}/B$.",
+   "tag_from_source": "Proved (formal \\begin{proof}...\\end{proof} given). Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\" (first-principles Ricci for m=1,...,4 and the symbolic-in-m warped reduction); \"All are run twice with identical output.\"",
+   "reuse_shelf": true,
+   "loc": "Section 2 (\"The pure parity-fixed normal form\"), Theorem \\ref{thm:pure}, lines 53-64",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "da0ab63723d3"
+  },
+  {
+   "id": "unit-3",
+   "kind": "corollary",
+   "name": "Corollary 1 (Asymptotic parity--fixed face) [cor:asymp]",
+   "statement": "If near $x=0$, with all components even in $x$,\n\\[\ng_x=B(y)x^2+O(x^4),\\qquad g_{y_\\alpha}=A_\\alpha(y)x^{-2}+O(1),\\qquad B,A_\\alpha>0,\n\\]\nthen $R=-m(m+5)\\,x^{-4}/B(y)+O(x^{-2})$. The odd pole $x^{-3}$ is absent by parity, and the leading coefficient is independent of the amplitudes $A_\\alpha(y)$ and of all even subleading data.",
+   "tag_from_source": "Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\"",
+   "reuse_shelf": true,
+   "loc": "Section 2, Corollary \\ref{cor:asymp}, lines 80-89",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "e8a98d723102"
+  },
+  {
+   "id": "unit-4",
+   "kind": "proposition",
+   "name": "Proposition 1 (Generic quadratic collapse) [prop:generic]",
+   "statement": "Let the transverse channels stay finite and the germ break parity at first order:\n\\[\ng_x=Ax^2+O(x^3),\\qquad g_{y_\\alpha}=P_{\\alpha0}+P_{\\alpha1}x+O(x^2),\\qquad A,P_{\\alpha0}\\neq0.\n\\]\nThen\n\\[\nR=\\frac1A\\sum_{\\alpha=1}^{m}\\frac{P_{\\alpha1}}{P_{\\alpha0}}\\,x^{-3}+O(x^{-2})\n=\\frac1A\\sum_{\\alpha}\\partial_x\\log P_\\alpha\\Big|_{0}\\,x^{-3}+O(x^{-2}),\n\\]\nindependent of $A_3$ and of the quadratic transverse data $P_{\\alpha2}$.",
+   "tag_from_source": "Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\"",
+   "reuse_shelf": true,
+   "loc": "Section 3 (\"The generic collapse, and why order jumps by one\"), Proposition \\ref{prop:generic}, lines 94-106",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "47932fac6cfe"
+  },
+  {
+   "id": "unit-5",
+   "kind": "proposition",
+   "name": "Proposition 2 (Codimension-2 corner valuation) [prop:corner]",
+   "statement": "Let two faces $\\{x=0\\}$ and $\\{y=0\\}$ meet at a corner, with single--face curvature orders $p_x,p_y$ and corner--residue weights $r_x,r_y$ (the power with which each face's leading coefficient vanishes or blows up on approach to the corner). Then near the corner $R$ has a polar Newton polytope with vertices\n\\[\nv_x=(-p_x,\\,r_y),\\qquad v_y=(r_x,\\,-p_y),\n\\]\nand along $x=\\rho\\,\\epsilon^{a_x}$, $y=\\epsilon^{a_y}$ the order is the support function\n\\[\nm(a)=\\max_{v}\\bigl(-\\langle a,v\\rangle\\bigr)=\\max\\bigl(p_x a_x-r_y a_y,\\ p_y a_y-r_x a_x\\bigr).\n\\]",
+   "tag_from_source": "Certificate section: \"machine-checked in verification/pfc_test2_corner_valuation.py\"",
+   "reuse_shelf": true,
+   "loc": "Section 4 (\"Higher-codimension corners\", \\label{sec:corner}), Proposition \\ref{prop:corner}, lines 122-135",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "b72fbdc2c56a"
+  },
+  {
+   "id": "unit-6",
+   "kind": "corollary",
+   "name": "Consequence (i): sub-additive corner order",
+   "statement": "The order is piecewise linear---a Newton polygon---each edge carrying one face and the vertex the balanced direction, so $\\min_a m(a)$ can drop \\emph{below} both single--face orders: two order--$4$ faces can meet at an order--$2$ corner.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "loc": "Section 4, \"Three consequences\" paragraph, item (i), lines 137-139",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "e40fee547adf"
+  },
+  {
+   "id": "unit-7",
+   "kind": "construction",
+   "name": "Front-face coefficient (facet-parallel balanced direction)",
+   "statement": "At a facet--parallel (balanced) direction the whole facet is optimal, so the leading coefficient collects the entire facet---a projective \\emph{front--face coefficient} that neither single face resolves.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "loc": "Section 4, \"Three consequences\" paragraph, item (ii), lines 139-142",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "73f0b2d5ba3d"
+  },
+  {
+   "id": "unit-8",
+   "kind": "example",
+   "name": "Equivalence of face data and metric weights (synthetic corner verification)",
+   "statement": "The face data and the raw metric weights are \\emph{equivalent} inputs, related by the explicit shift below; a single--monomial germ with the correct weights already realises the polytope. The rule is verified for synthetic $(4,4)$ and $(4,3)$ corners by direct curvature (certificate \\texttt{pfc\\_test2}).",
+   "tag_from_source": "\"verified for synthetic (4,4) and (4,3) corners by direct curvature (certificate pfc_test2)\"",
+   "reuse_shelf": true,
+   "loc": "Section 4, \"Three consequences\" paragraph, item (iii), lines 142-145",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "1cd616ae54de"
+  },
+  {
+   "id": "unit-9",
+   "kind": "notation",
+   "name": "Weight-form representation of the collapsing germ",
+   "statement": "Write the collapsing germ in weight form, $g_i=h_i(s)\\,x^{p_i}y^{q_i}\\,u_i$ with $u_i$ a corner unit ($i=0$ spectator, $1,2$ the two coordinates $x,y$).",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "loc": "Section 4, paragraph preceding Theorem \\ref{thm:vertex}, lines 147-149",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "54afdb75f626"
+  },
+  {
+   "id": "unit-10",
+   "kind": "theorem",
+   "name": "Theorem 2 (Corner vertex rule) [thm:vertex]",
+   "statement": "The polar part of $R$ near the corner is supported on at most the three monomials\n\\[\nV_1=(-(p_1+2),-q_1),\\quad V_2=(-p_2,-(q_2+2)),\\quad V_0=(-p_0,-q_0),\n\\]\nwith coefficients $A(p_0,p_1,p_2)/(2h_1)$, $B(q_0,q_1,q_2)/(2h_2)$, and an $s$--jet $C_0$, where\n\\[\nA=-p_0^2+p_0p_1-p_0p_2+2p_0+p_1p_2-p_2^2+2p_2,\n\\]\n$B$ the same in the $q$'s, and $C_0$ depends only on $(h_i,h_i',h_i'')$. The corner order is the support function of the polar, nonzero--coefficient vertices. Thus $p_x=p_1+2$, $p_y=q_2+2$, $r_x=-p_2$, $r_y=-q_1$, giving $V_1=(-p_x,r_y)$, $V_2=(r_x,-p_y)$ of Prop.~\\ref{prop:corner}. A vertex disappears exactly when its coefficient vanishes ($A=0$, $B=0$, or a degenerate $s$--jet)---the precise cancellation condition---and the spectator vertex $V_0$ contributes only when it is polar ($p_0>0$ or $q_0>0$).",
+   "tag_from_source": "\"The theorem is proved by an exact scalar--curvature computation with symbolic weights (certificate pfc_test3); unit factors leave the vertices, hence the order, unchanged.\" Certificate section: \"machine-checked ... in verification/pfc_test3_vertex_rule.py\" (closed symbolic identity).",
+   "reuse_shelf": true,
+   "loc": "Section 4, Theorem \\ref{thm:vertex}, lines 151-167",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "1c4110dffa4c"
+  },
+  {
+   "id": "unit-11",
+   "kind": "example",
+   "name": "Kerr-Newman instance of the corner vertex rule",
+   "statement": "For Kerr--Newman ($g_S\\sim x^{-6}$, $g_Q\\sim x^2y^{-2}$, $g_J\\sim x^{-2}y^2$) the spectator $V_0=(6,0)$ is non--polar, $A=-84\\ne0$, $B=-12\\ne0$, so the polytope is $\\{V_1,V_2\\}=\\{(-4,2), (2,-4)\\}$ and $m(a)=\\max(4a-2,4-2a)$.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "loc": "Section 4, paragraph following Theorem \\ref{thm:vertex}, lines 171-174",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "742c32edc6de"
+  },
+  {
+   "id": "unit-12",
+   "kind": "corollary",
+   "name": "Kerr-Newman local-type classification table",
+   "statement": "divisor & local type & order & leading coefficient\\\\\n$T=0$ (extremal) & generic collapse (Prop.~\\ref{prop:generic}) & $3$ & $A_2^{-1}\\,\\partial_S\\log(G_JG_Q)|_{\\mathrm{ext}}$\\\\\n$\\Omega=0$ (spin) & parity--fixed (Cor.~\\ref{cor:asymp}) & $4$ & $-14/B_J$\\\\\n$\\Phi_e=0$ (charge) & parity--fixed (Cor.~\\ref{cor:asymp}) & $4$ & $-14/B_Q$\\\\\n$\\Omega=\\Phi_e=0$ (Schwarzschild) & double corner (\\S\\ref{sec:corner}) & wedge & mixed stratum",
+   "tag_from_source": "\"The extremal order-3 and its sign, the two reflection coefficients -14/B, and the corner's order-2 balanced approach with its mixed excess are all established in the Kerr-Newman study; here they are exhibited as instances of the local classification, not as surface-specific miracles.\" Certificate section: \"The Kerr-Newman instances are in lead7_test6,7,8,9,10.\"",
+   "reuse_shelf": true,
+   "loc": "Section 5 (\"Kerr-Newman as the m=2 application\"), table, lines 182-194",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "43906afc8fdd"
+  },
+  {
+   "id": "unit-13",
+   "kind": "formula",
+   "name": "Decomposition of the universal coefficient 14",
+   "statement": "The number $14$ is $6\\cdot2+2\\cdot1$: radial focusing plus transverse fibre shear for a two--dimensional fibre.",
+   "tag_from_source": null,
+   "reuse_shelf": true,
+   "loc": "Section 5, closing sentence, lines 199-200",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "claim_key": "236145366ff9"
+  },
+  {
+   "kind": "definition",
+   "name": "Diagonal divisor-monomial metric germ",
+   "statement": "Use local coordinates\n\\[\n(t^1,\\ldots,t^n)\n=(z_1,\\ldots,z_k,y_{k+1},\\ldots,y_n)\n\\]\non the positive orthant \\(z_a>0\\), with\n\\[\nD=\\bigcup_{a=1}^{k}D_a,\n\\qquad\nD_a=\\{z_a=0\\}.\n\\]\nA diagonal divisor-monomial metric germ is\n\\[\ng=\\sum_{i=1}^{n}g_i(dt^i)^2,\n\\qquad\ng_i=h_i(z,y)z^{P_i},\n\\qquad\nz^{P_i}:=\\prod_{a=1}^{k}z_a^{p_{ia}},\n\\]\nwhere \\(P_i=(p_{i1},\\ldots,p_{ik})\\in\\mathbb R^k\\) and every \\(h_i\\) extends smoothly and positively to the corner. The matrix\n\\[\nP=(p_{ia})\\in M_{n\\times k}(\\mathbb R)\n\\]\nis the metric valuation matrix.",
+   "tag_from_source": "Definition 1.1 — Diagonal divisor-monomial metric germ",
+   "reuse_shelf": true,
+   "loc": "Section 1, Def 1.1, lines 46-79",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "012ae1bb66b6"
+  },
+  {
+   "kind": "definition",
+   "name": "Curvature order (blow-up order, weighted order)",
+   "statement": "For a scalar germ \\(f\\) along \\(D_a\\), write\n\\[\n\\operatorname{ord}_{D_a}(f)=\\lambda\n\\]\nwhen \\(f=z_a^\\lambda u\\) with \\(u|_{D_a}\\neq0\\). Define the signed blow-up order\n\\[\n\\kappa_{D_a}(f):=-\\operatorname{ord}_{D_a}(f).\n\\]\nThus \\(\\kappa>0\\) is a pole, \\(\\kappa=0\\) is finite nonzero order, and \\(\\kappa<0\\) is vanishing.\nFor a positive weight \\(w=(w_1,\\ldots,w_k)\\),\n\\[\n\\operatorname{ord}_w(z^\\alpha)=\\langle w,\\alpha\\rangle,\n\\qquad\n\\kappa_w=-\\operatorname{ord}_w.\n\\]",
+   "tag_from_source": "Definition 1.2 — Curvature order",
+   "reuse_shelf": true,
+   "loc": "Section 1, Def 1.2, lines 81-103",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "01aa7d5ca376"
+  },
+  {
+   "kind": "definition",
+   "name": "Parity-fixed inverse-channel face",
+   "statement": "At a face \\(x=0\\), a germ is parity-fixed when it is invariant under \\(x\\mapsto-x\\) in an adapted parity chart. The inverse-channel pattern in dimension \\(m+1\\) is\n\\[\ng_x=Bx^2+O(x^4),\n\\qquad\ng_{y_\\alpha}=A_\\alpha x^{-2}+O(1),\n\\qquad\n\\alpha=1,\\ldots,m,\n\\]\nwith all component expansions even in \\(x\\).",
+   "tag_from_source": "Definition 1.3 — Parity-fixed inverse-channel face",
+   "reuse_shelf": true,
+   "loc": "Section 1, Def 1.3, lines 105-118",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "3b178b91b3d7"
+  },
+  {
+   "kind": "notation",
+   "name": "Diagonal-curvature scaffolding: H_i, u_i, beta_ij",
+   "statement": "Set\n\\[\nH_i=\\sqrt{g_i},\n\\qquad\nu_i=\\log H_i=\\frac12\\log g_i.\n\\]\nFor \\(i\\neq j\\), define\n\\[\n\\beta_{ij}=\\frac{\\partial_iH_j}{H_i}.\n\\]",
+   "tag_from_source": "Section 2 opening notation (untitled)",
+   "reuse_shelf": true,
+   "loc": "Section 2, lines 123-135",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "f57bfe30e7c6"
+  },
+  {
+   "kind": "lemma",
+   "name": "Lamé formula for diagonal scalar curvature",
+   "statement": "For a diagonal metric,\n\\[\nR\n=\n-2\\sum_{i<j}\\frac1{H_iH_j}\n\\left[\n\\partial_i\\beta_{ij}\n+\\partial_j\\beta_{ji}\n+\\sum_{\\ell\\neq i,j}\\beta_{\\ell i}\\beta_{\\ell j}\n\\right].\n\\tag{2.1}\n\\]\nProof: The nonzero Christoffel symbols of an orthogonal metric are \\(\\Gamma^i_{ii}=\\partial_i\\log H_i\\), \\(\\Gamma^i_{ij}=\\partial_j\\log H_i\\), \\(\\Gamma^i_{jj}=-H_j\\partial_iH_j/H_i^2\\) (\\(i\\neq j\\)), and symbols with three distinct indices vanish. Substitution into \\(R^i{}_{jij}\\) gives the coordinate-plane sectional curvature \\(K_{ij}=-\\frac1{H_iH_j}[\\partial_i\\beta_{ij}+\\partial_j\\beta_{ji}+\\sum_{\\ell\\neq i,j}\\beta_{\\ell i}\\beta_{\\ell j}]\\); since \\(R=2\\sum_{i<j}K_{ij}\\), (2.1) follows.",
+   "tag_from_source": "Lemma 2.1 — Lamé formula",
+   "reuse_shelf": true,
+   "loc": "Section 2, Lemma 2.1, lines 137-179",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "526297a27e66"
+  },
+  {
+   "kind": "lemma",
+   "name": "Directional curvature channels identity (the calculus engine)",
+   "statement": "Define\n\\[\n\\mathcal Q_j(u)\n:=\n\\sum_{i\\neq j}\n\\left[\n\\partial_j^2u_i\n+(\\partial_ju_i)^2\n-(\\partial_ju_j)(\\partial_ju_i)\n\\right]\n+\n\\sum_{\\substack{r<s\\\\r,s\\neq j}}\n(\\partial_ju_r)(\\partial_ju_s).\n\\tag{2.2}\n\\]\nThen\n\\[\n\\boxed{\nR[g]\n=\n-2\\sum_{j=1}^{n}e^{-2u_j}\\mathcal Q_j(u)\n=\n-2\\sum_{j=1}^{n}\\frac{\\mathcal Q_j(u)}{g_j}.\n}\n\\tag{2.3}\n\\]\nProof: Because \\(\\beta_{ij}=e^{u_j-u_i}\\partial_i u_j\\), one gets \\(\\frac1{H_iH_j}\\partial_i\\beta_{ij}=e^{-2u_i}[\\partial_i^2u_j+(\\partial_i u_j)^2-(\\partial_i u_i)(\\partial_i u_j)]\\) and \\(\\frac{\\beta_{\\ell i}\\beta_{\\ell j}}{H_iH_j}=e^{-2u_\\ell}(\\partial_\\ell u_i)(\\partial_\\ell u_j)\\); grouping (2.1) by differentiation direction gives (2.3). Equation (2.3) is the engine of the calculus: scalar curvature is a sum of \\(n\\) directional channels, and the \\(j\\)-th channel is divided only by \\(g_j\\).",
+   "tag_from_source": "Lemma 2.2 — Directional curvature channels",
+   "reuse_shelf": true,
+   "loc": "Section 2, Lemma 2.2, lines 181-244",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "f76b8632b478"
+  },
+  {
+   "kind": "corollary",
+   "name": "Finite base support of the divisor-channel decomposition",
+   "statement": "The outer divisor exponents of scalar curvature lie in the finite set\n\\[\n\\boxed{\nV_a=-P_a-2e_a\\quad(a\\le k),\n\\qquad\nV_\\mu=-P_\\mu\\quad(\\mu>k).\n}\n\\tag{3.4}\n\\]\nNormal dependence of the units produces only inward shifts \\(V_i+\\beta\\), \\(\\beta\\in\\mathbb N^k\\).",
+   "tag_from_source": "Corollary 3.2 — Finite base support",
+   "reuse_shelf": true,
+   "loc": "Section 3, Cor 3.2, lines 319-332",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "b7fbade7780b"
+  },
+  {
+   "kind": "corollary",
+   "name": "Finite-jet principle for the first nonzero curvature coefficient",
+   "statement": "If the first nonzero curvature coefficient occurs at inward order \\(|\\beta|=N\\), then the valuation and leading coefficient are determined by \\(P\\) and a finite \\((N+2)\\)-jet of the units.\nThere is no uniform jet bound after arbitrary cancellations. A smooth flat coefficient can have every Taylor coefficient zero; such a term is smaller than every power and creates no finite-order pole. Analytic or polyhomogeneous units give an actual Newton expansion. Smooth units give the same conclusion through the first finite nonzero jet.",
+   "tag_from_source": "Corollary 3.3 — Finite-jet principle",
+   "reuse_shelf": false,
+   "loc": "Section 3, Cor 3.3, lines 334-338",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "27d9b29832f3"
+  },
+  {
+   "kind": "formula",
+   "name": "Single-face specialization of the master quadric, C(p)",
+   "statement": "For one face, with normal exponent \\(p_0\\) and transverse exponents \\(p_1,\\ldots,p_m\\), this is\n\\[\nC(p)\n=\n-\\frac12\n\\left[\n\\sum_\\alpha p_\\alpha^2\n+\n\\sum_{\\alpha<\\beta}p_\\alpha p_\\beta\n-(p_0+2)\\sum_\\alpha p_\\alpha\n\\right].\n\\tag{4.3}\n\\]\nThe same quadratic form supplies single-face monomial coefficients, normal corner-vertex coefficients, and the first structural cancellation equation \\(C=0\\).",
+   "tag_from_source": "Section 4, unlabeled specialization of (4.1)/(4.2) — eq. (4.3)",
+   "reuse_shelf": true,
+   "loc": "Section 4, eq. (4.3), lines 400-415",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "4d5a34a26631"
+  },
+  {
+   "kind": "theorem",
+   "name": "General single-face curvature valuation",
+   "statement": "There are smooth germs \\(F_0,\\ldots,F_m\\) such that\n\\[\nR\n=\nx^{-(p_0+2)}F_0(x,y)\n+\n\\sum_{\\alpha=1}^{m}x^{-p_\\alpha}F_\\alpha(x,y),\n\\tag{5.1}\n\\]\nwith\n\\[\nF_0(0,y)=\\frac{C(p)}{h_0(0,y)}.\n\\tag{5.2}\n\\]\nThe curvature order is the largest noncancelled member of\n\\[\np_0+2-\\operatorname{ord}_xF_0,\n\\qquad\np_\\alpha-\\operatorname{ord}_xF_\\alpha.\n\\tag{5.3}\n\\]\nThe bare exponent maximum is valid only after its coefficient is checked.",
+   "tag_from_source": "Theorem 5.1 — General single-face valuation",
+   "reuse_shelf": true,
+   "loc": "Section 5, Thm 5.1, lines 423-452",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "e07ec6ccf843"
+  },
+  {
+   "kind": "theorem",
+   "name": "Generic quadratic collapse (order-three law)",
+   "statement": "Assume\n\\[\ng_x=Ax^2+O(x^3),\n\\qquad\ng_{y_\\alpha}=P_{\\alpha0}+P_{\\alpha1}x+O(x^2),\n\\qquad\nA,P_{\\alpha0}>0.\n\\]\nThen\n\\[\n\\boxed{\nR\n=\n\\frac1A\n\\sum_{\\alpha=1}^{m}\n\\frac{P_{\\alpha1}}{P_{\\alpha0}}\nx^{-3}\n+O(x^{-2}).\n}\n\\tag{5.4}\n\\]\nThe coefficient is independent of the cubic coefficient of \\(g_x\\) and all quadratic transverse data.\nProof: Here \\(p_0=2\\), every \\(p_\\alpha=0\\), and \\(C(p)=0\\), so the nominal order-four normal vertex cancels. Writing \\(u_0=\\log x+\\frac12\\log A+O(x)\\) and \\(u_\\alpha=\\frac12\\log P_{\\alpha0}+\\frac12\\frac{P_{\\alpha1}}{P_{\\alpha0}}x+O(x^2)\\), the only \\(x^{-1}\\) term in \\(\\mathcal Q_0\\) is \\(-(\\partial_xu_0)(\\partial_xu_\\alpha)=-\\frac1{2x}\\frac{P_{\\alpha1}}{P_{\\alpha0}}+O(1)\\), giving \\(\\mathcal Q_0=-\\frac1{2x}\\sum_\\alpha\\frac{P_{\\alpha1}}{P_{\\alpha0}}+O(1)\\). Since \\(g_x^{-1}=A^{-1}x^{-2}+O(x^{-1})\\), the normal channel gives (5.4); tangential channels are \\(O(1)\\) and remaining normal terms are \\(O(x^{-2})\\).",
+   "tag_from_source": "Theorem 5.2 — Generic quadratic collapse",
+   "reuse_shelf": true,
+   "loc": "Section 5, Thm 5.2, lines 454-520",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "147e670b0c5d"
+  },
+  {
+   "kind": "corollary",
+   "name": "Generic order-three cancellation condition",
+   "statement": "If\n\\[\n\\sum_\\alpha P_{\\alpha1}/P_{\\alpha0}=0,\n\\]\nthe order-three coefficient vanishes. The \\(x^{-2}\\) layer must then be inspected; \"order three with zero coefficient\" is not a valid conclusion.",
+   "tag_from_source": "Corollary 5.3 — Generic cancellation",
+   "reuse_shelf": false,
+   "loc": "Section 5, Cor 5.3, lines 522-530",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "edafb1a293e1"
+  },
+  {
+   "kind": "theorem",
+   "name": "Parity-fixed inverse-channel order-four law",
+   "statement": "Assume every component is even in \\(x\\) and\n\\[\ng_x=Bx^2+O(x^4),\n\\qquad\ng_{y_\\alpha}=A_\\alpha x^{-2}+O(1),\n\\qquad\nB,A_\\alpha>0.\n\\]\nThen\n\\[\n\\boxed{\nR\n=\n-\\frac{m(m+5)}B x^{-4}\n+O(x^{-2}).\n}\n\\tag{5.5}\n\\]\nThe transverse amplitudes \\(A_\\alpha\\) do not enter the leading coefficient.\nProof: The exponent vector is \\((p_0,p_1,\\ldots,p_m)=(2,-2,\\ldots,-2)\\). Equation (4.3) gives \\(C(2,-2,\\ldots,-2)=-m(m+5)\\). The normal vertex is \\(x^{-4}\\); every transverse base vertex is \\(x^2\\), hence nonpolar. Equation (4.2) gives the leading term. Evenness removes the inward shift by one, so the next possible normal term is \\(x^{-2}\\).",
+   "tag_from_source": "Theorem 5.4 — Parity-fixed inverse-channel face",
+   "reuse_shelf": true,
+   "loc": "Section 5, Thm 5.4, lines 532-572",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "38591cc51beb"
+  },
+  {
+   "kind": "theorem",
+   "name": "Pure parity model — exact closed-form curvature",
+   "statement": "For\n\\[\nd\\ell^2=Bx^2(dx)^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha(dy_\\alpha)^2,\n\\]\nthe formula is exact:\n\\[\n\\boxed{\nR=-\\frac{m(m+5)}B x^{-4}.\n}\n\\tag{5.6}\n\\]\nIndependent proof: set \\(r=\\sqrt B\\,x^2/2\\); then \\(d\\ell^2=(dr)^2+w(r)^2h_{\\mathrm{flat}}\\) with \\(w\\propto r^{-1/2}\\). For an \\(m\\)-dimensional flat fibre, \\(R=-2m\\,w''/w-m(m-1)(w'/w)^2\\). Using \\(w'/w=-1/(2r)\\), \\(w''/w=3/(4r^2)\\), and \\(4r^2=Bx^4\\) gives (5.6).",
+   "tag_from_source": "Theorem 5.5 — Pure parity model",
+   "reuse_shelf": true,
+   "loc": "Section 5, Thm 5.5, lines 574-607",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "cce959fed447"
+  },
+  {
+   "kind": "proposition",
+   "name": "Scalar-flat monomial locus",
+   "statement": "For\n\\[\nd\\ell^2=(dr)^2+r^{2a}\\sum_{\\alpha=1}^{m}(dy_\\alpha)^2,\n\\]\n\\[\nR=-m\\bigl((m+1)a^2-2a\\bigr)r^{-2}.\n\\]\nThus \\(a=2/(m+1)\\), equivalently transverse metric exponent \\(4/(m+1)\\), is exactly scalar-flat. This is a structural zero of the master quadric, not merely a cancelled displayed approximation.",
+   "tag_from_source": "Proposition 5.6 — Scalar-flat monomial locus",
+   "reuse_shelf": true,
+   "loc": "Section 5, Prop 5.6, lines 609-621",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "72e204d770fc"
+  },
+  {
+   "kind": "theorem",
+   "name": "Normal-crossing robustness of the multivaluation and Newton support",
+   "statement": "Suppose a boundary-adapted diffeomorphism preserves the components of a simple normal crossing up to permutation:\n\\[\nz_a=u_a(z',y')z'_{\\sigma(a)},\n\\qquad\nu_a|_D>0.\n\\]\nThen the multivaluation and Newton support transform only by \\(\\sigma\\); unit factors change front coefficients but not exponent vectors. A monomial blow-up transforms exponent vectors by its integer linear map.\nThe diagonal representation need not remain diagonal under this change. The valuation survives because \\(R[g]\\) is a scalar. Formula (2.3) may be used in any one adapted orthogonal chart without claiming that its individual directional summands are coordinate-invariant.",
+   "tag_from_source": "Theorem 6.2 — Normal-crossing robustness",
+   "reuse_shelf": false,
+   "loc": "Section 6, Thm 6.2, lines 653-665",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "68a18d0edcee"
+  },
+  {
+   "kind": "theorem",
+   "name": "Proper-distance gauges (intrinsic singularity rates)",
+   "statement": "Let \\(d\\) be proper normal distance to the face.\nFor the parity-fixed face,\n\\[\nd=\\frac{\\sqrt B}{2}x^2+O(x^4),\n\\]\nso\n\\[\n\\boxed{\n\\lim_{x\\to0}R\\,d^2=-\\frac{m(m+5)}4.\n}\n\\tag{6.2}\n\\]\nFor the generic face, set \\(\\Theta=\\sum_\\alpha P_{\\alpha1}/P_{\\alpha0}\\). Then\n\\[\nd=\\frac{\\sqrt A}{2}x^2+O(x^3),\n\\]\nand\n\\[\n\\boxed{\n\\lim_{x\\to0}R\\,d^{3/2}\n=\n\\frac{\\Theta A^{-1/4}}{2^{3/2}}.\n}\n\\tag{6.3}\n\\]\nThese are intrinsic singularity rates.",
+   "tag_from_source": "Theorem 6.4 — Proper-distance gauges",
+   "reuse_shelf": true,
+   "loc": "Section 6, Thm 6.4, lines 711-753",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "3f4ac29c589f"
+  },
+  {
+   "kind": "definition",
+   "name": "Curvature support and its Newton polyhedron",
+   "statement": "Expand the smooth coefficients in (3.2):\n\\[\nF_i(z,y)=\\sum_{\\beta\\in\\mathbb N^k}f_{i,\\beta}(y)z^\\beta.\n\\]\nFirst combine equal exponent vectors:\n\\[\nc_\\alpha(y)\n=\n\\sum_{i,\\beta:\\,V_i+\\beta=\\alpha}f_{i,\\beta}(y).\n\\]\nAt \\(y=y_0\\), define\n\\[\n\\mathcal S_R(y_0)=\\{\\alpha:c_\\alpha(y_0)\\neq0\\}\n\\]\nand\n\\[\n\\mathcal N_R\n=\n\\operatorname{conv}\\bigl(\\mathcal S_R+\\mathbb R_{\\ge0}^k\\bigr).\n\\]",
+   "tag_from_source": "Definition 7.1 — Curvature support",
+   "reuse_shelf": true,
+   "loc": "Section 7, Def 7.1, lines 759-787",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "5a22845fe49c"
+  },
+  {
+   "kind": "corollary",
+   "name": "Condition for a deleted Newton vertex to be complete",
+   "statement": "If every outer coefficient \\(F_i(0,y_0)\\) is nonzero after exponent collisions are combined, the leading Newton polyhedron is generated by the finite base vertices (3.4).\nIf an outer coefficient vanishes, deleting that vertex is complete only when its coefficient germ is identically zero or the metric is pure monomial in the normal variables. Otherwise the next inward Taylor layer must be inserted.",
+   "tag_from_source": "Corollary 7.3 — When deleting a vertex is complete",
+   "reuse_shelf": false,
+   "loc": "Section 7, Cor 7.3, lines 836-840",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "e106ebef9b7a"
+  },
+  {
+   "kind": "theorem",
+   "name": "Complete cancellation hierarchy (four exhaustive mechanisms)",
+   "statement": "The leading order changes in exactly four ways.\n1. Structural channel cancellation: a master coefficient \\(C_a(P)\\) or tangential coefficient vanishes.\n2. Exponent-collision cancellation: several channels share one exponent vector, so their coefficients cancel after summation.\n3. Front-face cancellation: distinct vertices lie on one supporting face and their front polynomial vanishes at a special approach ratio.\n4. Higher-jet cancellation: one or more inward Taylor layers vanish after an outer coefficient vanishes.\nThese cases are exhaustive because (3.2) is an exact finite sum of base monomials times smooth coefficient germs.",
+   "tag_from_source": "Theorem 7.5 — Complete cancellation hierarchy",
+   "reuse_shelf": false,
+   "loc": "Section 7, Thm 7.5, lines 912-921",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "99a46df915f9"
+  },
+  {
+   "kind": "corollary",
+   "name": "Codimension-k base curvature polytope",
+   "statement": "The base curvature polytope of a codimension-\\(k\\) diagonal monomial-unit germ has at most \\(n\\) directional vertices\n\\[\nV_a=-P_a-2e_a,\n\\qquad\nV_\\mu=-P_\\mu.\n\\]\nThe weighted order and coefficient follow from Theorem 7.2. No new global curvature calculation is needed as \\(k\\) increases.",
+   "tag_from_source": "Corollary 7.6 — Codimension k",
+   "reuse_shelf": true,
+   "loc": "Section 7, Cor 7.6, lines 923-933",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "5b70674f5325"
+  },
+  {
+   "kind": "theorem",
+   "name": "Weighted initial-form calculus for competing leading monomials",
+   "statement": "To allow several competing leading monomials in one metric component, let every \\(g_i\\) be polyhomogeneous and fix a positive weight \\(w\\). Set\n\\[\n\\gamma_i=\\operatorname{ord}_w(g_i),\n\\qquad\nG_i=\\operatorname{in}_w(g_i),\n\\]\nand assume the front form \\(G_i\\) is nonzero at the positive approach ratio under consideration. Extend \\(w\\) by zero on tangential coordinates and call the coordinate weights \\(\\widetilde w_j\\).\nThe \\(j\\)-th curvature channel obeys\n\\[\n\\operatorname{ord}_w(R_j)\n\\ge\n-\\gamma_j-2\\widetilde w_j.\n\\tag{7.6}\n\\]\nAt the smallest candidate weight, the curvature front form is obtained by applying (2.2)–(2.3) to the weighted initial metric and retaining terms of that weight. If the sum is nonzero, it is \\(\\operatorname{in}_w(R)\\). If it vanishes, the next filtered layer must be evaluated.\nProof: In the \\(w\\)-filtration, multiplication adds orders, inversion negates order when the initial form is nonzero, and \\(\\partial_j\\) lowers order by at most \\(\\widetilde w_j\\). Every term of \\(\\mathcal Q_j\\) contains either one second derivative or two first derivatives in direction \\(j\\), so \\(\\operatorname{ord}_w(\\mathcal Q_j)\\ge-2\\widetilde w_j\\). Multiplication by \\(g_j^{-1}\\) gives (7.6); passing the rational differential expression to the associated graded object gives the front-form rule, unless the leading sum cancels.",
+   "tag_from_source": "Theorem 7.7 — Weighted initial-form calculus",
+   "reuse_shelf": true,
+   "loc": "Section 7, Thm 7.7, lines 935-966",
+   "compressed": true,
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "a1dbd0d4ad13"
+  },
+  {
+   "kind": "consequence",
+   "name": "Exponents versus front metrics — when the exponent matrix alone determines coefficients",
+   "statement": "- If every \\(G_i\\) is one monomial times a nonzero unit, the master quadrics determine the normal front coefficients.\n- If a \\(G_i\\) contains several monomials, the exponent polygon still bounds the order, but the full front metric determines the coefficient.\n- Ratio-dependent mixed coefficients therefore require the leading face polynomials. They are front-form data, not information contained in the exponent matrix alone.",
+   "tag_from_source": "Consequence 7.8 — Exponents versus front metrics",
+   "reuse_shelf": false,
+   "loc": "Section 7, Consequence 7.8, lines 968-972",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "1adb89591c77"
+  },
+  {
+   "kind": "example",
+   "name": "Two-face corner example: R = -6x^-4 - 6y^-4",
+   "statement": "Consider\n\\[\n\\boxed{\nd\\ell^2\n=\nx^{-2}y^{-2}(ds)^2+x^2(dx)^2+y^2(dy)^2.\n}\n\\tag{8.1}\n\\]\nThe exponent rows are \\(P_s=(-2,-2)\\), \\(P_x=(2,0)\\), \\(P_y=(0,2)\\). The normal master coefficients are \\(C_x=C_y=-6\\), and the tangential coefficient is zero because all units are constant. Thus\n\\[\n\\boxed{\nR=-6x^{-4}-6y^{-4}.\n}\n\\tag{8.2}\n\\]\nIndependent check: put \\(r=x^2/2\\), \\(t=y^2/2\\); then \\(d\\ell^2=(dr)^2+(dt)^2+w(r,t)^2(ds)^2\\), \\(w=(4rt)^{-1/2}\\). For a one-dimensional warped fibre over a flat two-dimensional base, \\(R=-2w^{-1}\\Delta w=-\\frac3{2r^2}-\\frac3{2t^2}=-6x^{-4}-6y^{-4}\\).\nAlong \\(x=\\rho\\epsilon^a\\), \\(y=\\epsilon^b\\), \\(\\kappa_{(a,b)}(R)=\\max(4a,4b)\\). On the balanced face \\(a=b\\), the front coefficient is \\(-6(\\rho^{-4}+1)\\), which never cancels for \\(\\rho>0\\).",
+   "tag_from_source": "Example 8.1 — A two-face corner",
+   "reuse_shelf": false,
+   "loc": "Section 8, Example 8.1, lines 978-1046",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "09484c57a805"
+  },
+  {
+   "kind": "example",
+   "name": "Exact structural cancellation example (R identically 0)",
+   "statement": "For\n\\[\nd\\ell^2=(dr)^2+r^{4/(m+1)}\\sum_{\\alpha=1}^{m}(dy_\\alpha)^2,\n\\]\nProposition 5.6 gives \\(R\\equiv0\\). The nominal \\(r^{-2}\\) vertex is deleted by the master-quadric equation itself. This is the clean control showing why a zero vertex coefficient must not be reported as a pole.",
+   "tag_from_source": "Example 8.2 — Exact structural cancellation",
+   "reuse_shelf": false,
+   "loc": "Section 8, Example 8.2, lines 1048-1056",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "38c551fb0832"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Kerr–Newman single-face curvature classification table",
+   "statement": "| Divisor | Local type | Curvature result |\n|---|---|---|\n| \\(T=0\\) | generic quadratic collapse with finite transverse channels | order \\(3\\), coefficient from Theorem 5.2 |\n| \\(\\Omega=0\\) or \\(J=0\\) | parity-fixed inverse-channel face, \\(m=2\\) | order \\(4\\), coefficient \\(-14/B_J\\) |\n| \\(\\Phi_e=0\\) or \\(Q=0\\) | parity-fixed inverse-channel face, \\(m=2\\) | order \\(4\\), coefficient \\(-14/B_Q\\) |\nThese are the supplied inverse-channel Kerr–Newman work's already-derived local germs, specialized via Theorems 5.2 and 5.4.",
+   "tag_from_source": "Section 9.1 — Single faces",
+   "reuse_shelf": false,
+   "loc": "Section 9, subsection 9.1, lines 1064-1070",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "ad28a4291b2d"
+  },
+  {
+   "kind": "worked-result",
+   "name": "Kerr–Newman double-reflection corner: vertices, coefficients, and balanced wedge",
+   "statement": "The sectorwise corner exponents are\n\\[\nP_s=(-6,0),\n\\qquad\nP_x=(2,-2),\n\\qquad\nP_y=(-2,2).\n\\]\nThe normal vertices are \\(V_x=(-4,2)\\), \\(V_y=(2,-4)\\), and the raw master coefficients are \\(A=-84\\), \\(B=-12\\). Hence neither vertex cancels. Along \\(x=\\rho\\epsilon^a\\), \\(y=\\epsilon\\),\n\\[\n\\boxed{\nm(a)=\\max(4a-2,\\,4-2a).\n}\n\\]\nThe minimum \\(m(1)=2\\) occurs on the balanced direction.\nThe balanced KN metric contains competing monomials whose leading face depends on the projective ratio \\(\\rho\\). The vertices and wedge come from the exponent support. The nontrivial coefficient as a function of \\(\\rho\\) comes from the full weighted initial metric through Theorem 7.7; it does not follow from the exponent matrix alone. This retains the supplied mixed-front result without pretending that two isolated face residues determine it. The global KN curvature expression is not used by the general proofs.",
+   "tag_from_source": "Section 9.2 — Double-reflection corner",
+   "reuse_shelf": false,
+   "loc": "Section 9, subsection 9.2, lines 1072-1112",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "claim_key": "7b13b88dfe8b"
+  }
+ ],
+ "result_index": [
+  {
+   "id": "RI-0001",
+   "name": "Convention (parity-fixed germ)",
+   "kind": "definition",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 1 (\"The local setting\"), Convention paragraph, lines 46-48",
+   "claim_key": "cdfab06ffaf4"
+  },
+  {
+   "id": "RI-0002",
+   "name": "Theorem 1 (Pure parity--fixed normal form) [thm:pure]",
+   "kind": "theorem",
+   "tag": "Proved (formal \\begin{proof}...\\end{proof} given). Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\" (first-principles Ricci for m=1,...,4 and the symbolic-in-m warped reduction); \"All are run twice with identical output.\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 2 (\"The pure parity-fixed normal form\"), Theorem \\ref{thm:pure}, lines 53-64",
+   "claim_key": "da0ab63723d3"
+  },
+  {
+   "id": "RI-0003",
+   "name": "Corollary 1 (Asymptotic parity--fixed face) [cor:asymp]",
+   "kind": "corollary",
+   "tag": "Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 2, Corollary \\ref{cor:asymp}, lines 80-89",
+   "claim_key": "e8a98d723102"
+  },
+  {
+   "id": "RI-0004",
+   "name": "Proposition 1 (Generic quadratic collapse) [prop:generic]",
+   "kind": "proposition",
+   "tag": "Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 3 (\"The generic collapse, and why order jumps by one\"), Proposition \\ref{prop:generic}, lines 94-106",
+   "claim_key": "47932fac6cfe"
+  },
+  {
+   "id": "RI-0005",
+   "name": "Proposition 2 (Codimension-2 corner valuation) [prop:corner]",
+   "kind": "proposition",
+   "tag": "Certificate section: \"machine-checked in verification/pfc_test2_corner_valuation.py\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4 (\"Higher-codimension corners\", \\label{sec:corner}), Proposition \\ref{prop:corner}, lines 122-135",
+   "claim_key": "b72fbdc2c56a"
+  },
+  {
+   "id": "RI-0006",
+   "name": "Consequence (i): sub-additive corner order",
+   "kind": "corollary",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, \"Three consequences\" paragraph, item (i), lines 137-139",
+   "claim_key": "e40fee547adf"
+  },
+  {
+   "id": "RI-0007",
+   "name": "Front-face coefficient (facet-parallel balanced direction)",
+   "kind": "construction",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, \"Three consequences\" paragraph, item (ii), lines 139-142",
+   "claim_key": "73f0b2d5ba3d"
+  },
+  {
+   "id": "RI-0008",
+   "name": "Equivalence of face data and metric weights (synthetic corner verification)",
+   "kind": "example",
+   "tag": "\"verified for synthetic (4,4) and (4,3) corners by direct curvature (certificate pfc_test2)\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, \"Three consequences\" paragraph, item (iii), lines 142-145",
+   "claim_key": "1cd616ae54de"
+  },
+  {
+   "id": "RI-0009",
+   "name": "Weight-form representation of the collapsing germ",
+   "kind": "notation",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, paragraph preceding Theorem \\ref{thm:vertex}, lines 147-149",
+   "claim_key": "54afdb75f626"
+  },
+  {
+   "id": "RI-0010",
+   "name": "Theorem 2 (Corner vertex rule) [thm:vertex]",
+   "kind": "theorem",
+   "tag": "\"The theorem is proved by an exact scalar--curvature computation with symbolic weights (certificate pfc_test3); unit factors leave the vertices, hence the order, unchanged.\" Certificate section: \"machine-checked ... in verification/pfc_test3_vertex_rule.py\" (closed symbolic identity).",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, Theorem \\ref{thm:vertex}, lines 151-167",
+   "claim_key": "1c4110dffa4c"
+  },
+  {
+   "id": "RI-0011",
+   "name": "Kerr-Newman instance of the corner vertex rule",
+   "kind": "example",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, paragraph following Theorem \\ref{thm:vertex}, lines 171-174",
+   "claim_key": "742c32edc6de"
+  },
+  {
+   "id": "RI-0012",
+   "name": "Kerr-Newman local-type classification table",
+   "kind": "corollary",
+   "tag": "\"The extremal order-3 and its sign, the two reflection coefficients -14/B, and the corner's order-2 balanced approach with its mixed excess are all established in the Kerr-Newman study; here they are exhibited as instances of the local classification, not as surface-specific miracles.\" Certificate section: \"The Kerr-Newman instances are in lead7_test6,7,8,9,10.\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 5 (\"Kerr-Newman as the m=2 application\"), table, lines 182-194",
+   "claim_key": "43906afc8fdd"
+  },
+  {
+   "id": "RI-0013",
+   "name": "Decomposition of the universal coefficient 14",
+   "kind": "formula",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 5, closing sentence, lines 199-200",
+   "claim_key": "236145366ff9"
+  },
+  {
+   "id": "RI-0014",
+   "name": "Diagonal divisor-monomial metric germ",
+   "kind": "definition",
+   "tag": "Definition 1.1 — Diagonal divisor-monomial metric germ",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 1, Def 1.1, lines 46-79",
+   "claim_key": "012ae1bb66b6"
+  },
+  {
+   "id": "RI-0015",
+   "name": "Curvature order (blow-up order, weighted order)",
+   "kind": "definition",
+   "tag": "Definition 1.2 — Curvature order",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 1, Def 1.2, lines 81-103",
+   "claim_key": "01aa7d5ca376"
+  },
+  {
+   "id": "RI-0016",
+   "name": "Parity-fixed inverse-channel face",
+   "kind": "definition",
+   "tag": "Definition 1.3 — Parity-fixed inverse-channel face",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 1, Def 1.3, lines 105-118",
+   "claim_key": "3b178b91b3d7"
+  },
+  {
+   "id": "RI-0017",
+   "name": "Diagonal-curvature scaffolding: H_i, u_i, beta_ij",
+   "kind": "notation",
+   "tag": "Section 2 opening notation (untitled)",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 2, lines 123-135",
+   "claim_key": "f57bfe30e7c6"
+  },
+  {
+   "id": "RI-0018",
+   "name": "Lamé formula for diagonal scalar curvature",
+   "kind": "lemma",
+   "tag": "Lemma 2.1 — Lamé formula",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 2, Lemma 2.1, lines 137-179",
+   "claim_key": "526297a27e66"
+  },
+  {
+   "id": "RI-0019",
+   "name": "Directional curvature channels identity (the calculus engine)",
+   "kind": "lemma",
+   "tag": "Lemma 2.2 — Directional curvature channels",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 2, Lemma 2.2, lines 181-244",
+   "claim_key": "f76b8632b478"
+  },
+  {
+   "id": "RI-0020",
+   "name": "Finite base support of the divisor-channel decomposition",
+   "kind": "corollary",
+   "tag": "Corollary 3.2 — Finite base support",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 3, Cor 3.2, lines 319-332",
+   "claim_key": "b7fbade7780b"
+  },
+  {
+   "id": "RI-0021",
+   "name": "Finite-jet principle for the first nonzero curvature coefficient",
+   "kind": "corollary",
+   "tag": "Corollary 3.3 — Finite-jet principle",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 3, Cor 3.3, lines 334-338",
+   "claim_key": "27d9b29832f3"
+  },
+  {
+   "id": "RI-0022",
+   "name": "Single-face specialization of the master quadric, C(p)",
+   "kind": "formula",
+   "tag": "Section 4, unlabeled specialization of (4.1)/(4.2) — eq. (4.3)",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 4, eq. (4.3), lines 400-415",
+   "claim_key": "4d5a34a26631"
+  },
+  {
+   "id": "RI-0023",
+   "name": "General single-face curvature valuation",
+   "kind": "theorem",
+   "tag": "Theorem 5.1 — General single-face valuation",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.1, lines 423-452",
+   "claim_key": "e07ec6ccf843"
+  },
+  {
+   "id": "RI-0024",
+   "name": "Generic quadratic collapse (order-three law)",
+   "kind": "theorem",
+   "tag": "Theorem 5.2 — Generic quadratic collapse",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.2, lines 454-520",
+   "claim_key": "147e670b0c5d"
+  },
+  {
+   "id": "RI-0025",
+   "name": "Generic order-three cancellation condition",
+   "kind": "corollary",
+   "tag": "Corollary 5.3 — Generic cancellation",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Cor 5.3, lines 522-530",
+   "claim_key": "edafb1a293e1"
+  },
+  {
+   "id": "RI-0026",
+   "name": "Parity-fixed inverse-channel order-four law",
+   "kind": "theorem",
+   "tag": "Theorem 5.4 — Parity-fixed inverse-channel face",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.4, lines 532-572",
+   "claim_key": "38591cc51beb"
+  },
+  {
+   "id": "RI-0027",
+   "name": "Pure parity model — exact closed-form curvature",
+   "kind": "theorem",
+   "tag": "Theorem 5.5 — Pure parity model",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.5, lines 574-607",
+   "claim_key": "cce959fed447"
+  },
+  {
+   "id": "RI-0028",
+   "name": "Scalar-flat monomial locus",
+   "kind": "proposition",
+   "tag": "Proposition 5.6 — Scalar-flat monomial locus",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Prop 5.6, lines 609-621",
+   "claim_key": "72e204d770fc"
+  },
+  {
+   "id": "RI-0029",
+   "name": "Normal-crossing robustness of the multivaluation and Newton support",
+   "kind": "theorem",
+   "tag": "Theorem 6.2 — Normal-crossing robustness",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 6, Thm 6.2, lines 653-665",
+   "claim_key": "68a18d0edcee"
+  },
+  {
+   "id": "RI-0030",
+   "name": "Proper-distance gauges (intrinsic singularity rates)",
+   "kind": "theorem",
+   "tag": "Theorem 6.4 — Proper-distance gauges",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 6, Thm 6.4, lines 711-753",
+   "claim_key": "3f4ac29c589f"
+  },
+  {
+   "id": "RI-0031",
+   "name": "Curvature support and its Newton polyhedron",
+   "kind": "definition",
+   "tag": "Definition 7.1 — Curvature support",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Def 7.1, lines 759-787",
+   "claim_key": "5a22845fe49c"
+  },
+  {
+   "id": "RI-0032",
+   "name": "Condition for a deleted Newton vertex to be complete",
+   "kind": "corollary",
+   "tag": "Corollary 7.3 — When deleting a vertex is complete",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Cor 7.3, lines 836-840",
+   "claim_key": "e106ebef9b7a"
+  },
+  {
+   "id": "RI-0033",
+   "name": "Complete cancellation hierarchy (four exhaustive mechanisms)",
+   "kind": "theorem",
+   "tag": "Theorem 7.5 — Complete cancellation hierarchy",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Thm 7.5, lines 912-921",
+   "claim_key": "99a46df915f9"
+  },
+  {
+   "id": "RI-0034",
+   "name": "Codimension-k base curvature polytope",
+   "kind": "corollary",
+   "tag": "Corollary 7.6 — Codimension k",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Cor 7.6, lines 923-933",
+   "claim_key": "5b70674f5325"
+  },
+  {
+   "id": "RI-0035",
+   "name": "Weighted initial-form calculus for competing leading monomials",
+   "kind": "theorem",
+   "tag": "Theorem 7.7 — Weighted initial-form calculus",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Thm 7.7, lines 935-966",
+   "claim_key": "a1dbd0d4ad13"
+  },
+  {
+   "id": "RI-0036",
+   "name": "Exponents versus front metrics — when the exponent matrix alone determines coefficients",
+   "kind": "consequence",
+   "tag": "Consequence 7.8 — Exponents versus front metrics",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Consequence 7.8, lines 968-972",
+   "claim_key": "1adb89591c77"
+  },
+  {
+   "id": "RI-0037",
+   "name": "Two-face corner example: R = -6x^-4 - 6y^-4",
+   "kind": "example",
+   "tag": "Example 8.1 — A two-face corner",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 8, Example 8.1, lines 978-1046",
+   "claim_key": "09484c57a805"
+  },
+  {
+   "id": "RI-0038",
+   "name": "Exact structural cancellation example (R identically 0)",
+   "kind": "example",
+   "tag": "Example 8.2 — Exact structural cancellation",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 8, Example 8.2, lines 1048-1056",
+   "claim_key": "38c551fb0832"
+  },
+  {
+   "id": "RI-0039",
+   "name": "Kerr–Newman single-face curvature classification table",
+   "kind": "worked-result",
+   "tag": "Section 9.1 — Single faces",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 9, subsection 9.1, lines 1064-1070",
+   "claim_key": "ad28a4291b2d"
+  },
+  {
+   "id": "RI-0040",
+   "name": "Kerr–Newman double-reflection corner: vertices, coefficients, and balanced wedge",
+   "kind": "worked-result",
+   "tag": "Section 9.2 — Double-reflection corner",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 9, subsection 9.2, lines 1072-1112",
+   "claim_key": "7b13b88dfe8b"
+  }
+ ],
+ "shelf": [
+  {
+   "id": "SH-0001",
+   "name": "Convention (parity-fixed germ)",
+   "kind": "definition",
+   "form": "A germ is \\emph{parity--fixed} if every component is even in $x$ (invariant under $x\\mapsto-x$); then $R$ is even in $x$ and all odd--order poles vanish identically.",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 1 (\"The local setting\"), Convention paragraph, lines 46-48"
+  },
+  {
+   "id": "SH-0002",
+   "name": "Theorem 1 (Pure parity--fixed normal form) [thm:pure]",
+   "kind": "theorem",
+   "form": "Let $m\\ge1$, $B>0$, $A_\\alpha>0$. For\n\\[\n\\dd s^2=Bx^2\\,\\dd x^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha\\,\\dd y_\\alpha^2,\n\\]\nthe scalar curvature is exactly\n\\[\nR=-\\frac{m(m+5)}{B}\\,x^{-4},\n\\]\nindependent of all transverse amplitudes $A_\\alpha$. In particular $m=2$ gives $R=-14\\,x^{-4}/B$.",
+   "tag": "Proved (formal \\begin{proof}...\\end{proof} given). Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\" (first-principles Ricci for m=1,...,4 and the symbolic-in-m warped reduction); \"All are run twice with identical output.\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 2 (\"The pure parity-fixed normal form\"), Theorem \\ref{thm:pure}, lines 53-64"
+  },
+  {
+   "id": "SH-0003",
+   "name": "Corollary 1 (Asymptotic parity--fixed face) [cor:asymp]",
+   "kind": "corollary",
+   "form": "If near $x=0$, with all components even in $x$,\n\\[\ng_x=B(y)x^2+O(x^4),\\qquad g_{y_\\alpha}=A_\\alpha(y)x^{-2}+O(1),\\qquad B,A_\\alpha>0,\n\\]\nthen $R=-m(m+5)\\,x^{-4}/B(y)+O(x^{-2})$. The odd pole $x^{-3}$ is absent by parity, and the leading coefficient is independent of the amplitudes $A_\\alpha(y)$ and of all even subleading data.",
+   "tag": "Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 2, Corollary \\ref{cor:asymp}, lines 80-89"
+  },
+  {
+   "id": "SH-0004",
+   "name": "Proposition 1 (Generic quadratic collapse) [prop:generic]",
+   "kind": "proposition",
+   "form": "Let the transverse channels stay finite and the germ break parity at first order:\n\\[\ng_x=Ax^2+O(x^3),\\qquad g_{y_\\alpha}=P_{\\alpha0}+P_{\\alpha1}x+O(x^2),\\qquad A,P_{\\alpha0}\\neq0.\n\\]\nThen\n\\[\nR=\\frac1A\\sum_{\\alpha=1}^{m}\\frac{P_{\\alpha1}}{P_{\\alpha0}}\\,x^{-3}+O(x^{-2})\n=\\frac1A\\sum_{\\alpha}\\partial_x\\log P_\\alpha\\Big|_{0}\\,x^{-3}+O(x^{-2}),\n\\]\nindependent of $A_3$ and of the quadratic transverse data $P_{\\alpha2}$.",
+   "tag": "Certificate section: \"machine-checked in verification/pfc_test1_local_normal_forms.py\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 3 (\"The generic collapse, and why order jumps by one\"), Proposition \\ref{prop:generic}, lines 94-106"
+  },
+  {
+   "id": "SH-0005",
+   "name": "Proposition 2 (Codimension-2 corner valuation) [prop:corner]",
+   "kind": "proposition",
+   "form": "Let two faces $\\{x=0\\}$ and $\\{y=0\\}$ meet at a corner, with single--face curvature orders $p_x,p_y$ and corner--residue weights $r_x,r_y$ (the power with which each face's leading coefficient vanishes or blows up on approach to the corner). Then near the corner $R$ has a polar Newton polytope with vertices\n\\[\nv_x=(-p_x,\\,r_y),\\qquad v_y=(r_x,\\,-p_y),\n\\]\nand along $x=\\rho\\,\\epsilon^{a_x}$, $y=\\epsilon^{a_y}$ the order is the support function\n\\[\nm(a)=\\max_{v}\\bigl(-\\langle a,v\\rangle\\bigr)=\\max\\bigl(p_x a_x-r_y a_y,\\ p_y a_y-r_x a_x\\bigr).\n\\]",
+   "tag": "Certificate section: \"machine-checked in verification/pfc_test2_corner_valuation.py\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4 (\"Higher-codimension corners\", \\label{sec:corner}), Proposition \\ref{prop:corner}, lines 122-135"
+  },
+  {
+   "id": "SH-0006",
+   "name": "Consequence (i): sub-additive corner order",
+   "kind": "corollary",
+   "form": "The order is piecewise linear---a Newton polygon---each edge carrying one face and the vertex the balanced direction, so $\\min_a m(a)$ can drop \\emph{below} both single--face orders: two order--$4$ faces can meet at an order--$2$ corner.",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, \"Three consequences\" paragraph, item (i), lines 137-139"
+  },
+  {
+   "id": "SH-0007",
+   "name": "Front-face coefficient (facet-parallel balanced direction)",
+   "kind": "construction",
+   "form": "At a facet--parallel (balanced) direction the whole facet is optimal, so the leading coefficient collects the entire facet---a projective \\emph{front--face coefficient} that neither single face resolves.",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, \"Three consequences\" paragraph, item (ii), lines 139-142"
+  },
+  {
+   "id": "SH-0008",
+   "name": "Equivalence of face data and metric weights (synthetic corner verification)",
+   "kind": "example",
+   "form": "The face data and the raw metric weights are \\emph{equivalent} inputs, related by the explicit shift below; a single--monomial germ with the correct weights already realises the polytope. The rule is verified for synthetic $(4,4)$ and $(4,3)$ corners by direct curvature (certificate \\texttt{pfc\\_test2}).",
+   "tag": "\"verified for synthetic (4,4) and (4,3) corners by direct curvature (certificate pfc_test2)\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, \"Three consequences\" paragraph, item (iii), lines 142-145"
+  },
+  {
+   "id": "SH-0009",
+   "name": "Weight-form representation of the collapsing germ",
+   "kind": "notation",
+   "form": "Write the collapsing germ in weight form, $g_i=h_i(s)\\,x^{p_i}y^{q_i}\\,u_i$ with $u_i$ a corner unit ($i=0$ spectator, $1,2$ the two coordinates $x,y$).",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, paragraph preceding Theorem \\ref{thm:vertex}, lines 147-149"
+  },
+  {
+   "id": "SH-0010",
+   "name": "Theorem 2 (Corner vertex rule) [thm:vertex]",
+   "kind": "theorem",
+   "form": "The polar part of $R$ near the corner is supported on at most the three monomials\n\\[\nV_1=(-(p_1+2),-q_1),\\quad V_2=(-p_2,-(q_2+2)),\\quad V_0=(-p_0,-q_0),\n\\]\nwith coefficients $A(p_0,p_1,p_2)/(2h_1)$, $B(q_0,q_1,q_2)/(2h_2)$, and an $s$--jet $C_0$, where\n\\[\nA=-p_0^2+p_0p_1-p_0p_2+2p_0+p_1p_2-p_2^2+2p_2,\n\\]\n$B$ the same in the $q$'s, and $C_0$ depends only on $(h_i,h_i',h_i'')$. The corner order is the support function of the polar, nonzero--coefficient vertices. Thus $p_x=p_1+2$, $p_y=q_2+2$, $r_x=-p_2$, $r_y=-q_1$, giving $V_1=(-p_x,r_y)$, $V_2=(r_x,-p_y)$ of Prop.~\\ref{prop:corner}. A vertex disappears exactly when its coefficient vanishes ($A=0$, $B=0$, or a degenerate $s$--jet)---the precise cancellation condition---and the spectator vertex $V_0$ contributes only when it is polar ($p_0>0$ or $q_0>0$).",
+   "tag": "\"The theorem is proved by an exact scalar--curvature computation with symbolic weights (certificate pfc_test3); unit factors leave the vertices, hence the order, unchanged.\" Certificate section: \"machine-checked ... in verification/pfc_test3_vertex_rule.py\" (closed symbolic identity).",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, Theorem \\ref{thm:vertex}, lines 151-167"
+  },
+  {
+   "id": "SH-0011",
+   "name": "Kerr-Newman instance of the corner vertex rule",
+   "kind": "example",
+   "form": "For Kerr--Newman ($g_S\\sim x^{-6}$, $g_Q\\sim x^2y^{-2}$, $g_J\\sim x^{-2}y^2$) the spectator $V_0=(6,0)$ is non--polar, $A=-84\\ne0$, $B=-12\\ne0$, so the polytope is $\\{V_1,V_2\\}=\\{(-4,2), (2,-4)\\}$ and $m(a)=\\max(4a-2,4-2a)$.",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 4, paragraph following Theorem \\ref{thm:vertex}, lines 171-174"
+  },
+  {
+   "id": "SH-0012",
+   "name": "Kerr-Newman local-type classification table",
+   "kind": "corollary",
+   "form": "divisor & local type & order & leading coefficient\\\\\n$T=0$ (extremal) & generic collapse (Prop.~\\ref{prop:generic}) & $3$ & $A_2^{-1}\\,\\partial_S\\log(G_JG_Q)|_{\\mathrm{ext}}$\\\\\n$\\Omega=0$ (spin) & parity--fixed (Cor.~\\ref{cor:asymp}) & $4$ & $-14/B_J$\\\\\n$\\Phi_e=0$ (charge) & parity--fixed (Cor.~\\ref{cor:asymp}) & $4$ & $-14/B_Q$\\\\\n$\\Omega=\\Phi_e=0$ (Schwarzschild) & double corner (\\S\\ref{sec:corner}) & wedge & mixed stratum",
+   "tag": "\"The extremal order-3 and its sign, the two reflection coefficients -14/B, and the corner's order-2 balanced approach with its mixed excess are all established in the Kerr-Newman study; here they are exhibited as instances of the local classification, not as surface-specific miracles.\" Certificate section: \"The Kerr-Newman instances are in lead7_test6,7,8,9,10.\"",
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 5 (\"Kerr-Newman as the m=2 application\"), table, lines 182-194"
+  },
+  {
+   "id": "SH-0013",
+   "name": "Decomposition of the universal coefficient 14",
+   "kind": "formula",
+   "form": "The number $14$ is $6\\cdot2+2\\cdot1$: radial focusing plus transverse fibre shear for a two--dimensional fibre.",
+   "tag": null,
+   "source": "cella:research/paper/pfc_normal_forms.tex",
+   "loc": "Section 5, closing sentence, lines 199-200"
+  },
+  {
+   "id": "SH-0014",
+   "name": "Diagonal divisor-monomial metric germ",
+   "kind": "definition",
+   "form": "Use local coordinates\n\\[\n(t^1,\\ldots,t^n)\n=(z_1,\\ldots,z_k,y_{k+1},\\ldots,y_n)\n\\]\non the positive orthant \\(z_a>0\\), with\n\\[\nD=\\bigcup_{a=1}^{k}D_a,\n\\qquad\nD_a=\\{z_a=0\\}.\n\\]\nA diagonal divisor-monomial metric germ is\n\\[\ng=\\sum_{i=1}^{n}g_i(dt^i)^2,\n\\qquad\ng_i=h_i(z,y)z^{P_i},\n\\qquad\nz^{P_i}:=\\prod_{a=1}^{k}z_a^{p_{ia}},\n\\]\nwhere \\(P_i=(p_{i1},\\ldots,p_{ik})\\in\\mathbb R^k\\) and every \\(h_i\\) extends smoothly and positively to the corner. The matrix\n\\[\nP=(p_{ia})\\in M_{n\\times k}(\\mathbb R)\n\\]\nis the metric valuation matrix.",
+   "tag": "Definition 1.1 — Diagonal divisor-monomial metric germ",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 1, Def 1.1, lines 46-79"
+  },
+  {
+   "id": "SH-0015",
+   "name": "Curvature order (blow-up order, weighted order)",
+   "kind": "definition",
+   "form": "For a scalar germ \\(f\\) along \\(D_a\\), write\n\\[\n\\operatorname{ord}_{D_a}(f)=\\lambda\n\\]\nwhen \\(f=z_a^\\lambda u\\) with \\(u|_{D_a}\\neq0\\). Define the signed blow-up order\n\\[\n\\kappa_{D_a}(f):=-\\operatorname{ord}_{D_a}(f).\n\\]\nThus \\(\\kappa>0\\) is a pole, \\(\\kappa=0\\) is finite nonzero order, and \\(\\kappa<0\\) is vanishing.\nFor a positive weight \\(w=(w_1,\\ldots,w_k)\\),\n\\[\n\\operatorname{ord}_w(z^\\alpha)=\\langle w,\\alpha\\rangle,\n\\qquad\n\\kappa_w=-\\operatorname{ord}_w.\n\\]",
+   "tag": "Definition 1.2 — Curvature order",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 1, Def 1.2, lines 81-103"
+  },
+  {
+   "id": "SH-0016",
+   "name": "Parity-fixed inverse-channel face",
+   "kind": "definition",
+   "form": "At a face \\(x=0\\), a germ is parity-fixed when it is invariant under \\(x\\mapsto-x\\) in an adapted parity chart. The inverse-channel pattern in dimension \\(m+1\\) is\n\\[\ng_x=Bx^2+O(x^4),\n\\qquad\ng_{y_\\alpha}=A_\\alpha x^{-2}+O(1),\n\\qquad\n\\alpha=1,\\ldots,m,\n\\]\nwith all component expansions even in \\(x\\).",
+   "tag": "Definition 1.3 — Parity-fixed inverse-channel face",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 1, Def 1.3, lines 105-118"
+  },
+  {
+   "id": "SH-0017",
+   "name": "Diagonal-curvature scaffolding: H_i, u_i, beta_ij",
+   "kind": "notation",
+   "form": "Set\n\\[\nH_i=\\sqrt{g_i},\n\\qquad\nu_i=\\log H_i=\\frac12\\log g_i.\n\\]\nFor \\(i\\neq j\\), define\n\\[\n\\beta_{ij}=\\frac{\\partial_iH_j}{H_i}.\n\\]",
+   "tag": "Section 2 opening notation (untitled)",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 2, lines 123-135"
+  },
+  {
+   "id": "SH-0018",
+   "name": "Lamé formula for diagonal scalar curvature",
+   "kind": "lemma",
+   "form": "For a diagonal metric,\n\\[\nR\n=\n-2\\sum_{i<j}\\frac1{H_iH_j}\n\\left[\n\\partial_i\\beta_{ij}\n+\\partial_j\\beta_{ji}\n+\\sum_{\\ell\\neq i,j}\\beta_{\\ell i}\\beta_{\\ell j}\n\\right].\n\\tag{2.1}\n\\]\nProof: The nonzero Christoffel symbols of an orthogonal metric are \\(\\Gamma^i_{ii}=\\partial_i\\log H_i\\), \\(\\Gamma^i_{ij}=\\partial_j\\log H_i\\), \\(\\Gamma^i_{jj}=-H_j\\partial_iH_j/H_i^2\\) (\\(i\\neq j\\)), and symbols with three distinct indices vanish. Substitution into \\(R^i{}_{jij}\\) gives the coordinate-plane sectional curvature \\(K_{ij}=-\\frac1{H_iH_j}[\\partial_i\\beta_{ij}+\\partial_j\\beta_{ji}+\\sum_{\\ell\\neq i,j}\\beta_{\\ell i}\\beta_{\\ell j}]\\); since \\(R=2\\sum_{i<j}K_{ij}\\), (2.1) follows.",
+   "tag": "Lemma 2.1 — Lamé formula",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 2, Lemma 2.1, lines 137-179"
+  },
+  {
+   "id": "SH-0019",
+   "name": "Directional curvature channels identity (the calculus engine)",
+   "kind": "lemma",
+   "form": "Define\n\\[\n\\mathcal Q_j(u)\n:=\n\\sum_{i\\neq j}\n\\left[\n\\partial_j^2u_i\n+(\\partial_ju_i)^2\n-(\\partial_ju_j)(\\partial_ju_i)\n\\right]\n+\n\\sum_{\\substack{r<s\\\\r,s\\neq j}}\n(\\partial_ju_r)(\\partial_ju_s).\n\\tag{2.2}\n\\]\nThen\n\\[\n\\boxed{\nR[g]\n=\n-2\\sum_{j=1}^{n}e^{-2u_j}\\mathcal Q_j(u)\n=\n-2\\sum_{j=1}^{n}\\frac{\\mathcal Q_j(u)}{g_j}.\n}\n\\tag{2.3}\n\\]\nProof: Because \\(\\beta_{ij}=e^{u_j-u_i}\\partial_i u_j\\), one gets \\(\\frac1{H_iH_j}\\partial_i\\beta_{ij}=e^{-2u_i}[\\partial_i^2u_j+(\\partial_i u_j)^2-(\\partial_i u_i)(\\partial_i u_j)]\\) and \\(\\frac{\\beta_{\\ell i}\\beta_{\\ell j}}{H_iH_j}=e^{-2u_\\ell}(\\partial_\\ell u_i)(\\partial_\\ell u_j)\\); grouping (2.1) by differentiation direction gives (2.3). Equation (2.3) is the engine of the calculus: scalar curvature is a sum of \\(n\\) directional channels, and the \\(j\\)-th channel is divided only by \\(g_j\\).",
+   "tag": "Lemma 2.2 — Directional curvature channels",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 2, Lemma 2.2, lines 181-244"
+  },
+  {
+   "id": "SH-0020",
+   "name": "Finite base support of the divisor-channel decomposition",
+   "kind": "corollary",
+   "form": "The outer divisor exponents of scalar curvature lie in the finite set\n\\[\n\\boxed{\nV_a=-P_a-2e_a\\quad(a\\le k),\n\\qquad\nV_\\mu=-P_\\mu\\quad(\\mu>k).\n}\n\\tag{3.4}\n\\]\nNormal dependence of the units produces only inward shifts \\(V_i+\\beta\\), \\(\\beta\\in\\mathbb N^k\\).",
+   "tag": "Corollary 3.2 — Finite base support",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 3, Cor 3.2, lines 319-332"
+  },
+  {
+   "id": "SH-0021",
+   "name": "Single-face specialization of the master quadric, C(p)",
+   "kind": "formula",
+   "form": "For one face, with normal exponent \\(p_0\\) and transverse exponents \\(p_1,\\ldots,p_m\\), this is\n\\[\nC(p)\n=\n-\\frac12\n\\left[\n\\sum_\\alpha p_\\alpha^2\n+\n\\sum_{\\alpha<\\beta}p_\\alpha p_\\beta\n-(p_0+2)\\sum_\\alpha p_\\alpha\n\\right].\n\\tag{4.3}\n\\]\nThe same quadratic form supplies single-face monomial coefficients, normal corner-vertex coefficients, and the first structural cancellation equation \\(C=0\\).",
+   "tag": "Section 4, unlabeled specialization of (4.1)/(4.2) — eq. (4.3)",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 4, eq. (4.3), lines 400-415"
+  },
+  {
+   "id": "SH-0022",
+   "name": "General single-face curvature valuation",
+   "kind": "theorem",
+   "form": "There are smooth germs \\(F_0,\\ldots,F_m\\) such that\n\\[\nR\n=\nx^{-(p_0+2)}F_0(x,y)\n+\n\\sum_{\\alpha=1}^{m}x^{-p_\\alpha}F_\\alpha(x,y),\n\\tag{5.1}\n\\]\nwith\n\\[\nF_0(0,y)=\\frac{C(p)}{h_0(0,y)}.\n\\tag{5.2}\n\\]\nThe curvature order is the largest noncancelled member of\n\\[\np_0+2-\\operatorname{ord}_xF_0,\n\\qquad\np_\\alpha-\\operatorname{ord}_xF_\\alpha.\n\\tag{5.3}\n\\]\nThe bare exponent maximum is valid only after its coefficient is checked.",
+   "tag": "Theorem 5.1 — General single-face valuation",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.1, lines 423-452"
+  },
+  {
+   "id": "SH-0023",
+   "name": "Generic quadratic collapse (order-three law)",
+   "kind": "theorem",
+   "form": "Assume\n\\[\ng_x=Ax^2+O(x^3),\n\\qquad\ng_{y_\\alpha}=P_{\\alpha0}+P_{\\alpha1}x+O(x^2),\n\\qquad\nA,P_{\\alpha0}>0.\n\\]\nThen\n\\[\n\\boxed{\nR\n=\n\\frac1A\n\\sum_{\\alpha=1}^{m}\n\\frac{P_{\\alpha1}}{P_{\\alpha0}}\nx^{-3}\n+O(x^{-2}).\n}\n\\tag{5.4}\n\\]\nThe coefficient is independent of the cubic coefficient of \\(g_x\\) and all quadratic transverse data.\nProof: Here \\(p_0=2\\), every \\(p_\\alpha=0\\), and \\(C(p)=0\\), so the nominal order-four normal vertex cancels. Writing \\(u_0=\\log x+\\frac12\\log A+O(x)\\) and \\(u_\\alpha=\\frac12\\log P_{\\alpha0}+\\frac12\\frac{P_{\\alpha1}}{P_{\\alpha0}}x+O(x^2)\\), the only \\(x^{-1}\\) term in \\(\\mathcal Q_0\\) is \\(-(\\partial_xu_0)(\\partial_xu_\\alpha)=-\\frac1{2x}\\frac{P_{\\alpha1}}{P_{\\alpha0}}+O(1)\\), giving \\(\\mathcal Q_0=-\\frac1{2x}\\sum_\\alpha\\frac{P_{\\alpha1}}{P_{\\alpha0}}+O(1)\\). Since \\(g_x^{-1}=A^{-1}x^{-2}+O(x^{-1})\\), the normal channel gives (5.4); tangential channels are \\(O(1)\\) and remaining normal terms are \\(O(x^{-2})\\).",
+   "tag": "Theorem 5.2 — Generic quadratic collapse",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.2, lines 454-520"
+  },
+  {
+   "id": "SH-0024",
+   "name": "Parity-fixed inverse-channel order-four law",
+   "kind": "theorem",
+   "form": "Assume every component is even in \\(x\\) and\n\\[\ng_x=Bx^2+O(x^4),\n\\qquad\ng_{y_\\alpha}=A_\\alpha x^{-2}+O(1),\n\\qquad\nB,A_\\alpha>0.\n\\]\nThen\n\\[\n\\boxed{\nR\n=\n-\\frac{m(m+5)}B x^{-4}\n+O(x^{-2}).\n}\n\\tag{5.5}\n\\]\nThe transverse amplitudes \\(A_\\alpha\\) do not enter the leading coefficient.\nProof: The exponent vector is \\((p_0,p_1,\\ldots,p_m)=(2,-2,\\ldots,-2)\\). Equation (4.3) gives \\(C(2,-2,\\ldots,-2)=-m(m+5)\\). The normal vertex is \\(x^{-4}\\); every transverse base vertex is \\(x^2\\), hence nonpolar. Equation (4.2) gives the leading term. Evenness removes the inward shift by one, so the next possible normal term is \\(x^{-2}\\).",
+   "tag": "Theorem 5.4 — Parity-fixed inverse-channel face",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.4, lines 532-572"
+  },
+  {
+   "id": "SH-0025",
+   "name": "Pure parity model — exact closed-form curvature",
+   "kind": "theorem",
+   "form": "For\n\\[\nd\\ell^2=Bx^2(dx)^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha(dy_\\alpha)^2,\n\\]\nthe formula is exact:\n\\[\n\\boxed{\nR=-\\frac{m(m+5)}B x^{-4}.\n}\n\\tag{5.6}\n\\]\nIndependent proof: set \\(r=\\sqrt B\\,x^2/2\\); then \\(d\\ell^2=(dr)^2+w(r)^2h_{\\mathrm{flat}}\\) with \\(w\\propto r^{-1/2}\\). For an \\(m\\)-dimensional flat fibre, \\(R=-2m\\,w''/w-m(m-1)(w'/w)^2\\). Using \\(w'/w=-1/(2r)\\), \\(w''/w=3/(4r^2)\\), and \\(4r^2=Bx^4\\) gives (5.6).",
+   "tag": "Theorem 5.5 — Pure parity model",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Thm 5.5, lines 574-607"
+  },
+  {
+   "id": "SH-0026",
+   "name": "Scalar-flat monomial locus",
+   "kind": "proposition",
+   "form": "For\n\\[\nd\\ell^2=(dr)^2+r^{2a}\\sum_{\\alpha=1}^{m}(dy_\\alpha)^2,\n\\]\n\\[\nR=-m\\bigl((m+1)a^2-2a\\bigr)r^{-2}.\n\\]\nThus \\(a=2/(m+1)\\), equivalently transverse metric exponent \\(4/(m+1)\\), is exactly scalar-flat. This is a structural zero of the master quadric, not merely a cancelled displayed approximation.",
+   "tag": "Proposition 5.6 — Scalar-flat monomial locus",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 5, Prop 5.6, lines 609-621"
+  },
+  {
+   "id": "SH-0027",
+   "name": "Proper-distance gauges (intrinsic singularity rates)",
+   "kind": "theorem",
+   "form": "Let \\(d\\) be proper normal distance to the face.\nFor the parity-fixed face,\n\\[\nd=\\frac{\\sqrt B}{2}x^2+O(x^4),\n\\]\nso\n\\[\n\\boxed{\n\\lim_{x\\to0}R\\,d^2=-\\frac{m(m+5)}4.\n}\n\\tag{6.2}\n\\]\nFor the generic face, set \\(\\Theta=\\sum_\\alpha P_{\\alpha1}/P_{\\alpha0}\\). Then\n\\[\nd=\\frac{\\sqrt A}{2}x^2+O(x^3),\n\\]\nand\n\\[\n\\boxed{\n\\lim_{x\\to0}R\\,d^{3/2}\n=\n\\frac{\\Theta A^{-1/4}}{2^{3/2}}.\n}\n\\tag{6.3}\n\\]\nThese are intrinsic singularity rates.",
+   "tag": "Theorem 6.4 — Proper-distance gauges",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 6, Thm 6.4, lines 711-753"
+  },
+  {
+   "id": "SH-0028",
+   "name": "Curvature support and its Newton polyhedron",
+   "kind": "definition",
+   "form": "Expand the smooth coefficients in (3.2):\n\\[\nF_i(z,y)=\\sum_{\\beta\\in\\mathbb N^k}f_{i,\\beta}(y)z^\\beta.\n\\]\nFirst combine equal exponent vectors:\n\\[\nc_\\alpha(y)\n=\n\\sum_{i,\\beta:\\,V_i+\\beta=\\alpha}f_{i,\\beta}(y).\n\\]\nAt \\(y=y_0\\), define\n\\[\n\\mathcal S_R(y_0)=\\{\\alpha:c_\\alpha(y_0)\\neq0\\}\n\\]\nand\n\\[\n\\mathcal N_R\n=\n\\operatorname{conv}\\bigl(\\mathcal S_R+\\mathbb R_{\\ge0}^k\\bigr).\n\\]",
+   "tag": "Definition 7.1 — Curvature support",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Def 7.1, lines 759-787"
+  },
+  {
+   "id": "SH-0029",
+   "name": "Codimension-k base curvature polytope",
+   "kind": "corollary",
+   "form": "The base curvature polytope of a codimension-\\(k\\) diagonal monomial-unit germ has at most \\(n\\) directional vertices\n\\[\nV_a=-P_a-2e_a,\n\\qquad\nV_\\mu=-P_\\mu.\n\\]\nThe weighted order and coefficient follow from Theorem 7.2. No new global curvature calculation is needed as \\(k\\) increases.",
+   "tag": "Corollary 7.6 — Codimension k",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Cor 7.6, lines 923-933"
+  },
+  {
+   "id": "SH-0030",
+   "name": "Weighted initial-form calculus for competing leading monomials",
+   "kind": "theorem",
+   "form": "To allow several competing leading monomials in one metric component, let every \\(g_i\\) be polyhomogeneous and fix a positive weight \\(w\\). Set\n\\[\n\\gamma_i=\\operatorname{ord}_w(g_i),\n\\qquad\nG_i=\\operatorname{in}_w(g_i),\n\\]\nand assume the front form \\(G_i\\) is nonzero at the positive approach ratio under consideration. Extend \\(w\\) by zero on tangential coordinates and call the coordinate weights \\(\\widetilde w_j\\).\nThe \\(j\\)-th curvature channel obeys\n\\[\n\\operatorname{ord}_w(R_j)\n\\ge\n-\\gamma_j-2\\widetilde w_j.\n\\tag{7.6}\n\\]\nAt the smallest candidate weight, the curvature front form is obtained by applying (2.2)–(2.3) to the weighted initial metric and retaining terms of that weight. If the sum is nonzero, it is \\(\\operatorname{in}_w(R)\\). If it vanishes, the next filtered layer must be evaluated.\nProof: In the \\(w\\)-filtration, multiplication adds orders, inversion negates order when the initial form is nonzero, and \\(\\partial_j\\) lowers order by at most \\(\\widetilde w_j\\). Every term of \\(\\mathcal Q_j\\) contains either one second derivative or two first derivatives in direction \\(j\\), so \\(\\operatorname{ord}_w(\\mathcal Q_j)\\ge-2\\widetilde w_j\\). Multiplication by \\(g_j^{-1}\\) gives",
+   "tag": "Theorem 7.7 — Weighted initial-form calculus",
+   "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "loc": "Section 7, Thm 7.7, lines 935-966"
+  }
+ ]
+}

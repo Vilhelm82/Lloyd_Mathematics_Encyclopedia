@@ -1,0 +1,448 @@
+{
+  "file": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+  "units": [
+    {
+      "kind": "definition",
+      "name": "Diagonal divisor-monomial metric germ",
+      "statement": "Use local coordinates\n\\[\n(t^1,\\ldots,t^n)\n=(z_1,\\ldots,z_k,y_{k+1},\\ldots,y_n)\n\\]\non the positive orthant \\(z_a>0\\), with\n\\[\nD=\\bigcup_{a=1}^{k}D_a,\n\\qquad\nD_a=\\{z_a=0\\}.\n\\]\nA diagonal divisor-monomial metric germ is\n\\[\ng=\\sum_{i=1}^{n}g_i(dt^i)^2,\n\\qquad\ng_i=h_i(z,y)z^{P_i},\n\\qquad\nz^{P_i}:=\\prod_{a=1}^{k}z_a^{p_{ia}},\n\\]\nwhere \\(P_i=(p_{i1},\\ldots,p_{ik})\\in\\mathbb R^k\\) and every \\(h_i\\) extends smoothly and positively to the corner. The matrix\n\\[\nP=(p_{ia})\\in M_{n\\times k}(\\mathbb R)\n\\]\nis the metric valuation matrix.",
+      "tag_from_source": "Definition 1.1 — Diagonal divisor-monomial metric germ",
+      "reuse_shelf": true,
+      "loc": "Section 1, Def 1.1, lines 46-79"
+    },
+    {
+      "kind": "definition",
+      "name": "Curvature order (blow-up order, weighted order)",
+      "statement": "For a scalar germ \\(f\\) along \\(D_a\\), write\n\\[\n\\operatorname{ord}_{D_a}(f)=\\lambda\n\\]\nwhen \\(f=z_a^\\lambda u\\) with \\(u|_{D_a}\\neq0\\). Define the signed blow-up order\n\\[\n\\kappa_{D_a}(f):=-\\operatorname{ord}_{D_a}(f).\n\\]\nThus \\(\\kappa>0\\) is a pole, \\(\\kappa=0\\) is finite nonzero order, and \\(\\kappa<0\\) is vanishing.\nFor a positive weight \\(w=(w_1,\\ldots,w_k)\\),\n\\[\n\\operatorname{ord}_w(z^\\alpha)=\\langle w,\\alpha\\rangle,\n\\qquad\n\\kappa_w=-\\operatorname{ord}_w.\n\\]",
+      "tag_from_source": "Definition 1.2 — Curvature order",
+      "reuse_shelf": true,
+      "loc": "Section 1, Def 1.2, lines 81-103"
+    },
+    {
+      "kind": "definition",
+      "name": "Parity-fixed inverse-channel face",
+      "statement": "At a face \\(x=0\\), a germ is parity-fixed when it is invariant under \\(x\\mapsto-x\\) in an adapted parity chart. The inverse-channel pattern in dimension \\(m+1\\) is\n\\[\ng_x=Bx^2+O(x^4),\n\\qquad\ng_{y_\\alpha}=A_\\alpha x^{-2}+O(1),\n\\qquad\n\\alpha=1,\\ldots,m,\n\\]\nwith all component expansions even in \\(x\\).",
+      "tag_from_source": "Definition 1.3 — Parity-fixed inverse-channel face",
+      "reuse_shelf": true,
+      "loc": "Section 1, Def 1.3, lines 105-118"
+    },
+    {
+      "kind": "notation",
+      "name": "Diagonal-curvature scaffolding: H_i, u_i, beta_ij",
+      "statement": "Set\n\\[\nH_i=\\sqrt{g_i},\n\\qquad\nu_i=\\log H_i=\\frac12\\log g_i.\n\\]\nFor \\(i\\neq j\\), define\n\\[\n\\beta_{ij}=\\frac{\\partial_iH_j}{H_i}.\n\\]",
+      "tag_from_source": "Section 2 opening notation (untitled)",
+      "reuse_shelf": true,
+      "loc": "Section 2, lines 123-135"
+    },
+    {
+      "kind": "lemma",
+      "name": "Lamé formula for diagonal scalar curvature",
+      "statement": "For a diagonal metric,\n\\[\nR\n=\n-2\\sum_{i<j}\\frac1{H_iH_j}\n\\left[\n\\partial_i\\beta_{ij}\n+\\partial_j\\beta_{ji}\n+\\sum_{\\ell\\neq i,j}\\beta_{\\ell i}\\beta_{\\ell j}\n\\right].\n\\tag{2.1}\n\\]\nProof: The nonzero Christoffel symbols of an orthogonal metric are \\(\\Gamma^i_{ii}=\\partial_i\\log H_i\\), \\(\\Gamma^i_{ij}=\\partial_j\\log H_i\\), \\(\\Gamma^i_{jj}=-H_j\\partial_iH_j/H_i^2\\) (\\(i\\neq j\\)), and symbols with three distinct indices vanish. Substitution into \\(R^i{}_{jij}\\) gives the coordinate-plane sectional curvature \\(K_{ij}=-\\frac1{H_iH_j}[\\partial_i\\beta_{ij}+\\partial_j\\beta_{ji}+\\sum_{\\ell\\neq i,j}\\beta_{\\ell i}\\beta_{\\ell j}]\\); since \\(R=2\\sum_{i<j}K_{ij}\\), (2.1) follows.",
+      "tag_from_source": "Lemma 2.1 — Lamé formula",
+      "reuse_shelf": true,
+      "loc": "Section 2, Lemma 2.1, lines 137-179"
+    },
+    {
+      "kind": "lemma",
+      "name": "Directional curvature channels identity (the calculus engine)",
+      "statement": "Define\n\\[\n\\mathcal Q_j(u)\n:=\n\\sum_{i\\neq j}\n\\left[\n\\partial_j^2u_i\n+(\\partial_ju_i)^2\n-(\\partial_ju_j)(\\partial_ju_i)\n\\right]\n+\n\\sum_{\\substack{r<s\\\\r,s\\neq j}}\n(\\partial_ju_r)(\\partial_ju_s).\n\\tag{2.2}\n\\]\nThen\n\\[\n\\boxed{\nR[g]\n=\n-2\\sum_{j=1}^{n}e^{-2u_j}\\mathcal Q_j(u)\n=\n-2\\sum_{j=1}^{n}\\frac{\\mathcal Q_j(u)}{g_j}.\n}\n\\tag{2.3}\n\\]\nProof: Because \\(\\beta_{ij}=e^{u_j-u_i}\\partial_i u_j\\), one gets \\(\\frac1{H_iH_j}\\partial_i\\beta_{ij}=e^{-2u_i}[\\partial_i^2u_j+(\\partial_i u_j)^2-(\\partial_i u_i)(\\partial_i u_j)]\\) and \\(\\frac{\\beta_{\\ell i}\\beta_{\\ell j}}{H_iH_j}=e^{-2u_\\ell}(\\partial_\\ell u_i)(\\partial_\\ell u_j)\\); grouping (2.1) by differentiation direction gives (2.3). Equation (2.3) is the engine of the calculus: scalar curvature is a sum of \\(n\\) directional channels, and the \\(j\\)-th channel is divided only by \\(g_j\\).",
+      "tag_from_source": "Lemma 2.2 — Directional curvature channels",
+      "reuse_shelf": true,
+      "loc": "Section 2, Lemma 2.2, lines 181-244"
+    },
+    {
+      "kind": "corollary",
+      "name": "Finite base support of the divisor-channel decomposition",
+      "statement": "The outer divisor exponents of scalar curvature lie in the finite set\n\\[\n\\boxed{\nV_a=-P_a-2e_a\\quad(a\\le k),\n\\qquad\nV_\\mu=-P_\\mu\\quad(\\mu>k).\n}\n\\tag{3.4}\n\\]\nNormal dependence of the units produces only inward shifts \\(V_i+\\beta\\), \\(\\beta\\in\\mathbb N^k\\).",
+      "tag_from_source": "Corollary 3.2 — Finite base support",
+      "reuse_shelf": true,
+      "loc": "Section 3, Cor 3.2, lines 319-332"
+    },
+    {
+      "kind": "corollary",
+      "name": "Finite-jet principle for the first nonzero curvature coefficient",
+      "statement": "If the first nonzero curvature coefficient occurs at inward order \\(|\\beta|=N\\), then the valuation and leading coefficient are determined by \\(P\\) and a finite \\((N+2)\\)-jet of the units.\nThere is no uniform jet bound after arbitrary cancellations. A smooth flat coefficient can have every Taylor coefficient zero; such a term is smaller than every power and creates no finite-order pole. Analytic or polyhomogeneous units give an actual Newton expansion. Smooth units give the same conclusion through the first finite nonzero jet.",
+      "tag_from_source": "Corollary 3.3 — Finite-jet principle",
+      "reuse_shelf": false,
+      "loc": "Section 3, Cor 3.3, lines 334-338"
+    },
+    {
+      "kind": "formula",
+      "name": "Single-face specialization of the master quadric, C(p)",
+      "statement": "For one face, with normal exponent \\(p_0\\) and transverse exponents \\(p_1,\\ldots,p_m\\), this is\n\\[\nC(p)\n=\n-\\frac12\n\\left[\n\\sum_\\alpha p_\\alpha^2\n+\n\\sum_{\\alpha<\\beta}p_\\alpha p_\\beta\n-(p_0+2)\\sum_\\alpha p_\\alpha\n\\right].\n\\tag{4.3}\n\\]\nThe same quadratic form supplies single-face monomial coefficients, normal corner-vertex coefficients, and the first structural cancellation equation \\(C=0\\).",
+      "tag_from_source": "Section 4, unlabeled specialization of (4.1)/(4.2) — eq. (4.3)",
+      "reuse_shelf": true,
+      "loc": "Section 4, eq. (4.3), lines 400-415"
+    },
+    {
+      "kind": "theorem",
+      "name": "General single-face curvature valuation",
+      "statement": "There are smooth germs \\(F_0,\\ldots,F_m\\) such that\n\\[\nR\n=\nx^{-(p_0+2)}F_0(x,y)\n+\n\\sum_{\\alpha=1}^{m}x^{-p_\\alpha}F_\\alpha(x,y),\n\\tag{5.1}\n\\]\nwith\n\\[\nF_0(0,y)=\\frac{C(p)}{h_0(0,y)}.\n\\tag{5.2}\n\\]\nThe curvature order is the largest noncancelled member of\n\\[\np_0+2-\\operatorname{ord}_xF_0,\n\\qquad\np_\\alpha-\\operatorname{ord}_xF_\\alpha.\n\\tag{5.3}\n\\]\nThe bare exponent maximum is valid only after its coefficient is checked.",
+      "tag_from_source": "Theorem 5.1 — General single-face valuation",
+      "reuse_shelf": true,
+      "loc": "Section 5, Thm 5.1, lines 423-452"
+    },
+    {
+      "kind": "theorem",
+      "name": "Generic quadratic collapse (order-three law)",
+      "statement": "Assume\n\\[\ng_x=Ax^2+O(x^3),\n\\qquad\ng_{y_\\alpha}=P_{\\alpha0}+P_{\\alpha1}x+O(x^2),\n\\qquad\nA,P_{\\alpha0}>0.\n\\]\nThen\n\\[\n\\boxed{\nR\n=\n\\frac1A\n\\sum_{\\alpha=1}^{m}\n\\frac{P_{\\alpha1}}{P_{\\alpha0}}\nx^{-3}\n+O(x^{-2}).\n}\n\\tag{5.4}\n\\]\nThe coefficient is independent of the cubic coefficient of \\(g_x\\) and all quadratic transverse data.\nProof: Here \\(p_0=2\\), every \\(p_\\alpha=0\\), and \\(C(p)=0\\), so the nominal order-four normal vertex cancels. Writing \\(u_0=\\log x+\\frac12\\log A+O(x)\\) and \\(u_\\alpha=\\frac12\\log P_{\\alpha0}+\\frac12\\frac{P_{\\alpha1}}{P_{\\alpha0}}x+O(x^2)\\), the only \\(x^{-1}\\) term in \\(\\mathcal Q_0\\) is \\(-(\\partial_xu_0)(\\partial_xu_\\alpha)=-\\frac1{2x}\\frac{P_{\\alpha1}}{P_{\\alpha0}}+O(1)\\), giving \\(\\mathcal Q_0=-\\frac1{2x}\\sum_\\alpha\\frac{P_{\\alpha1}}{P_{\\alpha0}}+O(1)\\). Since \\(g_x^{-1}=A^{-1}x^{-2}+O(x^{-1})\\), the normal channel gives (5.4); tangential channels are \\(O(1)\\) and remaining normal terms are \\(O(x^{-2})\\).",
+      "tag_from_source": "Theorem 5.2 — Generic quadratic collapse",
+      "reuse_shelf": true,
+      "loc": "Section 5, Thm 5.2, lines 454-520"
+    },
+    {
+      "kind": "corollary",
+      "name": "Generic order-three cancellation condition",
+      "statement": "If\n\\[\n\\sum_\\alpha P_{\\alpha1}/P_{\\alpha0}=0,\n\\]\nthe order-three coefficient vanishes. The \\(x^{-2}\\) layer must then be inspected; \"order three with zero coefficient\" is not a valid conclusion.",
+      "tag_from_source": "Corollary 5.3 — Generic cancellation",
+      "reuse_shelf": false,
+      "loc": "Section 5, Cor 5.3, lines 522-530"
+    },
+    {
+      "kind": "theorem",
+      "name": "Parity-fixed inverse-channel order-four law",
+      "statement": "Assume every component is even in \\(x\\) and\n\\[\ng_x=Bx^2+O(x^4),\n\\qquad\ng_{y_\\alpha}=A_\\alpha x^{-2}+O(1),\n\\qquad\nB,A_\\alpha>0.\n\\]\nThen\n\\[\n\\boxed{\nR\n=\n-\\frac{m(m+5)}B x^{-4}\n+O(x^{-2}).\n}\n\\tag{5.5}\n\\]\nThe transverse amplitudes \\(A_\\alpha\\) do not enter the leading coefficient.\nProof: The exponent vector is \\((p_0,p_1,\\ldots,p_m)=(2,-2,\\ldots,-2)\\). Equation (4.3) gives \\(C(2,-2,\\ldots,-2)=-m(m+5)\\). The normal vertex is \\(x^{-4}\\); every transverse base vertex is \\(x^2\\), hence nonpolar. Equation (4.2) gives the leading term. Evenness removes the inward shift by one, so the next possible normal term is \\(x^{-2}\\).",
+      "tag_from_source": "Theorem 5.4 — Parity-fixed inverse-channel face",
+      "reuse_shelf": true,
+      "loc": "Section 5, Thm 5.4, lines 532-572"
+    },
+    {
+      "kind": "theorem",
+      "name": "Pure parity model — exact closed-form curvature",
+      "statement": "For\n\\[\nd\\ell^2=Bx^2(dx)^2+x^{-2}\\sum_{\\alpha=1}^{m}A_\\alpha(dy_\\alpha)^2,\n\\]\nthe formula is exact:\n\\[\n\\boxed{\nR=-\\frac{m(m+5)}B x^{-4}.\n}\n\\tag{5.6}\n\\]\nIndependent proof: set \\(r=\\sqrt B\\,x^2/2\\); then \\(d\\ell^2=(dr)^2+w(r)^2h_{\\mathrm{flat}}\\) with \\(w\\propto r^{-1/2}\\). For an \\(m\\)-dimensional flat fibre, \\(R=-2m\\,w''/w-m(m-1)(w'/w)^2\\). Using \\(w'/w=-1/(2r)\\), \\(w''/w=3/(4r^2)\\), and \\(4r^2=Bx^4\\) gives (5.6).",
+      "tag_from_source": "Theorem 5.5 — Pure parity model",
+      "reuse_shelf": true,
+      "loc": "Section 5, Thm 5.5, lines 574-607"
+    },
+    {
+      "kind": "proposition",
+      "name": "Scalar-flat monomial locus",
+      "statement": "For\n\\[\nd\\ell^2=(dr)^2+r^{2a}\\sum_{\\alpha=1}^{m}(dy_\\alpha)^2,\n\\]\n\\[\nR=-m\\bigl((m+1)a^2-2a\\bigr)r^{-2}.\n\\]\nThus \\(a=2/(m+1)\\), equivalently transverse metric exponent \\(4/(m+1)\\), is exactly scalar-flat. This is a structural zero of the master quadric, not merely a cancelled displayed approximation.",
+      "tag_from_source": "Proposition 5.6 — Scalar-flat monomial locus",
+      "reuse_shelf": true,
+      "loc": "Section 5, Prop 5.6, lines 609-621"
+    },
+    {
+      "kind": "theorem",
+      "name": "Normal-crossing robustness of the multivaluation and Newton support",
+      "statement": "Suppose a boundary-adapted diffeomorphism preserves the components of a simple normal crossing up to permutation:\n\\[\nz_a=u_a(z',y')z'_{\\sigma(a)},\n\\qquad\nu_a|_D>0.\n\\]\nThen the multivaluation and Newton support transform only by \\(\\sigma\\); unit factors change front coefficients but not exponent vectors. A monomial blow-up transforms exponent vectors by its integer linear map.\nThe diagonal representation need not remain diagonal under this change. The valuation survives because \\(R[g]\\) is a scalar. Formula (2.3) may be used in any one adapted orthogonal chart without claiming that its individual directional summands are coordinate-invariant.",
+      "tag_from_source": "Theorem 6.2 — Normal-crossing robustness",
+      "reuse_shelf": false,
+      "loc": "Section 6, Thm 6.2, lines 653-665"
+    },
+    {
+      "kind": "theorem",
+      "name": "Proper-distance gauges (intrinsic singularity rates)",
+      "statement": "Let \\(d\\) be proper normal distance to the face.\nFor the parity-fixed face,\n\\[\nd=\\frac{\\sqrt B}{2}x^2+O(x^4),\n\\]\nso\n\\[\n\\boxed{\n\\lim_{x\\to0}R\\,d^2=-\\frac{m(m+5)}4.\n}\n\\tag{6.2}\n\\]\nFor the generic face, set \\(\\Theta=\\sum_\\alpha P_{\\alpha1}/P_{\\alpha0}\\). Then\n\\[\nd=\\frac{\\sqrt A}{2}x^2+O(x^3),\n\\]\nand\n\\[\n\\boxed{\n\\lim_{x\\to0}R\\,d^{3/2}\n=\n\\frac{\\Theta A^{-1/4}}{2^{3/2}}.\n}\n\\tag{6.3}\n\\]\nThese are intrinsic singularity rates.",
+      "tag_from_source": "Theorem 6.4 — Proper-distance gauges",
+      "reuse_shelf": true,
+      "loc": "Section 6, Thm 6.4, lines 711-753"
+    },
+    {
+      "kind": "definition",
+      "name": "Curvature support and its Newton polyhedron",
+      "statement": "Expand the smooth coefficients in (3.2):\n\\[\nF_i(z,y)=\\sum_{\\beta\\in\\mathbb N^k}f_{i,\\beta}(y)z^\\beta.\n\\]\nFirst combine equal exponent vectors:\n\\[\nc_\\alpha(y)\n=\n\\sum_{i,\\beta:\\,V_i+\\beta=\\alpha}f_{i,\\beta}(y).\n\\]\nAt \\(y=y_0\\), define\n\\[\n\\mathcal S_R(y_0)=\\{\\alpha:c_\\alpha(y_0)\\neq0\\}\n\\]\nand\n\\[\n\\mathcal N_R\n=\n\\operatorname{conv}\\bigl(\\mathcal S_R+\\mathbb R_{\\ge0}^k\\bigr).\n\\]",
+      "tag_from_source": "Definition 7.1 — Curvature support",
+      "reuse_shelf": true,
+      "loc": "Section 7, Def 7.1, lines 759-787"
+    },
+    {
+      "kind": "corollary",
+      "name": "Condition for a deleted Newton vertex to be complete",
+      "statement": "If every outer coefficient \\(F_i(0,y_0)\\) is nonzero after exponent collisions are combined, the leading Newton polyhedron is generated by the finite base vertices (3.4).\nIf an outer coefficient vanishes, deleting that vertex is complete only when its coefficient germ is identically zero or the metric is pure monomial in the normal variables. Otherwise the next inward Taylor layer must be inserted.",
+      "tag_from_source": "Corollary 7.3 — When deleting a vertex is complete",
+      "reuse_shelf": false,
+      "loc": "Section 7, Cor 7.3, lines 836-840"
+    },
+    {
+      "kind": "theorem",
+      "name": "Complete cancellation hierarchy (four exhaustive mechanisms)",
+      "statement": "The leading order changes in exactly four ways.\n1. Structural channel cancellation: a master coefficient \\(C_a(P)\\) or tangential coefficient vanishes.\n2. Exponent-collision cancellation: several channels share one exponent vector, so their coefficients cancel after summation.\n3. Front-face cancellation: distinct vertices lie on one supporting face and their front polynomial vanishes at a special approach ratio.\n4. Higher-jet cancellation: one or more inward Taylor layers vanish after an outer coefficient vanishes.\nThese cases are exhaustive because (3.2) is an exact finite sum of base monomials times smooth coefficient germs.",
+      "tag_from_source": "Theorem 7.5 — Complete cancellation hierarchy",
+      "reuse_shelf": false,
+      "loc": "Section 7, Thm 7.5, lines 912-921"
+    },
+    {
+      "kind": "corollary",
+      "name": "Codimension-k base curvature polytope",
+      "statement": "The base curvature polytope of a codimension-\\(k\\) diagonal monomial-unit germ has at most \\(n\\) directional vertices\n\\[\nV_a=-P_a-2e_a,\n\\qquad\nV_\\mu=-P_\\mu.\n\\]\nThe weighted order and coefficient follow from Theorem 7.2. No new global curvature calculation is needed as \\(k\\) increases.",
+      "tag_from_source": "Corollary 7.6 — Codimension k",
+      "reuse_shelf": true,
+      "loc": "Section 7, Cor 7.6, lines 923-933"
+    },
+    {
+      "kind": "theorem",
+      "name": "Weighted initial-form calculus for competing leading monomials",
+      "statement": "To allow several competing leading monomials in one metric component, let every \\(g_i\\) be polyhomogeneous and fix a positive weight \\(w\\). Set\n\\[\n\\gamma_i=\\operatorname{ord}_w(g_i),\n\\qquad\nG_i=\\operatorname{in}_w(g_i),\n\\]\nand assume the front form \\(G_i\\) is nonzero at the positive approach ratio under consideration. Extend \\(w\\) by zero on tangential coordinates and call the coordinate weights \\(\\widetilde w_j\\).\nThe \\(j\\)-th curvature channel obeys\n\\[\n\\operatorname{ord}_w(R_j)\n\\ge\n-\\gamma_j-2\\widetilde w_j.\n\\tag{7.6}\n\\]\nAt the smallest candidate weight, the curvature front form is obtained by applying (2.2)–(2.3) to the weighted initial metric and retaining terms of that weight. If the sum is nonzero, it is \\(\\operatorname{in}_w(R)\\). If it vanishes, the next filtered layer must be evaluated.\nProof: In the \\(w\\)-filtration, multiplication adds orders, inversion negates order when the initial form is nonzero, and \\(\\partial_j\\) lowers order by at most \\(\\widetilde w_j\\). Every term of \\(\\mathcal Q_j\\) contains either one second derivative or two first derivatives in direction \\(j\\), so \\(\\operatorname{ord}_w(\\mathcal Q_j)\\ge-2\\widetilde w_j\\). Multiplication by \\(g_j^{-1}\\) gives (7.6); passing the rational differential expression to the associated graded object gives the front-form rule, unless the leading sum cancels.",
+      "tag_from_source": "Theorem 7.7 — Weighted initial-form calculus",
+      "reuse_shelf": true,
+      "loc": "Section 7, Thm 7.7, lines 935-966",
+      "compressed": true
+    },
+    {
+      "kind": "consequence",
+      "name": "Exponents versus front metrics — when the exponent matrix alone determines coefficients",
+      "statement": "- If every \\(G_i\\) is one monomial times a nonzero unit, the master quadrics determine the normal front coefficients.\n- If a \\(G_i\\) contains several monomials, the exponent polygon still bounds the order, but the full front metric determines the coefficient.\n- Ratio-dependent mixed coefficients therefore require the leading face polynomials. They are front-form data, not information contained in the exponent matrix alone.",
+      "tag_from_source": "Consequence 7.8 — Exponents versus front metrics",
+      "reuse_shelf": false,
+      "loc": "Section 7, Consequence 7.8, lines 968-972"
+    },
+    {
+      "kind": "example",
+      "name": "Two-face corner example: R = -6x^-4 - 6y^-4",
+      "statement": "Consider\n\\[\n\\boxed{\nd\\ell^2\n=\nx^{-2}y^{-2}(ds)^2+x^2(dx)^2+y^2(dy)^2.\n}\n\\tag{8.1}\n\\]\nThe exponent rows are \\(P_s=(-2,-2)\\), \\(P_x=(2,0)\\), \\(P_y=(0,2)\\). The normal master coefficients are \\(C_x=C_y=-6\\), and the tangential coefficient is zero because all units are constant. Thus\n\\[\n\\boxed{\nR=-6x^{-4}-6y^{-4}.\n}\n\\tag{8.2}\n\\]\nIndependent check: put \\(r=x^2/2\\), \\(t=y^2/2\\); then \\(d\\ell^2=(dr)^2+(dt)^2+w(r,t)^2(ds)^2\\), \\(w=(4rt)^{-1/2}\\). For a one-dimensional warped fibre over a flat two-dimensional base, \\(R=-2w^{-1}\\Delta w=-\\frac3{2r^2}-\\frac3{2t^2}=-6x^{-4}-6y^{-4}\\).\nAlong \\(x=\\rho\\epsilon^a\\), \\(y=\\epsilon^b\\), \\(\\kappa_{(a,b)}(R)=\\max(4a,4b)\\). On the balanced face \\(a=b\\), the front coefficient is \\(-6(\\rho^{-4}+1)\\), which never cancels for \\(\\rho>0\\).",
+      "tag_from_source": "Example 8.1 — A two-face corner",
+      "reuse_shelf": false,
+      "loc": "Section 8, Example 8.1, lines 978-1046"
+    },
+    {
+      "kind": "example",
+      "name": "Exact structural cancellation example (R identically 0)",
+      "statement": "For\n\\[\nd\\ell^2=(dr)^2+r^{4/(m+1)}\\sum_{\\alpha=1}^{m}(dy_\\alpha)^2,\n\\]\nProposition 5.6 gives \\(R\\equiv0\\). The nominal \\(r^{-2}\\) vertex is deleted by the master-quadric equation itself. This is the clean control showing why a zero vertex coefficient must not be reported as a pole.",
+      "tag_from_source": "Example 8.2 — Exact structural cancellation",
+      "reuse_shelf": false,
+      "loc": "Section 8, Example 8.2, lines 1048-1056"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Kerr–Newman single-face curvature classification table",
+      "statement": "| Divisor | Local type | Curvature result |\n|---|---|---|\n| \\(T=0\\) | generic quadratic collapse with finite transverse channels | order \\(3\\), coefficient from Theorem 5.2 |\n| \\(\\Omega=0\\) or \\(J=0\\) | parity-fixed inverse-channel face, \\(m=2\\) | order \\(4\\), coefficient \\(-14/B_J\\) |\n| \\(\\Phi_e=0\\) or \\(Q=0\\) | parity-fixed inverse-channel face, \\(m=2\\) | order \\(4\\), coefficient \\(-14/B_Q\\) |\nThese are the supplied inverse-channel Kerr–Newman work's already-derived local germs, specialized via Theorems 5.2 and 5.4.",
+      "tag_from_source": "Section 9.1 — Single faces",
+      "reuse_shelf": false,
+      "loc": "Section 9, subsection 9.1, lines 1064-1070"
+    },
+    {
+      "kind": "worked-result",
+      "name": "Kerr–Newman double-reflection corner: vertices, coefficients, and balanced wedge",
+      "statement": "The sectorwise corner exponents are\n\\[\nP_s=(-6,0),\n\\qquad\nP_x=(2,-2),\n\\qquad\nP_y=(-2,2).\n\\]\nThe normal vertices are \\(V_x=(-4,2)\\), \\(V_y=(2,-4)\\), and the raw master coefficients are \\(A=-84\\), \\(B=-12\\). Hence neither vertex cancels. Along \\(x=\\rho\\epsilon^a\\), \\(y=\\epsilon\\),\n\\[\n\\boxed{\nm(a)=\\max(4a-2,\\,4-2a).\n}\n\\]\nThe minimum \\(m(1)=2\\) occurs on the balanced direction.\nThe balanced KN metric contains competing monomials whose leading face depends on the projective ratio \\(\\rho\\). The vertices and wedge come from the exponent support. The nontrivial coefficient as a function of \\(\\rho\\) comes from the full weighted initial metric through Theorem 7.7; it does not follow from the exponent matrix alone. This retains the supplied mixed-front result without pretending that two isolated face residues determine it. The global KN curvature expression is not used by the general proofs.",
+      "tag_from_source": "Section 9.2 — Double-reflection corner",
+      "reuse_shelf": false,
+      "loc": "Section 9, subsection 9.2, lines 1072-1112"
+    }
+  ],
+  "dispositions": [
+    {
+      "loc": "Title/metadata block, lines 1-8",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Abstract, lines 12-40",
+      "disposition": "non-result",
+      "note": "summarizes Thm 3.1 (already-captured 1) and downstream results"
+    },
+    {
+      "loc": "Section 1 header, lines 44-45",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Definition 1.1, lines 46-79",
+      "disposition": "unit-1"
+    },
+    {
+      "loc": "Definition 1.2, lines 81-103",
+      "disposition": "unit-2"
+    },
+    {
+      "loc": "Definition 1.3, lines 105-118",
+      "disposition": "unit-3"
+    },
+    {
+      "loc": "Section 2 header, line 121",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "H_i, u_i, beta_ij notation, lines 123-135",
+      "disposition": "unit-4"
+    },
+    {
+      "loc": "Lemma 2.1 + proof, lines 137-179",
+      "disposition": "unit-5"
+    },
+    {
+      "loc": "Lemma 2.2 + proof + closing remark, lines 181-244",
+      "disposition": "unit-6"
+    },
+    {
+      "loc": "Section 3 header, lines 246-248",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Eq (3.1), lines 250-259",
+      "disposition": "continuation",
+      "note": "setup feeding directly into Theorem 3.1"
+    },
+    {
+      "loc": "Theorem 3.1 + proof, (3.2)-(3.3), lines 261-317",
+      "disposition": "already-captured (1)"
+    },
+    {
+      "loc": "Corollary 3.2, (3.4), lines 319-332",
+      "disposition": "unit-7"
+    },
+    {
+      "loc": "Corollary 3.3, lines 334-338",
+      "disposition": "unit-8"
+    },
+    {
+      "loc": "Section 4 header, lines 342-343",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Eq (4.1) C_a(P) definition, lines 344-365",
+      "disposition": "already-captured (2)"
+    },
+    {
+      "loc": "Theorem 4.1 + proof, (4.2), lines 367-398",
+      "disposition": "already-captured (2)"
+    },
+    {
+      "loc": "Eq (4.3) single-face specialization C(p), lines 400-415",
+      "disposition": "unit-9"
+    },
+    {
+      "loc": "Section 5 header, lines 419-421",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Theorem 5.1, (5.1)-(5.3), lines 423-452",
+      "disposition": "unit-10"
+    },
+    {
+      "loc": "Theorem 5.2 + proof, (5.4), lines 454-520",
+      "disposition": "unit-11"
+    },
+    {
+      "loc": "Corollary 5.3, lines 522-530",
+      "disposition": "unit-12"
+    },
+    {
+      "loc": "Theorem 5.4 + proof, (5.5), lines 532-572",
+      "disposition": "unit-13"
+    },
+    {
+      "loc": "Theorem 5.5 + independent proof, (5.6), lines 574-607",
+      "disposition": "unit-14"
+    },
+    {
+      "loc": "Proposition 5.6, lines 609-621",
+      "disposition": "unit-15"
+    },
+    {
+      "loc": "Section 6 header, lines 625-626",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Theorem 6.1 + proof, lines 627-651",
+      "disposition": "already-captured (3)"
+    },
+    {
+      "loc": "Theorem 6.2, lines 653-665",
+      "disposition": "unit-16"
+    },
+    {
+      "loc": "Proposition 6.3 + proof, (6.1), lines 667-709",
+      "disposition": "already-captured (3)",
+      "note": "explicitly the 'parity change' / parity-preserving case named in already-captured item 3"
+    },
+    {
+      "loc": "Theorem 6.4, (6.2)-(6.3), lines 711-753",
+      "disposition": "unit-17"
+    },
+    {
+      "loc": "Section 7 header, lines 757-758",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Definition 7.1, lines 759-787",
+      "disposition": "unit-18"
+    },
+    {
+      "loc": "Theorem 7.2 + proof, (7.1), lines 789-834",
+      "disposition": "already-captured (4)"
+    },
+    {
+      "loc": "Corollary 7.3, lines 836-840",
+      "disposition": "unit-19"
+    },
+    {
+      "loc": "Theorem 7.4 + proof, (7.2)-(7.5), lines 842-910",
+      "disposition": "already-captured (4)",
+      "note": "this is the codimension-two closed corner formula named in already-captured item 4"
+    },
+    {
+      "loc": "Theorem 7.5, lines 912-921",
+      "disposition": "unit-20"
+    },
+    {
+      "loc": "Corollary 7.6, lines 923-933",
+      "disposition": "unit-21"
+    },
+    {
+      "loc": "Theorem 7.7 + proof, (7.6), lines 935-966",
+      "disposition": "unit-22"
+    },
+    {
+      "loc": "Consequence 7.8, lines 968-972",
+      "disposition": "unit-23"
+    },
+    {
+      "loc": "Section 8 header, lines 976-977",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Example 8.1, (8.1)-(8.2), lines 978-1046",
+      "disposition": "unit-24"
+    },
+    {
+      "loc": "Example 8.2, lines 1048-1056",
+      "disposition": "unit-25"
+    },
+    {
+      "loc": "Section 9 header, lines 1060-1063",
+      "disposition": "non-result"
+    },
+    {
+      "loc": "Section 9.1 table, lines 1064-1070",
+      "disposition": "unit-26"
+    },
+    {
+      "loc": "Section 9.2 double-reflection corner, lines 1072-1112",
+      "disposition": "unit-27"
+    },
+    {
+      "loc": "Section 10 (Closed results / Corrections / Retained content), lines 1114-1150",
+      "disposition": "non-result",
+      "note": "meta-recap of results already established above; introduces no new mathematical content"
+    },
+    {
+      "loc": "Section 11 (Reproducibility recipe), lines 1154-1178",
+      "disposition": "non-result",
+      "note": "procedural/SOP recipe, not a mathematical result"
+    },
+    {
+      "loc": "Section 12 (Verification record), lines 1182-1197",
+      "disposition": "already-captured (5)"
+    },
+    {
+      "loc": "Section 13 (Canonical theorem order), lines 1201-1216",
+      "disposition": "non-result",
+      "note": "index/table of contents referencing prior theorems"
+    }
+  ],
+  "counts": {
+    "units": 27,
+    "by_kind": {
+      "definition": 4,
+      "notation": 1,
+      "lemma": 2,
+      "corollary": 5,
+      "formula": 1,
+      "theorem": 8,
+      "proposition": 1,
+      "consequence": 1,
+      "example": 2,
+      "worked-result": 2
+    },
+    "dispositioned": 50,
+    "already_captured": 5
+  }
+}
