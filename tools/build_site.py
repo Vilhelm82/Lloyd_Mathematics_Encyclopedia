@@ -45,8 +45,9 @@ TOP_DOCS = [
     ("TAXONOMY.md", "Taxonomy"),
     ("NOMENCLATURE.md", "Nomenclature"),
     ("GLOSSARY.md", "Glossary"),
-    ("branch-ledger.md", "Branch Ledger"),
+    ("branch-ledger.md", "Open Problems"),
     ("evidence-index.md", "Evidence Index"),
+    ("audit/manifest.md", "Completeness Manifest"),
     ("gaps-handoff.md", "Gaps Handoff"),
     ("README.md", "About"),
 ]

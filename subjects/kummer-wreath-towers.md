@@ -205,7 +205,7 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 **Open conjectures & directions (from the inventory):**
 
-- Determine the exact Galois group of the normal closure of the ordered-horizon field K(m,y) over F, equivalently the Kummer relation-module rank r: if r=10 the g — *OPEN; open theorem* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md; cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
+- Determine the exact Galois group of the normal closure of the ordered-horizon field K(m,y) over F, equivalently the Kummer relation-module rank r: if r=10 the g — *OPEN; open theorem* · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md` · `cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
 - The rotating closure of the combined field sits inside (C_2^3) wr S_5, giving a Kummer-rank comparison between the static and rotating towers, as a credible rou · `cella:docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md`
 - For the augmented rotating cover, the three families u, gamma, delta_J=gamma-4P-16J^2 are anticipated to have valuation matrix B_rot with determinant one, pendi — *anticipated; application target, not promoted by the present abstract theorem alone* · `cella:docs/files/KUMMER_MODULE_WREATH_LIFT_THEOREM_2026-07-10.md`
 - The full static ordered-horizon field has degree 20. — *CONDITIONAL* · `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
