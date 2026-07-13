@@ -80,7 +80,7 @@ consolidating account, `DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1`, which frames
 itself as absorbing the relevant sections of the underlying papers (the
 draft explicitly does not retire the originals, which remain the primary
 citations below). A large secondary layer of the corpus recasts the same
-mathematics inside an engineering vocabulary of a "Directive," "Substrate,"
+mathematics inside an engineering vocabulary of a "role-directed," "base-manifold,"
 and "Product" triple for fault diagnosis across electrical, mechanical, and
 chemical systems; that vocabulary is relayed here only where it names the
 corpus's own catalogued constructs; it is not adopted as this page's own

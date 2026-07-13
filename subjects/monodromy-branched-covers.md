@@ -138,7 +138,7 @@ own right.
 **In plain terms.** For a black hole with four independent charges, the equation determining the seed mass is a degree-5 polynomial whose Galois group is the full symmetric group $S_5$ — the first point on the charge ladder where the equation stops being solvable by radicals, since the ladder is rational at one and two charges and only a solvable quartic at three.
 **Precise statement.** Over $\mathbb Q(M,Q_1,\dots,Q_4)$ the degree-5 mass norm $N(u)$ is irreducible with Galois group $S_5$ (Dedekind cycle-type $(2,3)$ witnesses at three independent rational points), so by Abel–Ruffini the four-charge seed mass admits no closed-form radical expression in the physical charges; the $u$-degree ladder is $1,1,4,5$ at $1,2,3,4$ charges, with an explicit rational form at $\le2$ charges and a solvable quartic at 3, placing the solvability threshold exactly at four charges.
 **Status.** machine-verified
-**Evidence.** `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:docs/files/galois_horizon_cover_v0_2.tex` · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md`
+**Evidence.** `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md`
 **Relationship to classical.** not mapped to a nomenclature row in the supplied data.
 **Connections.** (none recorded)
 
@@ -147,7 +147,7 @@ own right.
 **In plain terms.** The two Kerr–Newman horizon entropies are the two roots of one quadratic with rational coefficients, and the involution swapping them reproduces the whole left/right thermodynamic dictionary purely from Galois descent: quantities invariant under the swap are the rational, physically "universal" ones, a specific combination $\Theta=S\,T$ is purely anti-invariant, while temperature itself is neither — the swap exchanges the two horizon temperatures rather than negating one.
 **Precise statement.** The Kerr–Newman horizon entropies are the roots of $S^2-e_1S+e_2=0$ with $e_1=2\pi(2M^2-Q^2)$, $e_2=\pi^2(4J^2+Q^4)$ rational in the charges; the $\mathbb Z/2$ grading by the horizon-swap deck involution reproduces the left/right thermodynamic dictionary from descent alone, the canonical Galois-odd covariant is $\Theta=ST$ ($\tau(\Theta)=-\Theta$, $S_+-S_-=8\pi M\Theta_+$) while temperature itself is mixed ($\tau(T_+)=T_-$), and the four-charge area product generalizes exactly to $e_2=S_+S_-=\pi^2(4J^2+N_1N_2N_3N_4)$.
 **Status.** proved
-**Evidence.** `cella:docs/files/galois_horizon_cover_v0_2.tex` · `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:docs/scripts/four_charge_crown.py`
+**Evidence.** `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:docs/scripts/four_charge_crown.py`
 **Relationship to classical.** not mapped to a nomenclature row in the supplied data.
 **Connections.** (none recorded)
 
@@ -219,7 +219,7 @@ own right.
 **In plain terms.** The Galois norm of the mass-fiber's branches factors completely, over the rationals, into sixteen linear "BPS-wall" forms in the charges — positive throughout the physical region and changing sign across each wall — and the leading coefficient of the mass-norm polynomial obeys a single closed formula that is a perfect square (and charge-independent of the mass) for odd $k$.
 **Precise statement.** The Galois norm of the mass fiber's five branches factors completely over $\mathbb Q$ into the sixteen BPS-type linear forms $M\pm Q_1\pm Q_2\pm Q_3\pm Q_4$ (positive on the physical chamber, sign-changing across walls), and the leading coefficient of $N_k$ obeys the closed law $\mathrm{lc}(N_k)=(-1)^{2^{k-1}-b_k}(16M^2)^{b_k}\prod_{s_\varepsilon>0}s_\varepsilon^2$ — a perfect square and $M$-free for odd $k$, carrying all $M$-weight in balanced pair classes for even $k$.
 **Status.** proved
-**Evidence.** `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:docs/files/galois_horizon_cover_v0_2.tex` · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md`
+**Evidence.** `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` · `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md`
 **Relationship to classical.** not mapped to a nomenclature row in the supplied data.
 **Connections.** (none recorded)
 
@@ -1762,7 +1762,7 @@ Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
 - `cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.pdf`
 - `cella:docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
 - `cella:docs/files/files.zip`
-- `cella:docs/files/galois_horizon_cover_v0_2.tex`
+- `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex`
 - `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md`
 - `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md`
 - `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
