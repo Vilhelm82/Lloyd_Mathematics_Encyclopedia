@@ -70,6 +70,7 @@ fixed internal gradient so one artifact serves all three readers:
 **Precise statement.** <the mathematics exactly: definition/claim, hypotheses,
   domain of validity, and explicit scope limits.>
 **Status.** machine-verified            # one of the six values in §3.1
+  <!-- if a VF downgraded this claim, append: · status provisional — see VF-NNN -->
 **Evidence.** `cella:research/derivations/legendre_native.py` ·
   `cella:archive/pre-canon/E_ATOM_DERIVATION.md`
 **Relationship to classical.** special-case-of → complete elliptic integral of the
@@ -246,17 +247,56 @@ downgraded to what the remaining evidence supports (`machine-verified` →
 artifact survives), and a row is added to `audit/verification-followups.md`:
 
 ```markdown
-## VF-003 · <entry E-NNN / claim>
-claimed:     machine-verified
-found:       artifact cella:research/verification/foo.py not located
-now-status:  conjectured        # what the entry currently carries
-to-restore:  <what would re-substantiate: locate/rebuild the artifact, or supply a proof>
+## VF-003 · E-0024 · depth theorem / Specht realization
+raised:      2026-07-13 (audit run wf_…)
+claimed:     proved
+found:       source asserts the result but flags "no surviving artifacts"; no proof
+             text located anywhere in the corpus
+now-status:  conjectured        # downgraded status the entry currently carries
+recheck:     exists_proof(cella:research/verification/**  matching "Specht"/"depth")
+             — a machine-checkable condition that, if satisfied, closes this VF
+to-restore:  supply a re-runnable proof/certificate artifact, or a written proof
+status:      open               # open | resolved | accepted
+resolution:  null               # when resolved: what satisfied `recheck` + the new status
 ```
 
 This list is the maintainer's cleanup queue: nothing is silently dropped, and
 every provisional status is enumerated with the exact action that would upgrade
 it. A high VF count is a finding about evidence hygiene, not a reason to remove
 mathematics.
+
+**How a VF closes — evidence, re-checkable, never memory.** Each VF carries a
+`recheck` condition (a machine-checkable predicate over the live corpus: an
+artifact exists at a path, a proof appears under `research/verification/`, a
+definition now matches) and a `status`:
+- `open` — unresolved; the entry carries the downgraded status.
+- `resolved` — the `recheck` predicate is now satisfied; `resolution` records
+  what satisfied it (the artifact/proof that appeared, and the date), and the
+  linked entry's status is upgraded accordingly.
+- `accepted` — the maintainer has decided the downgrade is permanent (the claim
+  genuinely is only `conjectured`/etc.); it is not re-checked.
+
+Because the whole audit is a **re-runnable workflow**, closure is automatic and
+answerable at any time: re-running the audit — or the standalone reconciliation
+step (§8.3) — re-evaluates every `open` VF's `recheck` against the current
+corpus. If you later re-prove a result or add its certificate, the next
+reconciliation flips the VF to `resolved` and upgrades the entry; if not, it
+stays `open`. You never rely on remembering that VF-003 was outstanding. Every
+entry whose status was downgraded by a VF also carries a back-link in its record
+(`status provisional — see VF-NNN`) so a reader tracking that claim finds its
+open question directly.
+
+### 8.3 Reconciliation — closing the loop on re-audit
+
+A standalone, cheap step (run at the start of each re-audit, and in Task 6 of the
+build): for every `open` VF, evaluate its `recheck` predicate against the live
+corpus. On satisfaction → set `status: resolved`, fill `resolution` (evidence +
+date), and upgrade the linked entry's `status`/`Evidence` and drop its
+provisional back-link. On non-satisfaction → leave `open`. Never auto-touch
+`accepted` rows. Diffing the VF list across two audit runs yields exactly the set
+of results that became substantiated (or regressed) between them — a running
+ledger of the corpus's evidence hygiene over time. This mirrors the corpus's own
+rule: trust attaches to re-runnable evidence, and status changes happen in place.
 
 ### 8.2 Illustration candidates — enrich the presentation
 
