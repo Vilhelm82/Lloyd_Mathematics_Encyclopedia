@@ -288,13 +288,42 @@ open question directly.
 
 ### 8.3 Reconciliation — closing the loop on re-audit
 
-A standalone, cheap step (run at the start of each re-audit, and in Task 6 of the
-build): for every `open` VF, evaluate its `recheck` predicate against the live
-corpus. On satisfaction → set `status: resolved`, fill `resolution` (evidence +
-date), and upgrade the linked entry's `status`/`Evidence` and drop its
-provisional back-link. On non-satisfaction → leave `open`. Never auto-touch
-`accepted` rows. Diffing the VF list across two audit runs yields exactly the set
-of results that became substantiated (or regressed) between them — a running
+Closure is keyed to the **claim, not the artifact**. A VF asserts "claim C lacks
+sufficient evidence for status S"; *any* evidence that establishes C — including
+a different test with an independent body of evidence found as a by-product of
+unrelated work — resolves it. Reconciliation therefore has two tiers:
+
+- **Fast path (mechanical):** evaluate the VF's `recheck` predicate against the
+  live corpus (path exists, proof grep hits). Cheap; catches the case where the
+  exact anticipated artifact appears. This alone will NOT catch a by-product
+  re-proof via different evidence — that is what the semantic path is for.
+- **Semantic path (the general case):** because a full re-audit re-extracts the
+  entire corpus and re-derives every claim's status from scratch, a new
+  differently-evidenced result that establishes C independently raises C's
+  re-derived status. Reconciliation closes a VF when the linked entry's status
+  **re-derived from the current full corpus** meets or exceeds the claimed level
+  — whatever route produced the evidence.
+
+For the semantic path to link the new result to the old open question rather than
+spawn an orphan entry, two invariants hold across audit runs:
+1. **Stable claim identity** — entries carry a content-hash / canonical-claim key
+   so the same mathematical statement gets the same identity run-to-run, and a
+   VF references that identity, not just a mutable `E-NNN`.
+2. **Cross-run claim matching in synthesis** — synthesis matches each newly
+   extracted claim against existing entries and open VFs by that identity (and,
+   for near-matches, an agent judgment step); a new result recognized as
+   establishing an open VF's claim is linked to it, not filed separately.
+
+On resolution → set `status: resolved`, fill `resolution` with the substantiating
+evidence and date, and **record the route**: `same-artifact` (the expected proof
+appeared) or `independent` (a different test/body of evidence re-proved it). An
+`independent` resolution is the stronger outcome — corroboration by a second
+route — and is surfaced as such in the entry (`Evidence.` gains the new artifact
+alongside the original). On non-satisfaction → leave `open`. Never auto-touch
+`accepted` rows.
+
+Diffing the VF list across two audit runs yields exactly the set of results that
+became substantiated (and by which route) or regressed between them — a running
 ledger of the corpus's evidence hygiene over time. This mirrors the corpus's own
 rule: trust attaches to re-runnable evidence, and status changes happen in place.
 
