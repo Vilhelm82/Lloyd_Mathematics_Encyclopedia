@@ -1,0 +1,383 @@
+{
+ "spine": [
+  "archive/Reference_Material/Theorems and Papers Library/GR_PAPER_BRIEF.md",
+  "archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-010426-02.pdf",
+  "archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-040426-03.pdf",
+  "archive/Reference_Material/Theorems and Papers Library/Patents/LLOYD-280326-01.pdf",
+  "archive/Reference_Material/Theorems and Papers Library/Patents/patent_photonic_provisional_draft.docx",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/CWRU_Empirical_Validation/README.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/D6_Interaction_Vanishing_Explicit_Surfaces/Interaction Curvature Vanishes on Explicit Surfaces.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Decomposition_Symmetry_Profile/Decomposition Symmetry Profile.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Floor1_Mean_Curvature_Decomposition/Mean Curvature Decomposition.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/Rank_Hc_Lemma/(H_c) ≥ 2 Lemma.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/decomposition_integration_report.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T4_Gradient_Irreducibility/Gradient_Irreducibility.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T5_Bilinear_Graph_Correspondence/Bilinear Coupling Graph Correspondence.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/theorem_8_1.tex",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Dual_Confinement/Dual Confinement.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Essential_Dimension_Conjecture/Essential Dimension Conjecture.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Monge_Prohibition/Monge Prohibition.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Symmetric_Polynomial_Hierarchy/Symmetric Polynomial Hierarchy.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_2_Derived/Two_Lights_Computation/Two Lights Computation Method.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Alexandrov_Fenchel_Engagement/Alexandrov-Fenchel Engagement.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Essential_Dimension_Collapse_AF/Essential Dimension Collapse at AF Saturation.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/GR_Applications/Gr_Applications.md",
+  "archive/Reference_Material/Theorems and Papers Library/Tier_3_Hypotheses/Gradient_Focusing_Classification/Gradient Focusing Classification.md",
+  "archive/Reference_Material/Theorems and Papers Library/coupling_field_theory_paper.md",
+  "archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md",
+  "archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md",
+  "archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md",
+  "archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+  "archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md",
+  "archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md",
+  "archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md",
+  "archive/Reference_Material/papers/current/Theorem_8_1_Curvature_Orbit_Correction.md",
+  "archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md",
+  "archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md",
+  "archive/Reference_Material/papers/current/dbp_orbit_calculus.tex",
+  "archive/Reference_Material/papers/current/self_glue_monodromy.tex",
+  "archive/Reference_Material/papers/transfer_function_exponent_family_v6.tex",
+  "docs/files/galois_horizon_cover_v0_2.tex",
+  "research/paper/lead7_kn_n3_dbp_metric.tex",
+  "research/paper/pfc_normal_forms.tex"
+ ],
+ "spine_skipped": [
+  [
+   "archive/Reference_Material/Theorems and Papers Library/files/dbp_orbit_calculus.tex",
+   "format-twin of dbp_orbit_calculus.tex"
+  ],
+  [
+   "docs/files/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex",
+   "format-twin of DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex"
+  ],
+  [
+   "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T1-3_Curvature_Decomposition/README.md",
+   "format-twin of README.md"
+  ],
+  [
+   "archive/Reference_Material/Theorems and Papers Library/Tier_1_Proven/T8.1_Invariant_Maximality/README.md",
+   "format-twin of README.md"
+  ],
+  [
+   "archive/Reference_Material/Theorems and Papers Library/self_glue_monodromy.tex",
+   "format-twin of self_glue_monodromy.tex"
+  ],
+  [
+   "archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex",
+   "superseded by galois_horizon_cover_v0_2.tex"
+  ]
+ ],
+ "gapfill": [
+  {
+   "file": "archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md",
+   "extracted": 1,
+   "signal": 98,
+   "kb": 142
+  },
+  {
+   "file": "archive/Reference_Material/archive/older_versions/Theorem_8_1_New_Math_Extension.md",
+   "extracted": 5,
+   "signal": 62,
+   "kb": 18
+  },
+  {
+   "file": "docs/files/LOG_ENTRY_R6_R7_generic_descent_v2.md",
+   "extracted": 5,
+   "signal": 60,
+   "kb": 31
+  },
+  {
+   "file": "archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md",
+   "extracted": 1,
+   "signal": 56,
+   "kb": 30
+  },
+  {
+   "file": "docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
+   "extracted": 5,
+   "signal": 54,
+   "kb": 25
+  },
+  {
+   "file": "docs/files/LOG_ENTRY_DRAFT_R6_R7_generic_descent.md",
+   "extracted": 0,
+   "signal": 48,
+   "kb": 21
+  },
+  {
+   "file": "docs/files/mathematics_first_curvature_valuation_plan.md",
+   "extracted": 4,
+   "signal": 52,
+   "kb": 13
+  },
+  {
+   "file": "archive/Reference_Material/papers/current/self_glue_monodromy.txt",
+   "extracted": 0,
+   "signal": 45,
+   "kb": 46
+  },
+  {
+   "file": "docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md",
+   "extracted": 1,
+   "signal": 45,
+   "kb": 60
+  },
+  {
+   "file": "docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md",
+   "extracted": 0,
+   "signal": 40,
+   "kb": 42
+  },
+  {
+   "file": "research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+   "extracted": 5,
+   "signal": 44,
+   "kb": 12
+  },
+  {
+   "file": "docs/files/LOG_ENTRY_DRAFT_R5_total_reality.md",
+   "extracted": 0,
+   "signal": 37,
+   "kb": 25
+  },
+  {
+   "file": "archive/Reference_Material/Theorems and Papers Library/00_MASTER_INDEX.md",
+   "extracted": 1,
+   "signal": 36,
+   "kb": 8
+  },
+  {
+   "file": "archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v3.md",
+   "extracted": 0,
+   "signal": 35,
+   "kb": 91
+  },
+  {
+   "file": "docs/files/AUDIT_REPORT_R5_TOTAL_REALITY_AND_LEDGER_v0_2.md",
+   "extracted": 5,
+   "signal": 38,
+   "kb": 26
+  },
+  {
+   "file": "research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "extracted": 6,
+   "signal": 38,
+   "kb": 13
+  },
+  {
+   "file": "docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_2.md",
+   "extracted": 0,
+   "signal": 32,
+   "kb": 30
+  },
+  {
+   "file": "archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v2 .md",
+   "extracted": 1,
+   "signal": 33,
+   "kb": 81
+  },
+  {
+   "file": "docs/files/ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md",
+   "extracted": 4,
+   "signal": 34,
+   "kb": 15
+  },
+  {
+   "file": "research/reports/LEAD2_Role_Singularity_Valuation_Brief.md",
+   "extracted": 3,
+   "signal": 32,
+   "kb": 22
+  },
+  {
+   "file": "docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER.md",
+   "extracted": 0,
+   "signal": 27,
+   "kb": 23
+  },
+  {
+   "file": "archive/Reference_Material/archive/older_versions/DBP_RnD_Directions_Exact_Role_Channel_Geometry.md",
+   "extracted": 1,
+   "signal": 25,
+   "kb": 11
+  },
+  {
+   "file": "docs/files/LOG_ENTRY_R5_total_reality_v2.md",
+   "extracted": 5,
+   "signal": 27,
+   "kb": 24
+  },
+  {
+   "file": "docs/files/GALOIS_K_ELLIPSE_STRATEGIC_DIRECTION_MEMO_2026-07-10.md",
+   "extracted": 2,
+   "signal": 23,
+   "kb": 17
+  },
+  {
+   "file": "archive/Reference_Material/README.md",
+   "extracted": 0,
+   "signal": 18,
+   "kb": 14
+  },
+  {
+   "file": "docs/files/RESEARCH_LOG.md",
+   "extracted": 0,
+   "signal": 18,
+   "kb": 9
+  },
+  {
+   "file": "archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log.md",
+   "extracted": 5,
+   "signal": 23,
+   "kb": 35
+  },
+  {
+   "file": "docs/files/KUMMER_MODULE_WREATH_LIFT_THEOREM_2026-07-10.md",
+   "extracted": 4,
+   "signal": 20,
+   "kb": 11
+  },
+  {
+   "file": "docs/files/AUDIT_REPORT_R6_R7_GENERIC_DESCENT.md",
+   "extracted": 7,
+   "signal": 22,
+   "kb": 12
+  },
+  {
+   "file": "docs/files/R9_STATIC_CLOSURE_OPENING_DERIVATION_2026-07-10.md",
+   "extracted": 4,
+   "signal": 18,
+   "kb": 14
+  },
+  {
+   "file": "docs/files/ROTATING_THREE_CHANNEL_WREATH_CLOSURE_2026-07-10.md",
+   "extracted": 2,
+   "signal": 16,
+   "kb": 10
+  },
+  {
+   "file": "research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md",
+   "extracted": 1,
+   "signal": 13,
+   "kb": 8
+  },
+  {
+   "file": "docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md",
+   "extracted": 3,
+   "signal": 15,
+   "kb": 27
+  },
+  {
+   "file": "archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md",
+   "extracted": 6,
+   "signal": 18,
+   "kb": 23
+  },
+  {
+   "file": "archive/pre-canon/LEADS.md",
+   "extracted": 8,
+   "signal": 18,
+   "kb": 21
+  },
+  {
+   "file": "archive/Reference_Material/papers/Transfer-Function Exponent Family at Algebraic Branch Points.md",
+   "extracted": 0,
+   "signal": 10,
+   "kb": 10
+  },
+  {
+   "file": "docs/files/GS_GENERIC_MORSE_LEMMA_PROOF_2026-07-10.md",
+   "extracted": 2,
+   "signal": 12,
+   "kb": 7
+  },
+  {
+   "file": "archive/Reference_Material/archive/old_program_sources/eng2_fault_semantics/SHADOW_LAW_THEOREM.md",
+   "extracted": 4,
+   "signal": 14,
+   "kb": 5
+  },
+  {
+   "file": "docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
+   "extracted": 3,
+   "signal": 12,
+   "kb": 7
+  },
+  {
+   "file": "archive/pre-canon/LEVER_AUDIT.md",
+   "extracted": 3,
+   "signal": 11,
+   "kb": 7
+  }
+ ],
+ "gapfill_skipped": [
+  [
+   "docs/pathfinder/BUILD_SPEC.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/pathfinder/OWNERSHIP_MAP.md",
+   "process/architecture doc"
+  ],
+  [
+   "research/campaigns/CODEX_HANDOFF_PATHFINDER_BUILD.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/architecture/CELLA_ARCHITECTURE_v1.3.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1.0.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r1_DELTA.md",
+   "process/architecture doc"
+  ],
+  [
+   "research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/CODEX_HANDOFF_BUILD_DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR.md",
+   "process/architecture doc"
+  ],
+  [
+   "research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_BUILD_SPEC_v1.0.md",
+   "process/architecture doc"
+  ],
+  [
+   "archive/Reference_Material/framework_design/HISTORICAL_RECORD.md",
+   "process/architecture doc"
+  ],
+  [
+   "docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
+   "content-dup of research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"
+  ],
+  [
+   "archive/Reference_Material/archive/old_program_sources/Calc_logs/dbp four role calc log v8.md",
+   "content-dup of archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md"
+  ],
+  [
+   "docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.0.md",
+   "superseded by DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  ],
+  [
+   "research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+   "superseded by DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md"
+  ],
+  [
+   "docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1.1.md",
+   "superseded by GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md"
+  ],
+  [
+   "docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_3.md",
+   "superseded by GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md"
+  ]
+ ],
+ "skip_wellcaptured_count": 267
+}
