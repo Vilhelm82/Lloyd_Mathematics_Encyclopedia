@@ -46,6 +46,8 @@ re-verification principle and keeps the document honest cold.
 ├── subjects/<slug>.md     # one page per subject; entries (E-NNN) live inline
 ├── audit/
 │   ├── manifest.md        # every corpus file → disposition (completeness proof)
+│   ├── verification-followups.md  # claims whose evidence didn't fully check out
+│   ├── illustrations.md   # candidate figures per subject (for site + PDF)
 │   └── findings/          # structured extraction records (audit raw output)
 ├── docs/specs/            # this design + future specs
 ├── tools/build_site.py    # self-contained HTML generator (stdlib only)
@@ -153,8 +155,15 @@ document reflects what is present, not what was guessed. Seed subjects:
 - Exact computational methodology as mathematics (certificate schemas,
   refusal typing) — included only where the method is a mathematical object.
 
-Each subject page: a teaching overview (what this field is, what the corpus
-contributes to it, in the layered register) followed by its `E-NNN` entries.
+Each subject page has three parts:
+1. **Teaching overview** — what this field is, what the corpus contributes to it,
+   in the layered register.
+2. **Entries** — its `E-NNN` records.
+3. **Open problems & live directions** — a short section linking the `B-NNN`
+   (branch ledger) and `G-NNN` (gap) items tagged to this subject, so a reader
+   sees not just what is settled but where the live frontier is. Each item: one
+   plain sentence + its ledger link. This makes the subject page self-contained
+   about both results and open questions.
 
 ## 6. Branch ledger — recover forgotten forks
 
@@ -201,11 +210,59 @@ Token-intensive by design; the fan-out + adversarial verification is the point.
 - **Phase 3 — adversarial verification** (parallel). Checkers re-read sources
   against sampled extractions; **100% artifact-existence checks** on every
   `machine-verified` tag; **every nomenclature mapping verified** definition-vs-
-  definition. Failures downgrade status / mark `disputed-pending`.
+  definition. **Content is never stripped on a verification failure** — the
+  claim stays; only its status is adjusted and it is logged (see §8.1). Contested
+  mappings mark `disputed-pending`.
 - **Phase 4 — authoring** (parallel per subject). Subject pages written from
-  **verified** records in the layered register, standard names primary.
+  **verified** records in the layered register, standard names primary. Each
+  subject author also emits, into `audit/illustrations.md`, a short list of
+  candidate figures for that subject (see §8.2).
 - **Phase 5 — ratification & build.** Branch→GAPS drafts to the user; finalize
-  `audit/manifest.md`; generate the site.
+  `audit/manifest.md` and `audit/verification-followups.md`; generate the site.
+
+### 8.1 Verification follow-ups — never lose content
+
+When a `machine-verified` artifact does not resolve, or a claim cannot be
+confirmed against its cited source, the entry is **kept**; its status is
+downgraded to what the remaining evidence supports (`machine-verified` →
+`proved`/`demonstrated`/`conjectured` as appropriate, or `conjectured` if no
+artifact survives), and a row is added to `audit/verification-followups.md`:
+
+```markdown
+## VF-003 · <entry E-NNN / claim>
+claimed:     machine-verified
+found:       artifact cella:research/verification/foo.py not located
+now-status:  conjectured        # what the entry currently carries
+to-restore:  <what would re-substantiate: locate/rebuild the artifact, or supply a proof>
+```
+
+This list is the maintainer's cleanup queue: nothing is silently dropped, and
+every provisional status is enumerated with the exact action that would upgrade
+it. A high VF count is a finding about evidence hygiene, not a reason to remove
+mathematics.
+
+### 8.2 Illustration candidates — enrich the presentation
+
+Authoring does not generate figures in this build, but it **identifies** them so
+they can be produced (for the HTML site and any later PDF). Each subject's
+authors add candidate figures to `audit/illustrations.md`:
+
+```markdown
+## subject: periods-elliptic
+- fig: E(m) and K(m) over m∈(0,1) with the Legendre-relation product K·E' + …
+  concept: shows the pinning identity as a conserved quantity
+  medium: line plot (generatable from cella:research/derivations/legendre_native.py data)
+  status: candidate
+- fig: schematic of the branch stratification poset
+  concept: how inertia strata organize
+  medium: node-edge diagram (hand-authored / graphviz)
+  status: candidate
+```
+
+Each candidate names the concept it clarifies, a suggested medium, and — where a
+corpus artifact already holds the data — a note that it is directly generatable
+(a cheap follow-up: matplotlib/graphviz from existing numbers). Generation is a
+tagged follow-up, not part of this build.
 
 Each phase's structured output is a file; the controller reads results, not raw
 corpus. The workflow is authored and run via the Workflow tool with explicit
@@ -215,9 +272,22 @@ user opt-in (already given).
 
 Python stdlib only (no external deps). Renders the markdown corpus into a
 **single self-contained HTML file**: sidebar navigation, subject pages, status
-badges, cross-links between entries, glossary popovers, and a nomenclature
-table. One file, shareable as a link or attachment, regenerated in seconds from
-the markdown. The markdown remains the source of truth; the site is derived.
+badges, cross-links between entries, glossary popovers, a nomenclature table,
+and each subject's "open problems" section. One file, shareable as a link or
+attachment, regenerated in seconds from the markdown. The markdown remains the
+source of truth; the site is derived.
+
+**Math rendering.** The corpus is full of elliptic integrals, jets, Galois
+actions, valuations — LaTeX-in-prose that must render as mathematics, not raw
+markup. The single HTML file includes **one CDN `<script>` for KaTeX** (with its
+auto-render extension; MathJax is the fallback option). This keeps the "one file,
+zero install for the reader" property — the reader needs no toolchain, only a
+browser. Caveat: math rendering then requires network access on first view; the
+prose degrades to readable `$…$` source offline. If fully-offline rendering is
+later required, KaTeX's fonts+CSS+JS can be vendored inline into the file (larger,
+still one file) as a follow-up — the generator is written so this is a flag, not
+a rewrite. Entries author mathematics in standard LaTeX delimiters (`$…$`,
+`$$…$$`) so the same source feeds a future LaTeX/PDF build unchanged.
 
 ## 10. Success criteria
 
@@ -235,9 +305,17 @@ the markdown. The markdown remains the source of truth; the site is derived.
    verified relationship to the classical literature; novel objects are
    presented as novel, not force-fit.
 6. Every still-live abandoned branch is recorded and assessed; those worth
-   resuming appear as ratification-ready G-drafts.
-7. The whole knowledge base regenerates to a single shareable HTML file, and
-   extends to the Lloyd_Engine_V4 corpus without restructuring.
+   resuming appear as ratification-ready G-drafts. Each subject page surfaces its
+   live `B-`/`G-` items in an "open problems" section.
+7. The whole knowledge base regenerates to a single shareable HTML file with
+   mathematics rendered (KaTeX via CDN), and extends to the Lloyd_Engine_V4
+   corpus without restructuring.
+8. No mathematical content is ever removed for lack of evidence: every
+   unconfirmed `machine-verified` claim is kept with a downgraded status and an
+   entry in `audit/verification-followups.md` naming what would re-substantiate it.
+9. Each subject page has a candidate-illustrations list in `audit/illustrations.md`,
+   each figure naming the concept it clarifies and a suggested (ideally
+   corpus-data-generatable) medium.
 
 ## 11. Out of scope (this build)
 
