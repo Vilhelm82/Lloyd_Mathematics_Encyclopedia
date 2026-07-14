@@ -855,14 +855,14 @@ main table tr:hover td {
   font-size: 1.05em;
 }
 
-/* ─── Mobile toggle & header bar ─── */
+/* ─── Layout controls & mobile header bar ─── */
 .top-bar {
   display: none;
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  height: 56px;
+  min-height: 60px;
   background: var(--sidebar-bg);
   border-bottom: 1px solid var(--border);
   z-index: 60;
@@ -871,7 +871,7 @@ main table tr:hover td {
   gap: 0.75rem;
 }
 
-.menu-btn, .theme-btn {
+.menu-btn, .theme-btn, .layout-btn {
   background: var(--accent-soft);
   border: 1px solid var(--border);
   color: var(--fg);
@@ -886,7 +886,7 @@ main table tr:hover td {
   transition: all 0.15s ease;
 }
 
-.menu-btn:hover, .theme-btn:hover {
+.menu-btn:hover, .theme-btn:hover, .layout-btn:hover {
   background: var(--accent);
   color: #0b0f19;
 }
@@ -898,6 +898,15 @@ main table tr:hover td {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.layout-btn {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 4.6rem;
+  padding: 0 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 700;
 }
 
 /* Theme toggle floating (desktop) */
@@ -927,6 +936,31 @@ main table tr:hover td {
   color: #0b0f19;
 }
 
+/* Explicit desktop/mobile mode switch. It remains available in desktop mode,
+   including when desktop mode is forced on a narrow screen. */
+.view-toggle-float {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 5.25rem;
+  z-index: 40;
+  min-height: 48px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--fg);
+  box-shadow: var(--shadow);
+  font: 600 0.82rem/1 var(--font-sans);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.view-toggle-float:hover {
+  transform: translateY(-2px);
+  background: var(--accent);
+  color: #0b0f19;
+}
+
 /* Overlay for mobile sidebar */
 .sidebar-overlay {
   display: none;
@@ -937,46 +971,100 @@ main table tr:hover td {
   backdrop-filter: blur(4px);
 }
 
-/* ─── Responsive ─── */
-@media (max-width: 900px) {
-  .top-bar { display: flex; }
-  
-  body {
-    padding-top: 56px;
-  }
-  
-  nav.sidebar {
-    position: fixed;
-    left: 0;
-    top: 0;
-    transform: translateX(-100%);
-    box-shadow: 8px 0 32px rgba(0,0,0,0.4);
-    height: 100vh;
-    padding-top: 1.5rem;
-  }
-  
-  nav.sidebar.open {
-    transform: translateX(0);
-  }
-  
-  .sidebar-overlay.visible {
-    display: block;
-  }
-  
-  main {
-    padding: 1.5rem 1.25rem 3rem;
-    max-width: 100%;
-  }
-  
-  .theme-toggle-float { display: none; }
-  
-  main h1 { font-size: 1.7rem; }
-  .katex-display { font-size: 1.25em !important; }
+/* ─── Mobile reading mode ───
+   JavaScript selects the initial mode from viewport width, then persists an
+   explicit user choice. Using a data attribute makes the toggle deterministic
+   and allows either mode to be previewed at any viewport width. */
+html[data-layout="mobile"] .top-bar { display: flex; }
+
+html[data-layout="mobile"] body {
+  display: block;
+  padding-top: 60px;
+  font-size: 17px;
+  line-height: 1.72;
+  overflow-x: hidden;
 }
+
+html[data-layout="mobile"] nav.sidebar {
+  width: min(88vw, 340px);
+  position: fixed;
+  left: 0;
+  top: 0;
+  transform: translateX(-105%);
+  box-shadow: 8px 0 32px rgba(0,0,0,0.4);
+  height: 100dvh;
+  padding: 1.25rem 0.9rem 2rem;
+}
+
+html[data-layout="mobile"] nav.sidebar.open {
+  transform: translateX(0);
+}
+
+html[data-layout="mobile"] nav.sidebar .nav-group div {
+  margin: 0.18rem 0;
+  font-size: 0.95rem;
+}
+
+html[data-layout="mobile"] nav.sidebar a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 0.55rem 0.7rem;
+}
+
+html[data-layout="mobile"] .sidebar-overlay.visible {
+  display: block;
+}
+
+html[data-layout="mobile"] main {
+  padding: 1.4rem max(1rem, env(safe-area-inset-right)) 4rem max(1rem, env(safe-area-inset-left));
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+html[data-layout="mobile"] main section {
+  margin-bottom: 2.75rem;
+  scroll-margin-top: 72px;
+}
+
+html[data-layout="mobile"] main h1 { font-size: 1.75rem; }
+html[data-layout="mobile"] main h2 { font-size: 1.4rem; margin-top: 2rem; }
+html[data-layout="mobile"] main h3 { font-size: 1.16rem; }
+
+html[data-layout="mobile"] main table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  font-size: 0.86rem;
+}
+
+html[data-layout="mobile"] main table th,
+html[data-layout="mobile"] main table td {
+  min-width: 8rem;
+  padding: 0.65rem 0.75rem;
+}
+
+html[data-layout="mobile"] main pre {
+  max-width: 100%;
+  padding: 0.85rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+html[data-layout="mobile"] .katex-display {
+  max-width: 100%;
+  font-size: 1.12em !important;
+  margin: 1.2rem 0 !important;
+  padding: 0.75rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+html[data-layout="mobile"] .theme-toggle-float,
+html[data-layout="mobile"] .view-toggle-float { display: none; }
 
 /* ─── Print ─── */
 @media print {
-  nav.sidebar, .top-bar, .theme-toggle-float, .sidebar-overlay { display: none !important; }
+  nav.sidebar, .top-bar, .theme-toggle-float, .view-toggle-float, .sidebar-overlay { display: none !important; }
   body { display: block; padding: 0; background: white; color: black; }
   main { max-width: none; padding: 0; }
   .katex-display {
@@ -999,7 +1087,18 @@ _HTML_TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
 <title>{title}</title>
+<script>
+(function() {{
+  let layout = null;
+  try {{ layout = localStorage.getItem('lloyd-layout'); }} catch (_) {{}}
+  if (layout !== 'desktop' && layout !== 'mobile') {{
+    layout = window.matchMedia('(max-width: 900px)').matches ? 'mobile' : 'desktop';
+  }}
+  document.documentElement.setAttribute('data-layout', layout);
+}})();
+</script>
 <link rel="stylesheet" href="{katex_css}" crossorigin="anonymous">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1020,8 +1119,9 @@ _HTML_TEMPLATE = """<!doctype html>
 <body>
 <!-- Mobile top bar -->
 <div class="top-bar">
-  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
   <div class="top-bar-title">Lloyd Mathematics Encyclopedia</div>
+  <button class="layout-btn" id="layoutBtnMobile" aria-label="Switch to desktop view" title="Switch view">Desktop</button>
   <button class="theme-btn" id="themeBtnMobile" aria-label="Toggle theme">☾</button>
 </div>
 
@@ -1037,6 +1137,7 @@ _HTML_TEMPLATE = """<!doctype html>
 </main>
 
 <!-- Floating theme toggle (desktop) -->
+<button class="view-toggle-float" id="layoutBtn" aria-label="Switch to mobile view" title="Switch to mobile view">Mobile view</button>
 <button class="theme-toggle-float" id="themeBtn" aria-label="Toggle light/dark theme" title="Toggle theme">☾</button>
 
 <script>
@@ -1047,6 +1148,9 @@ _HTML_TEMPLATE = """<!doctype html>
   const menuBtn = document.getElementById('menuBtn');
   const themeBtn = document.getElementById('themeBtn');
   const themeBtnMobile = document.getElementById('themeBtnMobile');
+  const layoutBtn = document.getElementById('layoutBtn');
+  const layoutBtnMobile = document.getElementById('layoutBtnMobile');
+  const layoutMedia = window.matchMedia('(max-width: 900px)');
 
   // Theme persistence
   const saved = localStorage.getItem('lloyd-theme');
@@ -1075,16 +1179,63 @@ _HTML_TEMPLATE = """<!doctype html>
   if (themeBtn) themeBtn.addEventListener('click', toggleTheme);
   if (themeBtnMobile) themeBtnMobile.addEventListener('click', toggleTheme);
 
+  // Desktop/mobile reading-mode persistence. With no explicit preference,
+  // track the responsive breakpoint; once toggled, honor the user's choice.
+  let savedLayout = null;
+  try {{ savedLayout = localStorage.getItem('lloyd-layout'); }} catch (_) {{}}
+
+  function updateLayoutControls(layout) {{
+    const next = layout === 'mobile' ? 'desktop' : 'mobile';
+    const label = `Switch to ${{next}} view`;
+    if (layoutBtn) {{
+      layoutBtn.textContent = next === 'mobile' ? 'Mobile view' : 'Desktop view';
+      layoutBtn.setAttribute('aria-label', label);
+      layoutBtn.title = label;
+    }}
+    if (layoutBtnMobile) {{
+      layoutBtnMobile.textContent = next === 'mobile' ? 'Mobile' : 'Desktop';
+      layoutBtnMobile.setAttribute('aria-label', label);
+      layoutBtnMobile.title = label;
+    }}
+  }}
+
+  function applyLayout(layout, persist) {{
+    root.setAttribute('data-layout', layout);
+    if (persist) {{
+      try {{ localStorage.setItem('lloyd-layout', layout); }} catch (_) {{}}
+      savedLayout = layout;
+    }}
+    updateLayoutControls(layout);
+    if (layout === 'desktop') closeSidebar();
+  }}
+
+  function toggleLayout() {{
+    const current = root.getAttribute('data-layout') || 'desktop';
+    applyLayout(current === 'mobile' ? 'desktop' : 'mobile', true);
+  }}
+
+  if (layoutBtn) layoutBtn.addEventListener('click', toggleLayout);
+  if (layoutBtnMobile) layoutBtnMobile.addEventListener('click', toggleLayout);
+  updateLayoutControls(root.getAttribute('data-layout') || 'desktop');
+
+  const followViewport = event => {{
+    if (!savedLayout) applyLayout(event.matches ? 'mobile' : 'desktop', false);
+  }};
+  if (layoutMedia.addEventListener) layoutMedia.addEventListener('change', followViewport);
+  else if (layoutMedia.addListener) layoutMedia.addListener(followViewport);
+
   // Mobile sidebar
   function openSidebar() {{
     sidebar.classList.add('open');
     overlay.classList.add('visible');
     document.body.style.overflow = 'hidden';
+    menuBtn.setAttribute('aria-expanded', 'true');
   }}
   function closeSidebar() {{
     sidebar.classList.remove('open');
     overlay.classList.remove('visible');
     document.body.style.overflow = '';
+    menuBtn.setAttribute('aria-expanded', 'false');
   }}
 
   if (menuBtn) menuBtn.addEventListener('click', () => {{
@@ -1092,11 +1243,14 @@ _HTML_TEMPLATE = """<!doctype html>
     else openSidebar();
   }});
   if (overlay) overlay.addEventListener('click', closeSidebar);
+  document.addEventListener('keydown', event => {{
+    if (event.key === 'Escape' && sidebar.classList.contains('open')) closeSidebar();
+  }});
 
   // Close sidebar when a link is clicked (mobile)
   sidebar.querySelectorAll('a').forEach(a => {{
     a.addEventListener('click', () => {{
-      if (window.innerWidth <= 900) closeSidebar();
+      if (root.getAttribute('data-layout') === 'mobile') closeSidebar();
     }});
   }});
 }})();

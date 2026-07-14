@@ -23,6 +23,20 @@ def test_missing_top_docs_still_renders(tmp_path):
     assert "katex" in html.lower()
 
 
+def test_desktop_mobile_layout_toggle_is_persistent_and_accessible(tmp_path):
+    html = build_site.render_site(tmp_path)
+    assert "localStorage.getItem('lloyd-layout')" in html
+    assert "localStorage.setItem('lloyd-layout', layout)" in html
+    assert "window.matchMedia('(max-width: 900px)')" in html
+    assert 'id="layoutBtn"' in html
+    assert 'id="layoutBtnMobile"' in html
+    assert 'aria-label="Switch to mobile view"' in html
+    assert 'aria-expanded="false"' in html
+    assert 'html[data-layout="mobile"] main' in html
+    assert 'html[data-layout="mobile"] nav.sidebar' in html
+    assert "event.key === 'Escape'" in html
+
+
 def test_latex_delimiters_preserved(tmp_path):
     (tmp_path / "subjects").mkdir()
     subj = tmp_path / "subjects" / "periods-elliptic.md"
