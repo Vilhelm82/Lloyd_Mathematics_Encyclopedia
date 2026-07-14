@@ -127,9 +127,9 @@ question.
 **In plain terms.** For the selected Kerr–Newman metric, the curvature's blow-up orders at the three physical boundaries are exactly 3 (extremal) and 4 (spin-zero, charge-zero), with the leading coefficients available in closed rational form; the sign of the trickiest one (the extremal coefficient) is pinned down over the whole boundary edge by an exact Sturm-sequence sign certificate, not by sampling.
 **Precise statement.** The scalar curvature of the Kerr–Newman mass-charge inverse-channel metric has exact integer pole orders 3 at the extremal divisor $T=0$ and 4 at each reflection-fixed divisor $\Omega=0$ and $\Phi_e=0$, with reflection coefficients $C_\Omega(S,Q)$ and $C_\Phi(S,J)$ in exact closed rational form (each of shape $-14/B$, vanishing exactly at the extremal corner) and the extremal coefficient $C_{\mathrm{ext}}=\tfrac1{A_2}\partial_S\log(G_JG_Q)|_{\mathrm{ext}}$ proved strictly negative on the whole open extremal edge via positive-coefficient factorizations and Sturm-sequence certificates in the graph-normalized chart (which reproduces the pinned coefficient $-0.0660176096$ to 10 digits).
 **Status.** machine-verified
-**Evidence.** `cella:research/verification/lead7_test5_pole_orders_n3.py` · `cella:research/verification/lead7_test6_pole_coeffs_n3.py` · `cella:research/verification/lead7_test7_extremal_coeff_n3.py` · `cella:research/verification/lead7_test8_extremal_gate_graphnorm.py` · `cella:research/reports/LEAD7_retrodiction_n3.md` · `cella:research/paper/lead7_kn_n3_dbp_metric.tex` · `cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf` · `cella:research/verification/lead7_test8_extremal_gate.py` · `cella:research/verification/lead7_test8_extremal_gate_replacement.py` · `cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md` · `cella:research/reports/LEAD7_pole_orders.md` · `cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md`
+**Evidence.** `cella:research/verification/lead7_test5_pole_orders_n3.py` · `cella:research/verification/lead7_test6_pole_coeffs_n3.py` · `cella:research/verification/lead7_test7_extremal_coeff_n3.py` · `cella:research/verification/lead7_test8_extremal_gate_graphnorm.py` · `cella:research/reports/LEAD7_retrodiction_n3.md` · `cella:research/paper/lead7_kn_n3_dbp_metric.tex` · `cella:docs/files/lead7_kn_n3_dbp_metric_v2.pdf` · `cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md` · `cella:research/reports/LEAD7_pole_orders.md` · `cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md`
 **Relationship to classical.** flagged for nomenclature mapping N-017, but that row is not yet populated in the supplied data.
-**Connections.** B-029
+**Connections.** E-0084 · B-029
 
 ### E-0097 · Rational Christodoulou rescaling and tower closure for the n=2 pipeline (Kerr)
 **Corpus alias.** called "tower closure" and "structure tier vs retrodiction tier" in source material
@@ -230,7 +230,6 @@ The complete itemised inventory for this subject — every catalogued result, de
 `cella:research/verification/lead7_test5_pole_orders_n3.py`
 `cella:research/verification/lead7_test6_pole_coeffs_n3.py`
 `cella:research/verification/lead7_test7_extremal_coeff_n3.py`
-`cella:research/verification/lead7_test8_extremal_gate.py`
 `cella:research/verification/lead7_test8_extremal_gate_graphnorm.py`
 `cella:research/verification/lead7_test8_extremal_gate_replacement.py`
 `cella:research/verification/lead7_test9_corner.py`

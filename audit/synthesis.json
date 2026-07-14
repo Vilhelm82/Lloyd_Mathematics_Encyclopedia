@@ -2214,20 +2214,26 @@
    "id": "E-0084",
    "claim_key": "a78de62f12c3",
    "subject": "local-curvature-asymptotics",
-   "claim": "Generic quadratic collapse: if the collapsing component is g_x = A x^2 + O(x^3) and the transverse components stay finite with first-order drift, g_{y_alpha} = P_{alpha 0} + P_{alpha 1} x + O(x^2), the scalar curvature has an order-3 pole R = (1/A) sum_alpha (P_{alpha 1}/P_{alpha 0}) x^{-3} + O(x^{-2}), independent of the cubic coefficient and quadratic transverse data; the odd order arises exactly from parity breaking.",
+   "claim": "Generic quadratic collapse coefficient law: if the collapsing component is g_x = A x^2 + O(x^3) and the transverse components stay finite with first-order drift, g_{y_alpha} = P_{alpha 0} + P_{alpha 1} x + O(x^2), then R = (1/A) sum_alpha (P_{alpha 1}/P_{alpha 0}) x^{-3} + O(x^{-2}), independent of the cubic coefficient, quadratic transverse data, and transverse derivatives of the coefficient germs. The pole has exact order 3 precisely on the nondegenerate stratum sum_alpha(P_{alpha 1}/P_{alpha 0}) != 0; on the cancellation locus the x^-2 layer must be inspected. First-order parity breaking permits the odd term but does not by itself prevent cross-channel cancellation.",
    "significance": "substantive",
    "status_evidence": "machine-verified",
    "evidence_artifacts": [
-    "cella:research/verification/pfc_test1_local_normal_forms.py"
+    "cella:research/verification/pfc_test1_local_normal_forms.py",
+    "cella:research/verification/lead7_variable_transverse_weighted_jet.py",
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md"
    ],
    "internal_terms": [
     "generic quadratic collapse"
    ],
    "nomenclature_ids": [],
-   "connections": [],
+   "connections": [
+    "E-0095"
+   ],
    "sources": [
     "cella:research/paper/pfc_normal_forms.tex",
     "cella:research/verification/pfc_test1_local_normal_forms.py",
+    "cella:research/verification/lead7_variable_transverse_weighted_jet.py",
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md",
     "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md",
     "cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt",
     "cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt"
@@ -2532,6 +2538,7 @@
     "N-017"
    ],
    "connections": [
+    "E-0084",
     "B-029"
    ],
    "sources": [
@@ -2541,14 +2548,12 @@
     "cella:research/verification/lead7_test5_pole_orders_n3.py",
     "cella:research/verification/lead7_test6_pole_coeffs_n3.py",
     "cella:research/verification/lead7_test7_extremal_coeff_n3.py",
-    "cella:research/verification/lead7_test8_extremal_gate.py",
     "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py",
-    "cella:research/verification/lead7_test8_extremal_gate_replacement.py",
     "cella:research/campaigns/LEAD7_dbp_metric/BRIEF.md",
     "cella:research/reports/LEAD7_pole_orders.md",
     "cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md"
    ],
-   "notes": null
+   "notes": "The graph-normalized Test-8 verifier is the canonical extremal sign certificate. The earlier Test-8 variants are historical/refuted metric attempts and are intentionally excluded from active evidence."
   },
   {
    "id": "E-0096",
@@ -6286,7 +6291,7 @@
    "standard": "Sturm's theorem real-root counting used as a sign-definiteness certificate",
    "relationship": "identical-to",
    "nearest_neighbor": null,
-   "basis": "cella:research/verification/lead7_test8_extremal_gate.py",
+   "basis": "cella:research/verification/lead7_test8_extremal_gate_graphnorm.py",
    "confidence": "high"
   },
   {

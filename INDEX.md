@@ -553,7 +553,7 @@ _1410 entries and inventory items. Entries link to the prose encyclopedia; items
 - **generic normalization--reflection chain (thm:genericcover)** — U-1644 · [Monodromy of branched covers and Galois obstructions](inventory/monodromy-branched-covers.md)
 - **Generic order-three cancellation condition** — U-1484 · [Local curvature asymptotics at metric degeneracies](inventory/local-curvature-asymptotics.md)
 - **Generic quadratic collapse (order-three law)** — U-1485 · [Local curvature asymptotics at metric degeneracies](inventory/local-curvature-asymptotics.md)
-- **Generic quadratic collapse: if the collapsing component is g_x = A x^2** — E-0084 · [Local curvature asymptotics at metric degeneracies](subjects/local-curvature-asymptotics.md)
+- **Generic quadratic collapse coefficient law: if the collapsing componen** — E-0084 · [Local curvature asymptotics at metric degeneracies](subjects/local-curvature-asymptotics.md)
 - **Generic weighted infinity is unramified** — U-1337 · [Kummer theory, wreath closures and ramification of horizon towers](inventory/kummer-wreath-towers.md)
 - **Genus derivation checks (g=0 at k=2, g=1 at k=3, values at k=4,5,6)** — U-1646 · [Monodromy of branched covers and Galois obstructions](inventory/monodromy-branched-covers.md)
 - **Genus-1 curve C_epsilon** — U-1043 · [Elliptic integrals, periods and isogenies](inventory/periods-elliptic.md)

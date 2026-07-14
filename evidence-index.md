@@ -1,6 +1,6 @@
 # Evidence Index
 
-_Every cited artifact → the entries/items resting on it. 205/211 resolve on disk._
+_Every cited artifact → the entries/items resting on it. 206/212 resolve on disk._
 
 | Artifact | Cited by |
 |---|---|
@@ -158,7 +158,7 @@ _Every cited artifact → the entries/items resting on it. 205/211 resolve on di
 | `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md` | E-0166, U-1910 |
 | `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md` | E-0165, U-1912 |
 | `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_STAGE_REPORT_v1.0.md` | U-1913 |
-| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md` | U-1914 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md` | E-0084, U-1914 |
 | `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md` | E-0163, U-1915, U-1916, U-1917, U-1918 |
 | `cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md` | E-0085 |
 | `cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py` | E-0083 |
@@ -204,6 +204,7 @@ _Every cited artifact → the entries/items resting on it. 205/211 resolve on di
 | `cella:research/verification/lead7_test7_extremal_coeff_n3.py` | E-0095 |
 | `cella:research/verification/lead7_test8_extremal_gate_graphnorm.py` | E-0095 |
 | `cella:research/verification/lead7_test9_corner.py` | E-0088 |
+| `cella:research/verification/lead7_variable_transverse_weighted_jet.py` | E-0084 |
 | `cella:research/verification/pfc_test1_local_normal_forms.py` | E-0084, E-0086 |
 | `cella:research/verification/pfc_test2_corner_valuation.py` | E-0081 |
 | `cella:research/verification/pfc_test3_vertex_rule.py` | E-0081 |

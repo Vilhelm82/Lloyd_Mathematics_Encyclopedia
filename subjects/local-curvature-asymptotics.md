@@ -33,8 +33,14 @@ Ricci tensor from scratch each time.
 Two clean special cases recur throughout: a "parity-fixed" face, where every
 metric component is even under reflection of the collapsing coordinate, gives
 an even-order pole (order 4, coefficient $-m(m+5)/B$) with no odd term; a
-"generic" face that breaks that symmetry at first order gives an odd-order
-pole one order lower (order 3) instead. The calculus also identifies the
+face that breaks that symmetry at first order admits an odd-order term one
+order lower, with coefficient $A^{-1}\sum_\alpha
+P_{\alpha1}/P_{\alpha0}$. It has exact order 3 only on the nondegenerate
+stratum where this sum is nonzero; cross-channel cancellation defines a proper
+degenerate locus on which the $x^{-2}$ layer must instead be inspected. The
+Kerr--Newman open extremal edge avoids that cancellation locus: its specialized
+coefficient is strictly negative by the exact Test-8 factorization and Sturm
+certificate recorded in E-0095. The calculus also identifies the
 degenerate loci where a pole should structurally cancel altogether — including
 an explicit family of scalar-flat monomial metrics — and works out four
 distinct, exhaustive mechanisms by which a naively expected pole order can be
@@ -78,14 +84,14 @@ composition laws, remain open lines of the same program.
 **Relationship to classical.** novel (nearest neighbor: toric/Newton-polyhedron methods in singularity theory); confidence low, flagged low-confidence in the nomenclature mapping. See NOMENCLATURE row N-035.
 **Connections.** (none recorded)
 
-### E-0084 · Generic quadratic collapse: order-3 curvature pole law
+### E-0084 · Generic quadratic collapse: coefficient and nondegenerate-stratum law
 **Corpus alias.** called "generic quadratic collapse" in source material
-**In plain terms.** When a metric collapses quadratically in one direction but the transverse directions drift at first order (breaking the reflection symmetry of the collapse), the curvature blows up one order more slowly than the fully symmetric case, and the coefficient depends only on that first-order transverse drift.
-**Precise statement.** If the collapsing component is $g_x=Ax^2+O(x^3)$ and the transverse components stay finite with first-order drift, $g_{y_\alpha}=P_{\alpha0}+P_{\alpha1}x+O(x^2)$, the scalar curvature has an order-3 pole $$R=\frac1A\sum_\alpha\frac{P_{\alpha1}}{P_{\alpha0}}x^{-3}+O(x^{-2}),$$ independent of the cubic coefficient and quadratic transverse data; the odd order arises exactly from parity breaking.
+**In plain terms.** When a metric collapses quadratically in one direction, first-order drift of the transverse directions creates a possible order-3 curvature term. Different transverse drifts can cancel, so exact order 3 holds only where their normalized sum is nonzero. In the Kerr--Newman specialization, Test-8 proves that this sum is strictly negative everywhere on the open extremal edge.
+**Precise statement.** If the collapsing component is $g_x=Ax^2+O(x^3)$ and the transverse components stay finite with first-order drift, $g_{y_\alpha}=P_{\alpha0}+P_{\alpha1}x+O(x^2)$, then $$R=\frac1A\sum_\alpha\frac{P_{\alpha1}}{P_{\alpha0}}x^{-3}+O(x^{-2}),$$ independent of the cubic coefficient, quadratic transverse data, and transverse derivatives of the coefficient germs. The pole has exact order 3 precisely on the nondegenerate stratum $\sum_\alpha P_{\alpha1}/P_{\alpha0}\ne0$. On its cancellation locus, the displayed coefficient vanishes and the $x^{-2}$ layer must be inspected; first-order parity breaking alone does not exclude this cross-channel cancellation. For the Kerr--Newman open extremal edge, E-0095 proves the specialized coefficient $C_{\mathrm{ext}}<0$, so that edge is disjoint from the cancellation locus.
 **Status.** machine-verified
 **Evidence.** `cella:research/paper/pfc_normal_forms.tex` · `cella:research/verification/pfc_test1_local_normal_forms.py` · `cella:research/verification/lead7_variable_transverse_weighted_jet.py` · `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md` · `cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPANION.md` · `cella:docs/files/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt` · `cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt`
 **Relationship to classical.** not mapped to a nomenclature row in the supplied data.
-**Connections.** (none recorded)
+**Connections.** E-0095
 
 ### E-0083 · Lamé formula for the scalar curvature of an orthogonal (diagonal) metric
 **Corpus alias.** called the "Lamé formula" in source material
