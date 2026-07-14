@@ -61,6 +61,13 @@ is unchanged, only its proof status. A polar-dual candidate mechanism for a
 related Galois-conjugate constant was tested and refuted; the geometric
 meaning of that dual constant, if any, remains an open branch.
 
+The boundary elliptic curve also controls a higher-dimensional continuation
+problem. After homogeneous compactification, every collision divisor of the
+native surface sweep pulls back to one of three already marked curve points;
+exact resultants therefore transfer curve clearance to the full angular and
+fibre sweep. This native image is not the whole surface lattice: its rank is
+four inside a rank-twelve relative homology group.
+
 ## Entries
 
 ### E-0023 · Bordered-Hessian determinant identity and the keystone Gauss curvature value
@@ -153,6 +160,15 @@ meaning of that dual constant, if any, remains an open branch.
 **Relationship to classical.** not mapped to a nomenclature row in the supplied data.
 **Connections.** (none recorded)
 
+### E-0164 · Exact native-surface clearance transfer and whole-surface rank obstruction
+**Corpus alias.** "native DBP surface sweep", "$\operatorname{im}L_{\mathbb Z}$" in source material
+**In plain terms.** The apparent extra singularities of the swept surface are exactly the old marked points of the boundary elliptic curve in homogeneous coordinates, so a curve representative that avoids those points sweeps without collision. This native four-dimensional carrier is nevertheless far smaller than the full twelve-dimensional relative surface homology.
+**Precise statement.** For $N=(T-c^2V)\Xi^2+(1-c)TH^2$ and $R=\Xi^2+H^2$, $$\operatorname{Disc}_\Xi(N)=-4(1-c)T(T-c^2V),\qquad \operatorname{Res}(N,R)=c^2(T-cV)^2.$$ The divisors $T=0,T-cV=0,T-c^2V=0$ pull back to $x=x_p,1,\infty$, and the exact radius $\varepsilon_*=1/105186307200$ transfers marked-curve clearance to the complete angular/fibre sweep. Thus $G_\eta^{\mathscr S}L_{\mathbb Z}=L_{\mathbb Z}G_\eta^C$ on $\operatorname{im}L_{\mathbb Z}$. For the compactified pair, $H_2(X,Y;\mathbb Z)\cong\mathbb Z^{12}$ while $\operatorname{im}L_{\mathbb Z}$ has rank four, so the native transfer is not whole-surface surjective.
+**Status.** proved
+**Evidence.** `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md` · `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md`
+**Relationship to classical.** combines exact elimination/resultant calculus with relative homology and the Gysin sequence for a smooth divisor complement.
+**Connections.** (none recorded)
+
 ## Further established results
 
 - A staked numeric conjecture: $\int\kappa_{r;r,0}\,dA\big/\int K_{GK}\,dA=-1/(n+1)$ for general $n$ (matches $-1/5$ at $n=4$ to 7 digits), together with the staked general-$n$ formula $\int\kappa\,dA=-\int_{S^{n-1}}\big((n-1)-\sigma^2\big)/\big((n+1)-\sigma^2\big)\,d\Omega$ carrying a $\sqrt{n+1}$ odd-parity factor; $n=5$ unconfirmed. Status: conjectured. Evidence: `cella:research/campaigns/ARITH_I_higher_cohn_vossen/STAGE_B_VERDICT.md` · `cella:research/campaigns/ARITH_I_higher_cohn_vossen/SYMBOLIC_PROOF_HANDOFF.md`
@@ -173,6 +189,7 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 **Open conjectures & directions (from the inventory):**
 
+- Determine the Smith normal form of the rank-four native swept sublattice inside $H_2(X,Y;\mathbb Z)\cong\mathbb Z^{12}$, or equivalently construct four integral dual functionals. This decides saturation and whole-lattice CPV non-descent; whole-surface surjectivity is already refuted. Evidence: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md`
 - Prove the general-n (r=n-1) closed form for the top-order pure-coupling channel constant, predicted to carry a sqrt(n+1) odd-parity factor, extending the proved — *Open follow-ups (paper-track)* · `cella:archive/pre-canon/LEADS.md`
 
 

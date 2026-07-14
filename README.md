@@ -124,8 +124,11 @@ entry here.
 
 ## Current state
 
-This is the **scaffold**: schemas, templates, seed taxonomy, and this
-README are in place; no audit content has been written yet. Files marked
-`POPULATION-PENDING` are filled by the audit and authoring pipeline
-described in `docs/plans/2026-07-13-encyclopedia-build.md` and
-`docs/specs/2026-07-13-encyclopedia-design.md`.
+The Encyclopedia is populated and assembled. As of 2026-07-15 it contains
+1,915 consolidated result-bearing units, 166 substantive entries, 122
+nomenclature mappings, 47 branch records, and 13 subject articles. The Cella
+Continuation Engine corpus has been folded through a complete update session:
+123 source artifacts were registered, 43 distinct mathematical units were
+censused, 38 were added, five were folded into stronger existing results, and
+no unratified clash remains. Generated inventories, indexes, ledgers and the
+single-file site are rebuilt from the audited data rather than edited by hand.

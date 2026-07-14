@@ -1,6 +1,6 @@
 # Evidence Index
 
-_Every cited artifact → the entries/items resting on it. 193/193 resolve on disk._
+_Every cited artifact → the entries/items resting on it. 205/211 resolve on disk._
 
 | Artifact | Cited by |
 |---|---|
@@ -60,7 +60,7 @@ _Every cited artifact → the entries/items resting on it. 193/193 resolve on di
 | `cella:archive/Reference_Material/papers/current/Canonical_Invariant_Reduction_Theorem.md` | E-0036, U-0040, U-0042, U-0043, U-0051, U-0060, U-0061, U-0150, U-0261, U-0268, U-0341, U-0345 …+13 |
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md` | U-0165, U-0194, U-0315, U-0459, U-0460, U-0519, U-0568, U-0569, U-0667, U-0671, U-0716, U-0723 …+46 |
 | `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md` | E-0044, U-0008, U-0041, U-0062, U-0144, U-0198, U-0248, U-0253, U-0259, U-0269, U-0305, U-0367 …+33 |
-| `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` | U-1576, U-1582, U-1583, U-1584, U-1586, U-1587, U-1592, U-1593, U-1599, U-1602, U-1632, U-1636 …+29 |
+| `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex` ⚠MISSING | U-1576, U-1582, U-1583, U-1584, U-1586, U-1587, U-1592, U-1593, U-1599, U-1602, U-1632, U-1636 …+29 |
 | `cella:archive/Reference_Material/papers/current/Gauge_Channel_Transport_Law.md` | E-0038, U-0019, U-0059, U-0114, U-0120, U-0121, U-0164, U-0166, U-0167, U-0168, U-0176, U-0187 …+30 |
 | `cella:archive/Reference_Material/papers/current/LEAD7_Candidate_F_Elementary_Pair_Channel_Inverse_Metric.md` | U-0026, U-0030, U-0031, U-0032, U-0033, U-0034, U-0035, U-0036, U-0037, U-0095, U-0145, U-0158 …+40 |
 | `cella:archive/Reference_Material/papers/current/Lead_C_Role_Singularity_Valuation_Theorem_Brief.md` | E-0087, U-1441, U-1442, U-1443, U-1455, U-1461, U-1473, U-1479, U-1482, U-1483, U-1489, U-1499 …+21 |
@@ -68,7 +68,7 @@ _Every cited artifact → the entries/items resting on it. 193/193 resolve on di
 | `cella:archive/Reference_Material/papers/current/Three_Channel_KG_New_Math_Extension.md` | E-0036, E-0038, U-0004, U-0005, U-0006, U-0011, U-0015, U-0018, U-0020, U-0025, U-0038, U-0052 …+70 |
 | `cella:archive/Reference_Material/papers/current/Three_Channel_KG_Strong_Spec.md` | E-0065, U-0022, U-0023, U-0039, U-0055, U-0056, U-0087, U-0103, U-0157, U-0184, U-0193, U-0197 …+26 |
 | `cella:archive/Reference_Material/papers/current/dbp_orbit_calculus.tex` | E-0032, E-0033, U-0007, U-0009, U-0016, U-0027, U-0092, U-0134, U-0135, U-0154, U-0191, U-0222 …+20 |
-| `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` | E-0100, E-0102, E-0103, E-0112, U-1585, U-1588, U-1600, U-1601, U-1603, U-1604, U-1611, U-1613 …+32 |
+| `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex` ⚠MISSING | E-0100, E-0102, E-0103, E-0112, U-1585, U-1588, U-1600, U-1601, U-1603, U-1604, U-1611, U-1613 …+32 |
 | `cella:archive/Reference_Material/papers/current/gtd_vs_dbp.pdf` | E-0089, E-0093, E-0094 |
 | `cella:archive/Reference_Material/papers/current/role_channel_anisotropy.pdf` | E-0056, E-0062, E-0063, E-0094 |
 | `cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex` | E-0077, E-0107, E-0108, E-0111, U-1580, U-1591, U-1595, U-1597, U-1598, U-1608, U-1612, U-1617 …+20 |
@@ -142,6 +142,24 @@ _Every cited artifact → the entries/items resting on it. 193/193 resolve on di
 | `cella:engine/tests/gate_10.py` | E-0039 |
 | `cella:engine/tests/gate_11.py` | E-0057 |
 | `cella:engine/tests/gate_12.py` | E-0061 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_CORRIDOR_LATERAL_CALIBRATION_v1.0.md` | U-1882 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_DIVISOR_REDUCTION_v1.0.md` | U-1883, U-1884 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md` | E-0162, U-1881, U-1885 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/CCE_3_STAGE_REPORT_v1.0.md` | U-1887, U-1889 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/DBP_COEFFICIENT_RING_DIAMOND_v1.0.json` | U-1888 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/DBP_RELATIVE_CLASS_BASIS_MANIFEST_v1.0.json` | U-1886 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md` | U-1890, U-1891 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md` | U-1899, U-1900, U-1901 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md` | E-0161, E-0162, U-1892, U-1893, U-1894, U-1895, U-1897, U-1898 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/verify_cce5_full_puncture_germs.py` | E-0161, U-1896 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md` | E-0164, U-1902, U-1903, U-1904, U-1905, U-1906 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md` | E-0164, U-1907, U-1908, U-1909 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md` | U-1911 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md` | E-0166, U-1910 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md` | E-0165, U-1912 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_STAGE_REPORT_v1.0.md` | U-1913 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md` | U-1914 |
+| `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md` | E-0163, U-1915, U-1916, U-1917, U-1918 |
 | `cella:research/campaigns/CV_curvature_valence/CV_HANDOFF_2026-07-09.md` | E-0085 |
 | `cella:research/campaigns/CV_curvature_valence/verify/cv_e1_lame_formula.py` | E-0083 |
 | `cella:research/campaigns/CV_curvature_valence/verify/cv_e2_canonical_gauge.py` | E-0080 |
@@ -155,12 +173,12 @@ _Every cited artifact → the entries/items resting on it. 193/193 resolve on di
 | `cella:research/campaigns/G12_sensor_set/stage_0/RC7_SHAPE_MOMENT_NOTE.md` | E-0052 |
 | `cella:research/campaigns/G12_sensor_set/stage_a/normalization_pin.py` | E-0061 |
 | `cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md` | U-1852, U-1853, U-1854, U-1855, U-1856, U-1857, U-1858, U-1859, U-1860, U-1861, U-1862, U-1863 …+6 |
-| `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md` | U-1840, U-1841, U-1842, U-1843, U-1844, U-1845, U-1846, U-1847, U-1848, U-1849, U-1850, U-1851 |
-| `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md` | U-1870, U-1871, U-1872, U-1873, U-1874, U-1875, U-1876, U-1877, U-1878, U-1879, U-1880 |
+| `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md` ⚠MISSING | U-1840, U-1841, U-1842, U-1843, U-1844, U-1845, U-1846, U-1847, U-1848, U-1849, U-1850, U-1851 |
+| `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md` ⚠MISSING | U-1870, U-1871, U-1872, U-1873, U-1874, U-1875, U-1876, U-1877, U-1878, U-1879, U-1880 |
 | `cella:research/derivations/legendre_native.py` | E-0003, E-0017, E-0019 |
 | `cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt` | U-0347, U-0884, U-0916, U-0922, U-1081, U-1096, U-1105, U-1250, U-1251, U-1259, U-1449, U-1460 …+6 |
-| `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` | U-0090, U-0097, U-0147, U-0662, U-0719, U-0720, U-0721, U-0722, U-0724, U-0747, U-0752, U-0755 …+35 |
-| `cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py` | E-0006 |
+| `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md` ⚠MISSING | U-0090, U-0097, U-0147, U-0662, U-0719, U-0720, U-0721, U-0722, U-0724, U-0747, U-0752, U-0755 …+35 |
+| `cella:research/paper/Theorems/verify_dbp_landen_trace_theorem_v1_1.py` ⚠MISSING | E-0006 |
 | `cella:research/paper/lead7_kn_n3_dbp_metric.tex` | U-0177, U-0178, U-0179, U-0180, U-0181, U-0528, U-0652, U-0761, U-0938, U-0939, U-0975, U-0976 …+26 |
 | `cella:research/paper/pfc_normal_forms.tex` | U-0535, U-0925, U-0937, U-1027, U-1448, U-1454, U-1470, U-1491, U-1492, U-1525, U-1559, U-1561 …+1 |
 | `cella:research/reports/LEAD2_Role_Singularity_Valuation_Brief.md` | E-0087, U-1435, U-1439, U-1440, U-1474, U-1480, U-1486, U-1487, U-1488, U-1498, U-1508, U-1509 …+6 |

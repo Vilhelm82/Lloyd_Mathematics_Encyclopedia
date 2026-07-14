@@ -74,8 +74,8 @@ the $S_4/V_4$ monodromy register) rather than as one general theorem.
 Finally, all of the numerical claims above are backed by a certified
 native evaluator: a floating-point executor whose roundoff is tracked
 exactly and whose truncation error carries an explicit proof, producing
-dyadic enclosures of at least 150 bits at requested precisions up to 384
-bits, reproducible byte-for-byte across independent runs, and checked
+dyadic enclosures at every requested integer precision of at least 16 bits
+(with 192, 256 and 384 bits retained as the recertification matrix), and checked
 against an external Arb/FLINT reference ball that the native brackets are
 shown to fully contain — all without any elliptic-function or
 arbitrary-precision oracle in the production dependency closure. What
@@ -86,6 +86,13 @@ constant on the original surface, and the general theory of native period
 evaluation (arbitrary parameters, general number fields, Hermite-style
 reduction of arbitrary rational differentials) beyond this worked pair of
 examples.
+
+The marked-family picture is now sharper than the scalar formulas alone. Two
+explicit conjugate corridors carry exact winding and clearance data; their
+relative-cycle transports have compact corrections $+B$ and $-B$, so the CPV
+half-sum is an absolute equality rather than a quotient-class ambiguity. The
+same marked family carries an exact rank-three rational connection for
+$(K,E,\Pi)$, including its four local singular germs.
 
 ## Entries
 
@@ -119,9 +126,9 @@ examples.
 ### E-0001 · Certified native evaluation of the DBP period constants
 **Corpus alias.** "certified dyadic bracket", "certificate replay digest" in source material
 **In plain terms.** The primary and dual period constants have been computed to hundreds of bits of precision using only exact native arithmetic (no calls to an external elliptic-function library), with the resulting numerical brackets guaranteed to contain the true value and cross-checked byte-for-byte against an independent, more heavyweight reference library.
-**Precise statement.** Certified dyadic enclosures of at least 150 bits were produced for both the primary and dual-CPV period constants at requested precisions of 192, 256 and 384 bits, byte-identical across independent clean runs, using only native exact arithmetic (no external elliptic-function or arbitrary-precision oracle in the production dependency closure); an external 384-bit Arb/FLINT referee ball is fully contained in the native brackets.
+**Precise statement.** For both the primary and dual-CPV period constants, every integer request `target_bits >= 16` produces a certified exact dyadic enclosure meeting the requested width; 192, 256 and 384 bits remain the independent recertification matrix. The evaluator uses only native exact arithmetic, the dual pole is removed by its exact zero-CPV polar subtraction rather than crossed numerically, and an external 384-bit Arb/FLINT referee ball is fully contained in the native brackets.
 **Status.** machine-verified
-**Evidence.** `cella:engine/src/cella/native_periods/api.py` · `cella:engine/src/cella/native_periods/terminal.py` · `cella:engine/src/cella/native_periods/quadrature.py`
+**Evidence.** `cella:engine/src/cella/native_periods/api.py` · `cella:engine/src/cella/native_periods/terminal.py` · `cella:engine/src/cella/native_periods/quadrature.py` · `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md` · `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/verify_cce4_bounded_evaluation.py`
 **Relationship to classical.** generalization-of standard certified/ball-arithmetic evaluation of elliptic integrals (e.g. Arb/FLINT), reimplemented natively without depending on such a library at runtime.
 **Connections.** (none recorded)
 
@@ -269,6 +276,17 @@ examples.
 **Relationship to classical.** special-case-of the classical residue theorem for a meromorphic differential, applied to a simple pole of a third-kind differential on an elliptic curve.
 **Connections.** (none recorded)
 
+### E-0161 · Exact $K/E/\Pi$ connection and absolute relative-cycle calibration
+**Corpus alias.** "DBP rank-three connection", "absolute calibration" in source material
+**In plain terms.** The primary and dual elliptic integrals now carry one exact differential system and one fully calibrated topological transport: the two routes do not merely arrive in the correct quotient class; their compact-cycle corrections are known exactly and cancel in the principal-value half-sum.
+**Precise statement.** For $Y=(K(m),E(m),\Pi(m^2/(2m-1);m))^T$, $Y'=M(m)Y$ with
+$$M=\begin{pmatrix}-\frac1{2m}&-\frac1{2m(m-1)}&0\\-\frac1{2m}&\frac1{2m}&0\\\frac1{m(m-1)}&\frac{4m-1}{2m(m-1)^2}&-\frac{2m^2+2m-1}{2m(m-1)(2m-1)}\end{pmatrix},$$
+singular only at $0,\frac12,1,\infty$. The calibrated upper/lower transports act by $A\mapsto A\pm2B$, $B\mapsto B$ and satisfy $G_\uparrow(\delta_+)=\delta_-^\uparrow+B_-$, $G_\downarrow(\delta_+)=\delta_-^\downarrow-B_-$; hence their half-sum is exactly $\delta_-^{\rm CPV}$. On the fixed $E_{128}$ marking, $[\Gamma_-^\uparrow]=[\Gamma_+]+[A_E]$ and $[\Gamma_-^\downarrow]=[\Gamma_+]+[A_E]+[\mu_E]$.
+**Status.** proved
+**Evidence.** `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md` · `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/verify_cce5_full_puncture_germs.py`
+**Relationship to classical.** special-case-of Picard-Fuchs/Gauss-Manin transport and Picard-Lefschetz theory for a marked Legendre family with a third-kind pole.
+**Connections.** (none recorded)
+
 ## Further established results
 
 - A formal Landen-type proposition ($I_{\mathrm{primary}}(\lambda)=\sigma(I_{\mathrm{dual}}(1-\lambda))$ as formal $K/\Pi$ expressions under $\sqrt2\to-\sqrt2$) was proposed as provable from the closed forms, isogeny and residue alone; the direct scalar identity between the real values does not follow and was superseded by the weaker proved trace decomposition. Status: conjectured. Evidence: `cella:docs/files/LANDEN_TYPE_THEOREM_SOURCE.md` · `cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
@@ -292,6 +310,7 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 **Open conjectures & directions (from the inventory):**
 
+- At $m=1$ the present $(K,E,\Pi)$ basis has a nilpotent double pole. Construct a meromorphic gauge compatible with the integral marking, then calibrate the resulting local loop and the full regular-parameter-plane groupoid. Evidence: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md`
 - No low-height PSLQ integer relation places the primary/dual curvature constants in the span of the first- and second-kind period controls (a negative search res — *SUPPORTED / NOT PROVEN BY PSLQ* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
 - Whether the primary and dual period constants satisfy a direct scalar algebraic relation remains open; not implied by the Landen-Trace theorem. — *open, not implied by the trace theorem* · `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
 - Whether the native period evaluator's fixed, already-reduced v1 differential can be generalized to arbitrary rational differentials is an open front. — *open, v1 differential is fixed and already reduced* · `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`

@@ -4181,6 +4181,118 @@
     "cella:docs/files/LOG_ENTRY_DRAFT_PRED006_precision_flow_tuple.md"
    ],
    "notes": null
+  },
+  {
+   "id": "E-0161",
+   "claim_key": "cce50161a001",
+   "subject": "periods-elliptic",
+   "claim": "The DBP vector (K(m),E(m),Pi(m^2/(2m-1);m)) has an exact rank-three rational connection with singular locus 0,1/2,1,infinity, and the two exact corridor transports have compact corrections +B and -B, which cancel in the CPV half-sum.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/verify_cce5_full_puncture_germs.py"
+   ],
+   "internal_terms": ["DBP K/E/Pi connection", "absolute relative calibration", "CPV half-sum"],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0162",
+   "claim_key": "cce20162a002",
+   "subject": "monodromy-branched-covers",
+   "claim": "The explicit upper and lower rational DBP corridors have exact winding words, unique sheet-changing lifts, positive radius-1/8 clearance, and calibrated Picard-Lefschetz actions that generate an exact relative-cycle groupoid.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md",
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md"
+   ],
+   "internal_terms": ["DBP corridor groupoid", "Picard-Lefschetz action"],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0163",
+   "claim_key": "acfd0163a003",
+   "subject": "monodromy-branched-covers",
+   "claim": "The lossless two-bus power-flow quadratic defines an exact high/low-voltage double cover; integer discriminant winding forms a groupoid and reduces fully but non-faithfully to sheet parity with kernel 2Z.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md"
+   ],
+   "internal_terms": ["two-bus AC fold", "winding parity", "kernel 2Z"],
+   "nomenclature_ids": [],
+   "connections": ["B-033"],
+   "sources": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0164",
+   "claim_key": "cce60164a004",
+   "subject": "curvature-integrals-quadrics",
+   "claim": "Exact discriminant and resultant identities reduce every native DBP surface-sweep collision to three marked curve divisors and give a uniform rational clearance radius, while a rank calculation proves the rank-four native image is not the rank-twelve whole relative surface homology.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md"
+   ],
+   "internal_terms": ["native surface sweep", "surface clearance", "rank four versus twelve"],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0165",
+   "claim_key": "cce80165a005",
+   "subject": "role-jet-orbit-invariants",
+   "claim": "Exact active role recharts commute with every finite jet truncation: for all finite words w and 2<=r<=N, tau_{N,r}(wf)=w tau_{N,r}(f) on the regular role locus.",
+   "significance": "substantive",
+   "status_evidence": "proved",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md"
+   ],
+   "internal_terms": ["finite-tower naturality", "active role rechart", "jet truncation"],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md"
+   ],
+   "notes": null
+  },
+  {
+   "id": "E-0166",
+   "claim_key": "cce70166a006",
+   "subject": "branch-stratification-computational",
+   "claim": "Adaptive exact Sturm isolation transports canonically labelled roots along arbitrary rational polygons in the full static strict chamber, with exact specialization distinguishing physical contact from zero-charge sheet coincidence.",
+   "significance": "substantive",
+   "status_evidence": "machine-verified",
+   "evidence_artifacts": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md"
+   ],
+   "internal_terms": ["static strict chamber", "exact Sturm transport", "contact wall"],
+   "nomenclature_ids": [],
+   "connections": [],
+   "sources": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md"
+   ],
+   "notes": null
   }
  ],
  "further_results": [
@@ -6991,11 +7103,11 @@
   }
  ],
  "counts": {
-  "files": 347,
-  "raw_claims": 724,
-  "after_dedup": 252,
-  "substantive": 160,
-  "minor": 92,
+  "files": 474,
+  "raw_claims": 767,
+  "after_dedup": 290,
+  "substantive": 166,
+  "minor": 124,
   "trivial_dropped": 30
  }
 }

@@ -1,8 +1,16 @@
 # Inventory — Exact computation as mathematics: certificates and error algebra
 
-_8 consolidated items (0 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/exact-certified-computation.md)._
+_11 consolidated items (0 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/exact-certified-computation.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/exact-certified-computation.md)
+
+
+## Theorems
+
+### U-1890 · Arbitrary-precision bounded evaluation of the two DBP observables · 🔧 shelf
+For each target in {primary, dual_cpv} and every integer target_bits>=16, the finite six-operation kernel grammar produces an exact dyadic bracket meeting the requested width. The primary normalization retains the -2 pi enclosure, while the dual certificate uses exact zero CPV of the polar kernel and no runtime pole crossing. — *COMPLETE*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md`
 
 
 ## Propositions
@@ -50,6 +58,22 @@ Source: `cella:docs/files/RESEARCH_LOG.md`
 Two-species residue account (M + R) | transport PROVEN; single-account composition = DESIGN CONJECTURE | 0 | n/a (is the substrate) | yes by construction | ADJACENT (EFT/validated numerics — arithmetic KNOWN, account discipline candidate-new) | L0 (everything) | Gate G0.2 certifies or refutes. Highest structural stake in Layer 0. — *transport PROVEN; single-account composition = DESIGN CONJECTURE*
 
 Source: `cella:archive/pre-canon/LEVER_AUDIT.md`
+
+
+## Bounds
+
+### U-1884 · Exact curve-divisor bounds on DBP corridors and radius-1/8 tubes · 🔧 shelf
+On either released route, conservative lower bounds include |rho+/-1|>=1/32, |m|,|1-m|>=1/192, |n|,|1-n|>=1/12288, |x_p-m|>=1/24576, and |y_p^2|>=1/6291456. On the radius-1/8 tube the corresponding bounds are 1/64, 1/512, 1/65536, 1/163840, and 1/131072000. — *Certified rational bounds*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_DIVISOR_REDUCTION_v1.0.md`
+
+
+## Open Problems
+
+### U-1891 · Generic compositional semantics for arbitrary six-opcode period programs
+Arbitrary programs remain open because generic compositional complex-disk branch and denominator witnesses, together with a program-derived Cauchy-tail theorem, have not been constructed; relaxing sealed-spec equality alone would execute the wrong fixed kernel. — *OPEN*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md`
 
 
 ## Non-Results

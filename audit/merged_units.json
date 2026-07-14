@@ -9255,7 +9255,10 @@
    "source": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex",
    "claim_key": "57a5f6caf708",
    "subject": "kummer-wreath-towers",
-   "id": "U-1643"
+   "id": "U-1643",
+   "also_appears": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md"
+   ]
   },
   {
    "kind": "definition",
@@ -9267,7 +9270,10 @@
    "source": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex",
    "claim_key": "eaae92dda5c6",
    "subject": "branch-stratification-computational",
-   "id": "U-1649"
+   "id": "U-1649",
+   "also_appears": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md"
+   ]
   },
   {
    "kind": "worked-result",
@@ -9279,7 +9285,10 @@
    "source": "cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex",
    "claim_key": "4cfb41769e47",
    "subject": "branch-stratification-computational",
-   "id": "U-1670"
+   "id": "U-1670",
+   "also_appears": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md"
+   ]
   },
   {
    "kind": "formula",
@@ -9940,7 +9949,10 @@
    "loc": "Section 2, Corollary \\ref{cor:asymp}, lines 80-89",
    "source": "cella:research/paper/pfc_normal_forms.tex",
    "claim_key": "e8a98d723102",
-   "subject": "local-curvature-asymptotics"
+   "subject": "local-curvature-asymptotics",
+   "also_appears": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md"
+   ]
   },
   {
    "id": "U-0535",
@@ -16664,7 +16676,10 @@
    "source": "cella:docs/files/LOCAL_CURVATURE_CALCULUS_COMPLETE_v1.0.md",
    "claim_key": "147e670b0c5d",
    "subject": "local-curvature-asymptotics",
-   "id": "U-1485"
+   "id": "U-1485",
+   "also_appears": [
+    "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md"
+   ]
   },
   {
    "kind": "corollary",
@@ -23546,6 +23561,664 @@
    "loc": "lines 133-140",
    "source": "cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md",
    "claim_key": "627922681f49"
+  },
+  {
+   "kind": "theorem",
+   "name": "Exact upper and lower DBP corridor lifts",
+   "statement": "Let U^o=C\\{0,+i,-i} and rho^2=1+sigma^2. The rational polygon gamma_up with vertices (1,0),(1/2,1),(1/2,3/2),(-1/2,3/2),(-1/2,1/2),(1/2,1/2),(1/2,1),(1,0), and its conjugate gamma_down, lift uniquely from (sigma,rho)=(1,+sqrt(2)) to (1,-sqrt(2)). Their reduced words are a_+ and a_-^(-1), their winding vectors are (0,1,0) and (0,0,-1), and the open radius-1/8 tubes avoid 0,+i,-i.",
+   "tag_from_source": "Claim 1-3",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP exact corridor",
+    "rho^2=1+sigma^2",
+    "a_+",
+    "a_-^(-1)",
+    "radius-1/8 tube"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "3-26",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1881",
+   "claim_key": "2f1f459f85d8"
+  },
+  {
+   "kind": "proposition",
+   "name": "DBP corridor lateral pole-side calibration",
+   "statement": "On the upper return stem sigma(h)=1+h(-1/2+i), 0<h<=1, the continued terminal sheet has Im(rho)<0 and therefore Im(m)<0 for m=1/2-1/(2rho); the conjugate lower stem has Im(m)>0. Thus upper selects delta_-^up and lower selects delta_-^down on the exact interval h_0=1.",
+   "tag_from_source": "exact algebraic sign argument",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "lateral calibration",
+    "Im(m)",
+    "delta_-^up",
+    "delta_-^down"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "3-40",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_CORRIDOR_LATERAL_CALIBRATION_v1.0.md",
+   "id": "U-1882",
+   "claim_key": "0c8a3c12958c"
+  },
+  {
+   "kind": "identity",
+   "name": "DBP corridor divisor reduction in Q(rho)",
+   "statement": "With rho^2=1+sigma^2: (rho-1)(rho+1)=sigma^2, m=(rho-1)/(2rho), 1-m=(rho+1)/(2rho), 1-2m=1/rho, n=-(rho-1)^2/(4rho), 1-n=(rho+1)^2/(4rho), c=(rho-1)/(rho+1), x_p=-2/(rho-1), x_p-1=-(rho+1)/(rho-1), x_p-m=-(rho+1)^2/(2rho(rho-1)), and y_p^2=-(rho+1)^3/(rho(rho-1)^3).",
+   "tag_from_source": "exact reductions",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP divisor reduction",
+    "x_p",
+    "y_p^2",
+    "rho"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "16-34",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_DIVISOR_REDUCTION_v1.0.md",
+   "id": "U-1883",
+   "claim_key": "6ce07f5247d8"
+  },
+  {
+   "kind": "bound",
+   "name": "Exact curve-divisor bounds on DBP corridors and radius-1/8 tubes",
+   "statement": "On either released route, conservative lower bounds include |rho+/-1|>=1/32, |m|,|1-m|>=1/192, |n|,|1-n|>=1/12288, |x_p-m|>=1/24576, and |y_p^2|>=1/6291456. On the radius-1/8 tube the corresponding bounds are 1/64, 1/512, 1/65536, 1/163840, and 1/131072000.",
+   "tag_from_source": "Certified rational bounds",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "corridor clearance bounds",
+    "radius-1/8 tube",
+    "y_p^2"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "36-62",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_DIVISOR_REDUCTION_v1.0.md",
+   "id": "U-1884",
+   "claim_key": "592880f6bcb5"
+  },
+  {
+   "kind": "theorem",
+   "name": "Relative homology transport along the two exact DBP corridors",
+   "statement": "Modulo Lambda_ell=Z[A]+Z[B], G_up[delta_+]=[delta_-^up] and G_down[delta_+]=[delta_-^down]. Reversal of the odd local branch meridian changes only the compact Picard-Lefschetz correction at this quotient level.",
+   "tag_from_source": "Claim 5",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "relative homology transport",
+    "G_up",
+    "G_down",
+    "Lambda_ell"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "27-47",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1885",
+   "claim_key": "18106f8b4705"
+  },
+  {
+   "kind": "definition",
+   "name": "Endpoint relative-class basis for the DBP Legendre third-kind family",
+   "statement": "At u_-=(sigma=1,rho=-sqrt(2)), use the ordered basis (A_-,B_-,mu_-,delta_-^up), compact intersection matrix [[0,1],[-1,0]], boundary vector (0,0,0,1), compact submodule Z[A_-]+Z[B_-], and quotient basis (mu_-,delta_-^up).",
+   "tag_from_source": "basis manifest",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "relative-class basis",
+    "A_-",
+    "B_-",
+    "mu_-",
+    "delta_-^up"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "1",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/DBP_RELATIVE_CLASS_BASIS_MANIFEST_v1.0.json",
+   "id": "U-1886",
+   "claim_key": "3338de7298d1"
+  },
+  {
+   "kind": "identity",
+   "name": "DBP lateral and CPV class coordinates",
+   "statement": "In the basis (A_-,B_-,mu_-,delta_-^up), delta_up=(0,0,0,1), delta_down=(0,0,1,1), delta_up-delta_down=-mu, and delta_CPV=(delta_up+delta_down)/2=(0,0,1/2,1). In the compact quotient their coordinates are (0,1), (1,1), and (1/2,1).",
+   "tag_from_source": "Result",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "delta_CPV",
+    "delta_up-delta_down=-mu",
+    "relative class coordinates"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "18-25",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/CCE_3_STAGE_REPORT_v1.0.md",
+   "id": "U-1887",
+   "claim_key": "5bbc56c0cd71"
+  },
+  {
+   "kind": "proposition",
+   "name": "Minimal coefficient-ring diamond for DBP relative classes",
+   "statement": "The legal coefficient rings form the diamond Z -> Z[1/2], Z -> Z[i], Z[1/2] -> Z[1/2,i], Z[i] -> Z[1/2,i]. The minimal rings are Z for delta_up and delta_down, Z[1/2] for delta_CPV, Z[i] for i delta_up and i delta_down, and Z[1/2,i] for i delta_CPV.",
+   "tag_from_source": "coefficient ring diamond",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Z[1/2,i]",
+    "coefficient ring diamond",
+    "delta_CPV"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "1",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/DBP_COEFFICIENT_RING_DIAMOND_v1.0.json",
+   "id": "U-1888",
+   "claim_key": "b152addab511"
+  },
+  {
+   "kind": "obstruction",
+   "name": "Boundary obstruction to an integral replacement for Gaussian phase",
+   "statement": "For a relative class with primitive boundary beta, partial(i delta)=i beta lies outside Z beta, and adding closed cycles changes the boundary by zero. Hence multiplication by i cannot be replaced by an integral relative class operation.",
+   "tag_from_source": "proves impossibility",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Gaussian phase",
+    "boundary obstruction",
+    "i beta"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "38-42",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/CCE_3_STAGE_REPORT_v1.0.md",
+   "id": "U-1889",
+   "claim_key": "3d082eb9a5e5"
+  },
+  {
+   "kind": "theorem",
+   "name": "Arbitrary-precision bounded evaluation of the two DBP observables",
+   "statement": "For each target in {primary, dual_cpv} and every integer target_bits>=16, the finite six-operation kernel grammar produces an exact dyadic bracket meeting the requested width. The primary normalization retains the -2 pi enclosure, while the dual certificate uses exact zero CPV of the polar kernel and no runtime pole crossing.",
+   "tag_from_source": "COMPLETE",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "bounded DBP evaluation",
+    "target_bits>=16",
+    "exact dyadic bracket",
+    "dual_cpv"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "3-16",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md",
+   "id": "U-1890",
+   "claim_key": "f1818ed47a6c"
+  },
+  {
+   "kind": "open problem",
+   "name": "Generic compositional semantics for arbitrary six-opcode period programs",
+   "statement": "Arbitrary programs remain open because generic compositional complex-disk branch and denominator witnesses, together with a program-derived Cauchy-tail theorem, have not been constructed; relaxing sealed-spec equality alone would execute the wrong fixed kernel.",
+   "tag_from_source": "OPEN",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "generic period program",
+    "complex disk semantics",
+    "Cauchy tail theorem"
+   ],
+   "subject": "exact-certified-computation",
+   "loc": "11-16",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md",
+   "id": "U-1891",
+   "claim_key": "9ba71320ae12"
+  },
+  {
+   "kind": "definition",
+   "name": "Marked relative Legendre fibre for the DBP K/E/Pi connection",
+   "statement": "In u=x/m coordinates the ordered branch sections are 0,1,q=1/m,infinity and the selected third-kind pole is p=1/n. The marking has A equal to the doubled selected lift [0,1], B the doubled arc [1,q] with holomorphic period +2iK(1-m), mu the positive pole meridian, delta the selected lateral lift, A.B=+1, and partial(A,B,mu,delta)=(0,0,0,beta).",
+   "tag_from_source": "Marking",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP marked Legendre fibre",
+    "q=1/m",
+    "p=1/n",
+    "A.B=+1"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "3-26",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+   "id": "U-1892",
+   "claim_key": "8d18f79c81d8"
+  },
+  {
+   "kind": "proposition",
+   "name": "Exact signed branch crossing on the DBP corridors",
+   "statement": "Along the upper corridor q=1/m crosses (0,1) once from the lower to the upper half-plane; the lower conjugate corridor crosses from upper to lower. The crossing occurs at sigma=i/2, rho=-sqrt(3)/2, q=4sqrt(3)-6 in (0,1), with signed crossing numbers +1 and -1.",
+   "tag_from_source": "exact braid",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "q branch crossing",
+    "4sqrt(3)-6",
+    "signed crossing number"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "28-71",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+   "id": "U-1893",
+   "claim_key": "46c0353abe8b"
+  },
+  {
+   "kind": "theorem",
+   "name": "Absolute Picard-Lefschetz calibration for the two DBP corridors",
+   "statement": "The compact actions are G_up(A)=A+2B, G_up(B)=B and G_down(A)=A-2B, G_down(B)=B. On the relative contour, G_up(delta_+)=delta_-^up+B_- and G_down(delta_+)=delta_-^down-B_-, so lambda_up=B_- and lambda_down=-B_-.",
+   "tag_from_source": "absolute calibration",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "Picard-Lefschetz calibration",
+    "lambda_up=B",
+    "lambda_down=-B"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "73-102",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+   "id": "U-1894",
+   "claim_key": "b3f801c449c3"
+  },
+  {
+   "kind": "identity",
+   "name": "DBP absolute relative transport matrices and CPV cancellation",
+   "statement": "In route-specific bases (A_-,B_-,mu_-,delta_-^up/down), the column matrices are M_up=[[1,0,0,0],[2,1,0,1],[0,0,1,0],[0,0,0,1]] and M_down=[[1,0,0,0],[-2,1,0,-1],[0,0,1,0],[0,0,0,1]]. They give G_up(delta_+)-G_down(delta_+)=2B_--mu_- and (G_up(delta_+)+G_down(delta_+))/2=delta_-^CPV.",
+   "tag_from_source": "boxed",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "relative transport matrices",
+    "CPV compact correction cancellation",
+    "2B-mu"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "104-141",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+   "id": "U-1895",
+   "claim_key": "b4ae7ce7e4f8"
+  },
+  {
+   "kind": "identity",
+   "name": "Exact DBP rank-three K/E/Pi connection",
+   "statement": "For Y=(K(m),E(m),Pi(m^2/(2m-1);m))^T, Y'=M(m)Y with rows (-1/(2m),-1/(2m(m-1)),0), (-1/(2m),1/(2m),0), and (1/(m(m-1)),(4m-1)/(2m(m-1)^2),-(2m^2+2m-1)/(2m(m-1)(2m-1))). Its singular locus is m=0,1/2,1,infinity.",
+   "tag_from_source": "exact rational connection",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP K E Pi connection",
+    "Y'=M(m)Y",
+    "m^2/(2m-1)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "7-12",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/verify_cce5_full_puncture_germs.py",
+   "id": "U-1896",
+   "claim_key": "95d77d812a58"
+  },
+  {
+   "kind": "identity",
+   "name": "Holomorphic period continuation under the calibrated DBP braid",
+   "statement": "Under the chosen orientation, K(m_+) continues to K(m_-) +/- 2iK(1-m_-), the period realization of A -> A +/- 2B.",
+   "tag_from_source": "scalar check",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "K continuation law",
+    "A -> A +/- 2B"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "143-166",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+   "id": "U-1897",
+   "claim_key": "5571aa297e54"
+  },
+  {
+   "kind": "theorem",
+   "name": "Fixed-curve trace-path comparison on E_128",
+   "statement": "With A_E the primitive real-projective-circle lift and mu_E the positive pole meridian, [Gamma_-^up]=[Gamma_+]+[A_E] and [Gamma_-^down]=[Gamma_+]+[A_E]+[mu_E]. Thus the upper comparison coordinates are (a,b,c)=(1,0,0), while the lower meridian coordinate is c+1=1.",
+   "tag_from_source": "exact relative comparison integers",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "E_128 trace path comparison",
+    "Gamma_-",
+    "Gamma_+",
+    "(1,0,0)"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "168-195",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md",
+   "id": "U-1898",
+   "claim_key": "c04df8b70413"
+  },
+  {
+   "kind": "identity",
+   "name": "Local residues of the DBP K/E/Pi connection",
+   "statement": "The finite logarithmic residues are R_0=[[-1/2,1/2,0],[-1/2,1/2,0],[-1,-1/2,1/2]] and R_{1/2}=[[0,0,0],[0,0,0],[0,0,1/2]]. In z=1/m, R_infinity=[[1/2,0,0],[1/2,-1/2,0],[0,0,1/2]].",
+   "tag_from_source": "PROMOTED",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP connection residues",
+    "R_0",
+    "R_1/2",
+    "R_infinity"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "13-42",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md",
+   "id": "U-1899",
+   "claim_key": "9e5c59a20390"
+  },
+  {
+   "kind": "obstruction",
+   "name": "Non-logarithmic m=1 germ of the DBP connection",
+   "statement": "At m=1+x, M(1+x)=N_{-2}/x^2+N_{-1}/x+O(1), with N_{-2} having sole nonzero entry (3,2)=3/2 and N_{-1}=[[0,-1/2,0],[0,0,0],[1,1/2,-3/2]]. Therefore naive exponentiation of a residue at m=1 is invalid in the current basis.",
+   "tag_from_source": "explicitly confirms",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "m=1 double pole",
+    "N_-2",
+    "Levelt gauge obstruction"
+   ],
+   "subject": "periods-elliptic",
+   "loc": "44-63",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md",
+   "id": "U-1900",
+   "claim_key": "125160839c67"
+  },
+  {
+   "kind": "open problem",
+   "name": "Integral geometric calibration of the full regular DBP parameter-plane groupoid",
+   "statement": "Construct a source-compatible rational or meromorphic gauge at m=1 reducing the nilpotent double-pole germ to a proved normal form while retaining the integral marking, then supply based cleared loops, local-to-global marking comparisons, integral monodromy matrices, and fundamental-group relations.",
+   "tag_from_source": "ACTIVE_PROOF",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "full regular m-plane groupoid",
+    "meromorphic gauge",
+    "integral marking"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "58-79",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md",
+   "id": "U-1901",
+   "claim_key": "df462748fda8"
+  },
+  {
+   "kind": "identity",
+   "name": "Native DBP surface-sweep discriminant and norm-polar resultant",
+   "statement": "For N=(T-c^2V)Xi^2+(1-c)TH^2 and R=Xi^2+H^2, Disc_Xi(N)=-4(1-c)T(T-c^2V) and Res_[Xi:H](N,R)=c^2(T-cV)^2.",
+   "tag_from_source": "PROVED",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP surface sweep",
+    "Disc_Xi(N)",
+    "Res(N,R)",
+    "T-cV"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "8-45",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1902",
+   "claim_key": "cece9bf12887"
+  },
+  {
+   "kind": "identity",
+   "name": "Reduction of DBP surface-sweep base divisors to marked curve divisors",
+   "statement": "With x=2BV/Delta_2, m=B/(2rho), x_p=-2/B, the surface divisors V=0,V=T,T=0,T-cV=0,T-c^2V=0 correspond respectively to x=0,x=m,x=x_p,x=1,x=infinity. Thus the three excluded surface divisors are exactly the transported pole, branch point, and infinity.",
+   "tag_from_source": "marked-divisor table",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "surface to curve divisor reduction",
+    "Delta_2",
+    "x_p"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "274-321",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1903",
+   "claim_key": "4e700f8f4f35"
+  },
+  {
+   "kind": "bound",
+   "name": "Uniform exact exclusion radius for the released DBP surface sweeps",
+   "statement": "The five projective base points P_0=[0:1], P_m=[1:1], P_infinity=[1:0], P_1=[1:c], P_2=[1:c^2] have conservative pairwise chordal separation at least 1/26296576800. Hence epsilon_*=1/105186307200 gives disjoint exclusion neighborhoods and |T|,|T-cV|,|T-c^2V|>=epsilon_* along either released refined track.",
+   "tag_from_source": "uniform exact exclusion radius",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "epsilon_*",
+    "105186307200",
+    "chordal separation"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "361-423",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1904",
+   "claim_key": "d2f2785c9cf8"
+  },
+  {
+   "kind": "bound",
+   "name": "Quantitative curve-to-surface clearance transfer",
+   "statement": "If |T|>=epsilon_infinity, |T-cV|>=epsilon_1, and |T-c^2V|>=epsilon_2, then |Disc_Xi(N)|>=(8/5)epsilon_infinity epsilon_2, |Res(N,R)|>=epsilon_1^2/102400, |(1-c)T|>=(2/5)epsilon_infinity, and |T-c^2V|>=epsilon_2.",
+   "tag_from_source": "exact lower bounds",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "clearance transfer",
+    "epsilon_infinity",
+    "epsilon_1",
+    "epsilon_2"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "425-470",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1905",
+   "claim_key": "eea573fa84e0"
+  },
+  {
+   "kind": "theorem",
+   "name": "Exact clearance transfer and naturality on the native DBP swept image",
+   "statement": "For either exact lifted corridor, the refined representative transports in the complement of x_p,1,infinity; its four-quadrant angular lift and relative norm-cover fibre interval are collision-free; the swept chains form an integral isotopy in H_2(X_u,Y_u;Z); and G_eta^S L_{Z,u+}=L_{Z,u-}G_eta^C for eta in {up,down} on im L_Z.",
+   "tag_from_source": "Theorem CCE6.1",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "native swept image",
+    "G_eta^S L_Z",
+    "surface clearance transfer"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "493-526",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+   "id": "U-1906",
+   "claim_key": "df23c0662dbe"
+  },
+  {
+   "kind": "theorem",
+   "name": "Relative homology rank of the projective DBP norm-cover complement",
+   "statement": "For the smooth (2,2) complete-intersection surface S, X=S\\D_q and Y=D_infinity\\(D_q intersect D_infinity), one has H_2(X;Z)=Z^7, H_1(Y;Z)=Z^5, and the split relative exact sequence gives H_2(X,Y;Z)=Z^12.",
+   "tag_from_source": "proved",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "DBP norm cover topology",
+    "H_2(X,Y;Z)=Z^12",
+    "degree-four del Pezzo"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "26-134",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md",
+   "id": "U-1907",
+   "claim_key": "33004709ec7c"
+  },
+  {
+   "kind": "refutation",
+   "name": "Native DBP swept transfer is not whole-surface surjective",
+   "statement": "The source H_1(C^o,{Q_0,Q_m};Z) has rank four, R_Z L_Z=4 id makes L_Z injective on its admissible source, and H_2(X,Y;Z) has rank twelve. Therefore im L_Z is not H_2(X,Y;Z), with at least eight independent whole-surface directions outside the native carrier.",
+   "tag_from_source": "REFUTED",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "native image non-surjectivity",
+    "rank four versus twelve",
+    "im L_Z"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "136-156",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md",
+   "id": "U-1908",
+   "claim_key": "4fcffd35cb89"
+  },
+  {
+   "kind": "open problem",
+   "name": "Saturation of the native DBP rank-four surface sublattice",
+   "statement": "Determine the Smith normal form of im L_Z -> H_2(X,Y;Z), equivalently an integral intersection matrix for the four native generators against a dual basis or integral functionals detecting divisibility of L_Z(mu). Whole-lattice CPV non-descent remains open although whole-surface surjectivity is false.",
+   "tag_from_source": "genuinely open",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "native sublattice saturation",
+    "Smith normal form",
+    "whole-lattice CPV"
+   ],
+   "subject": "curvature-integrals-quadrics",
+   "loc": "158-178",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md",
+   "id": "U-1909",
+   "claim_key": "d304b17ce5cf"
+  },
+  {
+   "kind": "theorem",
+   "name": "Static strict-chamber exact root transport and contact-wall specialization",
+   "statement": "Exact rational polygonal continuation is valid throughout the full static strict chamber. Concavity checks the chamber inequality on every segment, affine nonvanishing of N_i-N_j and N_i+N_j checks H2, Sturm isolators transport fixed-charge routes, and charge-magnitude ordering supplies labels on multivariable routes. The wall classifier separates simple physical contact from zero-charge signed-sheet coincidence.",
+   "tag_from_source": "COMPLETE",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "static strict chamber",
+    "Sturm root transport",
+    "contact wall specialization"
+   ],
+   "subject": "branch-stratification-computational",
+   "loc": "3-17",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md",
+   "id": "U-1910",
+   "claim_key": "259dee5f59b6"
+  },
+  {
+   "kind": "open problem",
+   "name": "Complex loop and braid realization on the normalized incidence cover",
+   "statement": "Construct exact based complex loop representatives, execute their braids upstairs on the normalized incidence cover, prove refinement independence, and compare the resulting action with the calibrated DBP route groupoid.",
+   "tag_from_source": "ACTIVE_PROOF",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "complex braid realization",
+    "normalized incidence loops",
+    "refinement independence"
+   ],
+   "subject": "branch-stratification-computational",
+   "loc": "10-11",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md",
+   "id": "U-1911",
+   "claim_key": "ae0a32adcd1f"
+  },
+  {
+   "kind": "theorem",
+   "name": "Finite-tower naturality of exact role recharts",
+   "statement": "Let J_N=Q[D,S]_{>=1}/(D,S)^{N+1} and tau_{N,r}:J_N->J_r for 2<=r<=N. On the regular active-role locus, both exact generators s,t commute with truncation; hence tau_{N,r}(w f)=w tau_{N,r}(f) for every finite word w in <s,t>. This is a projective-system theorem and does not assert analytic convergence of an infinite germ.",
+   "tag_from_source": "PROMOTED",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "finite-tower naturality",
+    "role rechart",
+    "tau_N_r",
+    "J_N"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "3-46",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md",
+   "id": "U-1912",
+   "claim_key": "6de2a9ef5f33"
+  },
+  {
+   "kind": "refutation",
+   "name": "No unreduced full-carrier equivalence among role, horizon, and elliptic fibres",
+   "statement": "A structure-preserving full-carrier equivalence is false: the role, five-sheet horizon, and rank-four elliptic fibres have incompatible dimension or cardinality, isotropy, and monodromy. Any remaining equivalence target must first reduce each realization to a common selected skeleton.",
+   "tag_from_source": "false",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "full-carrier equivalence",
+    "selected skeleton",
+    "invariant mismatch"
+   ],
+   "subject": "role-jet-orbit-invariants",
+   "loc": "24-28",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_STAGE_REPORT_v1.0.md",
+   "id": "U-1913",
+   "claim_key": "4b3bf56b33ac"
+  },
+  {
+   "kind": "open problem",
+   "name": "Off-diagonal role-rechart covariance of the curvature Laurent laws",
+   "statement": "The arbitrary-transverse diagonal-germ result does not prove full role-rechart covariance; an off-diagonal tensor pullback, divisor-unit law, curvature replay, and corner-incidence transport remain required.",
+   "tag_from_source": "ACTIVE_PROOF",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "role-rechart curvature covariance",
+    "off-diagonal tensor pullback"
+   ],
+   "subject": "local-curvature-asymptotics",
+   "loc": "95-99",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md",
+   "id": "U-1914",
+   "claim_key": "dd5308d6c120"
+  },
+  {
+   "kind": "theorem",
+   "name": "Exact lossless two-bus AC-fold cover",
+   "statement": "For rational P,Q,X,E with X,E>0, F(v)=v^2+(2QX-E^2)v+X^2(P^2+Q^2) has discriminant Delta=E^4-4E^2QX-4P^2X^2. On Delta>0 its normalized sheets are v_+=(E^2-2QX+sqrt(Delta))/2 and v_-=(E^2-2QX-sqrt(Delta))/2; the no-load physical section selects the high-voltage sheet v=E^2.",
+   "tag_from_source": "PROMOTED",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "two-bus AC fold",
+    "AC discriminant",
+    "high-voltage sheet"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "6-36",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md",
+   "id": "U-1915",
+   "claim_key": "3a711c04cdef"
+  },
+  {
+   "kind": "theorem",
+   "name": "Winding groupoid and parity reduction of the AC fold",
+   "statement": "Native morphisms carry integer winding about Delta=0; composition adds winding, reversal negates it, and the target sheet swaps exactly for odd winding. The reduction on morphisms is Z->C_2, k->k mod 2. It is full and essentially surjective onto its declared two-sheet parity image but is not faithful, with kernel 2Z.",
+   "tag_from_source": "PROMOTED / REFUTED",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "AC-fold winding groupoid",
+    "Z to C_2",
+    "kernel 2Z"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "26-30; 59-80",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md",
+   "id": "U-1916",
+   "claim_key": "248dc0c78f84"
+  },
+  {
+   "kind": "example",
+   "name": "Precommitted exact AC-fold root fixture",
+   "statement": "At (P,Q,X,E)=(1,0,1,2), F(v)=v^2-4v+1, Delta=12, v_high=2+sqrt(3) lies in (3,4), and v_low=2-sqrt(3) lies in (0,1). One loop swaps the roots and two loops fix them.",
+   "tag_from_source": "hostile fixture",
+   "reuse_shelf": true,
+   "internal_terms": [
+    "AC-fold fixture",
+    "2+sqrt(3)",
+    "2-sqrt(3)"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "47-57",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md",
+   "id": "U-1917",
+   "claim_key": "9e6cdd1ddb2a"
+  },
+  {
+   "kind": "open problem",
+   "name": "DBP-arm reduction functors and three-way selected-skeleton coherence",
+   "statement": "Construct the two DBP-arm functors into the same typed selected skeleton used by the AC fold, then prove componentwise well-definedness, fullness, faithfulness, essential surjectivity, and the comparison diagrams. The AC-fold construction alone does not establish a three-way natural isomorphism.",
+   "tag_from_source": "ACTIVE_PROOF",
+   "reuse_shelf": false,
+   "internal_terms": [
+    "DBP-arm reduction functor",
+    "three-way coherence",
+    "selected skeleton"
+   ],
+   "subject": "monodromy-branched-covers",
+   "loc": "94-98",
+   "source": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md",
+   "id": "U-1918",
+   "claim_key": "b966c08c92b2"
   }
  ],
  "counts": {

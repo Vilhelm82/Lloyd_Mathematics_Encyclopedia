@@ -1,11 +1,16 @@
 # Inventory — Monodromy of branched covers and Galois obstructions
 
-_132 consolidated items (65 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/monodromy-branched-covers.md)._
+_141 consolidated items (65 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/monodromy-branched-covers.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/monodromy-branched-covers.md)
 
 
 ## Theorems
+
+### U-1894 · Absolute Picard-Lefschetz calibration for the two DBP corridors · 🔧 shelf
+The compact actions are G_up(A)=A+2B, G_up(B)=B and G_down(A)=A-2B, G_down(B)=B. On the relative contour, G_up(delta_+)=delta_-^up+B_- and G_down(delta_+)=delta_-^down-B_-, so lambda_up=B_- and lambda_down=-B_-. — *absolute calibration*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md`
 
 ### U-0891 · Birational normalization of the signed-distance incidence curve (Thm 2v)
 ESTABLISHED — strengthened. Entry v2, Thm 2(v): phi : C -> X is birational, and under (H1)/(H2) C is smooth, hence normal, hence the affine normalization of X (smooth + finite-birational proof; the v1 draft's false affine one-liner deleted, counterexample A^1 vs A^1 \ {0}). — *ESTABLISHED [v1.3]*
@@ -20,6 +25,16 @@ Source: `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1
 - *restatement*: entropy non-radicality (degree 10) (U-0973, `cella:docs/files/RESEARCH_LOG.md`)
 - *restatement*: Witnesses for Theorem entropy, point B (U-1750, `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1_0.tex`)
 - *restatement*: Primitive-element proof K = F(gamma) (U-1174, `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`)
+
+### U-1915 · Exact lossless two-bus AC-fold cover · 🔧 shelf
+For rational P,Q,X,E with X,E>0, F(v)=v^2+(2QX-E^2)v+X^2(P^2+Q^2) has discriminant Delta=E^4-4E^2QX-4P^2X^2. On Delta>0 its normalized sheets are v_+=(E^2-2QX+sqrt(Delta))/2 and v_-=(E^2-2QX-sqrt(Delta))/2; the no-load physical section selects the high-voltage sheet v=E^2. — *PROMOTED*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md`
+
+### U-1881 · Exact upper and lower DBP corridor lifts · 🔧 shelf
+Let U^o=C\{0,+i,-i} and rho^2=1+sigma^2. The rational polygon gamma_up with vertices (1,0),(1/2,1),(1/2,3/2),(-1/2,3/2),(-1/2,1/2),(1/2,1/2),(1/2,1),(1,0), and its conjugate gamma_down, lift uniquely from (sigma,rho)=(1,+sqrt(2)) to (1,-sqrt(2)). Their reduced words are a_+ and a_-^(-1), their winding vectors are (0,1,0) and (0,0,-1), and the open radius-1/8 tubes avoid 0,+i,-i. — *Claim 1-3*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md`
 
 ### U-1039 · Generic irreducibility (minimality) of the degree-16 and degree-22 norms (C4)
 The degree-16 and degree-22 norms are generically irreducible (minimal) — ESTABLISHED (C4, k-uniform; GO 07-10). The generic degree-16 and degree-22 fields therefore exist as fields. Groups remain unknown; the census experiment below is unchanged and still requires specialized witnesses. — *ESTABLISHED [v1.3]*
@@ -60,6 +75,11 @@ Source: `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
 - *restatement*: E-003 (U-0960, `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`)
 - *restatement*: horizon swap as axial reflection (U-1053, `cella:docs/files/RESEARCH_LOG.md`)
 - *restatement*: Reflection quotient F(m)/<tau> = F(u) (U-1191, `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`)
+
+### U-1885 · Relative homology transport along the two exact DBP corridors · 🔧 shelf
+Modulo Lambda_ell=Z[A]+Z[B], G_up[delta_+]=[delta_-^up] and G_down[delta_+]=[delta_-^down]. Reversal of the odd local branch meridian changes only the compact Picard-Lefschetz correction at this quotient level. — *Claim 5*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_POSITIVE_CLEARANCE_THEOREM_v1.0.md`
 
 ### U-1707 · S5 obstruction, seed mass (Thm 4.1 / thm:S5) · 🔧 shelf
 Over $\Q(M,Q_1,\dots,Q_4)$ the polynomial $\mathcal N(u)$ is irreducible with Galois group $S_5$. Consequently the seed mass-square $u=m^2$ of the non-extremal four-charge black hole admits no closed-form expression in radicals in the physical variables, and the boost parametrization cannot be inverted in radicals. — *computer-certified (proof heading); Dedekind reduction witnesses of cycle type (2,3)*
@@ -127,6 +147,11 @@ Source: `cella:docs/files/RESEARCH_LOG.md`
 - *corollary-of*: even-k reproduction check (k=4) (U-0990, `cella:docs/files/RESEARCH_LOG.md`)
 - *corollary-of*: odd-k wall identity at k=5 (U-1138, `cella:docs/files/RESEARCH_LOG.md`)
 
+### U-1916 · Winding groupoid and parity reduction of the AC fold · 🔧 shelf
+Native morphisms carry integer winding about Delta=0; composition adds winding, reversal negates it, and the target sheet swaps exactly for odd winding. The reduction on morphisms is Z->C_2, k->k mod 2. It is full and essentially surjective onto its declared two-sheet parity image but is not faithful, with kernel 2Z. — *PROMOTED / REFUTED*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md`
+
 ### U-0865 · Wreath laws for all m (Lemma A / Lemma B / gcd interpolation) · 🔧 shelf
 **Re-scored 2026-07-06 (papers of 2026-06-28):** wreath laws now PROVEN for all m (pure power ⇒ C_m, Lemma A; trinomial ⇒ S_m, Lemma B/B′; gcd interpolation C_gcd(m,k) ≀ S_{m/gcd} — the phased/scrambled ambiguity type is *graded* by d = gcd(m,k), one U(1) datum per cyclic layer) — *PROVEN*
 
@@ -160,6 +185,11 @@ Source: `cella:docs/files/GALOIS_K_ELLIPSE_RESEARCH_MAP_v1_4.md`
 past disc<0 conjugate pair, Re frozen e1/2; branch simple off origin
 
 Source: `cella:docs/files/RESEARCH_LOG.md`
+
+### U-1893 · Exact signed branch crossing on the DBP corridors · 🔧 shelf
+Along the upper corridor q=1/m crosses (0,1) once from the lower to the upper half-plane; the lower conjugate corridor crosses from upper to lower. The crossing occurs at sigma=i/2, rho=-sqrt(3)/2, q=4sqrt(3)-6 in (0,1), with signed crossing numbers +1 and -1. — *exact braid*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md`
 
 ### U-1010 · extremal chirality
 extremal chirality
@@ -742,6 +772,11 @@ Generic is not universal: special charge vectors degenerate (the banked `2^30 (3
 
 Source: `cella:docs/files/ALL_K_MONODROMY_THEOREM_NOTE_2026-07-10.md`
 
+### U-1917 · Precommitted exact AC-fold root fixture · 🔧 shelf
+At (P,Q,X,E)=(1,0,1,2), F(v)=v^2-4v+1, Delta=12, v_high=2+sqrt(3) lies in (3,4), and v_low=2-sqrt(3) lies in (0,1). One loop swaps the roots and two loops fix them. — *hostile fixture*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md`
+
 ### U-1701 · Remark: the banked two-mechanism decomposition, explained
 **Remark (the banked two-mechanism decomposition, explained).** The corpus's discriminant decomposition — sheet-collision plus critical-sheet — acquires its monodromic content: the collisions are monodromically inert; the critical sheets generate everything. This also explains structurally why the k = 5 computation destroyed the affine (C_2)^4 torsor labeling: a fold exchanges two roots of a single local analytic branch, an operation with no relation to the sign-class labels, so no label structure can be monodromy-invariant once folds exist.
 
@@ -832,6 +867,14 @@ Source: `cella:archive/Reference_Material/papers/current/self_glue_monodromy.tex
 Source: `cella:docs/files/RESEARCH_LOG.md`
 
 
+## Open Problems
+
+### U-1918 · DBP-arm reduction functors and three-way selected-skeleton coherence
+Construct the two DBP-arm functors into the same typed selected skeleton used by the AC fold, then prove componentwise well-definedness, fullness, faithfulness, essential surjectivity, and the comparison diagrams. The AC-fold construction alone does not establish a three-way natural isomorphism. — *ACTIVE_PROOF*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/R3_AC_FOLD_INDEPENDENT_REALIZATION_THEOREM_v1.0.md`
+
+
 ## Named-Constructions
 
 ### U-1835 · generic algebraic setup for the axial cover · 🔧 shelf
@@ -839,6 +882,14 @@ $F_0=\Q(N_1,\ldots,N_k)$, $L=F_0(m)$, $w_i^2=m^2+N_i^2$, the $N_i$ algebraically
 $E=L(w_1,\ldots,w_k)$, $s=\sum_iw_i$, $F=F_0(M)$, $U=m^2$. — *(definitional setup, no status tag)*
 
 Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
+
+
+## Open Problems
+
+### U-1901 · Integral geometric calibration of the full regular DBP parameter-plane groupoid
+Construct a source-compatible rational or meromorphic gauge at m=1 reducing the nilpotent double-pole germ to a proved normal form while retaining the integral marking, then supply based cleared loops, local-to-global marking comparisons, integral monodromy matrices, and fundamental-group relations. — *ACTIVE_PROOF*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md`
 
 
 ## Conjectures

@@ -173,6 +173,7 @@ an exhibited intertwiner.
 
 ## Further established results
 
+- For each of the two fixed DBP observables and every integer `target_bits >= 16`, the bounded evaluator returns an exact dyadic enclosure meeting the requested width; the 192/256/384-bit set is a recertification matrix, not a scope ceiling. Status: machine-verified. Evidence: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md` · `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/verify_cce4_bounded_evaluation.py`
 - A coefficient object polynomial of known degree $k$ in a parameter is exactly reconstructed by evaluation at $k+1$ integer nodes and an exact Vandermonde solve, certified by replaying the defining identity. Status: proved. Evidence: `cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2_DELTA.md`
 - A decidable structural factorability predicate over an operation-DAG was proposed as the audit's most novel computational item, its evidence base was later invalidated, and an equivalent characterization line (type-only predicate plus additive-closure analysis) was set aside in favour of object-level multi-channel invariants; the predicate remains an open re-derivation target. Status: open. Evidence: `cella:archive/pre-canon/LEVER_AUDIT.md` · `cella:archive/Reference_Material/framework_design/HISTORICAL_RECORD.md`
 - A finite quotient/truncation negative-membership certificate (N2) requires the certified subspace to contain the entire image of the ideal under the quotient map, not merely sampled elements. Status: proved. Evidence: `cella:docs/architecture/CELLA_PATHFINDER_KERNEL_ARCHITECTURE_v1_2r_DELTA.md`
@@ -198,6 +199,7 @@ The complete itemised inventory for this subject — every catalogued result, de
 - B-043 (live): whether membership in a computational factoring class is decidable in advance from the operation-DAG, or only discoverable empirically, remains open after the proposed decidable predicate's evidence base was invalidated — a clean re-derivation target: prove or refute decidability of structural factorability of expression DAGs, with an independent referee check.
 - B-044 (settled): the proposed identification of the Kummer/cover, gauge, and chart arms as three readouts of one gauge-fibre holonomy operator is withdrawn, each arm scoped to its own domain; it would only reopen with an explicit intertwiner.
 - B-045 (live): whether the restricted composition lemma proved for the two fixed period-kernel programs generalizes to a general certified-arithmetic composition calculus for arbitrary straight-line programs remains open and deferred.
+- A generic six-opcode period program additionally needs compositional complex-disk branch and zero-free witnesses plus a program-derived Cauchy-tail theorem; merely relaxing the sealed fixed-program check does not provide those semantics. Evidence: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/05_cce4_evaluator/CCE_4_STAGE_REPORT_v1.0.md`
 
 ## Sources
 

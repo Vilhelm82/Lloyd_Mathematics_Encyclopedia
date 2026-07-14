@@ -12,6 +12,13 @@ The calculus then asks a fingerprint/faithfulness question that recurs at severa
 
 Much of the calculus is machine-checked in exact rational arithmetic: the first- and second-order group-law identities, the coupling-carrier Jacobian factorization, the anisotropy-as-squared-norm identity, the gauge-normal-form/carrier decomposition, and the isotypic shape-moment decomposition all carry symbolic verification certificates, with several results (the finite-jet action, the completeness criterion, the exact rational closure of role transposition) proved as theorems rather than merely checked numerically. One direction of the calculus is deliberately left open as a conjecture — the converse of the fingerprint-faithfulness statement — and a proposed comparison between the role-permutation group and an unrelated monodromy group acting on a different construction was examined and explicitly closed as having no canonical comparison map, rather than left dangling.
 
+The finite-order actions are now compatible as one projective system: active
+recharting commutes exactly with truncation between any two finite jet orders.
+This removes an order-by-order ambiguity without asserting analytic
+convergence of an infinite germ. Conversely, the role, five-sheet horizon and
+rank-four elliptic carriers are not equivalent before reduction; their common
+comparison target must be an explicitly selected skeleton.
+
 ## Entries
 
 ### E-0033 · Birational $S_3$ action on relation jets via active role transposition (role-jet orbit calculus)
@@ -146,6 +153,15 @@ Much of the calculus is machine-checked in exact rational arithmetic: the first-
 **Relationship to classical.** novel (nearest neighbor: bilinear pairing plus implicit function theorem with a fixed output); confidence medium. See NOMENCLATURE row N-029.
 **Connections.** (none recorded)
 
+### E-0165 · Finite-tower naturality of active role recharts
+**Corpus alias.** "finite-tower naturality" in source material
+**In plain terms.** Re-solving a relation for another output role is compatible across every finite Taylor order: calculating at high order and truncating gives exactly the same jet as truncating first and calculating only at the lower order.
+**Precise statement.** Let $J_N=\mathbb Q[D,S]_{\ge1}/(D,S)^{N+1}$ and $\tau_{N,r}:J_N\to J_r$ for $2\le r\le N$. On the regular active-role locus, the swap generator $s$ and recursively defined inverse-rechart generator $t$ commute with $\tau_{N,r}$; hence $$\tau_{N,r}(wf)=w\tau_{N,r}(f)$$ for every finite word $w\in\langle s,t\rangle$. This is a projective-system theorem at all finite orders, not an assertion of convergence for an infinite analytic germ.
+**Status.** proved
+**Evidence.** `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md`
+**Relationship to classical.** special-case-of functoriality of formal inverse series and finite jet truncation.
+**Connections.** (none recorded)
+
 ## Further established results
 
 None catalogued for this subject in the audited bundle (the `further` list is empty).
@@ -158,6 +174,7 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 **Open conjectures & directions (from the inventory):**
 
+- Construct explicit reduction functors from the role, horizon and elliptic carriers to a common selected skeleton; unreduced full-carrier equivalence is refuted by dimension, isotropy and monodromy mismatches. Evidence: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_STAGE_REPORT_v1.0.md`
 - KC3 (passive triviality kill condition): does there exist a permutation that changes channel_vector(g,H,r)? If so the invariant construction is falsified. — *armed* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md`
 - KC7 (completeness sanity, soft kill condition): do two surfaces exist with the same {sigma_1,...,sigma_{n-1}} and orientation data that are not related by gauge — *armed; soft* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md`
 - L3 (higher jets): is there an order-3 curvature analog (cubic/third fundamental form), and does the channel split extend to a holonomy tower HolSpec_r? — *[OPEN]* · `cella:archive/Reference_Material/papers/current/DBP_Curvature_Role_Reduction.md`

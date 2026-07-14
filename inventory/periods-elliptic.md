@@ -1,6 +1,6 @@
 # Inventory — Elliptic integrals, periods and isogenies
 
-_149 consolidated items (44 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/periods-elliptic.md)._
+_162 consolidated items (44 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/periods-elliptic.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/periods-elliptic.md)
 
@@ -52,6 +52,11 @@ Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants
 - *restatement*: Source pole and residue for -iΘ (U-0746, `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`)
 - *restatement*: Stage-1 residue theorem (P·Res=4) (U-1224, `cella:archive/pre-canon/LEADS.md`)
 - *restatement*: Residue theorem explains the imaginary artifact (U-0569, `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`)
+
+### U-1898 · Fixed-curve trace-path comparison on E_128 · 🔧 shelf
+With A_E the primitive real-projective-circle lift and mu_E the positive pole meridian, [Gamma_-^up]=[Gamma_+]+[A_E] and [Gamma_-^down]=[Gamma_+]+[A_E]+[mu_E]. Thus the upper comparison coordinates are (a,b,c)=(1,0,0), while the lower meridian coordinate is c+1=1. — *exact relative comparison integers*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md`
 
 ### U-1853 · Pole-free compilation of H_- (0.2) · 🔧 shelf
 \boxed{ H_-=\int_0^1 g_-(t)\,dt. } \tag{0.2} — *Result / boxed*
@@ -189,6 +194,11 @@ I_\epsilon-I_\epsilon^T = -t^7A_\epsilon \Bigg[ \Pi(n_\epsilon;m_\epsilon) -\fra
 
 Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
 
+### U-1882 · DBP corridor lateral pole-side calibration · 🔧 shelf
+On the upper return stem sigma(h)=1+h(-1/2+i), 0<h<=1, the continued terminal sheet has Im(rho)<0 and therefore Im(m)<0 for m=1/2-1/(2rho); the conjugate lower stem has Im(m)>0. Thus upper selects delta_-^up and lower selects delta_-^down on the exact interval h_0=1. — *exact algebraic sign argument*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_CORRIDOR_LATERAL_CALIBRATION_v1.0.md`
+
 ### U-0957 · Dual cancellation to smooth g_- · 🔧 shelf
 Dual cancellation to smooth (g_-) | Closed | Native route theorem v1.0 — *Closed*
 
@@ -205,6 +215,11 @@ lower continuation =
 I_dual_CPV - 4*pi*i
 
 Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
+
+### U-1888 · Minimal coefficient-ring diamond for DBP relative classes · 🔧 shelf
+The legal coefficient rings form the diamond Z -> Z[1/2], Z -> Z[i], Z[1/2] -> Z[1/2,i], Z[i] -> Z[1/2,i]. The minimal rings are Z for delta_up and delta_down, Z[1/2] for delta_CPV, Z[i] for i delta_up and i delta_down, and Z[1/2,i] for i delta_CPV. — *coefficient ring diamond*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/DBP_COEFFICIENT_RING_DIAMOND_v1.0.json`
 
 
 ## Propositions
@@ -522,6 +537,11 @@ Y^2 = X*(1 - X)*(1 - lambda*X)
 
 Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants_Corrected_Formulation.md`
 
+### U-1886 · Endpoint relative-class basis for the DBP Legendre third-kind family · 🔧 shelf
+At u_-=(sigma=1,rho=-sqrt(2)), use the ordered basis (A_-,B_-,mu_-,delta_-^up), compact intersection matrix [[0,1],[-1,0]], boundary vector (0,0,0,1), compact submodule Z[A_-]+Z[B_-], and quotient basis (mu_-,delta_-^up). — *basis manifest*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/DBP_RELATIVE_CLASS_BASIS_MANIFEST_v1.0.json`
+
 ### U-1030 · Function F_epsilon(x) · 🔧 shelf
 F_\epsilon(x) = A_\epsilon \frac{m_\epsilon}{m_\epsilon-n_\epsilon x} -B_\epsilon, \tag{1.9}
 
@@ -547,6 +567,11 @@ Source: `cella:archive/Reference_Material/papers/current/DBP_Curvature_Constants
 z=u+a_\epsilon+\frac bu, \qquad v=y\left(1-\frac b{u^2}\right). \tag{2.4}
 
 Source: `cella:research/paper/Theorems/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md`
+
+### U-1892 · Marked relative Legendre fibre for the DBP K/E/Pi connection · 🔧 shelf
+In u=x/m coordinates the ordered branch sections are 0,1,q=1/m,infinity and the selected third-kind pole is p=1/n. The marking has A equal to the doubled selected lift [0,1], B the doubled arc [1,q] with holomorphic period +2iK(1-m), mu the positive pole meridian, delta the selected lateral lift, A.B=+1, and partial(A,B,mu,delta)=(0,0,0,beta). — *Marking*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md`
 
 ### U-0734 · omega_1 (period control) · 🔧 shelf
 omega_1 =
@@ -1044,6 +1069,14 @@ Scalar primary--dual relation | not implied by the trace theorem — *open, not 
 Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR_GAP_LEDGER_v1.0.md`
 
 
+## Obstructions
+
+### U-1889 · Boundary obstruction to an integral replacement for Gaussian phase · 🔧 shelf
+For a relative class with primitive boundary beta, partial(i delta)=i beta lies outside Z beta, and adding closed cycles changes the boundary by zero. Hence multiplication by i cannot be replaced by an integral relative class operation. — *proves impossibility*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/CCE_3_STAGE_REPORT_v1.0.md`
+
+
 ## Named-Constructions
 
 ### U-1871 · Correction record / certification case law · 🔧 shelf
@@ -1052,6 +1085,24 @@ Source: `cella:research/campaigns/DBP_NATIVE_RELATIVE_PERIOD_EVALUATOR/DBP_NATIV
 > ⬆ supersedes U-0949
 
 Source: `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md`
+
+
+## Identitys
+
+### U-1895 · DBP absolute relative transport matrices and CPV cancellation · 🔧 shelf
+In route-specific bases (A_-,B_-,mu_-,delta_-^up/down), the column matrices are M_up=[[1,0,0,0],[2,1,0,1],[0,0,1,0],[0,0,0,1]] and M_down=[[1,0,0,0],[-2,1,0,-1],[0,0,1,0],[0,0,0,1]]. They give G_up(delta_+)-G_down(delta_+)=2B_--mu_- and (G_up(delta_+)+G_down(delta_+))/2=delta_-^CPV. — *boxed*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md`
+
+### U-1883 · DBP corridor divisor reduction in Q(rho) · 🔧 shelf
+With rho^2=1+sigma^2: (rho-1)(rho+1)=sigma^2, m=(rho-1)/(2rho), 1-m=(rho+1)/(2rho), 1-2m=1/rho, n=-(rho-1)^2/(4rho), 1-n=(rho+1)^2/(4rho), c=(rho-1)/(rho+1), x_p=-2/(rho-1), x_p-1=-(rho+1)/(rho-1), x_p-m=-(rho+1)^2/(2rho(rho-1)), and y_p^2=-(rho+1)^3/(rho(rho-1)^3). — *exact reductions*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/03_cce2_corridors/DBP_EXACT_CORRIDOR_DIVISOR_REDUCTION_v1.0.md`
+
+### U-1887 · DBP lateral and CPV class coordinates · 🔧 shelf
+In the basis (A_-,B_-,mu_-,delta_-^up), delta_up=(0,0,0,1), delta_down=(0,0,1,1), delta_up-delta_down=-mu, and delta_CPV=(delta_up+delta_down)/2=(0,0,1/2,1). In the compact quotient their coordinates are (0,1), (1,1), and (1/2,1). — *Result*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/04_cce3_relative_classes/CCE_3_STAGE_REPORT_v1.0.md`
 
 
 ## Worked-Examples
@@ -1070,6 +1121,19 @@ For these two DBP claims, the native evaluator may compile directly to the two f
 Source: `cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md`
 
 
+## Identitys
+
+### U-1896 · Exact DBP rank-three K/E/Pi connection · 🔧 shelf
+For Y=(K(m),E(m),Pi(m^2/(2m-1);m))^T, Y'=M(m)Y with rows (-1/(2m),-1/(2m(m-1)),0), (-1/(2m),1/(2m),0), and (1/(m(m-1)),(4m-1)/(2m(m-1)^2),-(2m^2+2m-1)/(2m(m-1)(2m-1))). Its singular locus is m=0,1/2,1,infinity. — *exact rational connection*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/verify_cce5_full_puncture_germs.py`
+
+### U-1897 · Holomorphic period continuation under the calibrated DBP braid · 🔧 shelf
+Under the chosen orientation, K(m_+) continues to K(m_-) +/- 2iK(1-m_-), the period realization of A -> A +/- 2B. — *scalar check*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/DBP_CCE5_ABSOLUTE_CALIBRATION_THEOREM_v1.0.md`
+
+
 ## Worked-Examples
 
 ### U-1870 · I_dual_CPV 220-digit certified value · 🔧 shelf
@@ -1078,6 +1142,22 @@ Source: `cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.
 > ⬆ supersedes U-0912
 
 Source: `cella:research/derivations/DUAL_CONSTANT_CLOSEOFF.md`
+
+
+## Identitys
+
+### U-1899 · Local residues of the DBP K/E/Pi connection · 🔧 shelf
+The finite logarithmic residues are R_0=[[-1/2,1/2,0],[-1/2,1/2,0],[-1,-1/2,1/2]] and R_{1/2}=[[0,0,0],[0,0,0],[0,0,1/2]]. In z=1/m, R_infinity=[[1/2,0,0],[1/2,-1/2,0],[0,0,1/2]]. — *PROMOTED*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md`
+
+
+## Obstructions
+
+### U-1900 · Non-logarithmic m=1 germ of the DBP connection · 🔧 shelf
+At m=1+x, M(1+x)=N_{-2}/x^2+N_{-1}/x+O(1), with N_{-2} having sole nonzero entry (3,2)=3/2 and N_{-1}=[[0,-1/2,0],[0,0,0],[1,1/2,-3/2]]. Therefore naive exponentiation of a residue at m=1 is invalid in the current basis. — *explicitly confirms*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/06_cce5_connection/CCE_5_FULL_PUNCTURE_LOCAL_GERM_AUDIT_v1.0.md`
 
 
 ## Non-Results

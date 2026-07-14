@@ -54,6 +54,13 @@ demonstration all carry symbolic certificates. The realization-poset framing and
 they are relayed here as asides alongside the standard commutative-algebra terms (ideal
 codimension, degree, primary decomposition, discriminant).
 
+The exact real chamber is now connected, not merely classified pointwise.
+Sturm isolators transport canonically labelled roots along arbitrary rational
+polygons while exact affine factor tests retain the strict-chamber hypotheses;
+at a wall the specialization separates physical contact from a zero-charge
+signed-sheet coincidence. Complex braid execution on the normalized incidence
+cover remains a separate problem.
+
 ## Entries
 
 ### E-0128 · Contact ideal projections match the sixteen signed wall hyperplanes
@@ -212,6 +219,15 @@ single minimal prime of the same degree 64, so no degree is lost on specializati
 **Relationship to classical.** not mapped to a nomenclature row in the supplied data.
 **Connections.** (none recorded)
 
+### E-0166 · Exact root transport throughout the static strict chamber
+**Corpus alias.** "static strict chamber" and "contact-wall specialization" in source material
+**In plain terms.** The five real roots can be followed exactly along any rational polygon inside the static chamber, even when all five physical parameters vary, and the limiting wall event distinguishes a genuine physical contact from a harmless coincidence caused by a vanishing signed charge.
+**Precise statement.** Along rational polygonal paths in the full strict chamber, concavity certifies the chamber inequality on each segment and exact nonvanishing of every affine $N_i-N_j$ and $N_i+N_j$ factor preserves the generic charge hypotheses. Adaptive Sturm isolation transports the roots; global simplicity and charge-magnitude order supply canonical labels, including through charge-zero crossings. At the contact wall, the exact specialization distinguishes simple physical contact from zero-charge signed-sheet coincidence while preserving the simple physical norm root.
+**Status.** machine-verified
+**Evidence.** `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md`
+**Relationship to classical.** special-case-of exact real-root continuation by Sturm sequences and discriminant-free chamber arguments.
+**Connections.** (none recorded)
+
 ## Further established results
 
 - The printed slice eliminant has typed degrees 20 (generic weighted), 12 in $(M,J)$ and 6 in
@@ -226,6 +242,7 @@ The complete itemised inventory for this subject — every catalogued result, de
 
 **Open conjectures & directions (from the inventory):**
 
+- Construct exact based complex loops on the normalized incidence cover, execute their braid action, prove refinement independence, and compare it with the calibrated DBP corridor groupoid. Evidence: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md`
 - Whether the square-lead law is D-borne (i.e. dies under separating deformation) is left as an open internal sub-verdict, alongside the CERTIFIED rational-point- — *[GROUNDED — Will "accept defaults" S-2026-07-05]; internal sub-verdicts CERTIFIED / EMPIRICAL / REFUTED / OPEN as quoted* · `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
 
 

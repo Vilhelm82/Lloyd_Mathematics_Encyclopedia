@@ -1,0 +1,52 @@
+{
+  "decisions": [
+    {
+      "new_name": "Fixed-curve trace-path comparison on E_128",
+      "relation": "distinct",
+      "existing": "U-1860",
+      "subject": "periods-elliptic",
+      "scope": "The candidate shares the trace-path object but does not state the new integral relative-homology coordinates.",
+      "ratified": true
+    },
+    {
+      "new_name": "Normalized four-charge incidence cover and true ramification ideal",
+      "relation": "duplicate",
+      "existing": "U-1649",
+      "subject": "branch-stratification-computational",
+      "scope": "Same normalized cover and relative Jacobian; campaign artifact is additional evidence, not a new theorem.",
+      "ratified": true
+    },
+    {
+      "new_name": "Generic inertia catalogue of the normalized four-charge cover",
+      "relation": "duplicate",
+      "existing": "U-1643",
+      "subject": "kummer-wreath-towers",
+      "scope": "Same generic colored-cycle inertia catalogue and unramified strata already catalogued from Paper IV.",
+      "ratified": true
+    },
+    {
+      "new_name": "Imported normalized-incidence realization degrees",
+      "relation": "duplicate",
+      "existing": "U-1670",
+      "subject": "branch-stratification-computational",
+      "scope": "Exact same seven Macaulay2 degree values.",
+      "ratified": true
+    },
+    {
+      "new_name": "Variable-transverse generic diagonal curvature law",
+      "relation": "superseded-by-existing",
+      "existing": "U-1485",
+      "subject": "local-curvature-asymptotics",
+      "scope": "The existing theorem is the arbitrary-dimensional generic quadratic-collapse law with transverse-coordinate-dependent units; the new three-dimensional weighted-jet replay is additional proof evidence.",
+      "ratified": true
+    },
+    {
+      "new_name": "Variable-transverse reflection curvature law",
+      "relation": "superseded-by-existing",
+      "existing": "U-1454",
+      "subject": "local-curvature-asymptotics",
+      "scope": "The existing arbitrary-dimensional parity-fixed theorem already permits transverse-dependent amplitudes and specializes to -14/B in dimension three; the new replay is additional proof evidence.",
+      "ratified": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "note": "adjudicate each: duplicate|supersedes-existing|superseded-by-existing|clash|distinct",
+ "candidates": [
+  {
+   "new_name": "Fixed-curve trace-path comparison on E_128",
+   "new_kind": "theorem",
+   "new_statement": "With A_E the primitive real-projective-circle lift and mu_E the positive pole meridian, [Gamma_-^up]=[Gamma_+]+[A_E] and [Gamma_-^down]=[Gamma_+]+[A_E]+[mu_E]. Thus the upper comparison coordinates are (a,b,c)=(1,0,0), while the lower meridian coordinate is c+1=1.",
+   "candidates": [
+    {
+     "existing": "U-1860",
+     "existing_name": "Dual path setup: physical sheet and X=1-z^2 substitution (§2)",
+     "jaccard": 0.09,
+     "existing_source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md",
+     "existing_status": "Result"
+    },
+    {
+     "existing": "U-1823",
+     "existing_name": "Theorem 6.1 — Primary anti-period (6.2)-(6.4)",
+     "jaccard": 0.08,
+     "existing_source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": "Theorem 6.1"
+    },
+    {
+     "existing": "U-1858",
+     "existing_name": "Primary path derivation: substitution X=1+z^2 and J_+ integral (§1, eq 1.1)",
+     "jaccard": 0.03,
+     "existing_source": "cella:research/derivations/DBP_NATIVE_RELATIVE_PERIOD_ROUTE_THEOREM_v1.0.md",
+     "existing_status": "Result"
+    },
+    {
+     "existing": "U-1817",
+     "existing_name": "Scope disclaimer on I_primary vs I_dual,CPV relation",
+     "jaccard": 0.03,
+     "existing_source": "cella:docs/files/DBP_LANDEN_TRACE_THEOREM_COMPLETE_v1.1.md",
+     "existing_status": "does not assert"
+    }
+   ]
+  }
+ ]
+}

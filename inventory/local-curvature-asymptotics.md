@@ -1,6 +1,6 @@
 # Inventory — Local curvature asymptotics at metric degeneracies
 
-_74 consolidated items (91 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/local-curvature-asymptotics.md)._
+_75 consolidated items (91 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/local-curvature-asymptotics.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/local-curvature-asymptotics.md)
 
@@ -915,3 +915,11 @@ Source: `cella:docs/files/mathematics_first_curvature_valuation_plan.md`
 \boxed{\text{scalar-curvature asymptotics become tropical / Newton-polytope data.}}
 
 Source: `cella:research/paper/Local_Curvature_Calculus_for_Inverse-Channel_Metrics.txt`
+
+
+## Open Problems
+
+### U-1914 · Off-diagonal role-rechart covariance of the curvature Laurent laws
+The arbitrary-transverse diagonal-germ result does not prove full role-rechart covariance; an off-diagonal tensor pullback, divisor-unit law, curvature replay, and corner-incidence transport remain required. — *ACTIVE_PROOF*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/LEAD7_VARIABLE_TRANSVERSE_WEIGHTED_JET_THEOREM_v1.0.md`

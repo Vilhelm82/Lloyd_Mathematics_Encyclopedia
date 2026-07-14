@@ -1,6 +1,6 @@
 # Inventory — Computational algebraic geometry of the branch-incidence cover
 
-_11 consolidated items (9 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/branch-stratification-computational.md)._
+_13 consolidated items (9 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/branch-stratification-computational.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/branch-stratification-computational.md)
 
@@ -17,6 +17,11 @@ Source: `cella:archive/Reference_Material/papers/current/galois_horizon_cover_v1
 - *restatement*: All named poset nodes nonempty after generic saturation (U-1288, `cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md`)
 - *restatement*: IR intersect IZ has codimension-two irreducible support (U-1347, `cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md`)
 - *restatement*: Scheme structure of even contact–difference nodes (U-1398, `cella:docs/files/WREATH_COVER_INERTIA_BRANCH_STRATIFICATION_v1_1_2026-07-11.md`)
+
+### U-1910 · Static strict-chamber exact root transport and contact-wall specialization · 🔧 shelf
+Exact rational polygonal continuation is valid throughout the full static strict chamber. Concavity checks the chamber inequality on every segment, affine nonvanishing of N_i-N_j and N_i+N_j checks H2, Sturm isolators transport fixed-charge routes, and charge-magnitude ordering supplies labels on multivariable routes. The wall classifier separates simple physical contact from zero-charge signed-sheet coincidence. — *COMPLETE*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_STAGE_REPORT_v1.0.md`
 
 ### U-0858 · THM-004
 Collapse walls are detected by norms of distinguished cover coordinates — *EVIDENCE*
@@ -82,3 +87,11 @@ Source: `cella:docs/files/MATHEMATICAL_OBJECT_EMERGENCE_LEDGER_v0_3.md`
 all 9 slices (8 registered + fresh perturbed s8) of the two-Cayley chassis CERTIFIED rational-point-free ×2 (dual independent certificates on 6). Tie locus per slice: deg 704 = two Q-irreducible Galois orbits of 352 [CERTIFIED 9/9, intrinsic + slate-generic + gauge-stable]; interiors independent full S_352 [EMPIRICAL, 120-prime Frobenius battery]; square-lead law is D-borne (dies under separating-form change) [CERTIFIED discriminating test]; 3 = chassis structural prime (factor 27 in tie generators, all slices). Identity target: class of N(D1·D2) in Q*/(Q*)². Authority: `campaigns/shape_witness/HUNT_ADDENDUM_v2_4.md` + `SPLIT_PROBE_PREDECL.md` (+A1/A2) + `rabinowitsch_records/`. Mechanism [OPEN]: formula-level factorization of the elimination — sole surviving class. Currency S-2026-07-05b: split probe FULLY GRADED (3a: pointwise-h REFUTED, norm-level identity; 3b.2: PER-DENOMINATOR, no cross-term law; A6/A7: all signs +1 ⟹ **N(D1)=+□, N(D2)=+□ individually at s1; N(D1·D2)=+□ all nine slices**); remaining OPEN = proof of the norm identity + formula origin (3b.3 miniature, gated). — *[GROUNDED — Will "accept defaults" S-2026-07-05]; internal sub-verdicts CERTIFIED / EMPIRICAL / REFUTED / OPEN as quoted*
 
 Source: `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+
+
+## Open Problems
+
+### U-1911 · Complex loop and braid realization on the normalized incidence cover
+Construct exact based complex loop representatives, execute their braids upstairs on the normalized incidence cover, prove refinement independence, and compare the resulting action with the calibrated DBP route groupoid. — *ACTIVE_PROOF*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/08_cce7_horizon/CCE_7_NORMALIZED_INCIDENCE_INERTIA_IMPORT_REPORT_v1.0.md`

@@ -1,11 +1,16 @@
 # Inventory — Total-curvature integrals of quadric families
 
-_34 consolidated items (1 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/curvature-integrals-quadrics.md)._
+_42 consolidated items (1 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/curvature-integrals-quadrics.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/curvature-integrals-quadrics.md)
 
 
 ## Theorems
+
+### U-1906 · Exact clearance transfer and naturality on the native DBP swept image · 🔧 shelf
+For either exact lifted corridor, the refined representative transports in the complement of x_p,1,infinity; its four-quadrant angular lift and relative norm-cover fibre interval are collision-free; the swept chains form an integral isotopy in H_2(X_u,Y_u;Z); and G_eta^S L_{Z,u+}=L_{Z,u-}G_eta^C for eta in {up,down} on im L_Z. — *Theorem CCE6.1*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md`
 
 ### U-1857 · Geometric identification of I_primary with total curvature integral (0A.1) · 🔧 shelf
 \boxed{ I_{\rm primary} =\int_{S_1}K_G\,dA =-2L(\Gamma_1^+). } \tag{0A.1}
@@ -50,6 +55,11 @@ At $s=1$, exact Legendre reduction of $L(\Gamma_1^+)$ gives
 \] — *Established*
 
 Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
+
+### U-1907 · Relative homology rank of the projective DBP norm-cover complement · 🔧 shelf
+For the smooth (2,2) complete-intersection surface S, X=S\D_q and Y=D_infinity\(D_q intersect D_infinity), one has H_2(X;Z)=Z^7, H_1(Y;Z)=Z^5, and the split relative exact sequence gives H_2(X,Y;Z)=Z^12. — *proved*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md`
 
 ### U-1825 · Surface-to-link close-off (7A.1) · 🔧 shelf
 The surface-to-link close-off proves
@@ -235,6 +245,22 @@ Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPI
 Source: `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md`
 
 
+## Identitys
+
+### U-1902 · Native DBP surface-sweep discriminant and norm-polar resultant · 🔧 shelf
+For N=(T-c^2V)Xi^2+(1-c)TH^2 and R=Xi^2+H^2, Disc_Xi(N)=-4(1-c)T(T-c^2V) and Res_[Xi:H](N,R)=c^2(T-cV)^2. — *PROVED*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md`
+
+
+## Refutations
+
+### U-1908 · Native DBP swept transfer is not whole-surface surjective · 🔧 shelf
+The source H_1(C^o,{Q_0,Q_m};Z) has rank four, R_Z L_Z=4 id makes L_Z injective on its admissible source, and H_2(X,Y;Z) has rank twelve. Therefore im L_Z is not H_2(X,Y;Z), with at least eight independent whole-surface directions outside the native carrier. — *REFUTED*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md`
+
+
 ## Remarks
 
 ### U-1838 · primary and dual channel status (weighted residue, principal-value jump) · 🔧 shelf
@@ -248,6 +274,30 @@ realization still requires a new differential-and-cycle theorem. — *(remark, n
 > ⬆ supersedes U-1708
 
 Source: `cella:archive/Reference_Material/papers/current/DBP_UNIFIED_THEOREM_SPINE_DRAFT_v0_1.tex`
+
+
+## Bounds
+
+### U-1905 · Quantitative curve-to-surface clearance transfer · 🔧 shelf
+If |T|>=epsilon_infinity, |T-cV|>=epsilon_1, and |T-c^2V|>=epsilon_2, then |Disc_Xi(N)|>=(8/5)epsilon_infinity epsilon_2, |Res(N,R)|>=epsilon_1^2/102400, |(1-c)T|>=(2/5)epsilon_infinity, and |T-c^2V|>=epsilon_2. — *exact lower bounds*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md`
+
+
+## Identitys
+
+### U-1903 · Reduction of DBP surface-sweep base divisors to marked curve divisors · 🔧 shelf
+With x=2BV/Delta_2, m=B/(2rho), x_p=-2/B, the surface divisors V=0,V=T,T=0,T-cV=0,T-c^2V=0 correspond respectively to x=0,x=m,x=x_p,x=1,x=infinity. Thus the three excluded surface divisors are exactly the transported pole, branch point, and infinity. — *marked-divisor table*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md`
+
+
+## Open Problems
+
+### U-1909 · Saturation of the native DBP rank-four surface sublattice
+Determine the Smith normal form of im L_Z -> H_2(X,Y;Z), equivalently an integral intersection matrix for the four native generators against a dual basis or integral functionals detecting divisibility of L_Z(mu). Whole-lattice CPV non-descent remains open although whole-surface surjectivity is false. — *genuinely open*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_WHOLE_SURFACE_TOPOLOGY_OBSTRUCTION_v1.0.md`
 
 
 ## Unit-1s
@@ -304,3 +354,11 @@ Source: `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md`
 1. The former Stage-A label "empirical arc-length identity" is superseded by Theorem (0.1). 2. The earlier numerical comparisons at \(s\in\{1/2,1,2\}\) remain useful regression checks but are no longer proof-bearing. 3. The later Gauss-map primitive correctly established local exactness; (3.4) supplies a global end-adapted primitive and (4.1)--(5.5) supply the missing boundary calculation. 4. The family-wide \(K/\Pi\) expression is now unconditional. 5. No claim about a dual surface cycle is promoted by this result. — *superseded / no longer proof-bearing / correctly established local exactness / now unconditional / no claim promoted (source's own audit-status language)*
 
 Source: `cella:research/derivations/DBP_SURFACE_TO_LINK_CLOSEOFF_v1.0.md`
+
+
+## Bounds
+
+### U-1904 · Uniform exact exclusion radius for the released DBP surface sweeps · 🔧 shelf
+The five projective base points P_0=[0:1], P_m=[1:1], P_infinity=[1:0], P_1=[1:c], P_2=[1:c^2] have conservative pairwise chordal separation at least 1/26296576800. Hence epsilon_*=1/105186307200 gives disjoint exclusion neighborhoods and |T|,|T-cV|,|T-c^2V|>=epsilon_* along either released refined track. — *uniform exact exclusion radius*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md`

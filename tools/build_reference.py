@@ -125,11 +125,17 @@ def rebuild_all(root: Path):
         for line in (AUDIT / "chunks.md").read_text().splitlines():
             m = re.search(r"`cella:([^`]+)`", line)
             if m: inscope.add(m.group(1))
+    for pending_path in glob.glob(str(AUDIT / "updates" / "*" / "pending.json")):
+        pending = json.loads(Path(pending_path).read_text())
+        for reference in pending.get("files", []):
+            namespace, separator, relative = reference.partition(":")
+            if separator and namespace == "cella":
+                inscope.add(relative)
     for u in MU: inscope.add(u["source"].replace("cella:", ""))  # include update-added sources
     L = ["# Manifest — completeness proof", "", f"_Every in-scope corpus file and its disposition. {len(inscope)} files._", "", "| File | Fed | Disposition |", "|---|--:|---|"]
     for f in sorted(inscope):
         ids = file_units.get(f, [])
-        L.append(f"| `cella:{f}` | {len(ids)} | {'→ '+str(len(ids))+' items' if ids else 'read; no elevated content'} |")
+        L.append(f"| `cella:{f}` | {len(ids)} | {'→ '+str(len(ids))+' items' if ids else 'registered and censused; no distinct elevated content'} |")
     (AUDIT / "manifest.md").write_text("\n".join(L))
 
     # ----- nomenclature + glossary (synthesis rows + enrichment, deduped) -----

@@ -1,6 +1,6 @@
 # Inventory — Role-jet orbit invariants and equivariant theory
 
-_111 consolidated items (73 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/role-jet-orbit-invariants.md)._
+_113 consolidated items (73 duplicate/restated units folded in as cross-references). Companion to the [subject article](../subjects/role-jet-orbit-invariants.md)._
 
 [← master inventory](../INVENTORY.md) · [subject article →](../subjects/role-jet-orbit-invariants.md)
 
@@ -27,6 +27,11 @@ Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log
 - *corrected-earlier-form*: Retired scalar-blindness thesis, corrected form (U-0571, `cella:archive/Reference_Material/reference_state/DBP_RnD_Directions_Updated_With_Citations.md`)
 - *corrected-earlier-form*: Part VII — "Scalars blind to shape, need monodromy" corrected (U-0505, `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`)
 - *special-case*: Full bidegree channel spectrum resolves the S^(n-2,2)/V4 shape at n=4, rank 2 (CALC-26) (U-0245, `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log_v8.md`)
+
+### U-1912 · Finite-tower naturality of exact role recharts · 🔧 shelf
+Let J_N=Q[D,S]_{>=1}/(D,S)^{N+1} and tau_{N,r}:J_N->J_r for 2<=r<=N. On the regular active-role locus, both exact generators s,t commute with truncation; hence tau_{N,r}(w f)=w tau_{N,r}(f) for every finite word w in <s,t>. This is a projective-system theorem and does not assert analytic convergence of an infinite germ. — *PROMOTED*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_FINITE_TOWER_NATURALITY_THEOREM_v1.0.md`
 
 ### U-0344 · Invariant Preservation · 🔧 shelf
 Let $\varphi$ be a function on well-posed DBP triples. (i) $K$ is $\T$-invariant: $K(\T_\sigma(\tau)) = K(\tau)$ for all $\sigma \in S_3$. (ii) If $\varphi$ factors through $K$, then $\varphi$ is a DBP invariant. (iii) If $\varphi$ is coupling-structural and a DBP invariant, then $\varphi$ factors through~$K$. (iv) The DBP invariants that do not factor through $K$ are precisely the value-symmetric functions.
@@ -874,3 +879,11 @@ Source: `cella:archive/Reference_Material/reference_state/dbp_four_role_calc_log
 Frontier map F3/F4/F6/F7: degeneracy varieties (not just generic ranks); the local↔global residue↔cycle-type isthmus (named in 3 papers, computed in none); ambient-curvature wall gates; moduli chart vs single-surface pins. `[open]` — *[open]*
 
 Source: `cella:archive/Reference_Material/reference_state/DBP_STANDING_RESULTS_v1.1.md`
+
+
+## Refutations
+
+### U-1913 · No unreduced full-carrier equivalence among role, horizon, and elliptic fibres · 🔧 shelf
+A structure-preserving full-carrier equivalence is false: the role, five-sheet horizon, and rank-four elliptic fibres have incompatible dimension or cardinality, isotropy, and monodromy. Any remaining equivalence target must first reduce each realization to a common selected skeleton. — *false*
+
+Source: `cella:research/campaigns/CELLA_CONTINUATION_ENGINE/09_cce8_role_cover/CCE_8_STAGE_REPORT_v1.0.md`

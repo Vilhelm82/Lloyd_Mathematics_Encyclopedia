@@ -1,0 +1,38 @@
+[
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/07_cce6_surface/CCE_6_COMPLETE_PACKAGE_v1.0/DBP_NATIVE_SURFACE_SWEEP_CLEARANCE_THEOREM_v1.0.md",
+  "line": "This theorem replaces the earlier informal instruction to \"choose a thin"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/POST_8_AUTHORITY_SOURCE_MANIFEST_v1.0.md",
+  "line": "3. `DBP_CCE_ARTIFICIAL_RESTRICTION_LIVE_RECONCILIATION_v1.0.md` supersedes"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/POST_8_AUTHORITY_SOURCE_MANIFEST_v1.0.md",
+  "line": "4. `CCE_4_8_FINAL_CAMPAIGN_REPORT_v1.0.md` supersedes the narrower verdict in"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/POST_8_AUTHORITY_SOURCE_MANIFEST_v1.0.md",
+  "line": "| earlier closeout | `00_campaign_authority/CCE_4_8_COMPLETION_FINAL_REPORT_v1.0.md` | `7e9c6ef4f9bba3e4ca9b259798f140cd91b6ff1f99ec137f56816e1e400d4841` | superseded verdict, retained evidence |"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/10_post8_universalization/POST_8_AUTHORITY_SOURCE_MANIFEST_v1.0.md",
+  "line": "| CCE-8 | `5bb4755e7de548990fdeedc7234e95dfc4bbd9e0a073712ac2315647a6680c71` | `9b6b2342456abfc534daabab6a9fdcef9508678f1a6d627f5947efeb5f914234` | superseded only where this campaign promotes tower naturality |"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/agent_tasks/CODEX_HANDOFF_DBP_CCE_POST_8_UNIVERSALIZATION_REDUCTION_AND_R3_v1.0.md",
+  "line": "The copy named `CCE_4_8_COMPLETION_FINAL_REPORT_v1.0(1).md` records the earlier `PRACTICAL_RELEASE_WITH_EXPLICIT_GAPS` state and is superseded as a current verdict by the expanded closeout. Retain it as historical eviden"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/agent_tasks/CODEX_HANDOFF_DBP_CCE_POST_8_UNIVERSALIZATION_REDUCTION_AND_R3_v1.0.md",
+  "line": "| `CODEX_HANDOFF_CELLA_CONTINUATION_ENGINE_v0.1.md` | Historical draft; superseded by the corrected v0.2 authority path. Preserve only still-replayed invariants. |"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/agent_tasks/CODEX_HANDOFF_DBP_CCE_POST_8_UNIVERSALIZATION_REDUCTION_AND_R3_v1.0.md",
+  "line": "| `CODEX_HANDOFF_CCE_4_TO_8_COMPLETION_CAMPAIGN_v1.1.md` | Superseded as a scope ceiling by the expanded CCE-4--8 closeout. Preserve all passed regression gates. |"
+ },
+ {
+  "in": "cella:research/campaigns/CELLA_CONTINUATION_ENGINE/agent_tasks/CODEX_HANDOFF_DBP_CCE_POST_8_UNIVERSALIZATION_REDUCTION_AND_R3_v1.0.md",
+  "line": "- The variable-transverse Laurent lemma is proved in its stated generality or the statement is corrected."
+ }
+]
